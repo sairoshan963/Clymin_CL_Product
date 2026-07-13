@@ -1,0 +1,343 @@
+{
+  "subcategory": "cold-coffee-iced-tea",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": true,
+      "note": "LIKELY-SAME Blue Tokai Classic Bold Cold Brew Coffee ~ Blue Tokai Classic Bold Cold Brew Can",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "487623"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "TCGF04T7X3"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Cothas Classic Cold Coffee ~ Cothas Cold Coffee- Classic",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "480542"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "KHOXA7O6UN"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Nescafe Ready to Drink Cold Coffee, Iced ~ Nescafe Ready To Drink Coffee Flavoured ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "382234"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "WRHOP5WVJY"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Tata Coffee Swiss Caramel Cold Coffee ~ Tata Coffee Grand Ready To Drink Cold Co",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "655654"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "IDH8SIZHJX"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Sleepy Owl Hazelnut Cold Coffee Can - Pa ~ Sleepy Owl Hazelnut Cold Coffee",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "493326"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "4O8PLZTZIR"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Tata Coffee Swiss Caramel Cold Coffee -  ~ Tata Coffee Grand Ready To Drink Cold Co",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "776536"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "ARXQ25BSJT"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Sleepy Owl Hazelnut Cold Coffee Can ~ Sleepy Owl Hazelnut Cold Coffee",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "482838"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "B08OTGUXJ9"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Nescafe Cafe Style Cold Coffee, Choco La ~ Nescafe Cafe Style Cold Coffee,Choco Lat",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "596686"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "1GBBUJ71R0"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Cothas Classic Cold Coffee - Pack of 2 ~ Cothas Cold Coffee- Classic",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "483776"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "A6RGS99HAV"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Nescafe Cafe Style Cold Coffee, Iced Fra ~ Nescafe Cafe Style Cold Coffee, Iced Fra",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "520336"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "VVCIF9BD9U"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Tata Coffee French Vanilla Cold Coffee ~ Tata Coffee Grand French Vanilla Cold Co",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "655645"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "0FK22I7XRI"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Nescafe Ready to Drink Cold Coffee, Iced ~ Nescafe Ready To Drink Coffee Flavoured ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "309628"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "J69PAOF4JF"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Nescafe Cafe Style Cold Coffee, Choco La ~ Nescafe Cafe Style Cold Coffee,Choco Lat",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "614549"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "0YTUH5Y4BV"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Nescafe Cafe Style Cold Coffee, Choco La ~ Nescafe Cafe Style Cold Coffee,Choco Lat",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "614552"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "POCMK5RCHD"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Sleepy Owl Caramel Latte Cold Coffee Can ~ Sleepy Owl Caramel latte Cold Coffee Can",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "482802"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "ADS4D2QLX9"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Sleepy Owl Hazelnut Cold Coffee Made wit ~ Sleepy Owl Hazelnut Iced Coffee (made wi",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "469404"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "60SIHNPVDM"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Nescafe Ready to Drink Choco Mocha Cold  ~ Nescafe Ready to Drink Choco Mocha Cold ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "521623"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "RA8DHKHBBM"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Blue Tokai Mocha Cold Coffee - Pack of 2 ~ Blue Tokai Mocha Cold Coffee Can",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "633678"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "Q5NUO3TW3O"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Nescafe Cafe Style Cold Coffee, Caramel- ~ Nescafe Cafe Style Cold Coffee, Caramel ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "614548"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "GRUJ5ZW323"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Blue Tokai Mocha Cold Coffee ~ Blue Tokai Mocha Cold Coffee Can",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "553686"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "ZXX8OS3LT1"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Blue Tokai Classic Cold Coffee - Pack of ~ Blue Tokai Classic Cold Coffee Can",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "633679"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "JLNV17OP75"
+      }
+    },
+    {
+      "same": true,
+      "note": "FIXED (AI, 2026-07-10): cold=iced, both Iced Latte → same. was typo.",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "400926"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "9HDJ60UB8S"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Cothas Classic Cold Coffee ~ Blue Tokai Classic Bold Cold Brew Coffee",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "480542"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "481029"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Cothas Classic Cold Coffee - Pack of 2 ~ Blue Tokai Classic Bold Cold Brew Coffee",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "483776"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "487623"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Sleepy Owl Hazelnut Cold Coffee Can ~ Bru Caramel Cold Coffee",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "482838"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "530883"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Bru Classic Cold Coffee (230 ml) ~ Blue Tokai Mocha Cold Coffee",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "524660"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "553686"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Blue Tokai Mocha Cold Coffee - Pack of 2 ~ Bru Cold Coffee Caramel",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "633678"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "GBD2VB6C4F"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Nescafe Cafe Style Cold Coffee, Choco La ~ Sleepy Owl Hazelnut Cold Coffee Made wit",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "596686"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "469404"
+      }
+    }
+  ]
+}

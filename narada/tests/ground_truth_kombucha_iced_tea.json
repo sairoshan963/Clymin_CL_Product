@@ -1,0 +1,79 @@
+{
+  "subcategory": "kombucha-iced-tea",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Toyo Kombucha Low Sugar Ginger Lemon | N ~ Bor\u00e9cha Icey Lemon Ginger Cold Brewed Sp",
+      "a": {
+        "platform": "instamart",
+        "source_id": "4PQ2834M98"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "RDTS6CHX9W"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Toyo Kombucha Low Sugar Ginger Lemon | N ~ Bor\u00e9cha Icey Lemon Ginger Cold Brewed Sp",
+      "a": {
+        "platform": "instamart",
+        "source_id": "48M1IP71L3"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "3HF1O2236J"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Bor\u00e9cha Oh! Cranberry Cosmo Zero Sugar P ~ Beyond Water Lemon Iced Tea",
+      "a": {
+        "platform": "instamart",
+        "source_id": "CK87XDAD15"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "285ZGXMD3I"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Bor\u00e9cha Oh! Fiji Fruit Punch Zero Sugar  ~ Beyond Water Peach Iced Tea",
+      "a": {
+        "platform": "instamart",
+        "source_id": "92KLUK7OFF"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "UPLTDS5F0D"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Bor\u00e9cha Oh! Fiji Fruit Punch Zero Sugar  ~ Beyond Water Lemon Iced Tea",
+      "a": {
+        "platform": "instamart",
+        "source_id": "1U6Q2XGL06"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "W4X20D8UYB"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF NOICE Mango Kombucha (No Artificial Flav ~ Mossant Ginger kombucha",
+      "a": {
+        "platform": "instamart",
+        "source_id": "TA5NWOFLTB"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "0GS7D6CJ5Z"
+      }
+    }
+  ]
+}

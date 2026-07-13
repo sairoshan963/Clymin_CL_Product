@@ -1,0 +1,296 @@
+{
+  "subcategory": "mango-drinks",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": true,
+      "note": "LIKELY-SAME Raw Pressery Alphonso Mango Drink ~ RAW Pressery Alphonso Mango Juice | Mang",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "490559"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "HYQUZNWVQ6"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Paper Boat Swing Slurpy Mango Drink ~ Paper Boat Swing Slurpy Mango Juice Enri",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "480576"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "KKYC1WSLFG"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Slice Mango Drink (1.75 l) ~ Slice Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "32790"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "ZJ0J0GQBMG"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Maaza Mango Drink - Pack of 10 ~ Maaza Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "427007"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "2J3F00UO91"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Raw Pressery Aam Panna ~ RAW Pressery Aam Panna | Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "639229"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "OKHN7G9SYD"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Raw Pressery Alphonso Mango Drink - Pack ~ RAW Pressery Alphonso Mango Juice | Frui",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "431440"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "I3RORA6I85"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Raw Pressery Alphonso Mango Drink - Pack ~ RAW Pressery Alphonso Mango Juice | Frui",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "576282"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "2DYR4BC6AA"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Raw Pressery Alphonso Mango Drink - Pack ~ RAW Pressery Alphonso Mango Juice | Frui",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "497156"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "4A0VN0M4M2"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Frooti Mango Drink ~ Frooti Mango Drink Bottle",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "18612"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "VIS2HBU3ZK"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Maaza Mango Drink 600 ml ~ Maaza Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "298"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "NJ95703VIG"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Frooti Mango Drink ~ Frooti Mango Drink (Pack of 10)",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "771900"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "9VBNWART3T"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Paper Boat Aam Panna Zero Added Sugar Dr ~ Paper Boat Aam Panna Zero Added Sugar Dr",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "243557"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "52OF5C1WLQ"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Paper Boat Swing Slurpy Mango Drink - Pa ~ Paper Boat Swing Slurpy Mango Juice Enri",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "501567"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "D9IFBQNQQ3"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Slice Mango Drink ~ Slice Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "311"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "8W8F4FH5B2"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Real Fruit Power Alphonso Nectar Mango D ~ Real Fruit Juice, Alphonso Mango",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "391685"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "1IO2NZ2AVW"
+      },
+      "corrected": "2026-07-10: web-CONCLUSIVE (9+ retailers) — Dabur markets ONE Alphonso 1L product as 'Fruit Power'/'Juice'/'Nectar' interchangeably; MRP 200 both; no separate Activ SKU. Doubt resolved by deep research (not human review). Auto-fixed + logged per Roshan's rule."
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Slice Mango Drink (1.2 l) - Pack of 2 ~ Slice Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "237980"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "BY6IAFLFXS"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Slice Mango Drink (1.2 l) ~ Slice Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "244002"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "2RIUMBU7CB"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Maaza Mango Drink 1.5 l ~ Maaza Mango Drink TPK (Pack of 10)",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "19578"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "MRPWKHY5NX"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Slice Mango Drink (1.75 l) ~ Maaza Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "32790"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "114208"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Frooti Mango Drink ~ Maaza Mango Drink 1.5 l",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "771900"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "19578"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Frooti Mango Drink ~ Paper Boat Swing Slurpy Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "25365"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "748149"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Real Fruit Power Alphonso Nectar Mango D ~ Raw Pressery Alphonso Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "391685"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "490559"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Maaza Mango Drink 600 ml ~ Frooti Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "298"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "18612"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Paper Boat Swing Slurpy Mango Drink - Pa ~ Maaza Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "501567"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "QYWGB57SMA"
+      }
+    }
+  ]
+}

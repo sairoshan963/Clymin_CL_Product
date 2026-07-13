@@ -1,0 +1,212 @@
+{
+  "subcategory": "instant-drink-mixes",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": true,
+      "note": "LIKELY-SAME Hamdard Sharbat Roohafza ~ Hamdard Rooh Afza Rose Sharbat",
+      "a": {
+        "platform": "instamart",
+        "source_id": "23DHS0QCYS"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "a550e6c3-a38c-5d48-8425-23782d6b64b9"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Tang Lemon Instant Drink Mix ~ Tang Lemon Instant Drink Mix",
+      "a": {
+        "platform": "instamart",
+        "source_id": "3V9NB193TW"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "64d441b2-55e5-5876-b880-9d82a4d0e114"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Hershey's Genuine Chocolate Flavour Syru ~ Hershey's Chocolate Syrup | Topping Sauc",
+      "a": {
+        "platform": "instamart",
+        "source_id": "IVGSBH0UAC"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "b5c0ffc6-a98c-573b-887d-f7a3195ef507"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Tang Instant Drink Mix Orange ~ Tang Orange Instant Drink Mix",
+      "a": {
+        "platform": "instamart",
+        "source_id": "7Q6XPZS3F8"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "f3d8b18b-2ac2-584d-b5f2-fada4ea9361f"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Tang Instant Drink Mix Orange ~ Tang Orange Instant Drink Mix",
+      "a": {
+        "platform": "instamart",
+        "source_id": "0XZZFTOL5F"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "e00001f9-6da9-5af2-a47b-a94803217d70"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Tang Instant Drink Mix Mango ~ Tang Mango Instant Drink Mix",
+      "a": {
+        "platform": "instamart",
+        "source_id": "UVY1L831AY"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "7adb5ec7-74e9-5a53-a2e7-fd3f8a35672a"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Hershey's Chocolate Syrup ~ Hershey's Chocolate Syrup | Topping Sauc",
+      "a": {
+        "platform": "instamart",
+        "source_id": "CI7G6KJSCW"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "78983518-d4ad-5b26-a5f1-24ebf36c0322"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Glucon-D Instant Energy Tangy Orange Fla ~ Glucon-D Tangy Orange with 3 Benefits of",
+      "a": {
+        "platform": "instamart",
+        "source_id": "W6Y1X3DMLA"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "0177912e-6e2a-5473-a4a8-a15cfd7333f2"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Glucon-D Instant Energy Health Drink Pow ~ Glucon-D Regular with 3 Benefits of Ener",
+      "a": {
+        "platform": "instamart",
+        "source_id": "MKBQZKU2GX"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "7bb7b5cb-519d-5b43-b5fa-90c107c1b0ea"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Glucon-D Instant Energy Tangy - Orange ~ Glucon-D Tangy Orange with 3 Benefits of",
+      "a": {
+        "platform": "instamart",
+        "source_id": "VJLNC54LF0"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "fef75f10-1d02-5c99-83a9-93c85bfb7e0b"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Glucon-D Instant Energy Health Drink Nim ~ Glucon-D Nimbu Pani with 3 Benefits of E",
+      "a": {
+        "platform": "instamart",
+        "source_id": "QXRNQUII9O"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "169d8a4e-1845-582a-95e9-242db8fc9076"
+      },
+      "corrected": "corrected 2026-07-10: same brand+size+MRP; web-confirmed same product (title wording only). Roshan approved."
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Hamdard Sharbat Roohafza ~ Dabur Sharbat E Azam Rose Syrup",
+      "a": {
+        "platform": "instamart",
+        "source_id": "23DHS0QCYS"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "N29SYHWIM1"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Tang Instant Drink Mix Orange ~ Mtr Badam Drink Mix",
+      "a": {
+        "platform": "instamart",
+        "source_id": "7Q6XPZS3F8"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "C7BW5NAL43"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Glucon-D Instant Energy Health Drink Pow ~ Hershey's Hot Chocolate Drink Powder Mix",
+      "a": {
+        "platform": "instamart",
+        "source_id": "MKBQZKU2GX"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "SMCP6KK6VI"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Glucon-D Instant Energy Tangy - Orange ~ Cadbury Hot Chocolate Powder Drink Mix (",
+      "a": {
+        "platform": "instamart",
+        "source_id": "VJLNC54LF0"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "D4LLPG1Y0W"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Glucon-D Tangy Orange with 3 Benefits of ~ Dabur Glucoplus-C Orange Instant Energy ",
+      "a": {
+        "platform": "zepto",
+        "source_id": "1abdb99e-bc0d-5ef2-8441-81659772b6e0"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "20573dbf-fc56-52da-8607-57b4982b7079"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Nestea Lemon Iced Tea Premix - Refreshin ~ Urban Platter Arabian Date Syrup",
+      "a": {
+        "platform": "instamart",
+        "source_id": "WY4KOFPQZN"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "SY76LJYKBZ"
+      }
+    }
+  ]
+}

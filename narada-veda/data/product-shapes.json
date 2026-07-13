@@ -1,0 +1,5394 @@
+{
+  "flavours_in_vocab": [
+    "almond",
+    "apple",
+    "blueberry",
+    "caramel",
+    "cashew",
+    "chocolate",
+    "cranberry",
+    "cumin",
+    "ginger",
+    "grape",
+    "guava",
+    "hazelnut",
+    "jeera",
+    "latte",
+    "lemon",
+    "lemonade",
+    "lime",
+    "litchi",
+    "mango",
+    "masala",
+    "mint",
+    "mocha",
+    "oat",
+    "orange",
+    "passion",
+    "peach",
+    "pineapple",
+    "pomegranate",
+    "soy",
+    "strawberry",
+    "vanilla",
+    "watermelon",
+    "yuzu"
+  ],
+  "sizes_ml_seen": [
+    2,
+    3,
+    6,
+    8,
+    10,
+    16,
+    18,
+    19,
+    20,
+    21,
+    30,
+    45,
+    48,
+    50,
+    56,
+    57,
+    58,
+    60,
+    65,
+    66,
+    75,
+    100,
+    110,
+    120,
+    125,
+    150,
+    160,
+    165,
+    170,
+    175,
+    180,
+    187,
+    200,
+    210,
+    215,
+    220,
+    225,
+    230,
+    240,
+    250,
+    265,
+    270,
+    275,
+    280,
+    300,
+    320,
+    330,
+    335,
+    350,
+    355,
+    375,
+    400,
+    450,
+    470,
+    480,
+    500,
+    600,
+    700,
+    750,
+    800,
+    1000,
+    1200,
+    1250,
+    1300,
+    1500,
+    1750,
+    2000,
+    2250,
+    2500,
+    5000,
+    6000,
+    10000,
+    12000
+  ],
+  "pack_counts_seen": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    16,
+    18,
+    20,
+    24,
+    30,
+    48
+  ],
+  "flavour_candidates_not_in_vocab": [
+    "250ml",
+    "600ml",
+    "aam",
+    "aamras",
+    "alcoholic",
+    "ale",
+    "alphonso",
+    "aujla",
+    "beer",
+    "berry",
+    "beverage",
+    "blast",
+    "blue",
+    "bolt",
+    "buttermilk",
+    "carbonated",
+    "choco",
+    "cocktail",
+    "dark",
+    "diet",
+    "edition",
+    "electrolyte",
+    "free",
+    "french",
+    "goli",
+    "grand",
+    "green",
+    "hydration",
+    "ice",
+    "immunity",
+    "indian",
+    "karan",
+    "lychee",
+    "melon",
+    "milkshake",
+    "mixed",
+    "mixer",
+    "mocktail",
+    "mojito",
+    "multiplier",
+    "nata",
+    "nimbu",
+    "non",
+    "ors",
+    "pink",
+    "powder",
+    "prebiotic",
+    "premix",
+    "pressed",
+    "punch",
+    "reload",
+    "roast",
+    "swing",
+    "syrup",
+    "tetra",
+    "tonic",
+    "unsweetened",
+    "vitamin",
+    "zesty"
+  ],
+  "brands": {
+    "coca-cola": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180,
+        250,
+        300,
+        320,
+        330,
+        500,
+        750,
+        1250,
+        2000,
+        2250
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        12,
+        16
+      ],
+      "flavours": [
+        "lemon",
+        "vanilla"
+      ],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "pepsi": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300,
+        320,
+        330,
+        400,
+        750,
+        1250,
+        2250
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "flavours": [
+        "lemon",
+        "lime",
+        "mango"
+      ],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "thums up": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        300,
+        750,
+        2250
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        12,
+        16
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "bindu": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        160,
+        200,
+        300,
+        600,
+        1000,
+        2000
+      ],
+      "packs": [
+        1,
+        2,
+        10
+      ],
+      "flavours": [
+        "jeera",
+        "masala"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "schweppes": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300,
+        320,
+        600
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "flavours": [
+        "cranberry",
+        "ginger",
+        "lime",
+        "peach"
+      ],
+      "subcategories": [
+        "hydration-drinks",
+        "soda-mixers",
+        "soft-drinks",
+        "water-ice-cubes"
+      ]
+    },
+    "7up": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300,
+        330,
+        350,
+        750,
+        2250
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [
+        "lemon",
+        "lime"
+      ],
+      "subcategories": [
+        "fruit-juices",
+        "soft-drinks"
+      ]
+    },
+    "paper boat": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        215,
+        250,
+        300,
+        600,
+        1000,
+        1200
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "flavours": [
+        "apple",
+        "cranberry",
+        "cumin",
+        "ginger",
+        "guava",
+        "jeera",
+        "lemon",
+        "lime",
+        "litchi",
+        "mango",
+        "masala",
+        "mint",
+        "orange",
+        "passion",
+        "peach",
+        "pomegranate",
+        "yuzu"
+      ],
+      "subcategories": [
+        "coconut-water",
+        "fruit-juices",
+        "hydration-drinks",
+        "mango-drinks",
+        "soda-mixers",
+        "soft-drinks",
+        "water-ice-cubes"
+      ]
+    },
+    "plix": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "apple",
+        "grape",
+        "lime",
+        "strawberry",
+        "watermelon"
+      ],
+      "subcategories": [
+        "coconut-water",
+        "soft-drinks"
+      ]
+    },
+    "b natural": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        750,
+        1000
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "apple",
+        "cranberry",
+        "guava",
+        "litchi",
+        "orange"
+      ],
+      "subcategories": [
+        "coconut-water",
+        "fruit-juices",
+        "soft-drinks"
+      ]
+    },
+    "fanta": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        320,
+        330,
+        500,
+        750,
+        1250,
+        2250,
+        2500
+      ],
+      "packs": [
+        1,
+        2,
+        8
+      ],
+      "flavours": [
+        "grape",
+        "lemon",
+        "lime",
+        "orange",
+        "strawberry"
+      ],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "mountain dew": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300,
+        400,
+        750,
+        2250
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "lime"
+      ],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "sprite": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        300,
+        320,
+        750,
+        1250,
+        2250
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "flavours": [
+        "lemon",
+        "lime"
+      ],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "mirinda": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300,
+        320,
+        400,
+        750,
+        1250,
+        2250
+      ],
+      "packs": [
+        1,
+        2,
+        6
+      ],
+      "flavours": [
+        "orange"
+      ],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "appy fizz": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        600,
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "apple"
+      ],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "limca": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        750
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [
+        "lemon",
+        "lime"
+      ],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "william's wine": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        750
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "jacob's creek": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        187,
+        750
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "raw pressery": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        250,
+        750,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "flavours": [
+        "almond",
+        "cranberry",
+        "guava",
+        "jeera",
+        "lemon",
+        "lemonade",
+        "mango",
+        "masala",
+        "orange",
+        "peach",
+        "pineapple",
+        "pomegranate"
+      ],
+      "subcategories": [
+        "coconut-water",
+        "cold-coffee-iced-tea",
+        "energy-drinks",
+        "fruit-juices",
+        "mango-drinks",
+        "plant-milk",
+        "soft-drinks"
+      ]
+    },
+    "bisleri": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        160,
+        250,
+        300,
+        600,
+        750,
+        1000,
+        2000,
+        5000,
+        10000
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        12,
+        24
+      ],
+      "flavours": [
+        "lime",
+        "orange"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks",
+        "water-ice-cubes"
+      ]
+    },
+    "jimmy's": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        250,
+        600
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "flavours": [
+        "apple",
+        "cranberry",
+        "ginger",
+        "lemon",
+        "lime",
+        "mango",
+        "mint",
+        "passion",
+        "peach",
+        "yuzu"
+      ],
+      "subcategories": [
+        "concentrates-syrups",
+        "hydration-drinks",
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "bacardi": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "evian": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        330,
+        500,
+        750,
+        1000
+      ],
+      "packs": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks",
+        "water-ice-cubes"
+      ]
+    },
+    "barbican": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        330
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "dr pepper": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        330
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "heineken": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        330
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "corona": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        330
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "anothr": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        330
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon",
+        "litchi",
+        "mango"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "coolberg": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300,
+        330
+      ],
+      "packs": [
+        1,
+        2,
+        6
+      ],
+      "flavours": [
+        "cranberry",
+        "ginger",
+        "lemon",
+        "mint",
+        "peach",
+        "strawberry"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "budweiser": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        330
+      ],
+      "packs": [
+        1,
+        4
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks",
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "perrier": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        330
+      ],
+      "packs": [
+        1,
+        4
+      ],
+      "flavours": [
+        "lemon"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks",
+        "water-ice-cubes"
+      ]
+    },
+    "gunsberg": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        330
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "ginger"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "aloha!": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lime",
+        "peach",
+        "strawberry",
+        "watermelon"
+      ],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "jade forest": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        300
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "ginger",
+        "mango"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "mango-drinks",
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "tribe kombucha": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        4
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "umami brew": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "apple",
+        "ginger",
+        "orange",
+        "pineapple",
+        "vanilla"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "tipsy tiger": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "flavours": [
+        "ginger",
+        "lemon",
+        "lemonade",
+        "lime",
+        "mint",
+        "orange"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "bombay banta": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        12
+      ],
+      "flavours": [
+        "jeera",
+        "lemon",
+        "masala"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "borecha": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        330
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "cranberry",
+        "ginger",
+        "lemon",
+        "mango",
+        "masala",
+        "strawberry"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "soft-drinks"
+      ]
+    },
+    "real cheers": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [
+        "apple",
+        "ginger"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "dead honest": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        2
+      ],
+      "flavours": [
+        "mango"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "bombay 99": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "ginger"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "zyro": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        400
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "apple",
+        "ginger",
+        "jeera",
+        "lemon",
+        "lime",
+        "masala",
+        "strawberry",
+        "watermelon"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks",
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "drix better soda": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "malaki": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        4
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "sober & co": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "ginger"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "b fizz": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "local all natural soda": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "ginger",
+        "orange"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "boohz": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "jameson": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [
+        "apple",
+        "ginger",
+        "lime",
+        "mint",
+        "peach"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "peping": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        2
+      ],
+      "flavours": [
+        "watermelon"
+      ],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "haki": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        2
+      ],
+      "flavours": [
+        "lemon",
+        "mint"
+      ],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "3 sisters": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "milaf cola": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        240
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soft-drinks"
+      ]
+    },
+    "dobra": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        225
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "apple",
+        "blueberry",
+        "grape",
+        "jeera",
+        "mango",
+        "masala"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "sepoy & co.": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1,
+        2,
+        3
+      ],
+      "flavours": [
+        "ginger",
+        "lemonade",
+        "mint",
+        "peach"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "soft-drinks",
+        "water-ice-cubes"
+      ]
+    },
+    "guppy mom's": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon",
+        "lemonade",
+        "masala",
+        "peach"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "soda-mixers",
+        "soft-drinks"
+      ]
+    },
+    "red bull": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        170,
+        250,
+        350,
+        355
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        12,
+        16,
+        24
+      ],
+      "flavours": [
+        "apple",
+        "blueberry",
+        "grape",
+        "watermelon"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "monster": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        350,
+        500
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "flavours": [
+        "apple",
+        "lemonade",
+        "mango",
+        "orange",
+        "peach",
+        "pineapple",
+        "strawberry",
+        "watermelon"
+      ],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "gatorade": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        500
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "flavours": [
+        "lemon",
+        "orange"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "powerade": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        500
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "adrenaline rush": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "predator": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "sting": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180,
+        250,
+        300
+      ],
+      "packs": [
+        1,
+        8
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "hell energy": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        4
+      ],
+      "flavours": [
+        "apple",
+        "lemon",
+        "peach",
+        "watermelon"
+      ],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "o'cean": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        500,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [
+        "apple",
+        "guava",
+        "lemon",
+        "lime",
+        "litchi",
+        "mango",
+        "passion",
+        "peach",
+        "pineapple",
+        "strawberry"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "fruit-juices",
+        "hydration-drinks",
+        "water-ice-cubes"
+      ]
+    },
+    "fast&up": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        3,
+        250,
+        500
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "flavours": [
+        "apple",
+        "blueberry",
+        "lemon",
+        "lime",
+        "mango",
+        "orange",
+        "peach"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "aqua mist": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks",
+        "water-ice-cubes"
+      ]
+    },
+    "glucose-d": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500,
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "glucon-d": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        8,
+        18,
+        200,
+        250,
+        450,
+        500,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        5
+      ],
+      "flavours": [
+        "apple",
+        "lime",
+        "mango",
+        "orange"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks",
+        "instant-drink-mixes"
+      ]
+    },
+    "tang": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        75,
+        375,
+        500,
+        750
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "lemon",
+        "mango",
+        "orange"
+      ],
+      "subcategories": [
+        "concentrates-syrups",
+        "energy-drinks",
+        "instant-drink-mixes"
+      ]
+    },
+    "prime": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "orange",
+        "strawberry",
+        "watermelon"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "dabur glucoplus-c": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        400,
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "orange"
+      ],
+      "subcategories": [
+        "concentrates-syrups",
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "muscleblaze": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        335
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "predator energy": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "xtcy": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [
+        "grape",
+        "lemon",
+        "mango",
+        "orange"
+      ],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "nighthawk- energy drink": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "super streak": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        4
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "headshot": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "star": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "twitch": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "ginger"
+      ],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "hell energy drink": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "apple"
+      ],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "delulu": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "mint"
+      ],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "prolyte": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        21,
+        200
+      ],
+      "packs": [
+        1,
+        3,
+        6,
+        10
+      ],
+      "flavours": [
+        "apple",
+        "orange",
+        "pineapple"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "nooky": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "enerzal": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        75
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "liquid iv": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        8,
+        10,
+        16,
+        48,
+        66
+      ],
+      "packs": [
+        1,
+        3,
+        8,
+        12
+      ],
+      "flavours": [
+        "lemon",
+        "lime",
+        "mango",
+        "orange",
+        "peach",
+        "pineapple"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "morning fresh": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        60
+      ],
+      "packs": [
+        1,
+        4
+      ],
+      "flavours": [
+        "orange",
+        "strawberry"
+      ],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "activhippy": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        60
+      ],
+      "packs": [
+        6
+      ],
+      "flavours": [
+        "ginger",
+        "lemon"
+      ],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "zapp": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        57
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lime"
+      ],
+      "subcategories": [
+        "energy-drinks"
+      ]
+    },
+    "arth": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        20
+      ],
+      "packs": [
+        20
+      ],
+      "flavours": [
+        "lemon"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "the func. lab": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        6
+      ],
+      "packs": [
+        15,
+        30
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "atmosphere studio": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        6,
+        210
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "blueberry",
+        "ginger",
+        "lime"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "energy-drinks"
+      ]
+    },
+    "total routine co": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        6
+      ],
+      "packs": [
+        15
+      ],
+      "flavours": [
+        "lemon"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "supply6": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lime",
+        "watermelon"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "centrum": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [],
+      "packs": [
+        1,
+        3,
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "hydro 365": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "orange"
+      ],
+      "subcategories": [
+        "energy-drinks",
+        "hydration-drinks"
+      ]
+    },
+    "minute maid": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [
+        "orange"
+      ],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "real": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        125,
+        200,
+        1000,
+        1250
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        6,
+        10
+      ],
+      "flavours": [
+        "apple",
+        "cranberry",
+        "guava",
+        "litchi",
+        "mango",
+        "masala",
+        "orange",
+        "pineapple",
+        "pomegranate"
+      ],
+      "subcategories": [
+        "coconut-water",
+        "fruit-juices",
+        "mango-drinks"
+      ]
+    },
+    "maaza": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        150,
+        600,
+        1200,
+        1500,
+        1750
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        10
+      ],
+      "flavours": [
+        "mango"
+      ],
+      "subcategories": [
+        "fruit-juices",
+        "mango-drinks"
+      ]
+    },
+    "tropicana": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "apple",
+        "guava",
+        "litchi",
+        "orange",
+        "pomegranate"
+      ],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "mogu mogu": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        56,
+        58,
+        60,
+        320,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [
+        "apple",
+        "grape",
+        "litchi",
+        "mango",
+        "orange",
+        "pineapple",
+        "strawberry"
+      ],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "slice": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        125,
+        600,
+        1200,
+        1750
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "flavours": [
+        "mango"
+      ],
+      "subcategories": [
+        "fruit-juices",
+        "mango-drinks"
+      ]
+    },
+    "coco charge": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        1000,
+        1200
+      ],
+      "packs": [
+        1,
+        3,
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "coconut-water",
+        "fruit-juices"
+      ]
+    },
+    "real activ": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        6,
+        12,
+        18
+      ],
+      "flavours": [
+        "cranberry",
+        "orange",
+        "pomegranate"
+      ],
+      "subcategories": [
+        "coconut-water",
+        "fruit-juices"
+      ]
+    },
+    "real fruit power": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "mango"
+      ],
+      "subcategories": [
+        "fruit-juices",
+        "mango-drinks"
+      ]
+    },
+    "storia": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        1000
+      ],
+      "packs": [
+        1,
+        6,
+        30
+      ],
+      "flavours": [],
+      "subcategories": [
+        "coconut-water",
+        "fruit-juices"
+      ]
+    },
+    "superfuels.": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "no filter": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        355
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "apple",
+        "cranberry",
+        "pomegranate"
+      ],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "nimbooz": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        350
+      ],
+      "packs": [
+        1,
+        2,
+        5
+      ],
+      "flavours": [
+        "lemon"
+      ],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "moi soi": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        330
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "litchi",
+        "mango",
+        "passion",
+        "peach",
+        "strawberry"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "fruit-juices"
+      ]
+    },
+    "water delight": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        320
+      ],
+      "packs": [
+        2
+      ],
+      "flavours": [
+        "passion"
+      ],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "papanata": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        320
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "blueberry",
+        "mango"
+      ],
+      "subcategories": [
+        "fruit-juices",
+        "mango-drinks"
+      ]
+    },
+    "gynesutra": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "poko loko": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1,
+        3,
+        6
+      ],
+      "flavours": [
+        "grape",
+        "litchi",
+        "mango",
+        "orange",
+        "strawberry",
+        "watermelon"
+      ],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "pokka": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        240,
+        300
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "fruit-juices"
+      ]
+    },
+    "wellwith": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "frooti": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        150,
+        300,
+        600,
+        1200,
+        1500,
+        2000
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        6,
+        10
+      ],
+      "flavours": [
+        "mango"
+      ],
+      "subcategories": [
+        "fruit-juices",
+        "mango-drinks"
+      ]
+    },
+    "boba bhai": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "litchi",
+        "mango",
+        "orange",
+        "peach"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "fruit-juices"
+      ]
+    },
+    "pluckk": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "guava",
+        "mango",
+        "orange",
+        "pineapple",
+        "pomegranate"
+      ],
+      "subcategories": [
+        "coconut-water",
+        "fruit-juices",
+        "mango-drinks"
+      ]
+    },
+    "yu": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        225,
+        250,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "flavours": [
+        "cranberry",
+        "litchi",
+        "orange"
+      ],
+      "subcategories": [
+        "coconut-water",
+        "fruit-juices"
+      ]
+    },
+    "puramio": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        4
+      ],
+      "flavours": [],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "icy basil": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        4
+      ],
+      "flavours": [],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "aazol": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups",
+        "fruit-juices"
+      ]
+    },
+    "del monte": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        240
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "apple",
+        "pineapple"
+      ],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "noice": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        150,
+        180,
+        200
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "flavours": [
+        "blueberry",
+        "lemon",
+        "lime",
+        "mango",
+        "masala",
+        "peach",
+        "pineapple"
+      ],
+      "subcategories": [
+        "coconut-water",
+        "fruit-juices",
+        "kombucha-iced-tea",
+        "mango-drinks",
+        "milk-based-drinks",
+        "soda-mixers"
+      ]
+    },
+    "li'l sprouts": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        100
+      ],
+      "packs": [
+        4
+      ],
+      "flavours": [],
+      "subcategories": [
+        "fruit-juices"
+      ]
+    },
+    "cothas": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "mocha"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "blue tokai": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        220,
+        250
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "latte",
+        "mocha"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "sleepy owl": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        220,
+        230
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "flavours": [
+        "caramel",
+        "hazelnut",
+        "latte",
+        "mocha",
+        "vanilla"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "bru": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180,
+        220,
+        230
+      ],
+      "packs": [
+        1,
+        2,
+        3
+      ],
+      "flavours": [
+        "caramel",
+        "hazelnut"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "nescafe": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        170,
+        180,
+        200,
+        220
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "flavours": [
+        "almond",
+        "caramel",
+        "chocolate",
+        "latte",
+        "mocha"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "milk-based-drinks"
+      ]
+    },
+    "tata coffee": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180,
+        200
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "flavours": [
+        "caramel",
+        "chocolate",
+        "hazelnut",
+        "vanilla"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "milk-based-drinks"
+      ]
+    },
+    "nestea": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        400
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "lemon",
+        "peach"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "instant-drink-mixes"
+      ]
+    },
+    "wagh bakri": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        400
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "cranberry",
+        "lemon",
+        "peach"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "toyo kombucha": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        330
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "flavours": [
+        "cranberry",
+        "ginger",
+        "lemon",
+        "lime",
+        "mango",
+        "mint",
+        "peach",
+        "pineapple",
+        "strawberry"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "kombucha-iced-tea"
+      ]
+    },
+    "bombucha": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "apple",
+        "blueberry",
+        "lime",
+        "mango"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "kings coffee": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        280
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "mocha",
+        "vanilla"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "sbooch": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        275
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "rise up kombucha": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        275
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "blueberry",
+        "ginger",
+        "lemon"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "tetley": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        265
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "ginger",
+        "lemon",
+        "peach"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "society": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon",
+        "peach"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "starbucks": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "vanilla"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "avvatar": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "vanilla"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "lipton": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        240,
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon",
+        "mint",
+        "peach",
+        "strawberry"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "la bonte": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        220
+      ],
+      "packs": [
+        4
+      ],
+      "flavours": [],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "mossant": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "blueberry",
+        "lemonade"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "amul kool cafe": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "hazelnut"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "amul kool": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "latte"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "auora": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "amul": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180,
+        200,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        12
+      ],
+      "flavours": [],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "milk-based-drinks"
+      ]
+    },
+    "cavin's": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        170,
+        180
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "flavours": [
+        "chocolate",
+        "latte",
+        "mocha",
+        "strawberry"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea",
+        "milk-based-drinks"
+      ]
+    },
+    "sunbean": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "chaayos": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "lemon",
+        "peach"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "atlantis": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon"
+      ],
+      "subcategories": [
+        "cold-coffee-iced-tea"
+      ]
+    },
+    "kinley": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        750,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        12
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers",
+        "water-ice-cubes"
+      ]
+    },
+    "absolut": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [
+        "lemon",
+        "lime",
+        "mint"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "monin": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        270
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "apple",
+        "caramel",
+        "mint",
+        "strawberry",
+        "vanilla"
+      ],
+      "subcategories": [
+        "concentrates-syrups",
+        "soda-mixers"
+      ]
+    },
+    "voss": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        800
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "lehar": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        750
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "johnnie walker luxe blended water": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        750
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "perrier france": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        750
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "may & co.": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        120,
+        480
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "masala",
+        "passion",
+        "pineapple",
+        "strawberry"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "bartisans": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        240,
+        400
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "guava",
+        "mango",
+        "pineapple",
+        "strawberry"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "gordon's": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        330
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "black & white": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        330
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "ginger"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "polka pop": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon",
+        "lime"
+      ],
+      "subcategories": [
+        "soda-mixers",
+        "water-ice-cubes"
+      ]
+    },
+    "evervess": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "ginger"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "himalayan": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        300,
+        750,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        6,
+        12,
+        24
+      ],
+      "flavours": [],
+      "subcategories": [
+        "hydration-drinks",
+        "soda-mixers",
+        "water-ice-cubes"
+      ]
+    },
+    "xclamation": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "apple",
+        "guava",
+        "lemon",
+        "lime",
+        "peach"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "bubz": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        6
+      ],
+      "flavours": [
+        "lemon"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "ballantines": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "catwalk": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "estuary": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "peach"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "sling shot": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "blueberry"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "sober monkey": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        4,
+        12
+      ],
+      "flavours": [
+        "ginger"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "aruba": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "cranberry",
+        "lemonade"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "bloody bubbly": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "guava",
+        "lemon"
+      ],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "bab louie & co.": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        30
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "soda-mixers"
+      ]
+    },
+    "ngl": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "hydration-drinks"
+      ]
+    },
+    "cipla prolyte": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        2,
+        4
+      ],
+      "flavours": [
+        "apple",
+        "orange"
+      ],
+      "subcategories": [
+        "hydration-drinks"
+      ]
+    },
+    "cofsils": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        2
+      ],
+      "flavours": [
+        "orange"
+      ],
+      "subcategories": [
+        "hydration-drinks"
+      ]
+    },
+    "naselin": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        2
+      ],
+      "flavours": [
+        "apple"
+      ],
+      "subcategories": [
+        "hydration-drinks"
+      ]
+    },
+    "aquafina": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000,
+        2000
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [],
+      "subcategories": [
+        "water-ice-cubes"
+      ]
+    },
+    "backbay": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500,
+        750
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "water-ice-cubes"
+      ]
+    },
+    "aava": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        500,
+        1000
+      ],
+      "packs": [
+        1,
+        4,
+        6,
+        12,
+        24
+      ],
+      "flavours": [],
+      "subcategories": [
+        "water-ice-cubes"
+      ]
+    },
+    "clear": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        6000,
+        12000
+      ],
+      "packs": [
+        1,
+        2,
+        48
+      ],
+      "flavours": [],
+      "subcategories": [
+        "water-ice-cubes"
+      ]
+    },
+    "dr. cubes": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "water-ice-cubes"
+      ]
+    },
+    "ice port": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "water-ice-cubes"
+      ]
+    },
+    "tata copper plus": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "water-ice-cubes"
+      ]
+    },
+    "dr cubes": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [],
+      "subcategories": [
+        "water-ice-cubes"
+      ]
+    },
+    "fresh ice": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "water-ice-cubes"
+      ]
+    },
+    "himalayan elevation": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "water-ice-cubes"
+      ]
+    },
+    "impact water": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500
+      ],
+      "packs": [
+        3,
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "water-ice-cubes"
+      ]
+    },
+    "dras ice": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "water-ice-cubes"
+      ]
+    },
+    "only earth": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        165,
+        750,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "flavours": [
+        "almond",
+        "chocolate",
+        "mango",
+        "oat",
+        "strawberry",
+        "vanilla"
+      ],
+      "subcategories": [
+        "coconut-water",
+        "plant-milk"
+      ]
+    },
+    "mojoco": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        1000
+      ],
+      "packs": [
+        1,
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "coconut-water"
+      ]
+    },
+    "wow!": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        1000
+      ],
+      "packs": [
+        1,
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "coconut-water"
+      ]
+    },
+    "the right rituals": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "coconut-water"
+      ]
+    },
+    "alo frut": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "coconut-water"
+      ]
+    },
+    "karikku": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "coconut-water"
+      ]
+    },
+    "fruits and vegetables": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [],
+      "packs": [
+        1,
+        3
+      ],
+      "flavours": [],
+      "subcategories": [
+        "coconut-water"
+      ]
+    },
+    "hamdard": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        750
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "instant-drink-mixes"
+      ]
+    },
+    "hershey's": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        110,
+        180,
+        250,
+        600,
+        1300
+      ],
+      "packs": [
+        1,
+        2,
+        3
+      ],
+      "flavours": [
+        "caramel",
+        "chocolate",
+        "strawberry"
+      ],
+      "subcategories": [
+        "concentrates-syrups",
+        "instant-drink-mixes",
+        "milk-based-drinks"
+      ]
+    },
+    "dabur otc": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500,
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon",
+        "mango",
+        "orange"
+      ],
+      "subcategories": [
+        "instant-drink-mixes"
+      ]
+    },
+    "dabur": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500,
+        750,
+        1000
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "apple"
+      ],
+      "subcategories": [
+        "concentrates-syrups",
+        "instant-drink-mixes"
+      ]
+    },
+    "mtr": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "instant-drink-mixes"
+      ]
+    },
+    "gulabs": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "instant-drink-mixes"
+      ]
+    },
+    "rasna": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500,
+        750
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "mango",
+        "orange"
+      ],
+      "subcategories": [
+        "concentrates-syrups",
+        "instant-drink-mixes"
+      ]
+    },
+    "urban platter": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        400,
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "almond",
+        "oat"
+      ],
+      "subcategories": [
+        "instant-drink-mixes",
+        "plant-milk"
+      ]
+    },
+    "manna": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        400
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "instant-drink-mixes"
+      ]
+    },
+    "lion": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        500
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups",
+        "instant-drink-mixes"
+      ]
+    },
+    "cadbury": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "chocolate"
+      ],
+      "subcategories": [
+        "instant-drink-mixes"
+      ]
+    },
+    "christopher cocoa": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        100,
+        200
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "chocolate"
+      ],
+      "subcategories": [
+        "instant-drink-mixes"
+      ]
+    },
+    "beyond water": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        65,
+        250
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [
+        "lemon",
+        "mango",
+        "peach"
+      ],
+      "subcategories": [
+        "instant-drink-mixes",
+        "kombucha-iced-tea"
+      ]
+    },
+    "maiva fresh": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "flavours": [
+        "vanilla"
+      ],
+      "subcategories": [
+        "milk-based-drinks"
+      ]
+    },
+    "maiva pro": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "vanilla"
+      ],
+      "subcategories": [
+        "milk-based-drinks"
+      ]
+    },
+    "ritebite max protein": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "chocolate"
+      ],
+      "subcategories": [
+        "milk-based-drinks"
+      ]
+    },
+    "nandini": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "flavours": [],
+      "subcategories": [
+        "milk-based-drinks"
+      ]
+    },
+    "boost": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180
+      ],
+      "packs": [
+        1,
+        2,
+        5
+      ],
+      "flavours": [],
+      "subcategories": [
+        "milk-based-drinks"
+      ]
+    },
+    "akshayakalpa organic": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180
+      ],
+      "packs": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "flavours": [],
+      "subcategories": [
+        "milk-based-drinks"
+      ]
+    },
+    "nestle milo": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180
+      ],
+      "packs": [
+        1,
+        2,
+        3
+      ],
+      "flavours": [],
+      "subcategories": [
+        "milk-based-drinks"
+      ]
+    },
+    "artisanal": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "milk-based-drinks"
+      ]
+    },
+    "akshayakalpa": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "milk-based-drinks"
+      ]
+    },
+    "sunfeast": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        150,
+        160
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "flavours": [
+        "chocolate",
+        "mango"
+      ],
+      "subcategories": [
+        "milk-based-drinks"
+      ]
+    },
+    "smoodh": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        150
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "caramel",
+        "chocolate",
+        "hazelnut"
+      ],
+      "subcategories": [
+        "milk-based-drinks"
+      ]
+    },
+    "borécha": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250,
+        300,
+        330
+      ],
+      "packs": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "flavours": [
+        "cranberry",
+        "ginger",
+        "lemon",
+        "lemonade",
+        "mango",
+        "strawberry"
+      ],
+      "subcategories": [
+        "kombucha-iced-tea"
+      ]
+    },
+    "kumbayah kombucha": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        275
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "mango"
+      ],
+      "subcategories": [
+        "kombucha-iced-tea"
+      ]
+    },
+    "local ferment co.": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [
+        "orange",
+        "pineapple",
+        "vanilla"
+      ],
+      "subcategories": [
+        "kombucha-iced-tea"
+      ]
+    },
+    "society tea": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "kombucha-iced-tea"
+      ]
+    },
+    "kultur'd": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        220
+      ],
+      "packs": [
+        1,
+        2,
+        3
+      ],
+      "flavours": [
+        "apple",
+        "orange"
+      ],
+      "subcategories": [
+        "kombucha-iced-tea"
+      ]
+    },
+    "mossant fermentary": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1,
+        2,
+        4
+      ],
+      "flavours": [
+        "blueberry",
+        "ginger",
+        "lemonade",
+        "peach"
+      ],
+      "subcategories": [
+        "kombucha-iced-tea"
+      ]
+    },
+    "kapiva": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "krishna's herbal & ayurveda": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "maraca": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "passion"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "kapiva ayurveda": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "patanjali": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500,
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "careus pharmaceuticals": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "syruppo": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "mint"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "zandu": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500,
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "apple"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "sri ganeshram's 777": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        750
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "rasna fruit plus": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        45,
+        500,
+        750
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "mango",
+        "orange"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "rooh afza": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        750
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "hitkary": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        700
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon",
+        "litchi",
+        "masala",
+        "orange"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "kalour": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        700
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "supreem superfoods": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        700
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "jeera"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "the wellness shop": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "guruji": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        500
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "zeveda organic": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        500
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "vistevia": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        470
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "wow life science": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        400
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "apple"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "american garden": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        355
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "hommade": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        250
+      ],
+      "packs": [
+        1,
+        2,
+        3
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups",
+        "plant-milk"
+      ]
+    },
+    "flaveo": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "lemon"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "abbie's": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "good monk": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        175
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "mango"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "anand": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        100
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "namhya": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        100
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "brooklane": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        50
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "fitelo": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        50
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "suhana": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        20
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "masala"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "orika": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        19
+      ],
+      "packs": [
+        10
+      ],
+      "flavours": [
+        "lemonade",
+        "masala"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "vahdam": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        2
+      ],
+      "packs": [
+        18
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "honitus": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "rasna fruit fun": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "orange"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "health fields": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "ace blend": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "latte"
+      ],
+      "subcategories": [
+        "concentrates-syrups"
+      ]
+    },
+    "so good": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        6
+      ],
+      "flavours": [
+        "almond",
+        "caramel",
+        "chocolate",
+        "oat",
+        "soy",
+        "vanilla"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "137 degrees": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "almond"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "sofit": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        3
+      ],
+      "flavours": [
+        "almond",
+        "chocolate",
+        "soy",
+        "vanilla"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "yoga bar": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1,
+        2
+      ],
+      "flavours": [
+        "almond",
+        "oat"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "alt co": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "flavours": [
+        "almond",
+        "oat"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "epigamia": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200,
+        1000
+      ],
+      "packs": [
+        1,
+        2,
+        3
+      ],
+      "flavours": [
+        "almond"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "fidelo": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "almond"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "dancing cow": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "oat"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "alt co.": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        180,
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "almond",
+        "oat"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "bagrry's": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        1000
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "almond",
+        "oat"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "dollin": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        300
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "mango"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "real thai": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "maiva": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        250
+      ],
+      "packs": [
+        4
+      ],
+      "flavours": [
+        "almond",
+        "vanilla"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "dabur hommade": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "oatmlk": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        200
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [
+        "chocolate"
+      ],
+      "subcategories": [
+        "plant-milk"
+      ]
+    },
+    "maggi": {
+      "first_seen": "560001@2026-06-29",
+      "last_seen": "560001@2026-06-29",
+      "sizes_ml": [
+        100
+      ],
+      "packs": [
+        1
+      ],
+      "flavours": [],
+      "subcategories": [
+        "plant-milk"
+      ]
+    }
+  }
+}

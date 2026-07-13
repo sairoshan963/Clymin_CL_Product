@@ -1,0 +1,344 @@
+{
+  "subcategory": "soda-mixers",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": true,
+      "note": "LIKELY-SAME Paper Boat Zero Sugar Green Apple Sparkl ~ Paper Boat Zero Sugar Green Apple Sparkl",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "532876"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "3DRO1QLCY7"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Absolut Mixers (Raspberry & Lemon Flavou ~ Absolut Raspberry and Lemon Mixer",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "537005"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "5G9JUGSNZC"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Jimmy's Zero Sugar Cocktail Mix (Mango P ~ Jimmy's Zero Sugar Mango Passion Sparkli",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "722218"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "O7TF9D4FYV"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Gunsberg Ginger Non-Alcoholic Beer ~ Gunsberg Original Ginger Ale (Made with ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "475678"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "DG1NVM9SOU"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Jameson Zero Sugar Ginger, Ale - Pack of ~ Jameson Zero Sugar Ginger Ale 250ml",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "659126"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "MCIOZ9NPLR"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Dobra Pop Goli Soda - Apple Mojito ~ Dobra Pop Goli - Rose Apple | Paneer sod",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "554786"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "c0fc6faf-2703-5dd2-acc4-2046265f5b4a"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Absolut Mixers (Lime & Mint Flavoured) ~ Absolut Mixers Lime & Mint (Mojito Flavo",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "552572"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "VFD16O3JYY"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Jameson Zero Sugar Ginger Ale ~ Jameson Zero Sugar Ginger Ale",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "613772"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "7MMI5VFPDH"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Absolut Mixers (Raspberry & Lemon Flavou ~ Absolut Raspberry and Lemon Mixer",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "552571"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "7DUHPQSS8H"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Dobra Blueberry Goli Soda ~ Dobra Pop Goli Blueberry Soda | Fruity &",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "620124"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "129af431-19e9-5b42-a167-122e5ca5e551"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Paper Boat Zero Sugar Yuzu Orange Sparkl ~ Paper Boat Zero Sugar Yuzu Orange Sparkl",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "596137"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "4037PD2Z6D"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Schweppes Zero Calorie Sparkling Water ( ~ Schweppes Zero Calories Flavoured Sparkl",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "720643"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "ST8AX4CR9O"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Dobra Pop Goli Soda - Nimbu Masala ~ Dobra Pop Goli Nimbu Masala Soda | Tangy",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "554784"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "2d0a96a2-834f-5bbb-ba4e-f166d8b89133"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Paper Boat Zero Sugar Lemon Lime Sparkli ~ Paper Boat Zero Sugar Lemon Lime Sparkli",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "520019"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "162b79c5-19f7-5a96-9bc7-b2841c4fcaad"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Paper Boat Zero Sugar Peach Sparkling Dr ~ Paper Boat Zero Sugar Peach Sparkling Wa",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "492258"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "SUFQ039M06"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Monin Mojito Mint Syrup ~ Monin Mojito Mint Syrup for Cocktails | ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "3545"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "78812971-a9d4-5393-bacd-4dcce2fa455d"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Schweppes Original Soda Water ~ Schweppes Indian Tonic Water Can",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "309"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "9KIXXCCYPZ"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Paper Boat Zero Sugar Peach Sparkling Dr ~ Paper Boat Zero Sugar Peach Sparkling Wa",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "532875"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "388UV7J00J"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Paper Boat Zero Dark Roast Coffee Sparkl ~ Paper Boat Zero Sugar Sparkling Coffee D",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "532877"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "BV2W7BUNBK"
+      },
+      "corrected": "2026-07-10: Paper Boat Sparkling Coffee Dark Roast — web-confirmed single SKU; same brand+2x600ml+MRP120. Roshan approved."
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Schweppes Zero Calories Flavoured Sparkl ~ Schweppes Zero Calories Flavoured Sparkl",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "732859"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "DN5IMJ6SCQ"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Dobra Pop Goli Soda - Grape ~ Dobra Pop Goli Grape Soda | Carbonated B",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "618158"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "059a0231-612f-5016-9fc9-5bfdb62e756f"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Jimmy's Premium Tonic Water (Original) - ~ Jimmy's Cosmopolitan Cocktail Mixer",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "571221"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "390PSRLL5B"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Kinley Strong Soda Water ~ Bisleri Soda Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "122997"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "34354"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Paper Boat Zero Dark Roast Coffee Sparkl ~ Bindu Fizz Jeera Carbonated Masala Soda ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "519101"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "33291"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Schweppes Original Soda Water ~ Bindu Fizz Jeera Carbonated Masala Soda",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "309"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "206442"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Jimmy's Premium Tonic Water (Original) ~ Jameson Zero Sugar Ginger Ale",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "554235"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "613772"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Jimmy's Premium Tonic Water (Original) - ~ Absolut Mixers (Raspberry & Lemon Flavou",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "571221"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "552571"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Paper Boat Zero Dark Roast Coffee Sparkl ~ Jimmy's Zero Sugar Cranberry Lime Sparkl",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "532877"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "722210"
+      }
+    }
+  ]
+}

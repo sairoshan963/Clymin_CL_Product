@@ -1,0 +1,266 @@
+{
+ "da72e7ece030": {
+  "verdict": "artifact",
+  "reason": "₹27 below plausible floor for Schweppes can; instamart matched wrong/smaller SKU"
+ },
+ "d7bad453bcf6": {
+  "verdict": "artifact",
+  "reason": "₹278 vs ₹480 both multipacks; 73% water gap = different pack counts"
+ },
+ "b6b460c52865": {
+  "verdict": "real",
+  "reason": "₹35 and ₹60 both plausible can prices; genuine blinkit-premium gap"
+ },
+ "1f0dd22f0ee0": {
+  "verdict": "unsure",
+  "reason": "multipack MRP 100 vs 120, two apps only; possible pack-count mismatch"
+ },
+ "b5382f7359d6": {
+  "verdict": "unsure",
+  "reason": "only ₹10 diff on ₹150; minor MRP variance, not clear inflation"
+ },
+ "734abeafc5e5": {
+  "verdict": "unsure",
+  "reason": "51% off + inconsistent MRP; classic fake-MRP candidate, can't confirm"
+ },
+ "ca6b8169fbe9": {
+  "verdict": "unsure",
+  "reason": "50% off juice + inconsistent MRP; possibly inflated, unresolved"
+ },
+ "0db87b049748": {
+  "verdict": "unsure",
+  "reason": "50% off + inconsistent MRP; possibly inflated, unresolved"
+ },
+ "c451011dfbbd": {
+  "verdict": "real",
+  "reason": "31% off plausible normal q-commerce offer; MRP flag likely pack noise"
+ },
+ "8e0677304157": {
+  "verdict": "real",
+  "reason": "28% off within normal range; discount real regardless of MRP flag"
+ },
+ "9dbbfeb87738": {
+  "verdict": "real",
+  "reason": "28% off plausible real offer on cold brew"
+ },
+ "dacba66bda90": {
+  "verdict": "real",
+  "reason": "26% off normal juice discount; real offer"
+ },
+ "b9094d55cbf9": {
+  "verdict": "real",
+  "reason": "25% off tender coconut plausible real offer"
+ },
+ "fd5358d95c69": {
+  "verdict": "real",
+  "reason": "23% off within normal range; real"
+ },
+ "a6604fdedb1a": {
+  "verdict": "real",
+  "reason": "22% off water pack plausible; MRP flag likely pack mismatch"
+ },
+ "86623253fa5b": {
+  "verdict": "real",
+  "reason": "20% off Red Bull normal offer; real"
+ },
+ "cb2fa541881b": {
+  "verdict": "real",
+  "reason": "20% off juice normal; real"
+ },
+ "45ba4a43b10e": {
+  "verdict": "real",
+  "reason": "17% off Red Bull pack normal; real"
+ },
+ "a147c2a905d0": {
+  "verdict": "real",
+  "reason": "16% off normal; real"
+ },
+ "bbdd96d6cdac": {
+  "verdict": "real",
+  "reason": "15% off normal; real"
+ },
+ "89891378137e": {
+  "verdict": "real",
+  "reason": "15% off normal; real"
+ },
+ "3bcf4d596d03": {
+  "verdict": "real",
+  "reason": "12% off normal; real"
+ },
+ "1d6f5163f96d": {
+  "verdict": "real",
+  "reason": "11% off normal; real"
+ },
+ "0d85f037d8e6": {
+  "verdict": "real",
+  "reason": "11% off normal; real"
+ },
+ "6194d5329506": {
+  "verdict": "real",
+  "reason": "10% off normal; real"
+ },
+ "5ed983160d39": {
+  "verdict": "real",
+  "reason": "10% off water normal; real"
+ },
+ "05cb09ae9628": {
+  "verdict": "real",
+  "reason": "10% off normal; real"
+ },
+ "80d32513723f": {
+  "verdict": "real",
+  "reason": "9% off normal; real"
+ },
+ "ec4e4bfb5516": {
+  "verdict": "real",
+  "reason": "8% off normal; real"
+ },
+ "b25a618c3d97": {
+  "verdict": "real",
+  "reason": "6% off shallow, trivially real"
+ },
+ "72c77431054c": {
+  "verdict": "real",
+  "reason": "6% off shallow, trivially real"
+ },
+ "c2cc261c7756": {
+  "verdict": "real",
+  "reason": "5% off shallow, trivially real"
+ },
+ "7381bb2b1007": {
+  "verdict": "real",
+  "reason": "5% off shallow, trivially real"
+ },
+ "54f6b2f9398c": {
+  "verdict": "unsure",
+  "reason": "3% is not a deep discount; niche product, MRP status unverifiable"
+ },
+ "b3ecdd08471e": {
+  "verdict": "unsure",
+  "reason": "2% is trivial, not a deep discount; MRP inconsistency unverifiable"
+ },
+ "cc720b5019e2": {
+  "verdict": "real",
+  "reason": "Per-unit price consistent across pack-1/2/3; instamart genuinely cheaper, real gap"
+ },
+ "e1e77a8cb4ec": {
+  "verdict": "unsure",
+  "reason": "B=I=25, Z=16 outlier; real zepto promo or smaller pack, unclear"
+ },
+ "4dd41e1553da": {
+  "verdict": "real",
+  "reason": "Matches per-unit pattern (~56/unit instamart); consistent, genuine cross-app gap"
+ },
+ "664bdca2103e": {
+  "verdict": "real",
+  "reason": "Consistent per-unit pricing across packs; real instamart-cheaper gap"
+ },
+ "71992bba44ed": {
+  "verdict": "unsure",
+  "reason": "Only two apps, cheap snack; 42% gap plausible but size unconfirmed"
+ },
+ "8a788a0731e8": {
+  "verdict": "unsure",
+  "reason": "Only two apps, 35 vs 40; likely different pack sizes, unresolved"
+ },
+ "14f0d3e579a2": {
+  "verdict": "real",
+  "reason": "Two apps agree 135, zepto 150 outlier; genuine MRP inflation"
+ },
+ "9ed40fed2e54": {
+  "verdict": "unsure",
+  "reason": "Two apps, small 170/160 gap; could be size/rounding, unresolved"
+ },
+ "6bf140d63e60": {
+  "verdict": "unsure",
+  "reason": "74% extreme for 'value pack' multipack; MRP consistent but depth suspicious"
+ },
+ "a0fc20fd0dfb": {
+  "verdict": "artifact",
+  "reason": "Buy-4-Get-1 promo pack; 49% off is multipack MRP mixup"
+ },
+ "15aa2db6924d": {
+  "verdict": "artifact",
+  "reason": "Parle Marie cheap staple; 48% off implausible, likely pack-size MRP mixup"
+ },
+ "a820fb357994": {
+  "verdict": "artifact",
+  "reason": "Parle Marie cheap staple; 48% off implausible, likely pack-size MRP mixup"
+ },
+ "83269e4ece06": {
+  "verdict": "unsure",
+  "reason": "Deep 45% with inconsistent MRP; base unverifiable, possible mixup"
+ },
+ "20aa7ba03408": {
+  "verdict": "unsure",
+  "reason": "43% plausible promo but MRP inconsistent (170 vs 160); base unreliable"
+ },
+ "dbe90ac4ae16": {
+  "verdict": "unsure",
+  "reason": "Moderate 37% with inconsistent MRP; premium promos common but unverified"
+ },
+ "8a1d337fafe0": {
+  "verdict": "unsure",
+  "reason": "33% plausible for premium digestive but MRP inconsistent; cannot confirm"
+ },
+ "9fee82a53dc6": {
+  "verdict": "real",
+  "reason": "19% off Marie Gold is a normal believable discount"
+ },
+ "727a4932b313": {
+  "verdict": "real",
+  "reason": "17% is a normal modest discount; low inflation risk"
+ },
+ "a6d24f8a8e7a": {
+  "verdict": "artifact",
+  "reason": "UC5 shows zepto inflates Krackjack MRP (150 vs 135); discount inflated"
+ },
+ "674d7c1f0f4a": {
+  "verdict": "real",
+  "reason": "16% modest discount, believable, low inflation risk"
+ },
+ "dccffc549223": {
+  "verdict": "real",
+  "reason": "16% normal discount on Marie Gold; believable"
+ },
+ "cea0bc2ebbfe": {
+  "verdict": "real",
+  "reason": "15% modest discount; believable, low risk"
+ },
+ "73a2f1fc02d5": {
+  "verdict": "real",
+  "reason": "15% modest discount; believable"
+ },
+ "414a721529bf": {
+  "verdict": "real",
+  "reason": "14% modest discount; believable, low risk"
+ },
+ "eef0013e7e6a": {
+  "verdict": "real",
+  "reason": "13% modest discount; believable"
+ },
+ "210273eb1b32": {
+  "verdict": "real",
+  "reason": "9% trivial discount; clearly real, negligible inflation risk"
+ },
+ "ca74487fb0ab": {
+  "verdict": "real",
+  "reason": "7% trivial discount; real, negligible risk"
+ },
+ "ecb3fe43de9c": {
+  "verdict": "unsure",
+  "reason": "32% moderate with inconsistent MRP; base unverifiable"
+ },
+ "2ad56b6c1705": {
+  "verdict": "unsure",
+  "reason": "26% plausible gourmet-popcorn promo but MRP inconsistent; unverified"
+ },
+ "313c10e65cc0": {
+  "verdict": "real",
+  "reason": "12% modest discount; believable, low risk"
+ },
+ "467a5d7e6cae": {
+  "verdict": "unsure",
+  "reason": "Combo pack plus 3% trivial; MRP mixup risk, not meaningful"
+ }
+}

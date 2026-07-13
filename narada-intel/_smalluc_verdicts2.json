@@ -1,0 +1,166 @@
+{
+ "b6b460c52865": {
+  "verdict": "hold",
+  "reason": "71% gap on 2 apps; possible pack/size mismatch, size parity unconfirmed"
+ },
+ "c451011dfbbd": {
+  "verdict": "real",
+  "reason": "MRPs 360/380 consistent; blinkit 250 is genuine ~31% markdown"
+ },
+ "8e0677304157": {
+  "verdict": "false",
+  "reason": "instamart MRP 350 inflated vs blinkit 280; identical sell 251/252"
+ },
+ "9dbbfeb87738": {
+  "verdict": "false",
+  "reason": "instamart MRP 170 inflated vs blinkit 115, same size"
+ },
+ "dacba66bda90": {
+  "verdict": "false",
+  "reason": "instamart MRP 175 inflated; blinkit 125 and zepto 122 agree"
+ },
+ "b9094d55cbf9": {
+  "verdict": "real",
+  "reason": "deepest is blinkit 24% off lower base 65, genuine"
+ },
+ "fd5358d95c69": {
+  "verdict": "real",
+  "reason": "MRPs 180/190 consistent; blinkit 139 is real ~23% off"
+ },
+ "a6604fdedb1a": {
+  "verdict": "real",
+  "reason": "blinkit 80/unit is true Himalayan MRP; 22% off genuine"
+ },
+ "86623253fa5b": {
+  "verdict": "real",
+  "reason": "MRPs 500/500/480 consistent; zepto 20% off lower base"
+ },
+ "cb2fa541881b": {
+  "verdict": "false",
+  "reason": "instamart MRP 160 inflated vs blinkit 110, same 1L"
+ },
+ "45ba4a43b10e": {
+  "verdict": "real",
+  "reason": "MRPs 750/750/700 consistent; zepto 17% off lower base"
+ },
+ "a147c2a905d0": {
+  "verdict": "real",
+  "reason": "single app, MRP 45 plausible, modest 15% off"
+ },
+ "bbdd96d6cdac": {
+  "verdict": "real",
+  "reason": "MRPs 300/267 moderate gap, both plausible; genuine markdown"
+ },
+ "89891378137e": {
+  "verdict": "real",
+  "reason": "MRPs 300/267 moderate; blinkit 15% off plausible base"
+ },
+ "3bcf4d596d03": {
+  "verdict": "real",
+  "reason": "MRPs 145/155 consistent; small genuine discounts"
+ },
+ "1d6f5163f96d": {
+  "verdict": "false",
+  "reason": "instamart MRP 160 inflated vs blinkit 125, same 1L"
+ },
+ "0d85f037d8e6": {
+  "verdict": "real",
+  "reason": "MRPs identical 99; instamart 22% off genuine"
+ },
+ "6194d5329506": {
+  "verdict": "real",
+  "reason": "single app, MRP 30 plausible, small 10% off"
+ },
+ "5ed983160d39": {
+  "verdict": "false",
+  "reason": "instamart MRP 60 grossly inflated; true Bisleri 1L is 20"
+ },
+ "05cb09ae9628": {
+  "verdict": "real",
+  "reason": "MRPs 85/100 near Frooti list; modest ~10% discounts"
+ },
+ "80d32513723f": {
+  "verdict": "real",
+  "reason": "MRPs 85-90 consistent; small genuine discounts"
+ },
+ "ec4e4bfb5516": {
+  "verdict": "real",
+  "reason": "MRPs 150/135 moderate; small genuine discounts"
+ },
+ "b25a618c3d97": {
+  "verdict": "real",
+  "reason": "single app, MRP 75 plausible, tiny 4% off"
+ },
+ "72c77431054c": {
+  "verdict": "real",
+  "reason": "single app, 150 = 2x75 consistent, tiny discount"
+ },
+ "c2cc261c7756": {
+  "verdict": "real",
+  "reason": "single app, MRP 120 plausible, small 5% off"
+ },
+ "7381bb2b1007": {
+  "verdict": "real",
+  "reason": "MRPs 20-22 consistent; tiny discounts genuine"
+ },
+ "cc720b5019e2": {
+  "verdict": "real",
+  "reason": "consistent ~1.5x Blinkit/Instamart across pack tiers; exact linear multiples confirm match"
+ },
+ "4dd41e1553da": {
+  "verdict": "real",
+  "reason": "Instamart 112=56x2 exact; consistent cross-app gap, genuine match"
+ },
+ "664bdca2103e": {
+  "verdict": "real",
+  "reason": "Instamart 168=56x3 exact; internally consistent, real cross-app difference"
+ },
+ "14f0d3e579a2": {
+  "verdict": "hold",
+  "reason": "2-app consensus 135 vs Zepto 150; could be larger pack, unconfirmed"
+ },
+ "9fee82a53dc6": {
+  "verdict": "real",
+  "reason": "MRPs 150/160 consistent; instamart 19% off plausible base"
+ },
+ "727a4932b313": {
+  "verdict": "real",
+  "reason": "single app, MRP 65 plausible, 17% off genuine"
+ },
+ "674d7c1f0f4a": {
+  "verdict": "real",
+  "reason": "single app, MRP 50 plausible, 16% off genuine"
+ },
+ "dccffc549223": {
+  "verdict": "real",
+  "reason": "single app, MRP 40 plausible, 15% off genuine"
+ },
+ "cea0bc2ebbfe": {
+  "verdict": "real",
+  "reason": "single app, MRP 220 plausible, 10% off genuine"
+ },
+ "73a2f1fc02d5": {
+  "verdict": "real",
+  "reason": "deepest is instamart 15% off lower base 119, genuine"
+ },
+ "414a721529bf": {
+  "verdict": "real",
+  "reason": "MRPs 35/40 consistent; small genuine discounts"
+ },
+ "eef0013e7e6a": {
+  "verdict": "real",
+  "reason": "single app, MRP 40 plausible, modest 12% off"
+ },
+ "210273eb1b32": {
+  "verdict": "real",
+  "reason": "MRPs 150/135 moderate; small genuine discounts"
+ },
+ "ca74487fb0ab": {
+  "verdict": "real",
+  "reason": "MRPs 55/45 moderate; tiny discounts genuine"
+ },
+ "313c10e65cc0": {
+  "verdict": "real",
+  "reason": "MRPs 90/95 consistent; ~11% genuine discounts"
+ }
+}

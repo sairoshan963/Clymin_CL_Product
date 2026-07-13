@@ -1,0 +1,7179 @@
+{
+  "coca-cola": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Coca-Cola"
+      ],
+      "instamart": [
+        "Coca Cola",
+        "Coke Zero"
+      ],
+      "zepto": [
+        "Coca Cola",
+        "Coca-cola US",
+        "Coke Zero"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 53,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "sprite": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Sprite",
+        "Sprite Zero"
+      ],
+      "instamart": [
+        "Sprite"
+      ],
+      "zepto": [
+        "Sprite",
+        "Sprite Zero"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 26,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "7up": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "7UP"
+      ],
+      "zepto": [
+        "7 Up",
+        "Pepsi Imported"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 12,
+        "subcategories": [
+          "fruit-juices",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "fruit-juices",
+      "soft-drinks"
+    ]
+  },
+  "thums up": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Thums Up"
+      ],
+      "instamart": [
+        "Thums Up"
+      ],
+      "zepto": [
+        "Thums Up"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 24,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "limca": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Limca"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "milaf cola": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Milaf Cola"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "pepsi": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Pepsi"
+      ],
+      "instamart": [
+        "Pepsi"
+      ],
+      "zepto": [
+        "Pepsi",
+        "Pepsi Black",
+        "Pepsi Imported"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 27,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "raw pressery": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Raw Pressery"
+      ],
+      "instamart": [
+        "Raw Pressery"
+      ],
+      "zepto": [
+        "Raw Pressery"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 132,
+        "subcategories": [
+          "coconut-water",
+          "cold-coffee-iced-tea",
+          "energy-drinks",
+          "fruit-juices",
+          "mango-drinks",
+          "plant-milk",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "coconut-water",
+      "cold-coffee-iced-tea",
+      "energy-drinks",
+      "fruit-juices",
+      "mango-drinks",
+      "plant-milk",
+      "soft-drinks"
+    ]
+  },
+  "sepoy & co.": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Sepoy & Co."
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 67,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks",
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks",
+      "water-ice-cubes"
+    ]
+  },
+  "tribe kombucha": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Tribe Kombucha"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "dobra": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Dobra"
+      ],
+      "zepto": [
+        "Dobra"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 19,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "bindu": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Bindu"
+      ],
+      "instamart": [
+        "Bindu"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 14,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "coolberg": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Coolberg"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 44,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "umami brew": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Umami Brew"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 10,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "tipsy tiger": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Tipsy Tiger"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 32,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "bombay banta": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Bombay Banta"
+      ],
+      "instamart": [
+        "BOMBAY BANTA"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 13,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "bisleri": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Bisleri"
+      ],
+      "instamart": [
+        "Bisleri"
+      ],
+      "zepto": [
+        "Bisleri"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 44,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks",
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks",
+      "water-ice-cubes"
+    ]
+  },
+  "mountain dew": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Mountain Dew"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 7,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "borecha": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Borecha"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 6,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "soft-drinks"
+    ]
+  },
+  "fanta": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Fanta"
+      ],
+      "instamart": [
+        "Fanta"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 20,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "real cheers": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Real Cheers"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 15,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "evian": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Evian"
+      ],
+      "zepto": [
+        "Evian"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 15,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks",
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks",
+      "water-ice-cubes"
+    ]
+  },
+  "dead honest": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Dead Honest"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "mirinda": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Mirinda"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 10,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "barbican": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Barbican"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "william's wine": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "William's Wine"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "guppy mom's": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Guppy Mom's"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "dr pepper": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Dr Pepper"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "aloha!": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Aloha!"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "jacob's creek": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Jacob's Creek"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "jimmy's": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Jimmy's"
+      ],
+      "instamart": [
+        "Jimmy's",
+        "Jimmy's Cocktails"
+      ],
+      "zepto": [
+        "Jimmy's"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 110,
+        "subcategories": [
+          "concentrates-syrups",
+          "hydration-drinks",
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "concentrates-syrups",
+      "hydration-drinks",
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "heineken": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Heineken"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "corona": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Corona"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "anothr": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Anothr"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "schweppes": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Schweppes"
+      ],
+      "instamart": [
+        "Schweppes"
+      ],
+      "zepto": [
+        "Schweppes"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 72,
+        "subcategories": [
+          "hydration-drinks",
+          "soda-mixers",
+          "soft-drinks",
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "hydration-drinks",
+      "soda-mixers",
+      "soft-drinks",
+      "water-ice-cubes"
+    ]
+  },
+  "bombay 99": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Bombay 99"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "zyro": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Zyro"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 17,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks",
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks",
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "drix better soda": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "DRIX Better Soda"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "budweiser": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Budweiser"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "energy-drinks",
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "malaki": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Malaki"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "perrier": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Perrier"
+      ],
+      "zepto": [
+        "Perrier Imported"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 10,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks",
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks",
+      "water-ice-cubes"
+    ]
+  },
+  "paper boat": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Paper Boat"
+      ],
+      "instamart": [
+        "Paper Boat"
+      ],
+      "zepto": [
+        "Paper Boat"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 184,
+        "subcategories": [
+          "coconut-water",
+          "fruit-juices",
+          "hydration-drinks",
+          "mango-drinks",
+          "soda-mixers",
+          "soft-drinks",
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "coconut-water",
+      "fruit-juices",
+      "hydration-drinks",
+      "mango-drinks",
+      "soda-mixers",
+      "soft-drinks",
+      "water-ice-cubes"
+    ]
+  },
+  "appy fizz": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Appy Fizz"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "sober & co": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Sober & Co"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "plix": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Plix"
+      ],
+      "zepto": [
+        "Plix The Plant Fix"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 13,
+        "subcategories": [
+          "coconut-water",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "coconut-water",
+      "soft-drinks"
+    ]
+  },
+  "gunsberg": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Gunsberg"
+      ],
+      "instamart": [
+        "Gunsberg"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 9,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "b fizz": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "B Fizz"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "local all natural soda": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Local All Natural Soda"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "boohz": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "BOOHZ"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "b natural": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "B Natural"
+      ],
+      "zepto": [
+        "B Natural"
+      ],
+      "instamart": [
+        "B Natural"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 39,
+        "subcategories": [
+          "coconut-water",
+          "fruit-juices",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "coconut-water",
+      "fruit-juices",
+      "soft-drinks"
+    ]
+  },
+  "jade forest": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Jade Forest"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 22,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "mango-drinks",
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "mango-drinks",
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "jameson": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Jameson"
+      ],
+      "instamart": [
+        "Jameson"
+      ],
+      "zepto": [
+        "Jameson"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 16,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "bacardi": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Bacardi"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "soda-mixers",
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "soft-drinks"
+    ]
+  },
+  "peping": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Peping"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "haki": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "HAKI"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "3 sisters": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "3 Sisters"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soft-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "soft-drinks"
+    ]
+  },
+  "red bull": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Red Bull"
+      ],
+      "instamart": [
+        "Red Bull"
+      ],
+      "zepto": [
+        "Red Bull"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 72,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "monster": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Monster"
+      ],
+      "instamart": [
+        "Monster"
+      ],
+      "zepto": [
+        "Monster",
+        "Monster-S"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 41,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "gatorade": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Gatorade"
+      ],
+      "instamart": [
+        "Gatorade"
+      ],
+      "zepto": [
+        "Gatorade"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 36,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "hell energy": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Hell Energy"
+      ],
+      "instamart": [
+        "HELL ENERGY"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 9,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "prolyte": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Prolyte"
+      ],
+      "instamart": [
+        "Prolyte"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 44,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "fast&up": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Fast&Up"
+      ],
+      "instamart": [
+        "Fast & Up"
+      ],
+      "zepto": [
+        "Fast&up"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 39,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "o'cean": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "O'cean"
+      ],
+      "zepto": [
+        "O'cean Beverages"
+      ],
+      "instamart": [
+        "O'Cean"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 92,
+        "subcategories": [
+          "energy-drinks",
+          "fruit-juices",
+          "hydration-drinks",
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "fruit-juices",
+      "hydration-drinks",
+      "water-ice-cubes"
+    ]
+  },
+  "sting": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Sting"
+      ],
+      "zepto": [
+        "Sting"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 6,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "glucon-d": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Glucon-D"
+      ],
+      "zepto": [
+        "Glucon D"
+      ],
+      "instamart": [
+        "Glucon-D"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 68,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks",
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks",
+      "instant-drink-mixes"
+    ]
+  },
+  "glucose-d": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Glucose-D"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "liquid iv": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Liquid IV"
+      ],
+      "zepto": [
+        "Liquid I.V."
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 28,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "morning fresh": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Morning Fresh"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "xtcy": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "XTCY"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 11,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "nighthawk- energy drink": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Nighthawk- Energy Drink"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "supply6": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Supply6"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 8,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "enerzal": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Enerzal"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "nooky": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Nooky"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "predator energy": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Predator Energy"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "adrenaline rush": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Adrenaline Rush"
+      ],
+      "instamart": [
+        "Adrenaline Rush"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 12,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "powerade": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Powerade"
+      ],
+      "instamart": [
+        "Powerade"
+      ],
+      "zepto": [
+        "Powerade"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 10,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "the func. lab": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "The Func. Lab"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "centrum": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Centrum"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 6,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "tang": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Tang"
+      ],
+      "instamart": [
+        "Tang"
+      ],
+      "zepto": [
+        "Tang"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 27,
+        "subcategories": [
+          "concentrates-syrups",
+          "energy-drinks",
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "concentrates-syrups",
+      "energy-drinks",
+      "instant-drink-mixes"
+    ]
+  },
+  "aqua mist": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Aqua Mist"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks",
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks",
+      "water-ice-cubes"
+    ]
+  },
+  "activhippy": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "ActivHippy"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "prime": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Prime"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 10,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "hydro 365": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "hydRo 365"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "arth": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Arth"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "dabur glucoplus-c": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Dabur GlucoPlus-C"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "concentrates-syrups",
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups",
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "zapp": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "ZAPP"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "super streak": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Super Streak"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "headshot": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Headshot"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "atmosphere studio": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Atmosphere Studio"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "energy-drinks"
+    ]
+  },
+  "total routine co": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Total Routine Co"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "energy-drinks",
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "energy-drinks",
+      "hydration-drinks"
+    ]
+  },
+  "star": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Star"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "twitch": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "TWITCH"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "predator": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Predator"
+      ],
+      "zepto": [
+        "Predator"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 6,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "hell energy drink": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "HELL Energy Drink"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "delulu": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Delulu"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "muscleblaze": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "MuscleBlaze"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "energy-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "energy-drinks"
+    ]
+  },
+  "maaza": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Maaza"
+      ],
+      "instamart": [
+        "Maaza"
+      ],
+      "zepto": [
+        "Maaza"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 28,
+        "subcategories": [
+          "fruit-juices",
+          "mango-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "fruit-juices",
+      "mango-drinks"
+    ]
+  },
+  "mogu mogu": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Mogu Mogu"
+      ],
+      "instamart": [
+        "Mogu Mogu"
+      ],
+      "zepto": [
+        "Mogu Mogu"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 83,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "minute maid": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Minute Maid"
+      ],
+      "instamart": [
+        "Minute Maid"
+      ],
+      "zepto": [
+        "Minute Maid"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 7,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "real activ": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Real Activ"
+      ],
+      "instamart": [
+        "Real Activ"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 15,
+        "subcategories": [
+          "coconut-water",
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "coconut-water",
+      "fruit-juices"
+    ]
+  },
+  "real": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Real"
+      ],
+      "instamart": [
+        "Real"
+      ],
+      "zepto": [
+        "Real"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 48,
+        "subcategories": [
+          "coconut-water",
+          "fruit-juices",
+          "mango-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "coconut-water",
+      "fruit-juices",
+      "mango-drinks"
+    ]
+  },
+  "tropicana": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Tropicana"
+      ],
+      "zepto": [
+        "Tropicana Delight"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 11,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "slice": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Slice"
+      ],
+      "instamart": [
+        "Slice"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 19,
+        "subcategories": [
+          "fruit-juices",
+          "mango-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "fruit-juices",
+      "mango-drinks"
+    ]
+  },
+  "moi soi": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Moi Soi"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 7,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "fruit-juices"
+    ]
+  },
+  "boba bhai": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Boba Bhai"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 7,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "fruit-juices"
+    ]
+  },
+  "real fruit power": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Real Fruit Power"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "fruit-juices",
+          "mango-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "fruit-juices",
+      "mango-drinks"
+    ]
+  },
+  "pluckk": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Pluckk"
+      ],
+      "instamart": [
+        "Pluckk"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 15,
+        "subcategories": [
+          "coconut-water",
+          "fruit-juices",
+          "mango-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "coconut-water",
+      "fruit-juices",
+      "mango-drinks"
+    ]
+  },
+  "yu": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Yu"
+      ],
+      "instamart": [
+        "Yu"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 18,
+        "subcategories": [
+          "coconut-water",
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "coconut-water",
+      "fruit-juices"
+    ]
+  },
+  "gynesutra": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Gynesutra"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "poko loko": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Poko Loko"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 15,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "no filter": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "No Filter"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "pokka": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Pokka"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "fruit-juices"
+    ]
+  },
+  "wellwith": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Wellwith"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "li'l sprouts": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Li'l Sprouts"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "water delight": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Water Delight"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "puramio": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Puramio"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "icy basil": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Icy Basil"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "superfuels.": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Superfuels."
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "del monte": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Del Monte"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "coco charge": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Coco Charge"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 10,
+        "subcategories": [
+          "coconut-water",
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "coconut-water",
+      "fruit-juices"
+    ]
+  },
+  "nimbooz": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Nimbooz"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "fruit-juices"
+    ]
+  },
+  "aazol": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Aazol"
+      ],
+      "blinkit": [
+        "Aazol"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "concentrates-syrups",
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "concentrates-syrups",
+      "fruit-juices"
+    ]
+  },
+  "noice": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "NOICE"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 32,
+        "subcategories": [
+          "coconut-water",
+          "fruit-juices",
+          "kombucha-iced-tea",
+          "mango-drinks",
+          "milk-based-drinks",
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "coconut-water",
+      "fruit-juices",
+      "kombucha-iced-tea",
+      "mango-drinks",
+      "milk-based-drinks",
+      "soda-mixers"
+    ]
+  },
+  "papanata": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "PapaNata"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "fruit-juices",
+          "mango-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "fruit-juices",
+      "mango-drinks"
+    ]
+  },
+  "storia": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Storia"
+      ],
+      "blinkit": [
+        "Storia"
+      ],
+      "instamart": [
+        "Storia"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 7,
+        "subcategories": [
+          "coconut-water",
+          "fruit-juices"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "coconut-water",
+      "fruit-juices"
+    ]
+  },
+  "frooti": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Frooti"
+      ],
+      "blinkit": [
+        "Frooti"
+      ],
+      "instamart": [
+        "Frooti"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 16,
+        "subcategories": [
+          "fruit-juices",
+          "mango-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "fruit-juices",
+      "mango-drinks"
+    ]
+  },
+  "nescafe": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Nescafe"
+      ],
+      "instamart": [
+        "Nescafe"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 59,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "milk-based-drinks"
+    ]
+  },
+  "toyo kombucha": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Toyo Kombucha"
+      ],
+      "instamart": [
+        "Toyo kombucha"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 45,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "kombucha-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "kombucha-iced-tea"
+    ]
+  },
+  "mossant": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Mossant"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "cothas": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Cothas"
+      ],
+      "instamart": [
+        "Cothas"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 8,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "sleepy owl": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Sleepy Owl"
+      ],
+      "instamart": [
+        "Sleepy Owl"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 41,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "amul kool cafe": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Amul Kool Cafe"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "lipton": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Lipton"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "bru": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Bru"
+      ],
+      "instamart": [
+        "Bru"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 13,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "nestea": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Nestea"
+      ],
+      "instamart": [
+        "NESTEA"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "instant-drink-mixes"
+    ]
+  },
+  "bombucha": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Bombucha"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 6,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "cavin's": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Cavin's"
+      ],
+      "instamart": [
+        "Cavin's"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 19,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "milk-based-drinks"
+    ]
+  },
+  "blue tokai": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Blue Tokai"
+      ],
+      "instamart": [
+        "Blue Tokai"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 17,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "chaayos": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Chaayos"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "tata coffee": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Tata Coffee"
+      ],
+      "instamart": [
+        "TATA Coffee",
+        "Tata Coffee Grand"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 30,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "milk-based-drinks"
+    ]
+  },
+  "sbooch": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Sbooch"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "society": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Society"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "tetley": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Tetley"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "sunbean": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Sunbean"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "rise up kombucha": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Rise Up Kombucha"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "wagh bakri": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Wagh Bakri"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 8,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "kings coffee": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Kings Coffee"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "starbucks": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Starbucks"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "atlantis": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Atlantis"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "la bonte": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "La Bonte"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "amul kool": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Amul Kool"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "avvatar": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Avvatar"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "auora": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Auora"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "cold-coffee-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea"
+    ]
+  },
+  "amul": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Amul"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 16,
+        "subcategories": [
+          "cold-coffee-iced-tea",
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "cold-coffee-iced-tea",
+      "milk-based-drinks"
+    ]
+  },
+  "kinley": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Kinley"
+      ],
+      "instamart": [
+        "Kinley"
+      ],
+      "zepto": [
+        "Kinley"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 9,
+        "subcategories": [
+          "soda-mixers",
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "water-ice-cubes"
+    ]
+  },
+  "lehar": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Lehar"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "xclamation": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Xclamation"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 10,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "bartisans": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Bartisans"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 21,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "bubz": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Bubz"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "johnnie walker luxe blended water": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Johnnie Walker Luxe Blended Water"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "ballantines": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Ballantines"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "absolut": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Absolut Mixers"
+      ],
+      "instamart": [
+        "Absolut"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 12,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "monin": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Monin"
+      ],
+      "zepto": [
+        "Monin"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 10,
+        "subcategories": [
+          "concentrates-syrups",
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "concentrates-syrups",
+      "soda-mixers"
+    ]
+  },
+  "gordon's": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Gordon's"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "black & white": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Black & White"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "catwalk": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Catwalk"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "estuary": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Estuary"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "polka pop": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Polka Pop"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "soda-mixers",
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers",
+      "water-ice-cubes"
+    ]
+  },
+  "may & co.": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "May & Co."
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 7,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "evervess": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Evervess"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 6,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "bab louie & co.": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Bab Louie & Co."
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "sling shot": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Sling Shot"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "sober monkey": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Sober Monkey"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "himalayan": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Himalayan"
+      ],
+      "blinkit": [
+        "Himalayan"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 20,
+        "subcategories": [
+          "hydration-drinks",
+          "soda-mixers",
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "hydration-drinks",
+      "soda-mixers",
+      "water-ice-cubes"
+    ]
+  },
+  "perrier france": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Perrier France"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "aruba": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Aruba"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "bloody bubbly": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Bloody Bubbly"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "voss": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Voss"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "soda-mixers"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "soda-mixers"
+    ]
+  },
+  "cipla prolyte": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Cipla Prolyte"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "hydration-drinks"
+    ]
+  },
+  "ngl": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "NGL"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "hydration-drinks"
+    ]
+  },
+  "cofsils": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Cofsils"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "hydration-drinks"
+    ]
+  },
+  "naselin": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Naselin"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "hydration-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "hydration-drinks"
+    ]
+  },
+  "dr. cubes": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Dr. Cubes"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "water-ice-cubes"
+    ]
+  },
+  "aquafina": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Aquafina"
+      ],
+      "instamart": [
+        "Aquafina"
+      ],
+      "zepto": [
+        "Aquafina"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 10,
+        "subcategories": [
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "water-ice-cubes"
+    ]
+  },
+  "ice port": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Ice Port"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "water-ice-cubes"
+    ]
+  },
+  "aava": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Aava"
+      ],
+      "zepto": [
+        "AAVA"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 7,
+        "subcategories": [
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "water-ice-cubes"
+    ]
+  },
+  "clear": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Clear"
+      ],
+      "instamart": [
+        "Clear"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 6,
+        "subcategories": [
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "water-ice-cubes"
+    ]
+  },
+  "impact water": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Impact Water"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "water-ice-cubes"
+    ]
+  },
+  "backbay": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Backbay"
+      ],
+      "zepto": [
+        "Backbay"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "water-ice-cubes"
+    ]
+  },
+  "tata copper plus": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Tata Copper Plus"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "water-ice-cubes"
+    ]
+  },
+  "dr cubes": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Dr Cubes"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "water-ice-cubes"
+    ]
+  },
+  "fresh ice": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Fresh Ice"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "water-ice-cubes"
+    ]
+  },
+  "dras ice": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Dras Ice"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "water-ice-cubes"
+    ]
+  },
+  "himalayan elevation": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Himalayan Elevation"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "water-ice-cubes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "water-ice-cubes"
+    ]
+  },
+  "mojoco": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Mojoco"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "coconut-water"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "coconut-water"
+    ]
+  },
+  "only earth": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Only Earth"
+      ],
+      "instamart": [
+        "Only Earth"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 21,
+        "subcategories": [
+          "coconut-water",
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "coconut-water",
+      "plant-milk"
+    ]
+  },
+  "the right rituals": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "The Right Rituals"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "coconut-water"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "coconut-water"
+    ]
+  },
+  "wow!": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Wow!"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "coconut-water"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "coconut-water"
+    ]
+  },
+  "alo frut": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Alo Frut"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "coconut-water"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "coconut-water"
+    ]
+  },
+  "karikku": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Karikku"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "coconut-water"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "coconut-water"
+    ]
+  },
+  "fruits and vegetables": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Fruits and Vegetables"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "coconut-water"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "coconut-water"
+    ]
+  },
+  "cadbury": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Cadbury"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "instant-drink-mixes"
+    ]
+  },
+  "mtr": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Mtr"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "instant-drink-mixes"
+    ]
+  },
+  "hershey's": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Hershey's"
+      ],
+      "zepto": [
+        "Hershey's"
+      ],
+      "blinkit": [
+        "Hershey's"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 18,
+        "subcategories": [
+          "concentrates-syrups",
+          "instant-drink-mixes",
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "concentrates-syrups",
+      "instant-drink-mixes",
+      "milk-based-drinks"
+    ]
+  },
+  "hamdard": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Hamdard"
+      ],
+      "zepto": [
+        "Hamdard"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart",
+      "zepto"
+    ],
+    "subcategories": [
+      "instant-drink-mixes"
+    ]
+  },
+  "christopher cocoa": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Christopher Cocoa"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "instant-drink-mixes"
+    ]
+  },
+  "dabur": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Dabur"
+      ],
+      "blinkit": [
+        "Dabur"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 7,
+        "subcategories": [
+          "concentrates-syrups",
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "concentrates-syrups",
+      "instant-drink-mixes"
+    ]
+  },
+  "urban platter": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Urban Platter"
+      ],
+      "blinkit": [
+        "Urban Platter"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "instant-drink-mixes",
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "instant-drink-mixes",
+      "plant-milk"
+    ]
+  },
+  "lion": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Lion"
+      ],
+      "blinkit": [
+        "Lion"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "concentrates-syrups",
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "instamart"
+    ],
+    "subcategories": [
+      "concentrates-syrups",
+      "instant-drink-mixes"
+    ]
+  },
+  "beyond water": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Beyond Water"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 9,
+        "subcategories": [
+          "instant-drink-mixes",
+          "kombucha-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "instant-drink-mixes",
+      "kombucha-iced-tea"
+    ]
+  },
+  "gulabs": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Gulabs"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "instant-drink-mixes"
+    ]
+  },
+  "dabur otc": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Dabur OTC"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "instant-drink-mixes"
+    ]
+  },
+  "rasna": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Rasna"
+      ],
+      "blinkit": [
+        "Rasna"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "concentrates-syrups",
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "concentrates-syrups",
+      "instant-drink-mixes"
+    ]
+  },
+  "manna": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Manna"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "instant-drink-mixes"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "instant-drink-mixes"
+    ]
+  },
+  "ritebite max protein": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Ritebite Max Protein"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "milk-based-drinks"
+    ]
+  },
+  "sunfeast": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Sunfeast"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 7,
+        "subcategories": [
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "milk-based-drinks"
+    ]
+  },
+  "nandini": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Nandini"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "milk-based-drinks"
+    ]
+  },
+  "boost": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Boost"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "milk-based-drinks"
+    ]
+  },
+  "smoodh": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Smoodh"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "milk-based-drinks"
+    ]
+  },
+  "akshayakalpa organic": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Akshayakalpa Organic"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "milk-based-drinks"
+    ]
+  },
+  "maiva fresh": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Maiva Fresh"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "milk-based-drinks"
+    ]
+  },
+  "nestle milo": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Nestle Milo"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "milk-based-drinks"
+    ]
+  },
+  "artisanal": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Artisanal"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "milk-based-drinks"
+    ]
+  },
+  "maiva pro": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Maiva Pro"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "milk-based-drinks"
+    ]
+  },
+  "akshayakalpa": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Akshayakalpa"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "milk-based-drinks"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "milk-based-drinks"
+    ]
+  },
+  "borécha": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Borécha"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 21,
+        "subcategories": [
+          "kombucha-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "kombucha-iced-tea"
+    ]
+  },
+  "mossant fermentary": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Mossant Fermentary"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 13,
+        "subcategories": [
+          "kombucha-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "kombucha-iced-tea"
+    ]
+  },
+  "local ferment co.": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Local Ferment Co."
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "kombucha-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "kombucha-iced-tea"
+    ]
+  },
+  "kultur'd": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Kultur'd"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 9,
+        "subcategories": [
+          "kombucha-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "kombucha-iced-tea"
+    ]
+  },
+  "kumbayah kombucha": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "KUMBAYAH KOMBUCHA"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "kombucha-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "kombucha-iced-tea"
+    ]
+  },
+  "society tea": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "instamart": [
+        "Society Tea"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "kombucha-iced-tea"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "instamart"
+    ],
+    "subcategories": [
+      "kombucha-iced-tea"
+    ]
+  },
+  "hommade": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Hommade"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "concentrates-syrups",
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups",
+      "plant-milk"
+    ]
+  },
+  "honitus": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Honitus"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "flaveo": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Flaveo"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "kapiva": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Kapiva"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 9,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "krishna's herbal & ayurveda": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Krishna's Herbal & Ayurveda"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "sri ganeshram's 777": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Sri Ganeshram's 777"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "orika": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Orika"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "rasna fruit fun": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Rasna Fruit Fun"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "the wellness shop": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "The Wellness Shop"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "vistevia": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Vistevia"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "maraca": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Maraca"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "rasna fruit plus": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Rasna Fruit Plus"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "vahdam": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Vahdam"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "hitkary": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Hitkary"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 8,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "kalour": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Kalour"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "kapiva ayurveda": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Kapiva Ayurveda"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "patanjali": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Patanjali"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "suhana": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Suhana"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "guruji": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Guruji"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "rooh afza": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Rooh Afza"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "brooklane": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Brooklane"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "wow life science": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "WOW Life Science"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "american garden": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "American Garden"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "supreem superfoods": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Supreem Superfoods"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "anand": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Anand"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "careus pharmaceuticals": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Careus Pharmaceuticals"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "syruppo": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Syruppo"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "namhya": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Namhya"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "good monk": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Good Monk"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "fitelo": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Fitelo"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "health fields": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Health Fields"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "abbie's": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Abbie's"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "ace blend": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Ace Blend"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "zandu": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Zandu"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "zeveda organic": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Zeveda Organic"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "concentrates-syrups"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "concentrates-syrups"
+    ]
+  },
+  "alt co": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Alt Co"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 9,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "so good": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "So Good"
+      ],
+      "zepto": [
+        "So Good"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 27,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "real thai": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Real Thai"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "sofit": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Sofit"
+      ],
+      "zepto": [
+        "Sofit"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 19,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "137 degrees": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "137 Degrees"
+      ],
+      "zepto": [
+        "137 Degrees"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "epigamia": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Epigamia"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 4,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "maggi": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Maggi"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "maiva": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Maiva"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 2,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "fidelo": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Fidelo"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "yoga bar": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Yoga Bar"
+      ],
+      "zepto": [
+        "Yoga Bar"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 5,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit",
+      "zepto"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "dollin": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Dollin"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "dancing cow": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "blinkit": [
+        "Dancing Cow"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "blinkit"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "dabur hommade": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Dabur Hommade"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "alt co.": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Alt Co."
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "bagrry's": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Bagrry's"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 3,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  },
+  "oatmlk": {
+    "first_seen": "560001@2026-06-29",
+    "labels": {
+      "zepto": [
+        "Oatmlk"
+      ]
+    },
+    "observations": {
+      "560001@2026-06-29": {
+        "products": 1,
+        "subcategories": [
+          "plant-milk"
+        ]
+      }
+    },
+    "last_seen": "560001@2026-06-29",
+    "platforms": [
+      "zepto"
+    ],
+    "subcategories": [
+      "plant-milk"
+    ]
+  }
+}

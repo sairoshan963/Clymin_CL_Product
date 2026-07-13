@@ -1,0 +1,118 @@
+🎯 THE MATCHING AGENT  —  how it works & why it's better
+How Narada decides two listings are the SAME real product — and why that beats other tools.
+________________
+________________
+
+
+🧠 THE MATCHING AGENT (4 layers — a pair must survive ALL of them)
+
+              candidate pair
+        (Blinkit item  ×  Zepto item)
+                    │
+                    ▼
+┌───────────────────────────────────────────────────────┐
+│  LAYER 1 · ATTRIBUTE GATES   (hard — all must agree)   │
+│  brand · size · pack · flavour                         │
+└───────────────┬───────────────────────┬───────────────┘
+                │ any fail               │ all pass
+                ▼                        ▼
+        ┌───────────────┐    ┌───────────────────────────┐
+        │ ❌ NOT a match│    │ LAYER 2 · FUZZY NAME      │
+        └───────────────┘    │ Ratcliff-Obershelp        │
+                             │ → confidence 0.75 – 0.95  │
+                             └─────────────┬─────────────┘
+                                           ▼
+                             ┌───────────────────────────┐
+                             │ LAYER 3 · PRICE SANITY    │
+                             │ prices disagree ≥ 35% ?   │
+                             └──────┬─────────────┬──────┘
+                                    │ yes         │ no
+                                    ▼             ▼
+                            ┌──────────────┐  ┌───────────────────────────┐
+                            │ 🔒 hold      │  │ LAYER 4 · AI VERIFY       │
+                            │  (review)    │  │ "truly the same product?" │
+                            └──────────────┘  └──────┬─────────────┬──────┘
+                                                     │ unsure      │ certain
+                                                     ▼             ▼
+                                            ┌──────────────┐  ┌──────────────────┐
+                                            │ 🔒 needs_    │  │ ✅ verified.csv  │
+                                            │  review      │  │  (SHOWN ·        │
+                                            │  (hidden)    │  │  100% precision) │
+                                            └──────────────┘  └──────────────────┘
+
+  🔑 The design choice: attributes are the FINGERPRINT (hard gates); the name only sets
+     confidence. Names can't override the fingerprint — so "Coke Zero" never matches
+     "Coke Cherry Zero" just because the words look alike.
+  🔁 Wrapped by a self-learning loop: every correction becomes a permanent rule + test.
+
+
+________________
+
+
+⚔️ NARADA vs TYPICAL MATCHING TOOLS
+
+┌─────────────────┬─────────────────────────────┬──────────────────────────────────┐
+│ Dimension       │ Typical CI tool             │ Narada                           │
+├─────────────────┼─────────────────────────────┼──────────────────────────────────┤
+│ Match basis     │ name / fuzzy / black-box ML │ fingerprint FIRST (brand+size+   │
+│                 │                             │ pack+flavour); name=confidence   │
+│ Wrong matches   │ over-merge & get shown      │ NEVER shown - held back          │
+│                 │                             │ (measured 100% precision)        │
+│ Uncertainty     │ hidden or shown as fact     │ explicitly held + a reason       │
+│ Each match has  │ often just a price          │ confidence + reason + 3 images   │
+│                 │                             │ + 3 live product links           │
+│ Missing data    │ a blank cell                │ labeled: not-listed / OOS /      │
+│                 │                             │ white-space / SKU-gap            │
+│ Learning        │ periodic model retrains     │ every correction -> permanent    │
+│                 │                             │ rule + test; never forgets       │
+│ Self-check      │ manual QA                   │ 17 auto tests, green-before-ship │
+│ Transparency    │ black box                   │ fully open: rules + logged       │
+│ Accuracy        │ 'high' (unproven)           │ MEASURED: 100% prec / 84% rec    │
+└─────────────────┴─────────────────────────────┴──────────────────────────────────┘
+
+
+________________
+
+
+🥇 THE 5 THINGS THAT MAKE IT BEST-IN-CLASS
+
+  1. FINGERPRINT-FIRST, not name-first
+     → doesn't fall for look-alike names (Coke Zero ≠ Cherry Zero, Monster ≠ Monster Ultra).
+
+  2. PRECISION-FIRST hold-back
+     → we'd rather HIDE a match than show a wrong one. One wrong row loses a client's trust.
+
+  3. A BRAIN THAT COMPOUNDS
+     → learn a brand/flavour once, never forget; every mistake → a permanent rule.
+       Day-100 Narada is strictly smarter than day-1. Time is the moat.
+
+  4. IT REVIEWS ITSELF
+     → 17 automated tests catch regressions before a human sees them
+       (caught a real one — "Perrier Imported" — on the first run).
+
+  5. PROVABLE, not claimed
+     → measured against a human answer key: 100% precision · 84% recall.
+
+
+________________
+
+
+🤝 HONEST — WHERE WE'RE NOT AHEAD YET (and the plan)
+
+  • Data freshness / history   — one snapshot        → daily pulls (data team)
+  • Multiple locations         — one pincode         → multi-pincode pulls
+  • Image / barcode signals    — none (pHash failed) → vision-AI on hard cases
+  • Dashboards / alerts        — CSV + HTML          → build the delivery layer
+
+  The honest read: on matching RIGOR, PRECISION, LEARNING and TRANSPARENCY we're ahead of
+  legacy tools. Our gaps are DATA-BREADTH and PACKAGING — not the brain.
+
+
+________________
+
+
+🎉 THE ONE LINE
+Others match on names and hope.
+We match on a fingerprint, verify with AI, hold back anything uncertain,
+learn from every correction, check ourselves automatically — and we can PROVE it:
+100% precision, measured.

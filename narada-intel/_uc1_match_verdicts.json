@@ -1,0 +1,410 @@
+{
+ "6c32dd043902": {
+  "verdict": "legit",
+  "reason": "Nescafe premium RTD cold coffee above cheap Amul dairy; same segment"
+ },
+ "be157c63bec4": {
+  "verdict": "legit",
+  "reason": "Nestea premix vs Wagh Bakri premix, same segment; brand premium plausible"
+ },
+ "58753fb5764c": {
+  "verdict": "legit",
+  "reason": "Nescafe premium cold coffee above Amul; same segment, real premium"
+ },
+ "3f283b5d9ffa": {
+  "verdict": "bad-match",
+  "reason": "Tetley is plain tea, not kombucha; wrong rival in kombucha segment"
+ },
+ "bb0121652dd8": {
+  "verdict": "legit",
+  "reason": "Sleepy Owl premium cold brew above Nescafe; same cold-coffee segment"
+ },
+ "7b9799928d40": {
+  "verdict": "legit",
+  "reason": "Bru mass cheaper than premium Blue Tokai; real diff, same segment"
+ },
+ "e564660580cd": {
+  "verdict": "legit",
+  "reason": "Blue Tokai premium cold coffee above Bru; genuine brand premium"
+ },
+ "c112b1575929": {
+  "verdict": "legit",
+  "reason": "Blue Tokai premium cold coffee above Sleepy Owl/Bru; same segment"
+ },
+ "2f7585439dff": {
+  "verdict": "legit",
+  "reason": "Tata Grand vs Cavin's cold coffee, same segment; premium plausible"
+ },
+ "f5d73b77eff4": {
+  "verdict": "legit",
+  "reason": "Amul cheap dairy cold coffee below Nescafe; real diff"
+ },
+ "2afa0e212384": {
+  "verdict": "legit",
+  "reason": "Tata cold brew cheaper than premium Sleepy Owl; same segment"
+ },
+ "d6a530cbde4a": {
+  "verdict": "legit",
+  "reason": "Blue Tokai premium above Bru; exact match, real premium"
+ },
+ "3ed381da9f34": {
+  "verdict": "legit",
+  "reason": "Blue Tokai premium above Bru; exact match, real premium"
+ },
+ "09fc48d9c198": {
+  "verdict": "legit",
+  "reason": "Tata Grand vs Cavin's cold coffee same segment; plausible premium"
+ },
+ "212fab029ca0": {
+  "verdict": "legit",
+  "reason": "Bru mass cheaper than premium Blue Tokai; real diff"
+ },
+ "33acdcafb10e": {
+  "verdict": "legit",
+  "reason": "Sleepy Owl premium cold brew above Tata; same segment"
+ },
+ "9d78969630f7": {
+  "verdict": "legit",
+  "reason": "Sleepy Owl premium cold brew above Nescafe; same segment"
+ },
+ "f7916d44bbb0": {
+  "verdict": "legit",
+  "reason": "Red Bull famously premium vs O'Cean; exact match, real diff"
+ },
+ "70a6ecc91020": {
+  "verdict": "legit",
+  "reason": "Red Bull premium vs O'Cean; exact match, real diff"
+ },
+ "400d0fd6a1d6": {
+  "verdict": "legit",
+  "reason": "Monster larger can cheaper per litre than Red Bull; real"
+ },
+ "e1fb4bf2c0e8": {
+  "verdict": "legit",
+  "reason": "Monster cheaper per litre than Red Bull; real diff"
+ },
+ "5e18484de110": {
+  "verdict": "legit",
+  "reason": "Red Bull sugar-free premium vs Zyro; exact match, real diff"
+ },
+ "9afefdeaf5dd": {
+  "verdict": "unsure",
+  "reason": "Both electrolyte mixes but powder-to-litre conversion prone to artifact"
+ },
+ "e40db732bd63": {
+  "verdict": "legit",
+  "reason": "O'Cean cheaper than Red Bull; exact match, real diff"
+ },
+ "94928c15d353": {
+  "verdict": "unsure",
+  "reason": "Flavoured Glucon-D nearly double generic Glucose-D; tier gap or artifact"
+ },
+ "06772cbd5486": {
+  "verdict": "legit",
+  "reason": "XTCY niche premium energy drink above Hell; exact match"
+ },
+ "99e5d1fa7fea": {
+  "verdict": "unsure",
+  "reason": "Flavoured Glucon-D nearly double generic Glucose-D; tier gap or artifact"
+ },
+ "b055c7c8b8a4": {
+  "verdict": "unsure",
+  "reason": "Flavoured Glucon-D nearly double generic Glucose-D; tier gap or artifact"
+ },
+ "a403fd913679": {
+  "verdict": "legit",
+  "reason": "Red Bull premium above Monster; exact match, real diff"
+ },
+ "6cebe0c960e4": {
+  "verdict": "legit",
+  "reason": "Red Bull premium above Monster; exact match, real diff"
+ },
+ "bb8f21b9962e": {
+  "verdict": "legit",
+  "reason": "Red Bull premium above Monster; exact match, real diff"
+ },
+ "5f850368212d": {
+  "verdict": "legit",
+  "reason": "Red Bull premium vs O'Cean; real diff"
+ },
+ "ca8196bfee6e": {
+  "verdict": "legit",
+  "reason": "Red Bull premium above Monster; exact match, real diff"
+ },
+ "3f9bc1139962": {
+  "verdict": "bad-match",
+  "reason": "Premium cold-pressed juice vs mass Paper Boat; segment mislabeled mango-drink"
+ },
+ "46426ef12e5d": {
+  "verdict": "legit",
+  "reason": "Both premium cold-pressed; Raw Pressery cheaper than Pluckk plausible"
+ },
+ "fd28f9330dea": {
+  "verdict": "unsure",
+  "reason": "Segment mislabeled; Real nectar vs Mogu Mogu nata-de-coco different type"
+ },
+ "530b2143b9c0": {
+  "verdict": "legit",
+  "reason": "Real Activ 100% juice premium above Tropicana nectar; real diff"
+ },
+ "b04f51f1db95": {
+  "verdict": "legit",
+  "reason": "Mogu Mogu premium novelty drink above Tropicana; real premium"
+ },
+ "05fcf580c05f": {
+  "verdict": "legit",
+  "reason": "Mogu Mogu premium above Real mass juice; real premium"
+ },
+ "e3b0672dbb56": {
+  "verdict": "legit",
+  "reason": "Tropicana cheaper than premium Mogu Mogu; real diff"
+ },
+ "ea958e34616f": {
+  "verdict": "legit",
+  "reason": "Pluckk ultra-premium cold-pressed above Raw Pressery; both premium"
+ },
+ "8db5bc99d30f": {
+  "verdict": "legit",
+  "reason": "Craft artisanal soda genuinely premium vs Real Cheers; real diff"
+ },
+ "e2e818b878c7": {
+  "verdict": "bad-match",
+  "reason": "Monin cocktail syrup misclassified as sparkling-mineral-water; segment wrong"
+ },
+ "0272a2c066a3": {
+  "verdict": "legit",
+  "reason": "Umami Brew premium craft kombucha above Borecha; same segment"
+ },
+ "b6f470f534c2": {
+  "verdict": "legit",
+  "reason": "Borecha cheaper kombucha below Umami Brew; same segment"
+ },
+ "ef9b6198b220": {
+  "verdict": "legit",
+  "reason": "Craft ginger ale premium vs Real Cheers; real diff"
+ },
+ "30f492bc27f2": {
+  "verdict": "legit",
+  "reason": "Karachi mass cookie cheaper than gluten-free premium Wheafree; real diff"
+ },
+ "c609411b9f0b": {
+  "verdict": "legit",
+  "reason": "Premium almond-flour protein cookie genuinely high; same segment"
+ },
+ "db749b78d435": {
+  "verdict": "legit",
+  "reason": "Premium artisanal gingerbread cookie above Calicut; real premium"
+ },
+ "54e56e3c846b": {
+  "verdict": "legit",
+  "reason": "Dark Fantasy Choco-Fills premium above Britannia; same segment"
+ },
+ "d4624c1d7fdd": {
+  "verdict": "legit",
+  "reason": "Unibic mass atta cookie cheaper than Karachi premium; real diff"
+ },
+ "3eebeb0702d7": {
+  "verdict": "legit",
+  "reason": "Both premium choco-cookies; Cookieman genuinely cheaper than Soul Bakes"
+ },
+ "533ec211e01f": {
+  "verdict": "legit",
+  "reason": "Premium desi-ghee thekua vs gluten-free; niche healthy price gap plausible"
+ },
+ "281383963399": {
+  "verdict": "legit",
+  "reason": "Karachi Bakery premium atta biscuit vs mass Narad-G; +42% plausible"
+ },
+ "41fb6855046d": {
+  "verdict": "legit",
+  "reason": "Reverse of Cookieman; both premium artisan choco-cookies, real gap"
+ },
+ "3edf23251096": {
+  "verdict": "legit",
+  "reason": "Good Day Chunkies small 75g pack pricier than Unibic; plausible"
+ },
+ "3a1d5ce8017f": {
+  "verdict": "legit",
+  "reason": "Sunfeast bourbon cheap vs premium Oreo cream; real difference"
+ },
+ "5f01daa95b33": {
+  "verdict": "legit",
+  "reason": "Oreo premium cream vs cheap Sunfeast bourbon; genuine gap"
+ },
+ "ae99d4238788": {
+  "verdict": "legit",
+  "reason": "Dark Fantasy premium choco-cookie vs Britannia; plausible premium"
+ },
+ "3ed7e1acd263": {
+  "verdict": "legit",
+  "reason": "Milano premium filled biscuit vs McVitie's; +42% plausible"
+ },
+ "1b569d883082": {
+  "verdict": "legit",
+  "reason": "Pure Magic vs premium Sunfeast Dark Fantasy; real difference"
+ },
+ "30ac53d31050": {
+  "verdict": "legit",
+  "reason": "Oreo genuinely pricier per-100g than Sunfeast bourbon; real gap"
+ },
+ "1a12f9710b28": {
+  "verdict": "legit",
+  "reason": "Oreo cream genuinely pricier than Britannia bourbon; real"
+ },
+ "12e517e383dd": {
+  "verdict": "legit",
+  "reason": "Sunfeast bourbon cheap vs Oreo cream; real difference"
+ },
+ "1686e991050a": {
+  "verdict": "legit",
+  "reason": "Britannia bourbon cheap vs premium Oreo; genuine gap"
+ },
+ "0434dabec26a": {
+  "verdict": "unsure",
+  "reason": "Category match mixing oat cookies/digestives; 70.7 high, hard to confirm"
+ },
+ "15c175b4a997": {
+  "verdict": "legit",
+  "reason": "Britannia digestive cheaper than premium Open Secret 0%-maida; real"
+ },
+ "7eedd9d1138a": {
+  "verdict": "legit",
+  "reason": "Open Secret premium digestive vs mass Britannia; real difference"
+ },
+ "0378e662ad0b": {
+  "verdict": "legit",
+  "reason": "Lay's mainstream cheaper than premium VS Mani chips; plausible"
+ },
+ "488793e43dd3": {
+  "verdict": "legit",
+  "reason": "Lay's cheaper than premium regional Adukale; real difference"
+ },
+ "51b399a5d1f1": {
+  "verdict": "legit",
+  "reason": "Kurkure multipack per-unit cheaper than Bingo; both corn-puffs"
+ },
+ "1f53377e2e30": {
+  "verdict": "legit",
+  "reason": "Lay's classic cheaper than Bingo; comparable potato chips"
+ },
+ "a282da697d4b": {
+  "verdict": "legit",
+  "reason": "Kurkure multipack cheaper than Bingo; comparable corn-puffs"
+ },
+ "4fcc6fd3ff6a": {
+  "verdict": "legit",
+  "reason": "Adukale premium regional chips pricier than Lay's; real"
+ },
+ "712daab6a5a0": {
+  "verdict": "legit",
+  "reason": "Both cheese balls; Kab's premium vs Peppy, real difference"
+ },
+ "fbb9cf038e01": {
+  "verdict": "legit",
+  "reason": "Budget local chips cheaper than premium Pringles; real gap"
+ },
+ "739df8d7454a": {
+  "verdict": "legit",
+  "reason": "Crax cheap corn-puffs vs Fun Flips; comparable, real"
+ },
+ "f1e57103c2da": {
+  "verdict": "legit",
+  "reason": "Crax multipack cheaper than Cheetos; comparable corn-puffs"
+ },
+ "c7441ecc44bf": {
+  "verdict": "legit",
+  "reason": "Fun Flips premium puffs pricier than Crax; plausible"
+ },
+ "12e5007fab7f": {
+  "verdict": "legit",
+  "reason": "Bingo multipack pricier than Kurkure; both corn-puffs multipack"
+ },
+ "112c4775f106": {
+  "verdict": "legit",
+  "reason": "Fun Flips premium puffs pricier than Crax; plausible"
+ },
+ "91b3bbc2129b": {
+  "verdict": "legit",
+  "reason": "Kettle Studio gourmet truffle chips vs Pringles; both premium, real"
+ },
+ "210319e30afd": {
+  "verdict": "legit",
+  "reason": "Bingo pricier than budget Balaji; comparable potato chips"
+ },
+ "e731fec6d74b": {
+  "verdict": "legit",
+  "reason": "Cheetos pricier than Crax; both corn-puffs, real difference"
+ },
+ "afc34c64a629": {
+  "verdict": "legit",
+  "reason": "Crax cheese balls pricier than Kurkure; both corn-puffs, plausible"
+ },
+ "5f14ab693e68": {
+  "verdict": "legit",
+  "reason": "Crax multipack cheaper than Cheetos; comparable corn-puffs"
+ },
+ "e0b0263c502a": {
+  "verdict": "legit",
+  "reason": "Crax noodle puffs pricier than Kurkure; comparable, plausible"
+ },
+ "2771ffcaf574": {
+  "verdict": "legit",
+  "reason": "Pringles premium vs budget Modern Kitchens; real difference"
+ },
+ "6a26eef6c4b3": {
+  "verdict": "legit",
+  "reason": "Lo Foods premium millet chips vs Troovy; both ragi-chips, plausible"
+ },
+ "b60368c3f515": {
+  "verdict": "legit",
+  "reason": "Balaji budget wafers cheaper than Lay's; comparable potato chips"
+ },
+ "baeb966bc223": {
+  "verdict": "legit",
+  "reason": "Pringles premium vs budget Modern Kitchens; real difference"
+ },
+ "e2a05a788511": {
+  "verdict": "legit",
+  "reason": "Pringles multipack premium vs Modern Kitchens; real difference"
+ },
+ "3874ad354ac3": {
+  "verdict": "unsure",
+  "reason": "Vrat/fasting specialty chips vs mainstream Lay's; +100% comparability doubtful"
+ },
+ "a8560320b9df": {
+  "verdict": "legit",
+  "reason": "Lay's pricier than budget Balaji; comparable masala potato chips"
+ },
+ "77d58efe8c65": {
+  "verdict": "legit",
+  "reason": "Peppy cheese balls small pack pricier than Kurkure; plausible"
+ },
+ "b8b651f744e4": {
+  "verdict": "bad-match",
+  "reason": "Jabsons nut mix vs Patang tapioca chips; different types mislabeled namak-para"
+ },
+ "e5333701f6ad": {
+  "verdict": "bad-match",
+  "reason": "Patang tapioca chips vs Jabsons nut mix; different product types"
+ },
+ "55377e04cba9": {
+  "verdict": "legit",
+  "reason": "Tong Garden imported premium peanuts vs Taali; real premium"
+ },
+ "9e7dd4569d71": {
+  "verdict": "legit",
+  "reason": "Kitoko roasted-with-husk premium peanuts vs Haldiram's; plausible"
+ },
+ "88602fe86f44": {
+  "verdict": "legit",
+  "reason": "Bingo branded murukku pricier than Veerabhadra; both murukku, real"
+ },
+ "e701e4b34480": {
+  "verdict": "legit",
+  "reason": "Eat Better premium millet bhujia vs A2B; both bhujia-sev, plausible"
+ },
+ "ca92e520f67a": {
+  "verdict": "unsure",
+  "reason": "Boondi tagged bhakarwadi; budget brand above Haldiram's is odd"
+ }
+}

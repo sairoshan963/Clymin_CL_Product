@@ -1,0 +1,79 @@
+{
+  "subcategory": "concentrates-syrups",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Dabur Jamun Neem Karela Health Juice ~ Kapiva Thar Aloe Vera Herbal Juice",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "537632"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "386682"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Kapiva Thar Aloe Vera Herbal Juice - Pac ~ Dabur Amla Immunity Booster Herbal Juice",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "522442"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "487527"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Sri Ganeshram's 777 Nannari Refreshing C ~ Rasna Fruit Plus Florida Orange Drink Mi",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "523801"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "28313"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Rasna Fruit Plus Florida Orange Drink Mi ~ Tang Instant Drink Mix (Orange Flavour) ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "487838"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "401331"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Hitkary Aam Panna Sharbat ~ Kalour Nannari Sharbat",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "506717"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "622326"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Tang Instant Drink Mix - Orange Flavour ~ Lion Dates Syrup",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "20189"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "27706"
+      }
+    }
+  ]
+}

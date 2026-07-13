@@ -1,0 +1,331 @@
+{
+  "subcategory": "hydration-drinks",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": true,
+      "note": "LIKELY-SAME O'cean Strawberry & Lime Flavoured Water ~ O'cean Fruit Water Strawberry & Lime Vit",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "656466"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "5UZFK2BMZ6"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Gatorade Lemon Zero Sugar ~ Gatorade Lemon Zero Sugar Energy Drink |",
+      "a": {
+        "platform": "instamart",
+        "source_id": "S2CNBGH4X3"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "a79b496b-82f9-58dc-afe6-da6566878137"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME O'cean Zero Edition Peach & Passion Frui ~ O'cean Fruit Water Zero Peach & Passion ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "698380"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "9c42b888-3ea8-5328-aa67-f4546bcb6c86"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME O'cean Zero Edition Mango & Passion Frui ~ O'cean Fruit Water Zero Mango & Passion ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "698103"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "214389eb-2f74-5ada-b716-5580e701b337"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME O'cean Pink Guava Flavoured Water ~ O'cean Fruit Water Pink Guava Vitamin & ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "246209"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "F62CMW4ZNI"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME O'cean Crispy Apple Flavoured Water ~ O'cean Fruit Water Crispy Apple Vitamin ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "280986"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "ZO1YJQ873G"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME O'cean Mango & Passion Fruit Flavoured W ~ Ocean Fruit Water Mango & Passion Flavor",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "758239"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "0MQ89W9RG0"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME O'cean Mango & Passion Fruit Flavoured W ~ O'Cean Fruit Water Mango & Passion Flavo",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "502676"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "NRV5MSF89H"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME O'cean Strawberry & Lime Flavoured Water ~ Ocean Fd Strawberry & Lime 500ml",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "758193"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "YRKVTAIBBW"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME O'cean Crispy Apple Flavoured Water - Pa ~ O'cean Fruit Water Crispy Apple Vitamin ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "758226"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "IFHZ1YPPPN"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Fast&Up Reload Zero Sugar Energy Sports  ~ Fast & Up Reload Zero Sugar - Instant En",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "646282"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "J00ZJ2IJZD"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Gatorade Lemon Zero Sugar Energy Drink ~ Gatorade Lemon Zero Sugar Energy Drink |",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "552950"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "e3ebba0e-7e38-58ce-a5c2-7852c8b7a348"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME O'cean Strawberry & Lime Flavoured Water ~ O'cean Fruit Water Strawberry & Lime Vit",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "564013"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "VXU8DI3BW9"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME O'cean Pink Guava Flavoured Water - Pack ~ O'Cean Pink Guava Fruit Drink (Bottle)",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "502674"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "MW44KS0I7K"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Glucon-D Recharge Green Apple Hydration  ~ Glucon-D Recharge Green Apple Hydration ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "761663"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "21bd57ec-0452-5e1d-a925-b8ac4ac400f6"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Powerade Fruit Punch Energy Drink ~ Powerade Mountain Berry Blast Hydration ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "744206"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "a2863810-310d-5a64-8cd5-47b9d270cfc2"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN O'cean Peach & Passion Fruit Flavoured W ~ O'cean Fruit Water Peach & Passion Vitam",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "230413"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "53494465-1268-5db1-9541-88670795c480"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN O'cean Flavoured Water (Lively Lychee) - ~ O'Cean Fruit Drink Lively Lychee",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "563879"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "V45O354SR2"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Prolyte Nimbu Paani ORS ~ Prolyte Ors Mixed Fruit Tetra",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "506032"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "LKTY0QHL06"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN O'cean Flavoured Water (Lively Lychee) ~ O'cean Fruit Water Lively Lychee Vitamin",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "532367"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "ZOR96073FC"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Glucon-D Recharge Orange Hydration & Ene ~ Glucon-D Recharge Orange Hydration Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "762135"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "84f5e892-bc67-5d5d-a65b-396ac6f72ca4"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF O'cean Pink Guava Flavoured Water ~ Gatorade Blue Bolt Zero Sugar Energy Dri",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "246209"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "553098"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Gatorade Lemon Zero Sugar ~ Glucon-D Original Energy Drink Mix",
+      "a": {
+        "platform": "instamart",
+        "source_id": "S2CNBGH4X3"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "41354"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Prolyte Liquid ORS (Orange) ~ Nooky Muzze Aphrodisiac Mood Energy Drin",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "482755"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "681994"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF O'cean Fruit Drink Strawberry & Lime Fla ~ Aqua Mist Hydrogen Rich Alkaline Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "716436"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "741769"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Schweppes Zero Calories Flavoured Sparkl ~ Jimmy's Zero Sugar Smoked Apple Cinnamon",
+      "a": {
+        "platform": "instamart",
+        "source_id": "ST8AX4CR9O"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "3BM23QJVZ0"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Schweppes Zero Calories Flavoured Sparkl ~ Paper Boat Zero Sugar Mint Mojito Sparkl",
+      "a": {
+        "platform": "instamart",
+        "source_id": "TOVBPC1WCX"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "MRF2CRCD0B"
+      }
+    }
+  ]
+}

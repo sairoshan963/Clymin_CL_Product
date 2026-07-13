@@ -1,0 +1,235 @@
+{
+  "subcategory": "plant-milk",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": true,
+      "note": "LIKELY-SAME So Good High Protein Almond Beverage ~ So Good Plant Based Almond Milk",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "729347"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "d6120ac1-6293-5ec7-82e4-870d3bdf8d99"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME 137 Degrees Almond Milk Drink ~ 137 Degrees Imported Almond Milk Unsweet",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "608504"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "37b2fde6-1dff-5258-bcea-bfe7bafbc348"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Sofit Chocolate Flavoured Soy Beverage ~ Sofit Chocolate Soy Milk",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "184"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "7aaaee11-60e5-51ee-8167-7d066eec18d1"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Yoga Bar Unsweetened Oat Beverage ~ Yoga Bar Oat Milk | With Vitamins B and ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "722653"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "886b79aa-53e1-5aad-ac47-3b26d31f0bb5"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Sofit Vanilla Soy Beverage ~ Sofit Vanilla Soy Milk",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "3456"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "b946f239-e2b3-5e99-8a26-a372e6afc041"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME So Good Natural Unsweetened Soy Beverage ~ So Good Plant Based Soy Beverage",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "445424"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "dcea117f-15f4-5003-b262-5460566da1d5"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Raw Pressery Plain & Unsweetened Almond  ~ Raw Pressery Almond Milk",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "477837"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "e2dbe529-91da-5785-9bd6-10e4dbabeb3a"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME So Good Unsweetened Plant Based Oat Beve ~ So Good Regular Oat Milk",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "516690"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "7e623a6b-957e-573d-baed-bb12494fa6b9"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME So Good Vanilla Almond Beverage ~ So Good Vanilla Almond Milk",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "288403"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "4d934c42-93c3-5571-8682-efda27fd315c"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Sofit Chocolate Soy Beverage ~ Sofit Chocolate Soya Milk",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "10708"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "3f9e454c-247a-5ea2-b18e-2fa59695e738"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Sofit Natural Soy Beverage ~ Sofit Soya Milk Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "122389"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "3bcbe6b7-f4ae-519d-a26b-b426d70ac25b"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Sofit Vanilla Flavoured Soy Beverage ~ Sofit Vanilla Soy Milk",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "10710"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "9fd13d2c-81e3-57ee-ac52-ef9535d65777"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME So Good Natural Unsweetened Almond Bever ~ So Good Almond Milk",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "288400"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "e5e21561-9169-502c-a28d-4b536d54b8e1"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Raw Pressery Plain & Unsweetened Almond  ~ So Good Unsweetened Plant Based Oat Beve",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "477837"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "516690"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF So Good Natural Unsweetened Almond Bever ~ Hommade Coconut Milk",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "288400"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "29550"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Sofit Chocolate Soy Beverage ~ Alt Co Oat Beverage",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "10708"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "488348"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Raw Pressery Plain & Unsweetened Almond  ~ Sofit Natural Soy Beverage (Sugar Free, ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "490871"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "447201"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Raw Pressery Plain & Unsweetened Almond  ~ Alt Co Almond Beverage Unsweetened - Pac",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "483588"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "533440"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Urban Platter Unsweetened Coconut Milk ~ Real Thai Unsweetened Coconut Milk",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "488040"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "82337"
+      }
+    }
+  ]
+}

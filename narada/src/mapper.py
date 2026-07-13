@@ -1,0 +1,351 @@
+#!/usr/bin/env python3
+"""
+Narada · Mapper (Prototype 5) — the brain.
+Matches the SAME product across Blinkit / Instamart / Zepto into master products.
+Rule (conventions §4): same qty_ml_or_g + same pack_count + same variant flags,
+brand match (or high name similarity if a brand is missing). Blocking keeps it fair.
+Accuracy-first: ambiguous matches are flagged, never force-guessed. Provided data only.
+"""
+import json, os, csv, re
+from difflib import SequenceMatcher
+from collections import defaultdict
+
+import subcategories as SC
+ROOT = SC.ROOT
+TARGET, _C = SC.cfg()
+OUT_DIR = SC.out_dir(TARGET)
+
+# Persistent master catalog: assigns a stable Clymin id (CLY0000001) per real
+# product the FIRST time it's seen, then reuses it forever. Shared across all
+# subcategories/runs so ids are globally unique & stable. (identity key = lookup)
+CATALOG_PATH = os.path.join(ROOT, "narada-intel", "master_catalog.json")
+_catalog = json.load(open(CATALOG_PATH)) if os.path.exists(CATALOG_PATH) else {"next": 1, "map": {}}
+def get_id(identity_key):
+    if identity_key in _catalog["map"]:
+        return _catalog["map"][identity_key]
+    cid = f"CLY{_catalog['next']:07d}"
+    _catalog["map"][identity_key] = cid
+    _catalog["next"] += 1
+    return cid
+
+# variant/flavour tokens that MUST match (so "coke" != "coke zero", "lemon" != "mango").
+# Zero-sugar synonyms (zero / no sugar / zero sugar / sugar free) unify into ONE flag
+# "zerosugar" so "No Sugar" matches "Zero Sugar" but NOT "Original/regular". (MAP-002)
+# All variant/matching knowledge is LOADED FROM narada-veda (single source),
+# NOT hardcoded here. When veda learns, this auto-updates next run.
+import veda
+_VCFG = veda.variant_config()
+FLAVOURS = tuple(_VCFG["flavours"])
+_FLAV_SYN = _VCFG.get("flavour_synonyms", {})   # e.g. lychee->litchi (unify, don't split)
+PRICE_DISAGREE_RATIO = _VCFG["price_disagree_ratio"]
+_ZERO_TOKENS  = set(_VCFG["zerosugar_tokens"])
+_ZERO_PHRASES = _VCFG["zerosugar_phrases"]
+_DIET_TOKENS  = set(_VCFG["diet_tokens"])
+_LIGHT_TOKENS = set(_VCFG["light_tokens"])
+
+# FORMULATION tiers (D-039): "same base + add-in" (with malai / +masala / +probiotic) is a
+# different product. We split ONLY on tiers variant_scan CONFIRMED (real MRP premium + one
+# platform stocks both base & add-in) — never a blind token list (that over-splits, D-036).
+_TIERS = []
+try:
+    _TIERS = json.load(open(os.path.join(OUT_DIR, "confirmed_tiers.json")))
+except Exception:
+    pass
+
+def _formulation_split(a, b):
+    """True if a & b straddle a confirmed add-in tier (one is the base, the other the add-in)."""
+    for t in _TIERS:
+        if a["qty_ml_or_g"] != t["qty"] or a.get("pack_count") != t["pack"]: continue
+        if a.get("norm_brand") != t["brand"] or b.get("norm_brand") != t["brand"]: continue
+        tok = t["token"]
+        ha = tok in (a.get("norm_name") or "").split(); hb = tok in (b.get("norm_name") or "").split()
+        if ha != hb:   # one has the add-in word, the other doesn't → different formulation
+            return True
+    return False
+
+def variant_flags(name):
+    n = (name or "")
+    toks = set(n.split())
+    vf = set()
+    if (toks & _ZERO_TOKENS) or any(p in n for p in _ZERO_PHRASES):
+        vf.add("zerosugar")
+    if toks & _DIET_TOKENS:  vf.add("diet")
+    if toks & _LIGHT_TOKENS: vf.add("light")
+    for v in FLAVOURS:
+        if v in toks: vf.add(v)
+    for t in toks:                              # synonyms -> canonical flavour
+        if t in _FLAV_SYN: vf.add(_FLAV_SYN[t])
+    return frozenset(vf)
+
+def sugar_flags(name):
+    """SUGAR axis — STRICT (Coke Zero ≠ Coke regular). Blank = regular."""
+    n = (name or ""); toks = set(n.split())
+    vf = set()
+    if (toks & _ZERO_TOKENS) or any(p in n for p in _ZERO_PHRASES): vf.add("zerosugar")
+    if toks & _DIET_TOKENS:  vf.add("diet")
+    if toks & _LIGHT_TOKENS: vf.add("light")
+    return frozenset(vf)
+
+def flavour_flags(name):
+    """FLAVOUR axis — a BLANK means 'flavour just omitted from the name', NOT a conflict."""
+    toks = set((name or "").split())
+    vf = {v for v in FLAVOURS if v in toks}
+    vf |= {_FLAV_SYN[t] for t in toks if t in _FLAV_SYN}
+    return frozenset(vf)
+
+def _name_sim(x, y):
+    """Name similarity that IGNORES word order (apps reword titles: 'X by Sunfeast'
+    == 'Sunfeast X'). Take the MAX of order-sensitive ratio and bag-of-words overlap
+    (Jaccard). General — no per-product rule. Only a CONFIRMER; the 4 gates already
+    decided same-ness, so a high word-overlap here is safe, not a new merge."""
+    seq = SequenceMatcher(None, x or "", y or "").ratio()
+    tx = set(re.findall(r"[a-z0-9]+", (x or "").lower()))
+    ty = set(re.findall(r"[a-z0-9]+", (y or "").lower()))
+    jac = len(tx & ty) / len(tx | ty) if (tx or ty) else 0.0
+    return max(seq, jac)
+
+def same_product(a, b):
+    """Return (is_match, confidence). Only compares across different platforms."""
+    if a["qty_ml_or_g"] != b["qty_ml_or_g"]: return (False, 0)
+    if a["pack_count"] != b["pack_count"]:   return (False, 0)
+    # SUGAR axis: strict — zero/diet ≠ regular (Coke Zero is NOT Coke)
+    if sugar_flags(a["norm_name"]) != sugar_flags(b["norm_name"]): return (False, 0)
+    # FLAVOUR axis: split ONLY on a real CONFLICT — both name a flavour AND they differ.
+    # one side blank = flavour merely omitted from the name (fixes "Thums Up Cola" vs "Thums Up").
+    fa, fb = flavour_flags(a["norm_name"]), flavour_flags(b["norm_name"])
+    if fa and fb and fa != fb: return (False, 0)        # both named a flavour & differ → conflict → split
+    # one side BLANK: safe only if the brand is SINGLE-flavour (blank = its base, e.g. Thums Up = cola).
+    # a MULTI-flavour brand (Real: mango/orange/mixed) → blank is AMBIGUOUS → don't merge (hold). (general rule)
+    if bool(fa) != bool(fb):
+        if a.get("norm_brand") and len(brand_flavours.get(a["norm_brand"], ())) > 1:
+            return (False, 0)
+    if _formulation_split(a, b): return (False, 0)      # add-in tier (with malai / +masala) — D-039
+    ba, bb = a.get("norm_brand"), b.get("norm_brand")
+    sim = _name_sim(a["norm_name"], b["norm_name"])
+    if ba and bb:
+        if ba != bb: return (False, 0)          # brands present but differ -> not same
+        if sim >= 0.80: return (True, 0.95)
+        if sim >= 0.55: return (True, 0.85)
+        return (True, 0.75)                     # same brand+size+pack+variant, weak name
+    else:
+        if sim >= 0.75: return (True, 0.80)     # brand missing -> lean on name
+        return (False, 0)
+
+# --- load ---
+items = json.load(open(os.path.join(OUT_DIR, "normalized.json")))
+for i, it in enumerate(items):
+    it["_i"] = i
+
+# per-brand distinct flavours seen in the DATA → decides if a blank flavour is safe (single) or ambiguous (multi)
+brand_flavours = defaultdict(set)
+for it in items:
+    if it.get("norm_brand"):
+        brand_flavours[it["norm_brand"]] |= flavour_flags(it["norm_name"])
+
+# --- union-find over cross-platform matches ---
+parent = list(range(len(items)))
+def find(x):
+    while parent[x] != x:
+        parent[x] = parent[parent[x]]; x = parent[x]
+    return x
+def union(x, y):
+    parent[find(x)] = find(y)
+
+edge_conf = {}   # (min index,max index) -> confidence
+# block by (size, pack) to avoid O(n^2) across everything
+blocks = defaultdict(list)
+for it in items:
+    blocks[(it["qty_ml_or_g"], it["pack_count"])].append(it)
+
+for key, group in blocks.items():
+    for x in range(len(group)):
+        for y in range(x+1, len(group)):
+            a, b = group[x], group[y]
+            if a["platform"] == b["platform"]:
+                continue                        # don't merge within a platform
+            ok, conf = same_product(a, b)
+            if ok:
+                union(a["_i"], b["_i"])
+                e = (min(a["_i"], b["_i"]), max(a["_i"], b["_i"]))
+                edge_conf[e] = conf
+
+# --- build components (master products) ---
+comps = defaultdict(list)
+for it in items:
+    comps[find(it["_i"])].append(it)
+
+# ---- GOLDEN TITLE ---------------------------------------------------------
+# Real mapping engines don't BORROW one platform's name — they build a single
+# canonical ("golden") title. We pick the most DESCRIPTIVE raw name (the one
+# carrying the variant words, so we never drop "Zero Sugar"/"Mocha"), polish out
+# platform clutter ("Pet Bottle", "Soft Drink", "(750 ml)", "| marketing tail"),
+# then stamp a normalized size. The 3 raw names stay in the data as as-listed proof.
+_JUNK_PAREN = re.compile(r"\((?:[^)]*\d[^)]*|[^)]*pack[^)]*|[^)]*combo[^)]*)\)", re.I)
+_SIZE_TXT = re.compile(r"\b\d+(?:\.\d+)?\s?(?:ml|l|ltr|litre|liter|kg|g)s?\b", re.I)
+# category-agnostic platform clutter (NOT "can" — can vs bottle is a real SKU difference)
+_FILLER = re.compile(
+    r"\b(pet bottle|pet|bottle|tetra ?pa?c?k|tpk|pack of \d+|combo pack|combo|carton|"
+    r"soft drinks?|cold drinks?|carbonated beverage|carbonated|aerated|"
+    r"diets? (?:&|and) lights?|flavou?red?|value pack|multipack|no added preservatives)\b", re.I)
+
+def _size_label(ml, pack):
+    if ml is None:
+        s = ""
+    elif ml >= 1000:
+        s = f"{ml/1000:g} L"                            # 1000->1 L, 1750->1.75 L, 2250->2.25 L
+    else:
+        s = f"{ml} ml"
+    if pack and pack > 1:
+        s += f" (Pack of {pack})"
+    return s
+
+def _dedupe_words(s, brand):
+    """Drop only ADJACENT duplicate words (e.g. 'Cola Cola' -> 'Cola'). Never touch the brand."""
+    out = []
+    for w in s.split():
+        if out and out[-1].lower() == w.lower(): continue
+        out.append(w)
+    return " ".join(out)
+
+def _clean(name, brand=""):
+    if not name: return ""
+    n = name.split("|")[0]
+    n = _JUNK_PAREN.sub(" ", n)
+    n = _SIZE_TXT.sub(" ", n)
+    n = _FILLER.sub(" ", n)
+    n = re.sub(r"\(\s*\)", " ", n)                     # kill empty () left after junk removal
+    n = re.sub(r"\s+[-–]+\s+", " ", n)                 # kill separator dashes, keep 'Coca-Cola'
+    n = re.sub(r"\s+", " ", n).strip(" -,·")
+    return _dedupe_words(n, brand)
+
+def golden_title(members, ml, pack, variant, brand=""):
+    toks = set()
+    for t in (variant or "").split("+"):
+        t = t.strip()
+        if not t or t == "regular": continue
+        toks |= set(re.split(r"[^a-z0-9]+", t.replace("zerosugar", "zero sugar")))
+    toks = {t for t in toks if t}
+    cands, seen = [], set()
+    for m in members:
+        c = _clean(m.get("name") or "", brand)
+        if not c or c.lower() in seen: continue
+        seen.add(c.lower())
+        score = sum(1 for t in toks if t in c.lower())
+        cands.append((score, len(c), c))
+    if not cands:
+        return ""
+    cands.sort(reverse=True)                            # most variant words, then longest
+    size = _size_label(ml, pack)
+    return f"{cands[0][2]} · {size}" if size else cands[0][2]
+
+masters = []
+for _, members in comps.items():
+    plats = {m["platform"] for m in members}
+    matches = {}
+    extras = []                       # same-platform collisions kept here (never dropped)
+    byplat = defaultdict(list)
+    for m in members:
+        byplat[m["platform"]].append(m)
+    for plat, ms in byplat.items():
+        ms = sorted(ms, key=lambda r: r["price"])   # cheapest as primary
+        best = ms[0]
+        matches[plat] = {"source_id": best["source_id"], "price": best["price"],
+                         "mrp": best["mrp"], "in_stock": best["in_stock"], "name": best.get("name")}
+        for ex in ms[1:]:             # keep the rest -> nothing lost (reconciler-safe)
+            extras.append({"platform": plat, "source_id": ex["source_id"], "price": ex["price"],
+                           "mrp": ex["mrp"], "in_stock": ex["in_stock"], "name": ex.get("name")})
+    # confidence = min edge confidence within component (if any edges)
+    idxs = [m["_i"] for m in members]
+    econf = [c for (i, j), c in edge_conf.items() if i in idxs and j in idxs]
+    conf = round(min(econf), 2) if econf else None
+    if extras:
+        status = "human"    # same-platform collision -> ambiguous, needs a look
+    elif len(plats) >= 2:
+        status = "auto" if (conf or 0) >= 0.90 else ("agent" if (conf or 0) >= 0.80 else "human")
+    else:
+        status = "single"   # only on one platform (coverage/white-space signal)
+
+    # sanity: matched platforms should have SIMILAR prices. Big DISAGREEMENT =
+    # likely a bad match or bad pack/size data → quarantine. Category-INDEPENDENT
+    # (replaces the old soft-drinks-specific ₹/100ml magic number — MAP-003/005).
+    flag_reason = None
+    if len(plats) >= 2:
+        prices = [e["price"] for e in matches.values() if e.get("price")]
+        if prices and min(prices) > 0 and max(prices) / min(prices) >= PRICE_DISAGREE_RATIO:
+            status = "human"
+            gap = round((max(prices) / min(prices) - 1) * 100)
+            flag_reason = f"prices disagree {gap}% across platforms — verify match/data"
+    brand = next((m.get("norm_brand") for m in members if m.get("norm_brand")), None)
+    vflags = set()
+    for mm in members:
+        vflags |= variant_flags(mm["norm_name"])
+    # fold confirmed add-in tokens into the signature so "+malai" ≠ plain get distinct ids/titles (D-039)
+    for mm in members:
+        nm = (mm.get("norm_name") or "").split()
+        for t in _TIERS:
+            if (mm["qty_ml_or_g"] == t["qty"] and mm.get("pack_count") == t["pack"]
+                    and mm.get("norm_brand") == t["brand"] and t["token"] in nm):
+                vflags.add("+" + t["token"])
+    variant = "+".join(sorted(vflags)) or "regular"
+    identity_key = f"{members[0]['subcategory']}|{brand}|{members[0]['qty_ml_or_g']}|{members[0]['pack_count']}|{variant}"
+    masters.append({
+        "master_id": None,              # assigned from persistent catalog below
+        "_identity_key": identity_key,
+        "display_name": golden_title(members, members[0]["qty_ml_or_g"], members[0]["pack_count"], variant, brand),
+        "brand": brand,
+        "variant": variant,
+        "qty_ml_or_g": members[0]["qty_ml_or_g"],
+        "pack_count": members[0]["pack_count"],
+        "platforms": sorted(plats),
+        "n_platforms": len(plats),
+        "matches": matches,
+        "extras": extras,
+        "confidence": conf,
+        "review_status": status,
+        "flag_reason": flag_reason,
+    })
+
+# assign stable Clymin ids via the persistent catalog (deterministic order = by identity)
+for m in sorted(masters, key=lambda x: x["_identity_key"]):
+    m["master_id"] = get_id(m["_identity_key"])
+json.dump(_catalog, open(CATALOG_PATH, "w"), indent=2, ensure_ascii=False)
+for m in masters:
+    del m["_identity_key"]
+
+# sort: multi-platform first, then by size
+masters.sort(key=lambda m: (-m["n_platforms"], -(m["qty_ml_or_g"] or 0)))
+
+json.dump(masters, open(os.path.join(OUT_DIR, "mapped.json"), "w"), indent=2, ensure_ascii=False)
+
+# flat CSV
+csv_path = os.path.join(OUT_DIR, "mapped.csv")
+with open(csv_path, "w", newline="") as f:
+    w = csv.writer(f)
+    w.writerow(["master_id","display_name","brand","qty_ml_or_g","pack_count","n_platforms",
+                "blinkit_price","instamart_price","zepto_price","confidence","review_status"])
+    for m in masters:
+        g = m["matches"]
+        w.writerow([m["master_id"], m["display_name"], m["brand"], m["qty_ml_or_g"], m["pack_count"],
+                    m["n_platforms"],
+                    g.get("blinkit",{}).get("price",""), g.get("instamart",{}).get("price",""),
+                    g.get("zepto",{}).get("price",""), m["confidence"], m["review_status"]])
+
+# summary
+from collections import Counter
+np = Counter(m["n_platforms"] for m in masters)
+st = Counter(m["review_status"] for m in masters)
+multi = [m for m in masters if m["n_platforms"] >= 2]
+print("="*66)
+print("NARADA · Mapper")
+print("="*66)
+print(f"master products         : {len(masters)}")
+print(f"  on 3 platforms        : {np.get(3,0)}")
+print(f"  on 2 platforms        : {np.get(2,0)}")
+print(f"  on 1 platform (single): {np.get(1,0)}")
+print(f"review_status           : {dict(st)}")
+print(f"\nwrote: narada-intel/soft-drinks/mapped.json  +  mapped.csv")
+print(f"\n--- cross-platform matches (up to 15) ---")
+for m in multi[:15]:
+    g = m["matches"]
+    b = g.get("blinkit",{}).get("price","-"); i = g.get("instamart",{}).get("price","-"); z = g.get("zepto",{}).get("price","-")
+    print(f"  {m['display_name'][:34]:<34} {str(m['qty_ml_or_g'])+'ml':>7} x{m['pack_count']} | B:{b} I:{i} Z:{z} | conf {m['confidence']} {m['review_status']}")

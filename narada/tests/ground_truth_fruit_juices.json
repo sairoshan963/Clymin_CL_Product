@@ -1,0 +1,343 @@
+{
+  "subcategory": "fruit-juices",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": true,
+      "note": "LIKELY-SAME Tropicana Pomegranate Delight Juice ~ Tropicana Delight Pomegranate Fruit Juic",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "57950"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "2533a65a-a5a4-5da6-97b9-0883a128efaf"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME B Natural Mixed Fruit Juice - Pack of 2 ~ B Natural Mixed Fruit Juice",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "407789"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "R6UUVH71UA"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Paper Boat Swing+ Lush Lychee Juice ~ Paper Boat Swing Lush Lychee",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "631231"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "LHOH0PCSDG"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Raw Pressery Pomegranate Juice ~ Raw Pressery Pomegranate Fruit Juice | F",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "394224"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "94852c16-f306-5cb4-bdcb-02e1e0af469d"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Real Fruit Power Alphonso Nectar Mango D ~ Real Fruit Power Alphonso Mango Juice",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "391685"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "1bae1dde-91c0-5baa-9191-d7d80600f730"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Minute Maid Pulpy Orange Fruit Drink ~ Minute Maid Pulpy Orange Pet",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "19908"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "17JCLH5AHP"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Raw Pressery Valencia Orange Juice ~ Raw Pressery Valencia Orange Fruit Juice",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "337751"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "2590a94a-acc9-5ae2-98d2-3746f34fddce"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Real Fruit Power Pomegranate Juice (1 l) ~ Real Fruit Power Pomegranate Juice",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "356"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "96efb2e9-690d-5c91-ad16-7b099d5ea6cf"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Raw Pressery Sugarcane Juice ~ Raw Pressery Sugarcane Juice | Fresh & N",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "337749"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "0fde2fea-09fb-53fc-ad8d-cfd2ea696c0e"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Mogu Mogu Lychee Fruit Drink with Nata D ~ Mogu Mogu Lychee Juice",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "726433"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "7CV3VGG193"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Mogu Mogu Lychee Fruit Drink With Nata D ~ Mogu Mogu Imported Lychee Fruit Juice",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "538978"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "87424ba4-3f2c-5b0f-b53e-12f731e3bd5c"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Maaza Mango Drink - Pack of 10 ~ Maaza Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "427007"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "2J3F00UO91"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Mogu Mogu Lychee Fruit Drink with Nata D ~ Mogu Mogu Lychee Fruit Drink with Nata d",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "104653"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "GZXAI4NM9V"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Tropicana Guava Delight Juice ~ Tropicana Delight Guava Fruit Juice | Sw",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "74625"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "b62f208b-0a08-51dc-9780-302ce700e1de"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Maaza Mango Drink 1.5 l ~ Maaza Mango Drink TPK (Pack of 10)",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "19578"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "MRPWKHY5NX"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Mogu Mogu Grape Fruit Drink With Nata De ~ Mogu Mogu Grape Fruit Drink with Nata de",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "538980"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "9805a334-70e5-5611-952c-301be8476668"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Real Fruit Power Apple Juice 1 l ~ Real Fruit Power Activ 100% Apple Juice",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "350"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "C7S0M9MSC5"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Tropicana Mixed Fruit Delight Juice ~ Tropicana Delight Mixed Fruit Juice | Fr",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "59854"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "7b60f04a-a92d-5540-b4e0-4be661a5eb67"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Real Fruit Power Mixed Fruit Juice 1 l ~ Real Activ 100% Juice Cranberry1ltr",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "353"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "G0PV7Y4S15"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Paper Boat Swing Juice (Mixed Fruit Medl ~ Paper Boat Swing Tender Coconut Water Dr",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "745146"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "07e5b974-62d3-57bb-8366-2a0894ac91c2"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Real Fruit Power Cranberry Juice - Pack  ~ Real Activ 100% Juice Cranberry",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "425690"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "WDD5UQVQKR"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN B Natural Litchi Juice ~ B Natural Litchi Juice, Vitamin C & E",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "33213"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "b42895da-d8c9-5b60-9805-30ab2b1da97f"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Paper Boat Swing+ Lush Lychee Juice ~ Slice Mango Drink (1.2 l)",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "631231"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "244002"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Minute Maid Pulpy Orange Fruit Drink ~ Real Fruit Power Orange Juice",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "26921"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "354"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Maaza Mango Drink 600 ml ~ Paper Boat Swing Zesty Pomegranate Juice",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "298"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "480579"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Real Fruit Power Cranberry Juice - Pack  ~ B Natural Mixed Fruit Juice - Pack of 2",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "425690"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "407789"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Raw Pressery Refreshers Pineapple Juice ~ B Natural Coconut Water with Litchi",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "546529"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "655799"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Mogu Mogu Lychee Fruit Drink with Nata D ~ PapaNata Mango Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "104653"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "K5B5VVRT77"
+      }
+    }
+  ]
+}

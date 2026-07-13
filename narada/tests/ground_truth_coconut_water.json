@@ -1,0 +1,295 @@
+{
+  "subcategory": "coconut-water",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": true,
+      "note": "LIKELY-SAME B Natural Tender Concentrate Coconut Wat ~ B Natural Select Tender Concentrate Coco",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "507496"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "36V5L70DBQ"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Yu 100% Natural Coconut Water - No Prese ~ Yu 100% Natural Coconut Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "617689"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "KGQ3D8Y9B0"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Raw Pressery Coconut Water - 750 ml - Pa ~ Raw Pressery coconut water | no added su",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "670643"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "7X7PBSTR0S"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME B Natural Tender Concentrate Coconut Wat ~ B Natural Select Tender Concentrate Coco",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "528047"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "L5GPVKGBAQ"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME paper boat Swing Concentrate Tender Coco ~ Paper Boat Swing Tender Coconut Water Dr",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "548230"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "R8DU5I9T00"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Only Earth Tender Coconut Water ~ Only Earth Tender coconut water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "756389"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "Y0NH8HR9YB"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Storia Tender Concentrate Coconut Water ~ Storia Tender Coconut Water- No Added Su",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "448503"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "3YGMYKYUHT"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Raw Pressery Coconut Water - 750 ml ~ Raw Pressery coconut water | no added su",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "605693"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "FI8ML2U8J4"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Paper Boat Coconut Water ~ Paper Boat Coconut Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "373342"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "TNBFDWC2KZ"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Raw Pressery Coconut Water ~ Raw Pressery Coconut water | no added su",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "429782"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "P7U6VAFIVU"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Yu 100% Natural Coconut Water ~ Yu 100% Natural Coconut Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "565123"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "UHV53845H1"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Real Activ Coconut Water - 100% No Added ~ Real Activ Coconut Water - 100% No Added",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "653400"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "Q9G5JWUQ2O"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Paper Boat Coconut Water - Pack of 3 ~ Paper Boat Coconut Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "485160"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "WMXRBRNA23"
+      }
+    },
+    {
+      "same": true,
+      "note": "CORRECTED (D-039): malai↔malai, same MRP ₹99 (was plain 776324 ₹65 ↔ malai — a formulation mismatch)",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "776327"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "P2KPD20Q5W"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Storia Tender Concentrate Coconut Water  ~ Storia Tender Coconut Water- No Added Su",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "448491"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "OQDRKNNN5U"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Raw Pressery Aloe Vera Coconut Water - P ~ Raw Pressery Coconut water | no added su",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "563823"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "81AR48JMPD"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Raw Pressery Aloe Vera Coconut Water - P ~ Raw Pressery Coconut water | no added su",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "593881"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "AV6P2SDD8W"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF paper boat Swing Concentrate Tender Coco ~ COCO CHARGE 100% TENDER COCONUT WATER (P",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "548230"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "POPBOT599V"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Storia Tender Concentrate Coconut Water ~ Real Activ Coconut Water - 100% No Added",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "448503"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "653400"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF B Natural Tender Concentrate Coconut Wat ~ Raw Pressery Coconut Water - 750 ml",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "507496"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "605693"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF B Natural Tender Concentrate Coconut Wat ~ Raw Pressery Coconut Water - 750 ml - Pa",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "528047"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "670643"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Yu 100% Natural Coconut Water ~ Raw Pressery Coconut Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "565123"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "429782"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Paper Boat Coconut Water - Pack of 3 ~ Raw Pressery Aloe Vera Coconut Water - P",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "485160"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "563825"
+      }
+    },
+    {
+      "same": false,
+      "note": "plain ≠ malai (formulation add-in, D-039)",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "776324"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "P2KPD20Q5W"
+      }
+    }
+  ]
+}

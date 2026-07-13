@@ -1,0 +1,343 @@
+{
+  "subcategory": "energy-drinks",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": true,
+      "note": "LIKELY-SAME Red Bull Energy Drink (355 ml) - Pack of ~ Red Bull Energy Drink, 355 ml",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "476871"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "XURSP1W4VU"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Predator Energy Drink Can ~ Predator Energy Drink Can | Instant Ener",
+      "a": {
+        "platform": "instamart",
+        "source_id": "S5DDHT4ARS"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "dd943bb5-decd-5c83-80ef-76ad95bed99a"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Hell Energy Lemon Pink Grapefruit Energy ~ HELL ENERGY Drink Lemon Pink Grapefruit",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "787033"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "I6CBDJ0YTI"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Red Bull Energy Drink (355 ml) - Pack of ~ Red Bull Energy Drink, 355 ml",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "445227"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "65BHWVW8TO"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Gatorade Blue Bolt Zero Sugar Energy Dri ~ Gatorade Blue Bolt Zero Sugar",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "553098"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "ADR14UOMJR"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Red Bull Energy Drink (355 ml) ~ Red Bull Energy Drink, 355 ml",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "28323"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "BZWPHOCP54"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Adrenaline Rush Energy Drink - Ultimate  ~ Adrenaline Rush Energy Drink - Ultimate ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "726198"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "LQAUG2692B"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Monster Lemonade-Style Juiced Energy Dri ~ Monster Aussie Lemonade Style Juiced Ene",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "723581"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "394ecfec-c59c-5fca-89aa-35ad4bac4aee"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Red Bull Energy Drink, 355 ml ~ Red Bull Energy Drink | Ready to Drink B",
+      "a": {
+        "platform": "instamart",
+        "source_id": "G72PTL4AF8"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "4a05d5da-90f0-5c9a-92e3-e4d4d204e83c"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Gatorade Orange Zero Sugar Energy Drink ~ Gatorade Orange Zero Sugar",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "552924"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "CARXTG1FOC"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Red Bull Energy Drink (Sugar Free) - 250 ~ Red Bull Energy Drink - Sugar Free, 250 ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "386"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "FD8G8XANZO"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Red Bull Energy Drink (Sugar Free) - 250 ~ Red Bull Energy Drink - Sugar Free, 250 ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "430669"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "AJC07NYS17"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Fast&Up Reload Energy & Electrolyte Drin ~ Fast&Up Reload Energy Drink Low Sugar El",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "508308"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "3718ZJGHJD"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME O'cean Natural Energy Drink ~ O'cean Energy Drink with Green Tea Extra",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "477354"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "501bf16e-47cc-50fb-9c37-eea90afd624a"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Red Bull Energy Drink (6 x 250ml) ~ Red Bull Energy Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "781819"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "A8RO9IOIAW"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Monster Pipeline Punch Energy Drink - 35 ~ Monster Energy Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "736741"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "Q74TL66YHD"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Red Bull Energy Drink (250 ml) - Pack of ~ Red Bull Energy Drink - Yellow Edition, ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "558504"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "KP1DLHTWAP"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Red Bull The Pink Edition Energy Drink - ~ Red Bull Energy Drink, The Pink Edition ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "750751"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "UNUBPQZBQO"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Sting Gold Night Fuel Energy Drink ~ Sting Energy Drink | Ready to Drink Beve",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "632388"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "2530df30-06d8-5797-8d01-b7cff0d6f08c"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Red Bull Energy Drink (250 ml) ~ Red Bull Energy Drink, 250 ml",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "385"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "FPSYXL5ZA3"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Monster Energy Drink - Pack of 4 ~ Monster Energy Ultra",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "416160"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "V3PGA65SR9"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Red Bull The Pink Edition Energy Drink - ~ Red Bull Energy Drink, 250 ml",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "750750"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "S2J6O9LZVY"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Monster Zero Sugar Ultra Energy Drink ~ Red Bull Energy Drink | Ready to Drink B",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "432768"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "1c286dea-e51d-5988-ba5c-d3aaba5b9a88"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Red Bull Energy Drink (250 ml) ~ Sting Gold Night Fuel Energy Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "385"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "632388"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Red Bull The Pink Edition Energy Drink - ~ Raw Pressery Red Energy Drink - Pack of ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "750750"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "597670"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Red Bull Energy Drink (250 ml) - Pack of ~ Nighthawk Classic Energy Drink (Tropical",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "558504"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "708762"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Red Bull The Pink Edition Energy Drink - ~ Hell Energy Classic Energy Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "750751"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "744724"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Gatorade Blue Bolt Zero Sugar Energy Dri ~ Powerade Fruit Punch Energy Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "553098"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "744206"
+      }
+    }
+  ]
+}

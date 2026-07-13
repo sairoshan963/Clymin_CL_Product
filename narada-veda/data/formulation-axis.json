@@ -1,0 +1,11 @@
+{
+  "_note": "The FORMULATION / add-in axis of the variant model. 'Same base + an extra' (with malai, extra masala, added probiotic, organic grade) is NOT a flavour — it's a formulation variant; the extras are INCLUSIONS/add-ins. Data-derived by variant_scan.py (MRP-corroborated), agent-classified. Used as a TIER guard, never a blind token-split (that over-splits, D-036/D-039).",
+  "axes": {
+    "add_in":     ["malai", "chunks", "pieces", "cream"],
+    "enrichment": ["probiotic", "prebiotic", "fibre", "turmeric", "tulsi", "giloy", "aloe", "vera"],
+    "grade_line": ["organic", "vedica", "alkaline"]
+  },
+  "detector_rule": "within a brand·size·flavour group, a distinguishing token is a real formulation tier ONLY if (1) it carries a CONSISTENT MRP premium AND (2) a SINGLE platform stocks BOTH the base SKU and the add-in SKU. A title merely mentioning/omitting the word is NOT proof (titles are partial).",
+  "match_rule": "same brand+size+flavour but MRP tiers differ + add-in token explains it → DIFFERENT formulation → hold. Same MRP tier → naming noise → same product.",
+  "context_traps": {"free": "sugar-FREE (formulation) vs buy1get1-FREE (promo)", "regular/instant": "usually SAME product — never split on these"}
+}

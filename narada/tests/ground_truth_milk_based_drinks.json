@@ -1,0 +1,79 @@
+{
+  "subcategory": "milk-based-drinks",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Amul Masti Spiced Buttermilk ~ Nandini Buttermilk",
+      "a": {
+        "platform": "instamart",
+        "source_id": "Q3F4NHHOU6"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "PJVQQ6KOTQ"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Nandini Buttermilk ~ Nescafe Cafe Style Cold Coffee,Choco Lat",
+      "a": {
+        "platform": "instamart",
+        "source_id": "DA6N75WQW9"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "1GBBUJ71R0"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Nandini Buttermilk ~ Amul Masti Spiced Buttermilk",
+      "a": {
+        "platform": "instamart",
+        "source_id": "ZTLCI2OU6G"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "PBGTJLRKVH"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Amul Masti Spiced Buttermilk ~ Nescafe Cafe Style Cold Coffee,Choco Lat",
+      "a": {
+        "platform": "instamart",
+        "source_id": "VZBCUW73X2"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "POCMK5RCHD"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Tata Coffee Grand French Vanilla Cold Co ~ Hershey's Chocolate Milkshake",
+      "a": {
+        "platform": "instamart",
+        "source_id": "B2X2TRO8FK"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "HAQF4ANDBI"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Tata Coffee Grand French Vanilla Cold Co ~ NOICE Fresh Malai Lassi (Made Fresh Ever",
+      "a": {
+        "platform": "instamart",
+        "source_id": "0FK22I7XRI"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "UQM7XY34AU"
+      }
+    }
+  ]
+}

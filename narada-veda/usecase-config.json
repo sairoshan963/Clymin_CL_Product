@@ -1,0 +1,46 @@
+{
+  "_note": "Per-category USE-CASE config, extracted from Yash's 'Q-Commerce Use Cases by Category.xlsx'. The UNIT and category-specific use cases are NEVER assumed — they come from Yash's sheet for THAT category. Before building any new category's use cases: READ its Yash sheet, then add it here. Code (uc_price.py) REFUSES to run for a category not listed here — so an assumed unit is impossible.",
+  "_size_bands_note": "size_bands = TUNABLE cutpoints (total pack size in the category's base unit: ml for drinks, g for food) that bucket products into like-for-like SIZE BANDS for UC1 rival comparison. e.g. drinks [400,900,1400] => single-serve(<400) / medium(400-900) / large(900-1400) / family(>1400). Exact-size was too tight (split 250ml vs 300ml cans → fake white-space). DEFAULTS pending Yash confirm.",
+  "categories": {
+    "cold-drinks-juices": {
+      "yash_sheet": "Cold Drinks & Juices",
+      "benchmark_unit": "litre",
+      "unit_mult": 1000,
+      "size_bands": [
+        400,
+        900,
+        1400
+      ],
+      "category_specific_use_cases": [
+        "Platform coverage",
+        "Pack-size & format",
+        "Private-label threat",
+        "Seasonal assortment & price",
+        "Price-point integrity (Rs5/10/20)"
+      ]
+    },
+    "biscuits": {
+      "yash_sheet": "Bakery & Biscuits",
+      "benchmark_unit": "100g",
+      "unit_mult": 100,
+      "size_bands": [
+        100,
+        300,
+        600
+      ],
+      "category_specific_use_cases": []
+    },
+    "chips-namkeen": {
+      "yash_sheet": "Snacks & Namkeen",
+      "benchmark_unit": "100g",
+      "unit_mult": 100,
+      "size_bands": [
+        50,
+        150,
+        400
+      ],
+      "category_specific_use_cases": []
+    }
+  },
+  "_note_chocolates": "chocolates removed 2026-07-13 — was configured but had NO subcategories/data (silent-empty risk). Re-add its benchmark_unit+unit_mult when Akash delivers chocolate data AND it's added to subcategories.py."
+}

@@ -1,0 +1,284 @@
+{
+  "subcategory": "soft-drinks",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": true,
+      "note": "LIKELY-SAME Coca-Cola Cola Soft Drink (300 ml) - Pac ~ Coca-Cola Soft Drink Can",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "536179"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "9NUSG9T0KK"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Thums Up Cola Soft Drink (2.25 l) - Pack ~ Thums Up Soft Drink Bottle",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "483905"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "4NC91FKURF"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Pepsi Zero Sugar Carbonated Diets & Ligh ~ Pepsi Zero Sugar Soft Drink | Carbonated",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "598361"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "55dd94f0-8a6e-586d-81c6-fbd63c3c28d4"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Paper Boat Zero Prebiotic Soda (Yuzu Ora ~ Paper Boat Zero Prebiotic Soda Yuzu Oran",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "755116"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "RWFGIZR18Q"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Coca-Cola Zero Sugar Soft Drink - Pack o ~ Coca-Cola Zero Soft Drink Can",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "389624"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "T8IYBCXHAK"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Coca-Cola Cola Soft Drink ~ Coca-Cola Soft Drink | Carbonated Bevera",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "18314"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "8f4dd000-02e1-52cf-9d49-793ac5e7a4af"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Coca-Cola Zero Sugar Soft Drink - Pack o ~ Coca-Cola Zero Soft drink Pet Bottle",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "536190"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "G6VL6CIRD3"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Coca-Cola No Sugar Soft Drink - Pack of  ~ Coca-Cola Zero Sugar Soft Drink | Low-Ca",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "439692"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "0909d9b0-d0e4-5f7b-8a0b-196b1c85fd98"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Thums Up Soft Drink ~ Thums Up Soft Drink Can | Carbonated Bev",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "315"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "338f5789-543a-5c83-9752-b55168ea006a"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Coca-Cola Original Taste Soft Drink - Pa ~ Coca-Cola Soft Drink bottle",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "439693"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "RHAN1YJO0Z"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Schweppes Zero Calorie Sparkling Water ( ~ Schweppes Zero Calories Flavoured Sparkl",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "720643"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "PAATRB1HG2"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Coca-Cola Zero Sugar Soft Drink ~ Coca-Cola Zero Sugar Soft Drink Can | Fi",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "15286"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "5036586c-8710-5476-90bd-dac9c5cd92a6"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Thums Up Soft Drink ~ Thums Up Soft Drink | Carbonated Beverag",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "314"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "d4b1f4c5-07da-5330-bcb3-41800b79afbd"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Thums Up Cola Soft Drink (2.25 l) ~ Thums Up Soft Drink | Carbonated Beverag",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "108316"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "75c5165b-05e5-5551-9347-594232d32de7"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Coca-Cola Zero Sugar Diets & Lights Soft ~ Coca-Cola Cherry Zero Sugar Soft Drink C",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "113048"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "a6b2d50a-7130-5668-91b4-4f65d8661ca6"
+      }
+    },
+    {
+      "same": true,
+      "note": "FIXED (AI+picture, 2026-07-10): both 330ml CANS → same. was typo.",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "95422"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "78cde765-d843-5350-a793-ed32e37bf4d8"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Plix Watermelon Lime Rizz Prebiotic Soda ~ Plix Watermelon Lime Rizz Fizzy Soft Dri",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "776441"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "db359082-c19e-59b2-8cc2-485a1e95120f"
+      },
+      "corrected": "corrected 2026-07-10: same brand+size+MRP; web-confirmed same product (title wording only). Roshan approved."
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Coca-Cola Zero Sugar Soft Drink ~ Thums Up Soft Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "484783"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "314"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Pepsi Zero Sugar Soft Drink ~ Coca-Cola Soft Drink",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "555222"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "17678"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Coca-Cola Cola Soft Drink ~ Thums Up Cola Soft Drink (2.25 l)",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "18314"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "108316"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Thums Up Cola Soft Drink (2.25 l) - Pack ~ Coca-Cola Cola Soft Drink - Pack of 2",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "483905"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "483918"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Bindu Fizz Jeera Carbonated Masala Soda  ~ Appy Fizz Sparkling Drink (Apple Flavour",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "181801"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "18313"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Coca-Cola Zero Sugar Soft Drink - Pack o ~ Thums Up Cola Soft Drink (750 ml) - Pack",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "536190"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "482428"
+      }
+    }
+  ]
+}

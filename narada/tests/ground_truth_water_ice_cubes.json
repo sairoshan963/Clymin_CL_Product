@@ -1,0 +1,296 @@
+{
+  "subcategory": "water-ice-cubes",
+  "pincode": "560001",
+  "labeled_by": "human",
+  "pairs": [
+    {
+      "same": true,
+      "note": "LIKELY-SAME Evian Natural Mineral Water - 1 ltr ~ Evian Natural Mineral Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "472059"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "20df79f9-4b11-57a3-9428-e4ed29fe70e0"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Bisleri Packaged Water (1 l) - Pack of 1 ~ Bisleri Mineral Water 1ltr",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "527525"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "LOA3SBU69A"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Backbay Aqua Natural Mineral Water ~ Backbay Aqua Himalayan Mineral Water | N",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "760394"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "ecb2e2e8-7ceb-5ba6-8097-59435b365a6e"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Himalayan Natural Mineral Water (Mildly  ~ Himalayan Natural Mineral Water With pH ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "319"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "C1SYSTRYFC"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Bisleri Mineral Water ~ Bisleri Packaged Drinking Water Bottle",
+      "a": {
+        "platform": "instamart",
+        "source_id": "VOT87H2K0V"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "4362439a-4b1e-544f-af55-b34907eb000f"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Himalayan Sparkling Water ~ Himalayan Sparkling Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "726317"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "BR8RR5R0VF"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Backbay Aqua Natural Mineral Water ~ Backbay Aqua Himalayan Mineral Water | N",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "760378"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "f72c67ae-b267-5851-9df2-d86e09fa6354"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Kinley Packaged Water ~ Kinley Mineral Water Bottle",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "320"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "IUAA5KVW1N"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Bisleri Packaged Water ~ Bisleri Mineral Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "34353"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "V5D7KH7JY3"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Evian Sports Cap Mineral Water ~ EVIAN Natural Mineral Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "641286"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "1ce0a8aa-aeb1-50f4-8259-3c04cb92cee8"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Bisleri Packaged Water - Pack of 24 ~ Bisleri Packaged Drinking Water Bottle",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "19156"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "be418fda-4ca3-58fd-ba24-e7846a52876b"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Himalayan Natural Mineral Water (Mildly  ~ Himalayan Natural Mineral Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "363392"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "KTKLMZMY72"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Aquafina Packaged Water ~ Aquafina Mineral Water Bottle",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "317"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "O41DK8STNQ"
+      }
+    },
+    {
+      "same": true,
+      "note": "LIKELY-SAME Bisleri Packaged Water ~ Bisleri Water Can",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "605795"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "X30G73PIVG"
+      }
+    },
+    {
+      "same": true,
+      "note": "UNCERTAIN Aava Alkaline Natural Mineral Water ~ AAVA Organic Natural Alkaline Mineral Wa",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "655777"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "b41258c4-bb85-525a-b3fc-896f7a47aba0"
+      },
+      "corrected": "corrected 2026-07-10: same brand+size+MRP; web-confirmed same product (title wording only). Roshan approved."
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Bisleri Vedica Mineral Water (Glass Bott ~ Bisleri Packaged Drinking Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "481592"
+      },
+      "b": {
+        "platform": "zepto",
+        "source_id": "e5bd5a6d-6107-5c6d-a989-9d15bcece16e"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Bisleri Packaged Water (1 l) ~ Bisleri Vedica Natual Himalayan Mineral ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "318"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "LD43D5WBTQ"
+      }
+    },
+    {
+      "same": false,
+      "note": "UNCERTAIN Bisleri Vedica Mineral Water - Pack of 2 ~ Bisleri Mineral Water 1ltr",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "468125"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "N24TZI71RX"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Bisleri Packaged Water (1 l) ~ Aquafina Packaged Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "318"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "317"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Bisleri Mineral Water ~ Aquafina Mineral Water Bottle",
+      "a": {
+        "platform": "instamart",
+        "source_id": "VOT87H2K0V"
+      },
+      "b": {
+        "platform": "instamart",
+        "source_id": "PR82KYZFPK"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Bisleri Packaged Water (1 l) - Pack of 1 ~ Himalayan Natural Mineral Water (Mildly ",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "527525"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "363392"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Himalayan Natural Mineral Water (Mildly  ~ Bisleri Vedica Mineral Water - Pack of 2",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "483964"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "468125"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Evian Sports Cap Mineral Water ~ Bisleri Vedica Mineral Water (Glass Bott",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "641286"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "481592"
+      }
+    },
+    {
+      "same": false,
+      "note": "CLEAR-DIFF Backbay Aqua Natural Mineral Water ~ Aava Sparkling Water",
+      "a": {
+        "platform": "blinkit",
+        "source_id": "760394"
+      },
+      "b": {
+        "platform": "blinkit",
+        "source_id": "655803"
+      }
+    }
+  ]
+}

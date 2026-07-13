@@ -1,0 +1,33 @@
+# Memory Index
+
+- [Feedback: Elon discipline](feedback-elon-discipline.md) — decision framework for EVERY choice: question → delete-the-part (general>scoped) → simplify → MEASURE-don't-assume → automate-last; + precision-first + no-brittle-hardcode
+- [Feedback: scoped category rules](feedback-scoped-category-rules.md) — pure zero-hardcode unrealistic; scoped category RULES in veda = GOOD, only per-PRODUCT hand-typed verdicts = BAD; every decision affects ALL categories → scope + test across; prefer general/data-driven rules
+- [Project: Competitor mapping P1](project-competitor-mapping-p1.md) — 🔴 P1, WRAP THIS WEEKEND: per brand/product find FLAVOUR-LEVEL competitors → tell clients "your [flavour] competes with these"; uses Part-2 flavour tags + competitor-sets.json
+
+- [Project: Q-Commerce CI product](project-qcommerce-ci.md) — what we're building/learning: competitor tracking for FMCG on Blinkit/Instamart/Zepto
+- [Reference: Q-Commerce files & 12 core use cases](reference-qcommerce-files.md) — the .xlsx + transcript locations, all 12 core use cases and their buyers
+- [User: Roshan](user-roshan.md) — 22yo builder, learns conversationally, plain-language jargon
+- [Feedback: explain style](feedback-explain-style.md) — friend tone, diagrams, analogies, one-line locks, always name the target buyer; act as his product engineer
+- [Feedback: 80/20 agent-first](feedback-8020-agent-first.md) — Yash's rule: 80% product / 20% code, do code WITH agents, minimize manual work, orchestrate the project
+- [Reference: previous repos](reference-previous-repos.md) — the brahma repos added to LEARN agent orchestration (not tech stack; stack undecided)
+- [Knowledge: brahma agent orchestration](knowledge-brahma-agent-orchestration.md) — deep study of how brahma agents build, the pipeline, error handling & how manual work is kept low (v1→v2, agent template, quality gates, meta-patterns)
+- [Reference: India competitors](reference-competitors-india.md) — DataWeave / GobbleCube / Intelligence Node; key lesson: sell decisions, not data
+- [Project: Mapping core](project-mapping-core.md) — product mapping is THE hard nut; Narada engine (8 agents), Phase 1 soft-drinks DONE end-to-end (full detail in MAPPING.md + narada/)
+- [Project: Narada evolution vision](project-narada-evolution-vision.md) — compounding learning day1→day100; conditions: encode lessons as rules+regression tests, monitor breakage, rare-not-zero issues
+- [Feedback: no hardcodes at scale](feedback-no-hardcodes-at-scale.md) — kill per-case hardcodes; rule-tables→config; magic numbers→data-derived/adaptive (e.g. ₹25/100ml→category outlier)
+- [Feedback: mapping accuracy FIRST](feedback-mapping-accuracy-first.md) — mapping is the brain; gates everything; make it PROVABLY exact (grow ground-truth, close recall gaps) before building more
+- [Feedback: double-verify matches](feedback-double-verify-matches.md) — every trusted match must pass TWO independent agent reviews before Roshan/clients see it (adversarial-verify gate); quarantine the rest
+- [Feedback: every value is a signal](feedback-every-value-is-signal.md) — CI's first law: round for eyes not data, show all real diffs (₹ AND %), no silent drops (CONSTITUTION #39)
+- [Knowledge: rules vs AI layers](knowledge-rules-vs-ai-layers.md) — .py rules = SCALE engine (fast, ~10% residual error, that's OK); AI = ACCURACY engine on top that catches the rules' errors; never rely on .py for final accuracy
+- [Project: staged accuracy plan](project-staged-accuracy-plan.md) — Stage1 less-data/100%/slow (NOW) → Stage2 more-data/faster → Stage3 millions/fast; "100%"=100% precision on SHOWN (hold back uncertain), measured
+- [Project: AI-judge milestone](project-ai-judge-milestone.md) — 🏆 double-verify AI-judge + blob-split verify stage: cold-drinks FINAL 100% precision / 99% recall, ZERO false positives (legit, no hardcodes); every disputed FP was a human answer-key error (web-confirmed); replaces fake-100 + blind rule
+- [Feedback: research don't wait](feedback-research-dont-wait.md) — doubt on a product → deep-research web myself → conclusive:decide+LOG (don't wait for Roshan) / inconclusive:HOLD+flag; supersedes always-wait-for-signoff
+- [Project: gold set needs scrape data](project-goldset-needs-scrape-data.md) — autonomous answer key (no human) is blocked by DATA not algorithm; ask Akash for BARCODE/FSSAI/net-weight/manufacturer → makes matching PROVABLE not judged (Elon "reality as label"); kills AI-vs-AI correlation
+- [Feedback: tag location on every output](feedback-tag-location-on-every-output.md) — EVERY output row carries pincode+city+snapshot_date as leading cols; clients filter by location at scale; done for UC CSVs, apply to all
+- [Project: use-cases layer](project-usecases-layer.md) — building the 12 core use cases on top of matching; worker→checker→AI-verify per use case, on CERTIFIED matches only, 1 use case = 1 file per category (never mixed); UC1+UC2 price done
+- [Feedback: each category own use-case style](feedback-each-category-own-usecase-style.md) — every category has its OWN style: units (₹/litre drinks vs ₹/100g biscuits/chips) + category-specific extra use cases + nuances; READ Yash's per-category sheet, never copy-paste one style onto another
+- [Feedback: ask first, don't over-design](feedback-ask-first-dont-overdesign.md) — SPEC/requirement doubt → ASK Roshan first (he asks Yash); NEVER guess/gold-plate beyond written spec (I over-designed UC1 3×); factual/data doubt → research myself ([[feedback-research-dont-wait]])
+- [Project: UC1 open questions for Yash](project-uc1-open-questions.md) — UC1 needs Yash to define: what's a "rival", multi-pack handling, "across platforms" meaning, which price, output format; blocked until clarified
+- [Feedback: project is source of truth](feedback-project-is-source-of-truth.md) — ALL decisions/principles/content must live in PROJECT files (GitHub-ready, laptop-proof); Claude-memory is machine-local & does NOT travel; mirror strategic notes into narada/ files
+- [Project: kill-hardcodes cleanup](project-kill-hardcodes-cleanup.md) — PENDING (do later): delete 50 hand-typed ai_verify verdicts, let auto-stages certify; proof-test = switch off → re-score, still 100/100 = redundant → new category needs ZERO typing
+- [Feedback: NO silent shortcuts](feedback-no-silent-shortcuts.md) — HARD RULE: never show fake/hand-filled/inflated results as real; label every shortcut OUT LOUD with ⚠️; honest ~85 beats fake 100 (I hand-typed ~197 verdicts, showed 100% unlabelled, Roshan felt cheated — never again)

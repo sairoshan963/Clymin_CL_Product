@@ -1,0 +1,1378 @@
+{
+ "_doc": "Who competes with whom. Level-1 DEFAULT = every brand in the same subcategory competes (derived from our own mapped data, no outside data). Add curated overrides below to make the competitive frame finer (segments/tiers). A future competitor-segment-agent PROPOSES these; a human CONFIRMS before they take effect. Empty overrides -> the subcategory-derived default is used.",
+ "default_mode": "subcategory",
+ "overrides": {
+  "biscuits": {
+   "_source": "derived from verified _segments (build_competitor_sets.py)",
+   "_confirmed": false,
+   "segments": {
+    "cookies::biscuit-stick": [
+     "Lotte",
+     "Pocky"
+    ],
+    "cookies::choco-cookie": [
+     "Amul",
+     "Bournvita",
+     "Britannia",
+     "Cadbury",
+     "Choko La",
+     "Cookieman",
+     "Early Foods",
+     "Karachi Bakery",
+     "Kilobeaters",
+     "Nutella",
+     "Open Secret",
+     "Parle",
+     "Sapphire",
+     "Slurrp Farm",
+     "Soul Bakes",
+     "Sunfeast",
+     "The Baker's Dozen",
+     "Theobroma",
+     "Unibic"
+    ],
+    "cookies::cookie": [
+     "Anand",
+     "Aroma",
+     "Bournvita",
+     "Britannia",
+     "Cookieman",
+     "Early Foods",
+     "Elite",
+     "Flavours Of Calicut",
+     "Karachi Bakery",
+     "Lal",
+     "Lo! Foods",
+     "Lotus Biscoff",
+     "McVitie's",
+     "MomsMade",
+     "Narad-G",
+     "Noice",
+     "Open Secret",
+     "Parle",
+     "Peri's Bakehouse",
+     "Right Shift",
+     "Sapphire",
+     "Suchali's Artisan Bakehouse",
+     "Sunfeast",
+     "The Baker's Dozen",
+     "Unibic",
+     "Wheafree"
+    ],
+    "cookies::oat-biscuit": [
+     "Let's Try",
+     "McVitie's",
+     "Right Shift",
+     "Slurrp Farm",
+     "Suchali's Artisan Bakehouse",
+     "Sunfeast",
+     "The Baker's Dozen"
+    ],
+    "cookies::protein-biscuit": [
+     "Cookieman",
+     "Open Secret",
+     "RiteBite",
+     "The Baker's Dozen",
+     "The Cinnamon Kitchen",
+     "Troovy",
+     "WE (Win Everyday)"
+    ],
+    "crackers-salted::cookie": [
+     "Britannia",
+     "Open Secret",
+     "Parle",
+     "Sunfeast"
+    ],
+    "crackers-salted::cracker-salted": [
+     "Bisk Farm",
+     "Britannia",
+     "Dukes",
+     "Malkist",
+     "Orion",
+     "Parle",
+     "Sunfeast",
+     "The Cinnamon Kitchen"
+    ],
+    "cream-biscuits::bourbon": [
+     "Beanly",
+     "Lotte",
+     "Snackible"
+    ],
+    "cream-biscuits::choco-cookie": [
+     "Britannia",
+     "Open Secret",
+     "Sunfeast"
+    ],
+    "cream-biscuits::choco-filled-cookie": [
+     "Beanly",
+     "Sunfeast"
+    ],
+    "cream-biscuits::cream-biscuit": [
+     "Britannia",
+     "McVitie's",
+     "Meiji",
+     "Oreo",
+     "Parle",
+     "Sunfeast",
+     "Tiffany"
+    ],
+    "cream-biscuits::cream-vanilla": [
+     "Beanly",
+     "Orion"
+    ],
+    "digestive-biscuits::choco-cookie": [
+     "Sugar Free D'Lite",
+     "Sunfeast"
+    ],
+    "digestive-biscuits::cookie": [
+     "Britannia",
+     "Right Shift",
+     "Sugar Free D'Lite"
+    ],
+    "digestive-biscuits::cracker-salted": [
+     "Atmosphere Studio",
+     "Britannia"
+    ],
+    "digestive-biscuits::digestive": [
+     "Britannia",
+     "Jaggic",
+     "McVitie's",
+     "Open Secret",
+     "Parle",
+     "Patanjali",
+     "Sunfeast",
+     "The Health Factory",
+     "Unibic"
+    ],
+    "digestive-biscuits::oat-biscuit": [
+     "Britannia",
+     "McVitie's",
+     "Parle",
+     "Right Shift",
+     "Sunfeast",
+     "Unibic"
+    ],
+    "glucose-marie::cookie": [
+     "Lo! Foods",
+     "Right Shift"
+    ],
+    "glucose-marie::digestive": [
+     "Britannia",
+     "Cremica",
+     "McVitie's",
+     "Parle",
+     "The Health Factory"
+    ],
+    "glucose-marie::glucose-biscuit": [
+     "Britannia",
+     "Parle",
+     "Patanjali"
+    ],
+    "glucose-marie::marie": [
+     "Bisk Farm",
+     "Britannia",
+     "McVitie's",
+     "Parle",
+     "Sunfeast"
+    ],
+    "glucose-marie::oat-biscuit": [
+     "Sunfeast",
+     "Unibic"
+    ],
+    "rusks-wafers::cracker-salted": [
+     "The Baker's Dozen",
+     "Unwrap Happiness"
+    ],
+    "rusks-wafers::khari-puff": [
+     "Karachi Bakery",
+     "Let's Try",
+     "Palekar"
+    ],
+    "rusks-wafers::rusk": [
+     "Britannia",
+     "Early Foods",
+     "Elite",
+     "HB Bakers Choice",
+     "Huckleberry's",
+     "Iyengar's Bakery",
+     "Jaggic",
+     "Let's Try",
+     "Noice",
+     "Nutrisum",
+     "Palekar",
+     "Parle",
+     "Protein Chef",
+     "Sunder",
+     "Tata Soulfull",
+     "The Baker's Dozen",
+     "The Health Factory",
+     "Wheafree"
+    ],
+    "rusks-wafers::wafer": [
+     "Britannia",
+     "Choki Choki",
+     "Delfi",
+     "Dukes",
+     "Loacker",
+     "Lotte",
+     "Oreo",
+     "Sunfeast",
+     "Tiffany",
+     "Unibic"
+    ]
+   }
+  },
+  "chips-namkeen": {
+   "_source": "derived from verified _segments (build_competitor_sets.py)",
+   "_confirmed": false,
+   "segments": {
+    "chips-wafers::banana-chips": [
+     "Beyond Snack",
+     "Chheda's",
+     "Flavours Of Calicut",
+     "Garden",
+     "Let's Try",
+     "Noice",
+     "Sweet Karam Coffee",
+     "Too Yumm",
+     "Veerabhadra"
+    ],
+    "chips-wafers::besan-sticks": [
+     "Bingo",
+     "Haldiram's"
+    ],
+    "chips-wafers::corn-puffs": [
+     "Bingo",
+     "Cheetos",
+     "Crax",
+     "Fun Flips",
+     "Haldiram's",
+     "Kab's Jackpot",
+     "Kurkure",
+     "Peppy",
+     "Taali",
+     "Too Yumm"
+    ],
+    "chips-wafers::makhana": [
+     "Farmley",
+     "Troovy"
+    ],
+    "chips-wafers::multigrain-chips": [
+     "RiteBite",
+     "SuperYou",
+     "The Baker's Dozen"
+    ],
+    "chips-wafers::other-crunchy": [
+     "Kab's Jackpot",
+     "Kari Kari",
+     "Piknik",
+     "The Healthy Binge"
+    ],
+    "chips-wafers::popped-other": [
+     "Bingo",
+     "Red Rock Deli"
+    ],
+    "chips-wafers::potato-chips": [
+     "Adukale",
+     "BRB",
+     "Balaji",
+     "Bingo",
+     "Crax",
+     "Haldiram's",
+     "Haldiram's Nagpur",
+     "Kettle Studio",
+     "Lay's",
+     "Let's Try",
+     "Modern Kitchens",
+     "Pringles",
+     "Red Rock Deli",
+     "To Be Honest",
+     "Too Yumm",
+     "Troovy",
+     "Uncle Chipps",
+     "VS Mani & Co.",
+     "Yellow Diamond"
+    ],
+    "chips-wafers::ragi-chips": [
+     "Crax",
+     "Lo Foods",
+     "Snackible",
+     "The Baker's Dozen",
+     "Troovy"
+    ],
+    "chips-wafers::tapioca-chips": [
+     "Flavours Of Calicut",
+     "Kappo",
+     "Modern Kitchens",
+     "Sweet Karam Coffee"
+    ],
+    "chips-wafers::veggie-chips": [
+     "Akunka",
+     "Herbolina",
+     "Open Secret",
+     "Snack It Up",
+     "To Be Honest",
+     "Too Yumm",
+     "Troovy"
+    ],
+    "nachos::nachos": [
+     "Cornitos",
+     "Doritos"
+    ],
+    "namkeens::bhakarwadi": [
+     "Haldiram's",
+     "Modern Kitchens"
+    ],
+    "namkeens::bhujia-sev": [
+     "A2B",
+     "Balaji",
+     "Chheda's",
+     "Crax",
+     "Eat Better Co",
+     "Garden",
+     "Green Gainz",
+     "Haldiram's",
+     "Let's Try",
+     "Modern Kitchens"
+    ],
+    "namkeens::boondi": [
+     "Bikano",
+     "Green Gainz",
+     "Modern Kitchens",
+     "Wah Luft"
+    ],
+    "namkeens::chakli": [
+     "Adukale",
+     "Anand",
+     "Charliee",
+     "Garden",
+     "Veerabhadra"
+    ],
+    "namkeens::corn-puffs": [
+     "Nongshim",
+     "Taali"
+    ],
+    "namkeens::khakhra": [
+     "Charliee",
+     "Crax",
+     "Daadi's",
+     "Jabsons",
+     "Kari Kari",
+     "Let's Try",
+     "Prolicious",
+     "Protein Chef",
+     "Snackible",
+     "Svaras",
+     "The Achaar Library",
+     "Wingreens Farms",
+     "Yodley"
+    ],
+    "namkeens::mathri": [
+     "Daadi's",
+     "Let's Try"
+    ],
+    "namkeens::murukku": [
+     "Adukale",
+     "Bingo",
+     "Chheda's",
+     "Garden",
+     "Granamma",
+     "Let's Try",
+     "Modern Kitchens",
+     "Sweet Karam Coffee",
+     "Town Bus",
+     "Udupi Munch",
+     "Unibic",
+     "Veerabhadra"
+    ],
+    "namkeens::murukku-butter": [
+     "Chitale",
+     "Cornitos",
+     "Haldiram's",
+     "Haldiram's Nagpur",
+     "Tong Garden"
+    ],
+    "namkeens::namak-para": [
+     "Daadi's",
+     "Jabsons",
+     "Karachi Bakery",
+     "Let's Try",
+     "Patang"
+    ],
+    "namkeens::namkeen-mixture": [
+     "A2B",
+     "Balaji",
+     "Bikaji",
+     "Bingo",
+     "Chacha Chaudhary",
+     "Eat Better Co",
+     "Go Desi",
+     "Haldiram's",
+     "Haldiram's Nagpur",
+     "Lal",
+     "Let's Try",
+     "Open Secret"
+    ],
+    "namkeens::nut-mix": [
+     "Chitale",
+     "Kari Kari"
+    ],
+    "namkeens::peanuts": [
+     "Adukale",
+     "Balaji",
+     "Bikaji",
+     "Bikano",
+     "Charliee",
+     "Chheda's",
+     "Crax",
+     "Haldiram's Nagpur",
+     "Jabsons",
+     "Kitoko",
+     "Shrego",
+     "Taali",
+     "Tong Garden",
+     "Veerabhadra"
+    ],
+    "namkeens::peanuts-masala": [
+     "4700BC",
+     "Cornitos",
+     "Tong Garden"
+    ],
+    "namkeens::peanuts-salted": [
+     "Chheda's",
+     "GubGub",
+     "Haldiram's",
+     "Haldiram's Nagpur",
+     "Jabsons",
+     "Tong Garden"
+    ],
+    "namkeens::roasted-chana": [
+     "Balaji",
+     "Charliee",
+     "Jabsons",
+     "Let's Try",
+     "Rajdhani"
+    ],
+    "namkeens::seeds": [
+     "Asha",
+     "Garden",
+     "Granamma"
+    ],
+    "namkeens::soya-sticks": [
+     "Bikaji",
+     "Chheda's",
+     "Chitale",
+     "Piknik"
+    ],
+    "popcorn::popcorn": [
+     "4700BC",
+     "Act II",
+     "Desire",
+     "Poppacorn"
+    ]
+   }
+  },
+  "cold-drinks-juices": {
+   "_source": "derived from verified _segments (build_competitor_sets.py)",
+   "_confirmed": false,
+   "segments": {
+    "coconut-water::coconut-water": [
+     "B Natural",
+     "Coco Charge",
+     "Mojoco",
+     "Noice",
+     "Only Earth",
+     "Paper Boat",
+     "Pluckk",
+     "Raw Pressery",
+     "Real",
+     "Real Activ",
+     "Storia",
+     "The Right Rituals",
+     "Wow!",
+     "Yu"
+    ],
+    "cold-coffee-iced-tea::cold-brew-coffee": [
+     "Blue Tokai",
+     "Sleepy Owl",
+     "Sunbean",
+     "Tata Coffee Grand"
+    ],
+    "cold-coffee-iced-tea::cold-coffee": [
+     "Amul",
+     "Blue Tokai",
+     "Bru",
+     "Cavin's",
+     "Cothas",
+     "Kings Coffee",
+     "Nescafe",
+     "Pokka",
+     "Sleepy Owl",
+     "Starbucks",
+     "Tata Coffee Grand"
+    ],
+    "cold-coffee-iced-tea::iced-tea": [
+     "Borecha",
+     "Jade Forest",
+     "Lipton",
+     "Raw Pressery",
+     "Society Tea"
+    ],
+    "cold-coffee-iced-tea::iced-tea-premix": [
+     "Guppy Mom's",
+     "Nestea",
+     "Wagh Bakri"
+    ],
+    "cold-coffee-iced-tea::kombucha": [
+     "Atmosphere Studio",
+     "Bombucha",
+     "Borecha",
+     "Mossant",
+     "Sbooch",
+     "Tetley",
+     "Toyo Kombucha",
+     "Umami Brew"
+    ],
+    "concentrates-syrups::coconut-water": [
+     "Aazol",
+     "Anand",
+     "Brooklane",
+     "Careus Pharmaceuticals",
+     "Dabur",
+     "Dabur GlucoPlus-C",
+     "Flaveo",
+     "Good Monk",
+     "Guruji",
+     "Hershey's",
+     "Hitkary",
+     "Hommade",
+     "Kalour",
+     "Kapiva",
+     "Krishna's Herbal & Ayurveda",
+     "Lion",
+     "Maraca",
+     "Monin",
+     "Namhya",
+     "Orika",
+     "Patanjali",
+     "Rasna",
+     "Rooh Afza",
+     "Sri Ganeshram's 777",
+     "Suhana",
+     "Supreem Superfoods",
+     "Syruppo",
+     "The Wellness Shop",
+     "Vahdam",
+     "Vistevia",
+     "WOW Life Science"
+    ],
+    "concentrates-syrups::coconut-water-drink": [
+     "Hershey's",
+     "Hitkary"
+    ],
+    "energy-drinks::electrolyte-mix": [
+     "Arth",
+     "Atmosphere Studio",
+     "Fast&Up",
+     "Liquid IV",
+     "The Func. Lab",
+     "Total Routine Co"
+    ],
+    "energy-drinks::energy-drink": [
+     "Adrenaline Rush",
+     "Budweiser",
+     "Delulu",
+     "Headshot",
+     "Hell Energy",
+     "Monster",
+     "MuscleBlaze",
+     "Nighthawk",
+     "Nooky",
+     "O'Cean",
+     "Predator",
+     "Raw Pressery",
+     "Red Bull",
+     "Star",
+     "Sting",
+     "Twitch",
+     "XTCY",
+     "Zyro"
+    ],
+    "energy-drinks::energy-shot": [
+     "ActivHippy",
+     "Zapp"
+    ],
+    "energy-drinks::glucose-energy-mix": [
+     "Dabur GlucoPlus-C",
+     "Enerzal",
+     "Glucon-D",
+     "Glucose-D"
+    ],
+    "energy-drinks::sports-drink": [
+     "Fast&Up",
+     "Gatorade",
+     "Powerade",
+     "Prime"
+    ],
+    "fruit-juices::apple": [
+     "Maaza",
+     "Nimbooz"
+    ],
+    "fruit-juices::apple-drink": [
+     "Mogu Mogu",
+     "Paper Boat",
+     "Pluckk",
+     "Poko Loko",
+     "Slice"
+    ],
+    "fruit-juices::boba-mango": [
+     "Del Monte",
+     "Poko Loko"
+    ],
+    "fruit-juices::coldpress-berry": [
+     "Raw Pressery",
+     "Wellwith"
+    ],
+    "fruit-juices::coldpress-cranberry": [
+     "Moi Soi",
+     "Paper Boat"
+    ],
+    "fruit-juices::coldpress-functional": [
+     "B Natural",
+     "Paper Boat",
+     "Tropicana"
+    ],
+    "fruit-juices::coldpress-mango": [
+     "B Natural",
+     "PapaNata",
+     "Paper Boat",
+     "Raw Pressery"
+    ],
+    "fruit-juices::coldpress-orange": [
+     "Maaza",
+     "Paper Boat",
+     "Tropicana"
+    ],
+    "fruit-juices::coldpress-pineapple": [
+     "Maaza",
+     "Noice",
+     "Paper Boat",
+     "Raw Pressery",
+     "Real"
+    ],
+    "fruit-juices::coldpress-pomegranate": [
+     "Raw Pressery",
+     "Real"
+    ],
+    "fruit-juices::coldpress-sugarcane": [
+     "B Natural",
+     "Mogu Mogu",
+     "Paper Boat",
+     "Real"
+    ],
+    "fruit-juices::cranberry-drink": [
+     "Mogu Mogu",
+     "Real",
+     "Tropicana"
+    ],
+    "fruit-juices::cranberry-juice": [
+     "B Natural",
+     "Yu"
+    ],
+    "fruit-juices::flavoured-water": [
+     "Paper Boat",
+     "Real Activ"
+    ],
+    "fruit-juices::guava-drink": [
+     "B Natural",
+     "Icy Basil",
+     "Mogu Mogu",
+     "Paper Boat",
+     "Real",
+     "Tropicana"
+    ],
+    "fruit-juices::lemon-drink": [
+     "Maaza",
+     "Noice"
+    ],
+    "fruit-juices::litchi-drink": [
+     "Mogu Mogu",
+     "Nimbooz",
+     "Paper Boat",
+     "Raw Pressery",
+     "Real Activ",
+     "Tropicana"
+    ],
+    "fruit-juices::mango-drink": [
+     "Coco Charge",
+     "Frooti",
+     "Maaza",
+     "Mogu Mogu",
+     "Nimbooz",
+     "PapaNata",
+     "Paper Boat",
+     "Pluckk",
+     "Poko Loko",
+     "Raw Pressery",
+     "Real",
+     "Real Activ"
+    ],
+    "fruit-juices::mixed-fruit-drink": [
+     "Li'l Sprouts",
+     "Mogu Mogu",
+     "Paper Boat",
+     "Pluckk",
+     "Tropicana"
+    ],
+    "fruit-juices::nata-berry": [
+     "Boba Bhai",
+     "Mogu Mogu"
+    ],
+    "fruit-juices::nata-blackcurrant": [
+     "Paper Boat",
+     "Raw Pressery",
+     "Real"
+    ],
+    "fruit-juices::nata-grape": [
+     "B Natural",
+     "Mogu Mogu",
+     "Real"
+    ],
+    "fruit-juices::nata-litchi": [
+     "Minute Maid",
+     "Mogu Mogu",
+     "Paper Boat",
+     "Pluckk",
+     "Raw Pressery"
+    ],
+    "fruit-juices::nata-mango": [
+     "Mogu Mogu",
+     "Raw Pressery"
+    ],
+    "fruit-juices::nata-melon": [
+     "Raw Pressery",
+     "Yu"
+    ],
+    "fruit-juices::nata-orange": [
+     "Mogu Mogu",
+     "Paper Boat",
+     "Real"
+    ],
+    "fruit-juices::nata-pineapple": [
+     "Mogu Mogu",
+     "Paper Boat"
+    ],
+    "fruit-juices::nata-strawberry": [
+     "Mogu Mogu",
+     "Paper Boat",
+     "Pluckk",
+     "Poko Loko"
+    ],
+    "fruit-juices::orange": [
+     "B Natural",
+     "Noice",
+     "Raw Pressery",
+     "Real",
+     "Tropicana"
+    ],
+    "fruit-juices::orange-drink": [
+     "Mogu Mogu",
+     "Noice",
+     "PapaNata",
+     "Paper Boat",
+     "Real",
+     "Real Activ"
+    ],
+    "fruit-juices::pineapple-drink": [
+     "Mogu Mogu",
+     "Tropicana"
+    ],
+    "fruit-juices::pomegranate-drink": [
+     "Mogu Mogu",
+     "Paper Boat",
+     "Pluckk",
+     "Real"
+    ],
+    "fruit-juices::pomegranate-juice": [
+     "Mogu Mogu",
+     "Real"
+    ],
+    "hydration-drinks::cocktail-mixer-luxe": [
+     "Gatorade",
+     "O'Cean",
+     "Prolyte"
+    ],
+    "hydration-drinks::cocktail-mixer-mojito": [
+     "Gatorade",
+     "Jimmy's",
+     "Liquid IV",
+     "O'Cean",
+     "Prolyte"
+    ],
+    "hydration-drinks::cocktail-mixer-other": [
+     "Glucon-D",
+     "Paper Boat"
+    ],
+    "hydration-drinks::ginger-ale": [
+     "Gatorade",
+     "Jimmy's",
+     "Liquid IV",
+     "NGL"
+    ],
+    "hydration-drinks::goli-soda": [
+     "Fast&Up",
+     "O'Cean",
+     "Prolyte"
+    ],
+    "hydration-drinks::lemonade": [
+     "Gatorade",
+     "Jimmy's",
+     "O'Cean"
+    ],
+    "hydration-drinks::masala-jeera-soda": [
+     "Gatorade",
+     "Glucon-D",
+     "O'Cean",
+     "Powerade",
+     "Prolyte"
+    ],
+    "hydration-drinks::na-beer": [
+     "Jimmy's",
+     "O'Cean"
+    ],
+    "hydration-drinks::soda-water": [
+     "Fast&Up",
+     "Gatorade",
+     "NGL",
+     "Prolyte"
+    ],
+    "hydration-drinks::sparkling-flavoured-water": [
+     "Fast&Up",
+     "Gatorade",
+     "Liquid IV",
+     "O'Cean"
+    ],
+    "hydration-drinks::sparkling-mineral-water": [
+     "Liquid IV",
+     "O'Cean"
+    ],
+    "instant-drink-mixes::electrolyte-mix": [
+     "Dabur",
+     "Hershey's",
+     "Tang",
+     "Urban Platter"
+    ],
+    "instant-drink-mixes::fruit-flavoured-water": [
+     "Christopher Cocoa",
+     "Hershey's",
+     "MTR",
+     "Nestea",
+     "Rooh Afza",
+     "Tang"
+    ],
+    "instant-drink-mixes::ice-cubes": [
+     "Beyond Water",
+     "Lion"
+    ],
+    "instant-drink-mixes::imported-mineral-water": [
+     "Dabur GlucoPlus-C",
+     "Glucon-D",
+     "Rasna"
+    ],
+    "instant-drink-mixes::mineral-water": [
+     "Dabur GlucoPlus-C",
+     "Glucon-D",
+     "Gulabs",
+     "Manna",
+     "Rasna"
+    ],
+    "instant-drink-mixes::packaged-water": [
+     "Glucon-D",
+     "Hershey's",
+     "Tang"
+    ],
+    "instant-drink-mixes::sparkling-water": [
+     "Dabur GlucoPlus-C",
+     "Glucon-D",
+     "Rasna"
+    ],
+    "instant-drink-mixes::sports-drink-rtd": [
+     "Cadbury",
+     "Hershey's",
+     "Nestea",
+     "Tang"
+    ],
+    "kombucha-iced-tea::aam-panna": [
+     "Borecha",
+     "Kumbayah Kombucha",
+     "Noice",
+     "Toyo Kombucha"
+    ],
+    "kombucha-iced-tea::aamras": [
+     "Borecha",
+     "Kultur'd",
+     "Local Ferment Co.",
+     "Mossant",
+     "Noice",
+     "Toyo Kombucha"
+    ],
+    "kombucha-iced-tea::mango": [
+     "Beyond Water",
+     "Borecha",
+     "Kultur'd",
+     "Mossant",
+     "Noice",
+     "Toyo Kombucha"
+    ],
+    "kombucha-iced-tea::mango-cold-pressed": [
+     "Kultur'd",
+     "Local Ferment Co.",
+     "Mossant",
+     "Noice",
+     "Society Tea",
+     "Toyo Kombucha"
+    ],
+    "kombucha-iced-tea::mango-iced-tea": [
+     "Borecha",
+     "Noice"
+    ],
+    "kombucha-iced-tea::mango-juice": [
+     "Noice",
+     "Toyo Kombucha"
+    ],
+    "kombucha-iced-tea::mango-nata-de-coco": [
+     "Kultur'd",
+     "Toyo Kombucha"
+    ],
+    "mango-drinks::electrolyte-mix": [
+     "Frooti",
+     "Paper Boat",
+     "Raw Pressery",
+     "Real",
+     "Slice"
+    ],
+    "mango-drinks::fruit-flavoured-water": [
+     "Frooti",
+     "Maaza",
+     "Noice",
+     "Paper Boat",
+     "Real"
+    ],
+    "mango-drinks::glucose-powder": [
+     "Frooti",
+     "Noice",
+     "Paper Boat",
+     "Raw Pressery",
+     "Real",
+     "Slice"
+    ],
+    "mango-drinks::ors-liquid": [
+     "Frooti",
+     "Paper Boat"
+    ],
+    "mango-drinks::sports-drink-rtd": [
+     "Frooti",
+     "Paper Boat",
+     "Raw Pressery",
+     "Slice"
+    ],
+    "milk-based-drinks::flavoured-sparkling-water": [
+     "Akshayakalpa",
+     "Amul",
+     "Boost",
+     "Cavin's",
+     "Nestle Milo",
+     "Smoodh",
+     "Sunfeast"
+    ],
+    "milk-based-drinks::fruit-water": [
+     "Akshayakalpa",
+     "Amul",
+     "Artisanal",
+     "Hershey's",
+     "Noice"
+    ],
+    "milk-based-drinks::ice-cubes": [
+     "Amul",
+     "Nandini"
+    ],
+    "milk-based-drinks::mineral-water": [
+     "Amul",
+     "Cavin's",
+     "Nandini",
+     "Ritebite Max Protein"
+    ],
+    "milk-based-drinks::packaged-water": [
+     "Akshayakalpa",
+     "Amul",
+     "Hershey's",
+     "Maiva",
+     "Nestle Milo",
+     "Noice",
+     "Smoodh",
+     "Sunfeast"
+    ],
+    "milk-based-drinks::sparkling-coffee": [
+     "Amul",
+     "Cavin's",
+     "Nestle Milo"
+    ],
+    "milk-based-drinks::sparkling-water": [
+     "Cavin's",
+     "Maiva"
+    ],
+    "milk-based-drinks::tonic-water": [
+     "Maiva",
+     "Sunfeast"
+    ],
+    "plant-milk::badam-mix": [
+     "Sofit",
+     "Urban Platter"
+    ],
+    "plant-milk::buttermilk": [
+     "Alt Co",
+     "Dollin",
+     "Only Earth",
+     "Yoga Bar"
+    ],
+    "plant-milk::chocolate-syrup": [
+     "Raw Pressery",
+     "Sofit"
+    ],
+    "plant-milk::cold-coffee": [
+     "Alt Co",
+     "Only Earth",
+     "So Good",
+     "Sofit"
+    ],
+    "plant-milk::date-syrup": [
+     "So Good",
+     "Sofit"
+    ],
+    "plant-milk::flavoured-milk": [
+     "Bagrry's",
+     "Sofit"
+    ],
+    "plant-milk::fruit-drink-mix": [
+     "Alt Co",
+     "Fidelo",
+     "Raw Pressery",
+     "So Good",
+     "Sofit"
+    ],
+    "plant-milk::glucose-energy-powder": [
+     "137 Degrees",
+     "Alt Co",
+     "Epigamia",
+     "Maiva",
+     "Only Earth",
+     "So Good",
+     "Sofit",
+     "Urban Platter"
+    ],
+    "plant-milk::hot-chocolate-mix": [
+     "Alt Co",
+     "Hommade",
+     "Real Thai",
+     "Sofit"
+    ],
+    "plant-milk::iced-tea-mix": [
+     "Alt Co",
+     "So Good"
+    ],
+    "plant-milk::malt-milk-drink": [
+     "137 Degrees",
+     "Bagrry's"
+    ],
+    "plant-milk::milkshake": [
+     "Alt Co",
+     "Bagrry's",
+     "So Good"
+    ],
+    "plant-milk::protein-shake": [
+     "Hommade",
+     "So Good"
+    ],
+    "plant-milk::sharbat": [
+     "Raw Pressery",
+     "So Good"
+    ],
+    "soda-mixers::cocktail-mixer-combo": [
+     "Dobra",
+     "Jameson",
+     "Sling Shot"
+    ],
+    "soda-mixers::cocktail-mixer-luxe": [
+     "Bombay Banta",
+     "Evervess",
+     "May & Co.",
+     "Paper Boat",
+     "Schweppes",
+     "Sepoy & Co.",
+     "Tipsy Tiger"
+    ],
+    "soda-mixers::cocktail-mixer-mojito": [
+     "Himalayan",
+     "May & Co.",
+     "Sepoy & Co."
+    ],
+    "soda-mixers::cocktail-mixer-other": [
+     "Jimmy's",
+     "Monin",
+     "Paper Boat"
+    ],
+    "soda-mixers::cocktail-mixer-picante": [
+     "Jimmy's",
+     "Paper Boat",
+     "Perrier",
+     "Schweppes"
+    ],
+    "soda-mixers::cocktail-mixer-screwdriver": [
+     "Jimmy's",
+     "Sepoy & Co."
+    ],
+    "soda-mixers::cold-coffee": [
+     "Bartisans",
+     "Bisleri",
+     "Kinley",
+     "Schweppes",
+     "Xclamation"
+    ],
+    "soda-mixers::craft-soda": [
+     "Absolut",
+     "Aruba",
+     "Dobra",
+     "Jameson",
+     "Jimmy's"
+    ],
+    "soda-mixers::ginger-ale": [
+     "Bartisans",
+     "Bisleri",
+     "Bubz",
+     "Jimmy's",
+     "Paper Boat",
+     "Perrier",
+     "Schweppes",
+     "Sober Monkey"
+    ],
+    "soda-mixers::goli-soda": [
+     "Absolut",
+     "Bloody Bubbly",
+     "May & Co.",
+     "Schweppes"
+    ],
+    "soda-mixers::lemonade": [
+     "Bab Louie & Co.",
+     "Dobra",
+     "Paper Boat",
+     "Schweppes",
+     "Tipsy Tiger"
+    ],
+    "soda-mixers::masala-jeera-soda": [
+     "Absolut",
+     "Gunsberg",
+     "Jimmy's",
+     "Schweppes",
+     "Tipsy Tiger"
+    ],
+    "soda-mixers::na-beer": [
+     "Absolut",
+     "Himalayan",
+     "Jameson",
+     "Jimmy's",
+     "Kinley",
+     "May & Co.",
+     "Monin",
+     "Paper Boat",
+     "Schweppes",
+     "Tipsy Tiger"
+    ],
+    "soda-mixers::soda-water": [
+     "Jameson",
+     "Xclamation"
+    ],
+    "soda-mixers::sparkling-flavoured-water": [
+     "Absolut",
+     "Bartisans",
+     "Bindu",
+     "Bombay Banta",
+     "Dobra",
+     "Gunsberg",
+     "Jameson",
+     "Jimmy's",
+     "Johnnie Walker Luxe Blended Water",
+     "Local All Natural Soda",
+     "May & Co.",
+     "Noice",
+     "Paper Boat",
+     "Real Cheers",
+     "Sober Monkey",
+     "Xclamation"
+    ],
+    "soda-mixers::sparkling-mineral-water": [
+     "Bartisans",
+     "Kinley",
+     "Monin"
+    ],
+    "soda-mixers::tonic-water": [
+     "Bubz",
+     "Dobra",
+     "Evervess",
+     "Paper Boat",
+     "Perrier",
+     "Schweppes",
+     "Tipsy Tiger",
+     "Xclamation"
+    ],
+    "soft-drinks::cloudy-lemon": [
+     "7UP",
+     "Bisleri",
+     "Bombay Banta",
+     "Raw Pressery"
+    ],
+    "soft-drinks::cocktail-mixer": [
+     "Bacardi",
+     "Jimmy's"
+    ],
+    "soft-drinks::cola": [
+     "Bombay Banta",
+     "Coca-Cola",
+     "Pepsi",
+     "Thums Up"
+    ],
+    "soft-drinks::cola-dates": [
+     "3 Sisters",
+     "Milaf Cola"
+    ],
+    "soft-drinks::craft-soda": [
+     "Dobra",
+     "Local All Natural Soda"
+    ],
+    "soft-drinks::ginger-ale-mixer": [
+     "Gunsberg",
+     "Local All Natural Soda",
+     "Real Cheers",
+     "Schweppes",
+     "Sepoy & Co.",
+     "Sober & Co"
+    ],
+    "soft-drinks::jeera-masala": [
+     "Bindu",
+     "Bombay Banta",
+     "Paper Boat",
+     "Raw Pressery"
+    ],
+    "soft-drinks::kombucha": [
+     "Borecha",
+     "Dead Honest",
+     "Tribe Kombucha",
+     "Umami Brew"
+    ],
+    "soft-drinks::lemon-lime": [
+     "7UP",
+     "Coca-Cola",
+     "Fanta",
+     "Limca",
+     "Mountain Dew",
+     "Sprite"
+    ],
+    "soft-drinks::non-alc-beer": [
+     "B Fizz",
+     "Barbican",
+     "Boohz",
+     "Coolberg"
+    ],
+    "soft-drinks::non-alc-wine": [
+     "Jacob's Creek",
+     "William's Wine"
+    ],
+    "soft-drinks::orange": [
+     "Bisleri",
+     "Fanta",
+     "Mirinda"
+    ],
+    "soft-drinks::prebiotic-soda": [
+     "Anothr",
+     "Haki",
+     "Paper Boat",
+     "Peping",
+     "Plix"
+    ],
+    "soft-drinks::soda-tuttifrutti": [
+     "Coca-Cola",
+     "Fanta"
+    ],
+    "soft-drinks::sparkling-cranberry": [
+     "Paper Boat",
+     "Schweppes"
+    ],
+    "soft-drinks::sparkling-lemonade": [
+     "Guppy Mom's",
+     "Sepoy & Co.",
+     "Tipsy Tiger"
+    ],
+    "soft-drinks::sparkling-lime": [
+     "Paper Boat",
+     "Schweppes"
+    ],
+    "soft-drinks::sparkling-peach": [
+     "Paper Boat",
+     "Schweppes"
+    ],
+    "soft-drinks::sparkling-water": [
+     "Bisleri",
+     "Evian",
+     "Perrier"
+    ],
+    "water-ice-cubes::cocktail-mixer-cosmopolitan": [
+     "Backbay",
+     "Evian"
+    ],
+    "water-ice-cubes::cocktail-mixer-sexonbeach": [
+     "Aava",
+     "Kinley"
+    ],
+    "water-ice-cubes::craft-soda": [
+     "Aava",
+     "Clear",
+     "Impact Water"
+    ],
+    "water-ice-cubes::flavoured-water": [
+     "Paper Boat",
+     "Schweppes"
+    ],
+    "water-ice-cubes::glucose-powder": [
+     "Dr Cubes",
+     "Dras Ice",
+     "Fresh Ice"
+    ],
+    "water-ice-cubes::mineral-water": [
+     "Aquafina",
+     "Bisleri",
+     "Clear",
+     "Himalayan",
+     "Impact Water",
+     "Tata Copper Plus"
+    ],
+    "water-ice-cubes::ors-liquid": [
+     "Dr Cubes",
+     "Schweppes"
+    ],
+    "water-ice-cubes::sparkling-flavoured-water": [
+     "Aava",
+     "Aquafina",
+     "Backbay",
+     "Bisleri",
+     "Dr Cubes",
+     "Evian",
+     "Himalayan",
+     "Ice Port"
+    ],
+    "water-ice-cubes::sparkling-mineral-water": [
+     "Aava",
+     "Himalayan"
+    ]
+   }
+  }
+ }
+}
