@@ -15,10 +15,6 @@ import json, os, sys, re
 from collections import defaultdict
 import subcategories as SC
 
-SUB, _ = SC.cfg(); OUT = SC.out_dir(SUB)
-neutral_f, adver_f, SCRATCH = sys.argv[1], sys.argv[2], sys.argv[3]
-splitmap = json.load(open(os.path.join(SCRATCH, f"splitmap_{SUB}.json")))
-
 def parse(path):
     res = {}
     if not os.path.exists(path): return res
@@ -27,7 +23,10 @@ def parse(path):
         if not mt: continue
         groups = []
         for g in re.findall(r"\[([^\]]*)\]", mt.group(2)):
-            labs = [x.strip() for x in g.split(",") if x.strip()]
+            # normalize: a judge may prefix labels with the cluster number ("1b" vs "b").
+            # labels are always ALPHA, so strip any leading digits → both judges align (parse-robustness guard).
+            labs = [re.sub(r"^\d+", "", x.strip()) for x in g.split(",") if x.strip()]
+            labs = [x for x in labs if x]
             if labs: groups.append(set(labs))
         res[mt.group(1)] = groups
     return res
@@ -41,34 +40,42 @@ def pairs(groups):
                 s.add((gl[i], gl[j]))
     return s
 
-A, B = parse(neutral_f), parse(adver_f)
-shown = []
-recovered = 0
-for cid, labmap in splitmap.items():
-    confirmed = pairs(A.get(cid, [])) & pairs(B.get(cid, []))   # BOTH judges agree same
-    labels = list(labmap.keys())
-    parent = {l: l for l in labels}
-    def find(x):
-        while parent[x] != x: parent[x] = parent[parent[x]]; x = parent[x]
-        return x
-    for i, j in confirmed:
-        if i in parent and j in parent: parent[find(i)] = find(j)
-    comp = defaultdict(list)
-    for l in labels: comp[find(l)].append(l)
-    for members in comp.values():
-        plats = {labmap[l][0] for l in members}
-        if len(plats) >= 2:
-            shown.append([labmap[l] for l in members]); recovered += 1
+def recover_groups(A, B, splitmap):
+    """Intersect two judges' splits → cross-platform sub-groups both agree are the same product."""
+    shown = []; recovered = 0
+    for cid, labmap in splitmap.items():
+        confirmed = pairs(A.get(cid, [])) & pairs(B.get(cid, []))   # BOTH judges agree same
+        labels = list(labmap.keys())
+        parent = {l: l for l in labels}
+        def find(x):
+            while parent[x] != x: parent[x] = parent[parent[x]]; x = parent[x]
+            return x
+        for i, j in confirmed:
+            if i in parent and j in parent: parent[find(i)] = find(j)
+        comp = defaultdict(list)
+        for l in labels: comp[find(l)].append(l)
+        for members in comp.values():
+            plats = {labmap[l][0] for l in members}
+            if len(plats) >= 2:
+                shown.append([labmap[l] for l in members]); recovered += 1
+    return shown, recovered
 
-# merge the already-clean certified clusters
-masters = {m["master_id"]: m for m in json.load(open(os.path.join(OUT, "mapped.json")))}
-cert = set(json.load(open(os.path.join(OUT, "_judge_certified.json")))) if os.path.exists(os.path.join(OUT, "_judge_certified.json")) else set()
-for mid in cert:
-    m = masters.get(mid)
-    if not m: continue
-    grp = [[p, str(e["source_id"])] for p, e in m["matches"].items()]
-    grp += [[e["platform"], str(e["source_id"])] for e in m.get("extras", [])]
-    shown.append(grp)
+if __name__ == "__main__":
+    SUB, _ = SC.cfg(); OUT = SC.out_dir(SUB)
+    neutral_f, adver_f, SCRATCH = sys.argv[1], sys.argv[2], sys.argv[3]
+    splitmap = json.load(open(os.path.join(SCRATCH, f"splitmap_{SUB}.json")))
+    A, B = parse(neutral_f), parse(adver_f)
+    shown, recovered = recover_groups(A, B, splitmap)
 
-json.dump(shown, open(os.path.join(OUT, "_shown_groups.json"), "w"))
-print(f"{SUB}: clean clusters={len(cert)} + recovered sub-groups={recovered} = {len(shown)} shown groups")
+    # merge the already-clean certified clusters
+    masters = {m["master_id"]: m for m in json.load(open(os.path.join(OUT, "mapped.json")))}
+    cert = set(json.load(open(os.path.join(OUT, "_judge_certified.json")))) if os.path.exists(os.path.join(OUT, "_judge_certified.json")) else set()
+    for mid in cert:
+        m = masters.get(mid)
+        if not m: continue
+        grp = [[p, str(e["source_id"])] for p, e in m["matches"].items()]
+        grp += [[e["platform"], str(e["source_id"])] for e in m.get("extras", [])]
+        shown.append(grp)
+
+    json.dump(shown, open(os.path.join(OUT, "_shown_groups.json"), "w"))
+    print(f"{SUB}: clean clusters={len(cert)} + recovered sub-groups={recovered} = {len(shown)} shown groups")

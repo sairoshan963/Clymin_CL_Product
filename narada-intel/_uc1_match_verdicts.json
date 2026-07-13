@@ -406,5 +406,275 @@
  "ca92e520f67a": {
   "verdict": "unsure",
   "reason": "Boondi tagged bhakarwadi; budget brand above Haldiram's is odd"
+ },
+ "b872020ac012": {
+  "verdict": "legit",
+  "reason": "peru (guava) fruit papad vs aam (mango) fruit papad, both 200g fruit-papad sweets - same product type",
+  "cat": "chocolates",
+  "cly_id": "ALL-00340"
+ },
+ "cfc43d47fd13": {
+  "verdict": "legit",
+  "reason": "strawberry fruit papad vs aam fruit papad, same 200g fruit-papad type",
+  "cat": "chocolates",
+  "cly_id": "ALL-00341"
+ },
+ "cd52a14471dc": {
+  "verdict": "legit",
+  "reason": "aam fruit papad vs peru fruit papad, same 200g type - reverse of the pair above",
+  "cat": "chocolates",
+  "cly_id": "ALL-00411"
+ },
+ "c48f1cf38017": {
+  "verdict": "legit",
+  "reason": "KitKat choco-coated wafer bar vs Munch Max choco-coated wafer, same wafer-bar type/segment",
+  "cat": "chocolates",
+  "cly_id": "ALL-00002"
+ },
+ "a97af9c9efa1": {
+  "verdict": "legit",
+  "reason": "Bournville dark bar vs Didier&Frank 50% dark bar, both dark chocolate bars",
+  "cat": "chocolates",
+  "cly_id": "ALL-00018"
+ },
+ "53772157482c": {
+  "verdict": "legit",
+  "reason": "Dairy Milk F&N bar vs KitKat wafer, both mainstream chocolate bars similar size",
+  "cat": "chocolates",
+  "cly_id": "ALL-00026"
+ },
+ "12370a7f246a": {
+  "verdict": "legit",
+  "reason": "choco-covered dates vs Loyka choco dates, same dry-fruit-sweet type",
+  "cat": "chocolates",
+  "cly_id": "ALL-00030"
+ },
+ "1f558b753ced": {
+  "verdict": "legit",
+  "reason": "Smoor vs Deseo, both premium-tier chocolate bars",
+  "cat": "chocolates",
+  "cly_id": "ALL-00036"
+ },
+ "524dbbbad400": {
+  "verdict": "legit",
+  "reason": "Tiffany wafer bar vs Cadbury chocolate bars, all chocolate bars similar size",
+  "cat": "chocolates",
+  "cly_id": "ALL-00040"
+ },
+ "b5e9e02aa327": {
+  "verdict": "legit",
+  "reason": "Loyka choco dates vs Paancho choco dates, same dry-fruit-sweet type",
+  "cat": "chocolates",
+  "cly_id": "ALL-00041"
+ },
+ "7f50054af2c0": {
+  "verdict": "legit",
+  "reason": "Deseo vs Smoor, both premium chocolate bars - reverse pair",
+  "cat": "chocolates",
+  "cly_id": "ALL-00058"
+ },
+ "58c9285ba86e": {
+  "verdict": "legit",
+  "reason": "Milkybar vs Hershey's cookies-n-creme, both white-chocolate segment",
+  "cat": "chocolates",
+  "cly_id": "ALL-00068"
+ },
+ "2313d2afa242": {
+  "verdict": "legit",
+  "reason": "5 Star pack-of-2 vs Cadbury Crispello pack-of-2, matched pack size, filled chocolate",
+  "cat": "chocolates",
+  "cly_id": "ALL-00074"
+ },
+ "3297ed5d1455": {
+  "verdict": "legit",
+  "reason": "5 Star pack-of-3 vs Crispello pack-of-3, matched pack size",
+  "cat": "chocolates",
+  "cly_id": "ALL-00075"
+ },
+ "6331ffa5e734": {
+  "verdict": "legit",
+  "reason": "Snickers vs Munch Max, both filled chocolate bars",
+  "cat": "chocolates",
+  "cly_id": "ALL-00076"
+ },
+ "04ee6b53a7a2": {
+  "verdict": "legit",
+  "reason": "Cadbury Silk Brownie bar vs Tiffany wafer bar, both chocolate bars",
+  "cat": "chocolates",
+  "cly_id": "ALL-00081"
+ },
+ "c3aa2774bf93": {
+  "verdict": "legit",
+  "reason": "Crispello pack-of-2 vs 5 Star pack-of-2, matched pack - reverse pair",
+  "cat": "chocolates",
+  "cly_id": "ALL-00099"
+ },
+ "f2d04b99f5e3": {
+  "verdict": "legit",
+  "reason": "Crispello pack-of-3 vs 5 Star pack-of-3, matched pack",
+  "cat": "chocolates",
+  "cly_id": "ALL-00100"
+ },
+ "ca1cc9491b12": {
+  "verdict": "legit",
+  "reason": "Cadbury Roast Almond pack-of-3 vs KitKat pack-of-3, chocolate bars matched pack",
+  "cat": "chocolates",
+  "cly_id": "ALL-00109"
+ },
+ "3b9dc47d915d": {
+  "verdict": "legit",
+  "reason": "Munch Max vs Snickers, both filled chocolate bars - reverse pair",
+  "cat": "chocolates",
+  "cly_id": "ALL-00114"
+ },
+ "c0e0f3d167f5": {
+  "verdict": "legit",
+  "reason": "Hershey's cookies-n-creme vs Milkybar, both white chocolate - reverse pair",
+  "cat": "chocolates",
+  "cly_id": "ALL-00117"
+ },
+ "62e894f621e1": {
+  "verdict": "legit",
+  "reason": "Cadbury F&N bar vs KitKat/Kinder/Tiffany bars, all chocolate bars, multiple exact rivals",
+  "cat": "chocolates",
+  "cly_id": "ALL-00123"
+ },
+ "e4dc0c31f620": {
+  "verdict": "legit",
+  "reason": "Bournville Rum&Raisin dark vs Didier&Frank dark bar, both dark chocolate",
+  "cat": "chocolates",
+  "cly_id": "ALL-00136"
+ },
+ "2fafbe41bf3f": {
+  "verdict": "legit",
+  "reason": "Oreo wafer vs Cadbury Silk/Bounty/KitKat, all chocolate bars, multiple exact rivals",
+  "cat": "chocolates",
+  "cly_id": "ALL-00174"
+ },
+ "c25e26566786": {
+  "verdict": "bad-match",
+  "reason": "Fabelle ultra-premium handcrafted chocolate vs Nutella B-Ready mass wafer snack - single category-level rival, different tier/format, gap is an artifact",
+  "cat": "chocolates",
+  "cly_id": "ALL-00178"
+ },
+ "cd9a9c0b2a6f": {
+  "verdict": "legit",
+  "reason": "Loyka Dubai Kunafa bar vs Skinny/Kinder Bueno bars, all filled chocolate bars, premium positioning is real",
+  "cat": "chocolates",
+  "cly_id": "ALL-00180"
+ },
+ "fa759a456afd": {
+  "verdict": "legit",
+  "reason": "5 Star 3D pack vs KitKat/Munch packs, chocolate bars",
+  "cat": "chocolates",
+  "cly_id": "ALL-00191"
+ },
+ "cd24151de42c": {
+  "verdict": "legit",
+  "reason": "Cadbury F&N bar vs KitKat/Kinder/Tiffany bars, all chocolate bars, multiple exact rivals",
+  "cat": "chocolates",
+  "cly_id": "ALL-00206"
+ },
+ "5fd6fa381e96": {
+  "verdict": "legit",
+  "reason": "Cadbury Crackle bar vs KitKat wafer, both chocolate bars",
+  "cat": "chocolates",
+  "cly_id": "ALL-00254"
+ },
+ "54582e174a21": {
+  "verdict": "legit",
+  "reason": "Munch Max choco wafer vs KitKat 4-finger wafer, same wafer-bar type",
+  "cat": "chocolates",
+  "cly_id": "ALL-00260"
+ },
+ "d85c6f93a42a": {
+  "verdict": "legit",
+  "reason": "Galaxy Fusions 70% dark vs Hershey's Exotic dark, both premium dark chocolate by weight",
+  "cat": "chocolates",
+  "cly_id": "ALL-00283"
+ },
+ "90cf6d4552a7": {
+  "verdict": "legit",
+  "reason": "Hershey's Exotic dark vs Galaxy Fusions dark, both premium dark chocolate - reverse pair",
+  "cat": "chocolates",
+  "cly_id": "ALL-00301"
+ },
+ "3b7de91be641": {
+  "verdict": "legit",
+  "reason": "Whole Truth protein bar vs Phab/RiteBite protein bars, all protein bars",
+  "cat": "chocolates",
+  "cly_id": "ALL-00665"
+ },
+ "4c316eee0ee6": {
+  "verdict": "legit",
+  "reason": "RiteBite Daily 10g assorted box vs Yoga Bar Daily 10g assorted, same product type",
+  "cat": "chocolates",
+  "cly_id": "ALL-00711"
+ },
+ "d7699f2fecf8": {
+  "verdict": "legit",
+  "reason": "RiteBite protein bar vs Whole Truth/Yoga/Phab/Avolt protein bars, all protein bars",
+  "cat": "chocolates",
+  "cly_id": "ALL-00746"
+ },
+ "d11b8e5f5d95": {
+  "verdict": "legit",
+  "reason": "Amul milk cake vs assorted laddu/peda/mysore-pak, all indian-mithai sold by weight - valid mithai basket",
+  "cat": "chocolates",
+  "cly_id": "ALL-00485"
+ },
+ "486d9b021034": {
+  "verdict": "legit",
+  "reason": "Artinci protein laddu vs besan laddu + peda, all laddu/mithai type, premium health positioning",
+  "cat": "chocolates",
+  "cly_id": "ALL-00495"
+ },
+ "a3a32172d800": {
+  "verdict": "bad-match",
+  "reason": "dry-fruit dates laddu matched only to a sesame chikki (different confection, different segment) - single weak cross-type rival",
+  "cat": "chocolates",
+  "cly_id": "ALL-00505"
+ },
+ "f5bcfa7b64ac": {
+  "verdict": "legit",
+  "reason": "coconut thekua vs mysore pak + besan laddu, all traditional indian sweets by weight",
+  "cat": "chocolates",
+  "cly_id": "ALL-00530"
+ },
+ "68ce6e068b31": {
+  "verdict": "legit",
+  "reason": "jaggery thekua vs mysore pak/besan laddu/kaju katli, all indian mithai by weight",
+  "cat": "chocolates",
+  "cly_id": "ALL-00531"
+ },
+ "7d9f38ff29ec": {
+  "verdict": "legit",
+  "reason": "black sesame laddu vs assorted laddu/peda/mysore-pak, all indian mithai basket",
+  "cat": "chocolates",
+  "cly_id": "ALL-00541"
+ },
+ "0beb26f729e8": {
+  "verdict": "legit",
+  "reason": "Amul rasmalai vs rasgulla/soan-papdi/mysore-pak/malpua, all indian mithai by weight",
+  "cat": "chocolates",
+  "cly_id": "ALL-00552"
+ },
+ "2bb5b8ed9da5": {
+  "verdict": "legit",
+  "reason": "Anand gulab jamun vs many gulab-jamun/rasgulla brands, very tight syrup-mithai basket",
+  "cat": "chocolates",
+  "cly_id": "ALL-00564"
+ },
+ "fb08e83d8b73": {
+  "verdict": "legit",
+  "reason": "murmura laddu vs rajgira laddu, both puffed-grain laddus, same type",
+  "cat": "chocolates",
+  "cly_id": "ALL-00603"
+ },
+ "586c65c6e62c": {
+  "verdict": "legit",
+  "reason": "jaggery sattu laddu vs jaggery burfi/besan-laddu/coconut-laddu, all jaggery indian mithai",
+  "cat": "chocolates",
+  "cly_id": "ALL-00608"
  }
 }

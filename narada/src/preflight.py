@@ -73,7 +73,10 @@ def check(cat):
     seg_types = set()
     for sub in subs:
         for c in _load(os.path.join(catdir, f"_segments_{sub}.json"), []) or []:
-            if c.get("type") and c["type"] != "exclude": seg_types.add(c["type"])
+            # skip the "other" catch-all: it's DELIBERATELY unmapped (a junk bucket of unrelated items —
+            # mapping it to a family would let e.g. papad cross-compare with mukhwas; the bad-match the UC1
+            # skeptic flagged, 2026-07-13). Only real segment types should count toward family coverage.
+            if c.get("type") and c["type"] not in ("exclude", "other"): seg_types.add(c["type"])
     covered = sum(1 for t in seg_types if t in fam)
     if seg_types:
         (ok if covered == len(seg_types) else warn)(f"segment_families coverage: {covered}/{len(seg_types)} types mapped (unmapped → weaker UC10 flavour-gaps)")

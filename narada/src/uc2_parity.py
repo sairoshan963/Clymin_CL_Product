@@ -20,13 +20,14 @@ for pr in ctx["products"]:
     gap_rs = hi - lo; gap_pct = round(gap_rs / lo * 100) if lo else 0
     flag = "VERIFY" if gap_pct >= _T["verify"] else "clean"     # big gap → real promo OR match/pack error → AI-verify
     verdict = "big gap" if gap_pct >= _T["big_gap"] else ("gap" if gap_pct >= _T["gap"] else "consistent")
-    ai = ai_status2(ai_verdict("UC2", ctx["category"], pr.get("cly_id")),
-                    ai_verdict2("UC2", ctx["category"], pr.get("cly_id"))) if flag == "VERIFY" else ""
     note = "" if not oos else f"OOS on {','.join(oos)} (excluded)"
-    if ai == "verify-1judge": note = ("(1 of 2 AI judges confirmed — treat as tentative) " + note).strip()
-    if pr.get("pack_mismatch"):        # RULE (before AI): apps carry different pack sizes → gap is a pack artifact
+    if pr.get("pack_mismatch"):        # RULE: apps carry different pack sizes → gap is a pack artifact → force VERIFY
         flag = "VERIFY"
         note = ("⚠ PACK MISMATCH — apps list different pack sizes; this gap is not a like-for-like comparison. " + note).strip()
+    # AI double-verify runs on the FINAL flag state (incl. pack-mismatch rows) — else a shown VERIFY row has no verdict.
+    ai = ai_status2(ai_verdict("UC2", ctx["category"], pr.get("cly_id")),
+                    ai_verdict2("UC2", ctx["category"], pr.get("cly_id"))) if flag == "VERIFY" else ""
+    if ai == "verify-1judge": note = ("(1 of 2 AI judges confirmed — treat as tentative) " + note).strip()
     if ai == "artifact": note = ("⚠ AI: likely bad match / pack mixup — do not trust this gap. " + note).strip()
     rows.append({**pr,
         "format": "multipack" if pr.get("is_multipack") else "single",   # explicit single vs pack-of-N (clarity)

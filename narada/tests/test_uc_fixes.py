@@ -47,4 +47,52 @@ for f in glob.glob(os.path.join(ROOT, "narada-intel", "*", "UC11_AVAILABILITY.cs
     b = audit_uc11_availability(list(csv.DictReader(open(f))))
     assert not b, f"UC11 availability guard failed in {os.path.basename(os.path.dirname(f))}: {b[:2]}"
 
-print("=== ✅ UC-FIXES TESTS PASS — clone-guard · load_all deduped · UC5 consensus · UC4 collapsed · UC2+UC11 guarded ===")
+# ---------------------------------------------------------------------------
+# 2026-07-13 fixes (chocolates onboarding) — lock in 3 real bugs so they can't return.
+# ---------------------------------------------------------------------------
+import hashlib, json
+
+# 6) MATCHER double-verify intersection is ROBUST to a judge prefixing labels with the cluster number
+#    ("1b" vs "b"). Bug: mismatched label conventions → intersection silently 0 → 0 certified matches.
+from judge_apply_split import parse, pairs, recover_groups
+import tempfile
+def _wr(text):
+    p = tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False); p.write(text); p.close(); return p.name
+neutral = _wr("CLUSTER 1: [a,b][c]\n")           # bare labels
+adver   = _wr("CLUSTER 1: [1a,1b][1c]\n")         # cluster-prefixed labels (the bug trigger)
+splitmap = {"1": {"a": ["blinkit", "x"], "b": ["zepto", "y"], "c": ["blinkit", "z"]}}
+_shown, _rec = recover_groups(parse(neutral), parse(adver), splitmap)
+assert _rec == 1, f"label-prefix normalization regressed — judges should agree a,b same → 1 cross-app group, got {_rec}"
+
+# 7) UC2/UC5 pack-mismatch rows show their AI verdict. Bug: ai_check was computed BEFORE pack_mismatch
+#    promoted flag→VERIFY, so a shown VERIFY row silently carried no verdict. Invariant: any VERIFY row
+#    whose cly_id HAS a double-verify verdict must show a non-blank ai_check.
+def _sv(fn):
+    p = os.path.join(ROOT, "narada-intel", fn)
+    return json.load(open(p)) if os.path.exists(p) else {}
+_V1, _V2 = _sv("_smalluc_verdicts.json"), _sv("_smalluc_verdicts2.json")
+for uc, fname in (("UC2", "UC2_PRICE_PARITY.csv"), ("UC5", "UC5_FAKE_DISCOUNT.csv")):
+    for f in glob.glob(os.path.join(ROOT, "narada-intel", "*", fname)):
+        cat = os.path.basename(os.path.dirname(f))
+        for r in csv.DictReader(open(f)):
+            if (r.get("flag") or "").upper() != "VERIFY": continue
+            k = hashlib.md5((uc + cat + str(r["cly_id"])).encode()).hexdigest()[:12]
+            if k in _V1 or k in _V2:
+                assert r.get("ai_check"), f"{uc} VERIFY row {r['cly_id']} has a verdict but blank ai_check (ordering bug)"
+
+# 8) UC4 annotates EVERY row it staged for AI-verify. Bug: staging used mad_outliers but ai_check used a
+#    narrower _risky rule → judged rows carried no verdict. Invariant: every staged anomaly cly_id that HAS
+#    a verdict shows a non-blank ai_check in the CSV.
+for f in glob.glob(os.path.join(ROOT, "narada-intel", "*", "_uc4_verify.json")):
+    catdir = os.path.dirname(f); cat = os.path.basename(catdir)
+    staged = {r["cly_id"] for r in json.load(open(f))}
+    csvp = os.path.join(catdir, "UC4_DISCOUNT_DEPTH.csv")
+    if not os.path.exists(csvp): continue
+    ai = {r["cly_id"]: r.get("ai_check", "") for r in csv.DictReader(open(csvp))}
+    for cid in staged:
+        k = hashlib.md5(("UC4" + cat + str(cid)).encode()).hexdigest()[:12]
+        if k in _V1 or k in _V2:
+            assert ai.get(cid), f"UC4 staged anomaly {cid} ({cat}) has a verdict but blank ai_check (verdict-gap bug)"
+
+print("=== ✅ UC-FIXES TESTS PASS — clone-guard · load_all deduped · UC5 consensus · UC4 collapsed · UC2+UC11 guarded · "
+      "split-label-robust · UC2/5 pack-mismatch verdict shown · UC4 verdict-gap closed ===")

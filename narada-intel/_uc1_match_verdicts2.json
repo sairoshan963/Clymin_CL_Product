@@ -354,5 +354,275 @@
  "3eebeb0702d7": {
   "verdict": "real",
   "reason": "Cookieman cheaper than Soul Bakes; both premium cookies, real"
+ },
+ "b872020ac012": {
+  "verdict": "false",
+  "reason": "'other' catch-all; single rival is a mukhvas/mouth-freshener (digestive use) vs a papad snack; not clearly same product",
+  "cat": "chocolates",
+  "cly_id": "ALL-00340"
+ },
+ "cfc43d47fd13": {
+  "verdict": "false",
+  "reason": "category match, single mukhvas mouth-freshener rival in 'other' segment; different use than papad snack",
+  "cat": "chocolates",
+  "cly_id": "ALL-00341"
+ },
+ "cd52a14471dc": {
+  "verdict": "false",
+  "reason": "'other' segment, single rival; aam-papad-snack vs peru-papad framed as mouth-freshener, positioning differs, gap driven by one item",
+  "cat": "chocolates",
+  "cly_id": "ALL-00411"
+ },
+ "c48f1cf38017": {
+  "verdict": "real",
+  "reason": "KitKat vs Munch both choco-coated WAFER bars, same format/Nestle count-line; +54% is real brand positioning",
+  "cat": "chocolates",
+  "cly_id": "ALL-00002"
+ },
+ "a97af9c9efa1": {
+  "verdict": "real",
+  "reason": "dark chocolate bar vs dark chocolate bar (Bournville vs Didier&Frank); same kind, gap = premium tier, a real fact",
+  "cat": "chocolates",
+  "cly_id": "ALL-00018"
+ },
+ "53772157482c": {
+  "verdict": "false",
+  "reason": "solid fruit&nut milk bar vs KitKat WAFER; different format makes per-unit apples-to-oranges, single rival, +75% is a format artifact",
+  "cat": "chocolates",
+  "cly_id": "ALL-00026"
+ },
+ "12370a7f246a": {
+  "verdict": "real",
+  "reason": "Paancho vs Loyka both chocolate-covered dates; unmistakably same product",
+  "cat": "chocolates",
+  "cly_id": "ALL-00030"
+ },
+ "1f558b753ced": {
+  "verdict": "false",
+  "reason": "solid F&N premium bar vs pistachio-kunafa filled specialty; single rival, ~2x gap more likely tier/format than clean comparison",
+  "cat": "chocolates",
+  "cly_id": "ALL-00036"
+ },
+ "524dbbbad400": {
+  "verdict": "false",
+  "reason": "Tiffany WAFER vs Cadbury Silk/F&N SOLID bars; format differs, per-unit not comparable",
+  "cat": "chocolates",
+  "cly_id": "ALL-00040"
+ },
+ "b5e9e02aa327": {
+  "verdict": "real",
+  "reason": "Loyka vs Paancho both choco dates; same product kind",
+  "cat": "chocolates",
+  "cly_id": "ALL-00041"
+ },
+ "7f50054af2c0": {
+  "verdict": "false",
+  "reason": "pistachio-kunafa filled specialty vs solid F&N bar; single rival, ~2x gap is tier/format not clean comparison",
+  "cat": "chocolates",
+  "cly_id": "ALL-00058"
+ },
+ "58c9285ba86e": {
+  "verdict": "real",
+  "reason": "Milkybar vs Hershey's both WHITE chocolate; same type, gap = brand positioning",
+  "cat": "chocolates",
+  "cly_id": "ALL-00068"
+ },
+ "2313d2afa242": {
+  "verdict": "real",
+  "reason": "5 Star vs Cadbury Crispello both filled chocolate bars, both pack-of-2 same size; comparable",
+  "cat": "chocolates",
+  "cly_id": "ALL-00074"
+ },
+ "3297ed5d1455": {
+  "verdict": "real",
+  "reason": "5 Star vs Crispello both filled bars, both pack-of-3 same size; comparable",
+  "cat": "chocolates",
+  "cly_id": "ALL-00075"
+ },
+ "6331ffa5e734": {
+  "verdict": "false",
+  "reason": "Snickers nougat/peanut/caramel bar vs Munch WAFER; very different build, single rival, +80% is format/type artifact",
+  "cat": "chocolates",
+  "cly_id": "ALL-00076"
+ },
+ "04ee6b53a7a2": {
+  "verdict": "false",
+  "reason": "Cadbury Silk SOLID premium vs Tiffany WAFER; format differs, single rival, +97% not clean",
+  "cat": "chocolates",
+  "cly_id": "ALL-00081"
+ },
+ "c3aa2774bf93": {
+  "verdict": "real",
+  "reason": "Crispello vs 5 Star both filled bars, matched pack size; comparable",
+  "cat": "chocolates",
+  "cly_id": "ALL-00099"
+ },
+ "f2d04b99f5e3": {
+  "verdict": "real",
+  "reason": "Crispello vs 5 Star both filled bars, pack-of-3 matched; comparable",
+  "cat": "chocolates",
+  "cly_id": "ALL-00100"
+ },
+ "ca1cc9491b12": {
+  "verdict": "false",
+  "reason": "solid roast-almond bar vs KitKat WAFER; category match, single rival, format artifact drives +75%",
+  "cat": "chocolates",
+  "cly_id": "ALL-00109"
+ },
+ "3b9dc47d915d": {
+  "verdict": "false",
+  "reason": "Munch WAFER vs Snickers nougat/peanut bar; different build, single rival, per-unit not comparable",
+  "cat": "chocolates",
+  "cly_id": "ALL-00114"
+ },
+ "c0e0f3d167f5": {
+  "verdict": "real",
+  "reason": "Hershey's vs Milkybar both white chocolate; same type, real positioning gap",
+  "cat": "chocolates",
+  "cly_id": "ALL-00117"
+ },
+ "62e894f621e1": {
+  "verdict": "false",
+  "reason": "solid F&N bar vs a basket that is mostly WAFERS (KitKat/Tiffany/Skinny) + Kinder Bueno; format mix makes per-unit apples-to-oranges",
+  "cat": "chocolates",
+  "cly_id": "ALL-00123"
+ },
+ "e4dc0c31f620": {
+  "verdict": "real",
+  "reason": "Bournville vs Didier&Frank both dark chocolate bars; same kind, gap = tier",
+  "cat": "chocolates",
+  "cly_id": "ALL-00136"
+ },
+ "2fafbe41bf3f": {
+  "verdict": "false",
+  "reason": "Oreo wafer vs mixed premium Silk variants + Bounty coconut + waffle cones; heterogeneous, Oreo at 359/unit looks like a size/data artifact",
+  "cat": "chocolates",
+  "cly_id": "ALL-00174"
+ },
+ "c25e26566786": {
+  "verdict": "false",
+  "reason": "Fabelle ultra-premium filled bar vs single Nutella B-Ready wafer snack; category match, different product, one rival",
+  "cat": "chocolates",
+  "cly_id": "ALL-00178"
+ },
+ "cd9a9c0b2a6f": {
+  "verdict": "false",
+  "reason": "Loyka Dubai-kunafa premium filled vs Skinny WAFER + Kinder Bueno; 2 rivals, different format/tier, +81% not clean",
+  "cat": "chocolates",
+  "cly_id": "ALL-00180"
+ },
+ "fa759a456afd": {
+  "verdict": "false",
+  "reason": "5 Star 3D filled/caramel vs KitKat + Munch WAFERS; format differs, +52% is a format artifact",
+  "cat": "chocolates",
+  "cly_id": "ALL-00191"
+ },
+ "cd24151de42c": {
+  "verdict": "false",
+  "reason": "solid F&N bar vs mostly-wafer basket (same as ALL-00123); format mix, per-unit not comparable",
+  "cat": "chocolates",
+  "cly_id": "ALL-00206"
+ },
+ "5fd6fa381e96": {
+  "verdict": "false",
+  "reason": "Cadbury Crackle SOLID vs single KitKat WAFER; format differs, +99% (~2x) strongly suggests size/format mismatch not positioning",
+  "cat": "chocolates",
+  "cly_id": "ALL-00254"
+ },
+ "54582e174a21": {
+  "verdict": "real",
+  "reason": "Munch Max vs KitKat both choco-coated WAFER bars; same format, gap is real",
+  "cat": "chocolates",
+  "cly_id": "ALL-00260"
+ },
+ "d85c6f93a42a": {
+  "verdict": "real",
+  "reason": "Galaxy 70% vs Hershey's exotic both dark chocolate; per-100g comparable, gap = premium exotic positioning",
+  "cat": "chocolates",
+  "cly_id": "ALL-00283"
+ },
+ "90cf6d4552a7": {
+  "verdict": "real",
+  "reason": "Hershey's exotic vs Galaxy both dark chocolate; same type, reciprocal of ALL-00283",
+  "cat": "chocolates",
+  "cly_id": "ALL-00301"
+ },
+ "3b7de91be641": {
+  "verdict": "real",
+  "reason": "Whole Truth vs Phab/RiteBite all protein bars, single-bar format, 4 rivals; same kind, gap = premium",
+  "cat": "chocolates",
+  "cly_id": "ALL-00665"
+ },
+ "4c316eee0ee6": {
+  "verdict": "real",
+  "reason": "RiteBite vs Yoga Bar both 'Daily 10g Protein Bar Assorted' boxes; near-identical product",
+  "cat": "chocolates",
+  "cly_id": "ALL-00711"
+ },
+ "d7699f2fecf8": {
+  "verdict": "false",
+  "reason": "product is a combo/bundle ('+ RiteBi...') but size logged 50g x1; per-unit price likely inflated vs single-bar rivals, apples-to-oranges",
+  "cat": "chocolates",
+  "cly_id": "ALL-00746"
+ },
+ "d11b8e5f5d95": {
+  "verdict": "false",
+  "reason": "Amul Milk Cake vs basket mixing laddu/peda/mysorepak/palkova/soanpapdi; wildly different mithai densities/prices, apples-to-oranges",
+  "cat": "chocolates",
+  "cly_id": "ALL-00485"
+ },
+ "486d9b021034": {
+  "verdict": "false",
+  "reason": "niche premium protein laddu vs 2 rivals (besan laddu + Dharwad peda); mixed types, health-premium tier drives +92%, thin basket",
+  "cat": "chocolates",
+  "cly_id": "ALL-00495"
+ },
+ "a3a32172d800": {
+  "verdict": "false",
+  "reason": "dry-fruit dates laddu vs single sesame CHIKKI; different product, one rival, +98%",
+  "cat": "chocolates",
+  "cly_id": "ALL-00505"
+ },
+ "f5bcfa7b64ac": {
+  "verdict": "false",
+  "reason": "coconut-suji thekua (fried snack) vs mysore pak + besan laddu (mithai); different product types",
+  "cat": "chocolates",
+  "cly_id": "ALL-00530"
+ },
+ "68ce6e068b31": {
+  "verdict": "false",
+  "reason": "thekua vs mysore pak/besan laddu/kaju katli; heterogeneous mithai, thekua is a different item",
+  "cat": "chocolates",
+  "cly_id": "ALL-00531"
+ },
+ "7d9f38ff29ec": {
+  "verdict": "false",
+  "reason": "sesame laddu vs mixed basket (motichoor laddu, milk cake, palkova, mysore pak, peda); mixed mithai types, not clean",
+  "cat": "chocolates",
+  "cly_id": "ALL-00541"
+ },
+ "0beb26f729e8": {
+  "verdict": "false",
+  "reason": "Amul frozen Ras Malai (wet) vs rasgulla/soan papdi/mysore pak/malpua; format (frozen wet) + type mix, apples-to-oranges",
+  "cat": "chocolates",
+  "cly_id": "ALL-00552"
+ },
+ "2bb5b8ed9da5": {
+  "verdict": "real",
+  "reason": "gulab jamun vs a coherent 11-rival basket of gulab jamun/rasgulla/cham cham (all chhena syrup wet sweets); same family, robust basket",
+  "cat": "chocolates",
+  "cly_id": "ALL-00564"
+ },
+ "fb08e83d8b73": {
+  "verdict": "real",
+  "reason": "murmura laddu vs rajgira laddu; both puffed-grain laddu, same kind",
+  "cat": "chocolates",
+  "cly_id": "ALL-00603"
+ },
+ "586c65c6e62c": {
+  "verdict": "real",
+  "reason": "jaggery sattu dry-fruit laddu vs jaggery besan laddu + jaggery coconut laddu + jaggery burfi; coherent jaggery dense-sweet basket, mostly laddu",
+  "cat": "chocolates",
+  "cly_id": "ALL-00608"
  }
 }

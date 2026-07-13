@@ -162,5 +162,421 @@
  "313c10e65cc0": {
   "verdict": "real",
   "reason": "MRPs 90/95 consistent; ~11% genuine discounts"
+ },
+ "8fbdfc5fbb2a": {
+  "verdict": "artifact",
+  "why": "2% gap, both 84g comparable, rounding noise — not a parity finding",
+  "uc": "UC2",
+  "cat": "chocolates",
+  "cly_id": "CLY0004590",
+  "snapshot": "560001@2026-06-29"
+ },
+ "85584791b335": {
+  "verdict": "artifact",
+  "why": "Blinkit 65 = legit real MRP (65-70), Instamart 62 slightly low; no inflation",
+  "uc": "UC5",
+  "cat": "chocolates",
+  "cly_id": "CLY0004405",
+  "snapshot": "560001@2026-06-29"
+ },
+ "90f5c822bd61": {
+  "verdict": "artifact",
+  "why": "Both MRP 50 agree; pack-mismatch caveat only; no fake MRP",
+  "uc": "UC5",
+  "cat": "chocolates",
+  "cly_id": "CLY0004590",
+  "snapshot": "560001@2026-06-29"
+ },
+ "ecf001c5e462": {
+  "verdict": "false",
+  "why": "57% is implausibly deep for perishable petha; smells like inflated MRP, not a real clearance",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00506"
+ },
+ "09a351bd7c5d": {
+  "verdict": "false",
+  "why": "'Pack of 2' + Celebration Pack: classic per-unit vs pack price confusion inflating discount",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00359"
+ },
+ "f25152c9927f": {
+  "verdict": "false",
+  "why": "Celebration Pack + 51%: pack/unit MRP confusion, not a believable single-item discount",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00358"
+ },
+ "bb71918756ec": {
+  "verdict": "false",
+  "why": "Gajak at 51% is implausibly deep for a low-margin seasonal sweet; likely fake MRP",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00535"
+ },
+ "1532fd44d8e0": {
+  "verdict": "false",
+  "why": "Round 50% on premium imported bar (64%=cocoa, not discount) — imported MRP inflation suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00050"
+ },
+ "34563c628832": {
+  "verdict": "false",
+  "why": "Niche premium dark bar at flat 50% reads as anchored/inflated MRP, not a real cut",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00051"
+ },
+ "0036f16a7669": {
+  "verdict": "false",
+  "why": "Niche 75% Noir bar at flat 50% — premium MRP-inflation pattern, refute",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00053"
+ },
+ "4c55d0501301": {
+  "verdict": "false",
+  "why": "Novelty niche product at flat 50% — no believable anchor, likely fake MRP",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00102"
+ },
+ "4c4d75edbb9f": {
+  "verdict": "false",
+  "why": "Celebration Pack + 50%: pack vs per-unit price confusion",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00468"
+ },
+ "5c48a46a0bc6": {
+  "verdict": "false",
+  "why": "Niche perishable thekua at flat 50% — inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00530"
+ },
+ "ac4d25aff197": {
+  "verdict": "false",
+  "why": "Niche perishable thekua at flat 50% — inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00531"
+ },
+ "b0f456cdc36f": {
+  "verdict": "false",
+  "why": "Protein/energy bars are notorious for inflated MRP; 50% not believable as genuine",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00684"
+ },
+ "9794978f5301": {
+  "verdict": "false",
+  "why": "Kaju katli is high-value; 49% off points to inflated printed MRP, not real discount",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00570"
+ },
+ "2e8afaebc876": {
+  "verdict": "false",
+  "why": "High-value kaju katli at 48% — inflated MRP pattern, refute",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00515"
+ },
+ "723ea00b327e": {
+  "verdict": "false",
+  "why": "Ferrero/Nutella rarely go 46% off; implausibly deep for the brand",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00130"
+ },
+ "21601e0720b4": {
+  "verdict": "false",
+  "why": "Lindt premium at 45% is too deep to be a routine genuine promo",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00286"
+ },
+ "d9abaab224ea": {
+  "verdict": "real",
+  "why": "Mainstream ITC Sunfeast wafer roll, MRP consistent; ITC runs aggressive 40%+ promos",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00103"
+ },
+ "3802ac1aa5a5": {
+  "verdict": "false",
+  "why": "Perishable cham cham at 44% — packaged mithai MRP inflation suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00496"
+ },
+ "1fd0bac1bbf3": {
+  "verdict": "false",
+  "why": "High-value kaju dhoda burfi at 44% — inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00498"
+ },
+ "c1d6ada9caa2": {
+  "verdict": "false",
+  "why": "Perishable ghee malpua at 44% — not a believable genuine discount",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00604"
+ },
+ "898630a37dc7": {
+  "verdict": "false",
+  "why": "Perishable gulab jamun at 43% — inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00566"
+ },
+ "48f70f49129e": {
+  "verdict": "false",
+  "why": "Perishable rasgulla at 43% — inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00568"
+ },
+ "21d708c6a6d4": {
+  "verdict": "false",
+  "why": "High-value kaju katli at 42% — inflated MRP pattern",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00509"
+ },
+ "62cb7a9eeb1f": {
+  "verdict": "false",
+  "why": "Niche laddu at 42% — inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00510"
+ },
+ "f69433cb4cdb": {
+  "verdict": "false",
+  "why": "High-value badam ghee laddu at 41% — inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00492"
+ },
+ "cda385ce51ce": {
+  "verdict": "false",
+  "why": "Niche mysore pak at 41% — inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00493"
+ },
+ "4b77f0ffb86e": {
+  "verdict": "false",
+  "why": "Niche dry-fruit dates laddu at 41% — inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00505"
+ },
+ "480636d074d5": {
+  "verdict": "false",
+  "why": "mrp_consistent=no — discount inflated by inconsistent MRP, refute",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00508"
+ },
+ "df72e363b228": {
+  "verdict": "false",
+  "why": "High-value dry-fruit burfi at 41% — inflated MRP suspected despite known brand",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00532"
+ },
+ "7ef376527d73": {
+  "verdict": "false",
+  "why": "Premium imported Butlers at flat 40% — import MRP-inflation pattern",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00059"
+ },
+ "ecae4f2fc025": {
+  "verdict": "false",
+  "why": "Premium imported Butlers at flat 40% — import MRP-inflation pattern",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00061"
+ },
+ "ee20fe03ccf0": {
+  "verdict": "real",
+  "why": "Mainstream ITC Sunfeast, MRP consistent, 40% within routine promo range",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00196"
+ },
+ "19be77ce31ff": {
+  "verdict": "false",
+  "why": "Perishable/niche dry petha at 40% — inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00521"
+ },
+ "44ad56880fda": {
+  "verdict": "false",
+  "why": "High-value kaju katli at 39% — inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00525"
+ },
+ "9b590d4a8cde": {
+  "verdict": "false",
+  "why": "Dry-fruit besan laddu at 38% — inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00585"
+ },
+ "0d0ba71137b7": {
+  "verdict": "real",
+  "why": "Established GRB brand; soan products are routinely deep-discounted, MRP consistent",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00631"
+ },
+ "322a65c0ca37": {
+  "verdict": "false",
+  "why": "Niche burfi brand at 37% — weak MRP anchor, refute",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00615"
+ },
+ "8d8dcf86866c": {
+  "verdict": "false",
+  "why": "Niche spread+breadstick combo at 36% — inflated combo MRP suspected",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00039"
+ },
+ "8215c7f2452a": {
+  "verdict": "real",
+  "why": "Mass-market kids choco stix, MRP consistent, 36% plausible promo",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00158"
+ },
+ "de86070148d5": {
+  "verdict": "false",
+  "why": "Niche gur chana brand at 36% — weak MRP anchor, refute",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00519"
+ },
+ "a5a260282a35": {
+  "verdict": "false",
+  "why": "Protein balls — inflated MRP category; 36% not believable as genuine",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00725"
+ },
+ "4fec71a895f1": {
+  "verdict": "real",
+  "why": "Low-value mass mint candy, MRP consistent, 35% plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00330"
+ },
+ "a34a4eb3ff2f": {
+  "verdict": "real",
+  "why": "Low-value candy/papad, MRP consistent, 35% plausible and low-stakes",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00340"
+ },
+ "be92b8f99521": {
+  "verdict": "real",
+  "why": "Low-value mass sugar-free mint candy, MRP consistent, 35% plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00421"
+ },
+ "fbd266bec8dd": {
+  "verdict": "real",
+  "why": "Mainstream Cadbury Dairy Milk, MRP consistent, 34% within normal promo range",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00210"
+ },
+ "89db6c7041e9": {
+  "verdict": "real",
+  "why": "Low-value candy/papad, MRP consistent, 34% plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00341"
+ },
+ "c6ab2e361b6a": {
+  "verdict": "false",
+  "why": "Niche artisanal laddu at 34% — weak MRP anchor, refute",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00523"
+ },
+ "34c82d6f04f8": {
+  "verdict": "false",
+  "why": "Protein bar — inflated MRP category; 34% treated as artifact",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00716"
+ },
+ "f833165c09a0": {
+  "verdict": "false",
+  "why": "Niche perishable palkova at 33% — weak MRP anchor",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00494"
+ },
+ "f445369e7f6e": {
+  "verdict": "false",
+  "why": "Niche besan laddu at 33% — weak MRP anchor",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00527"
+ },
+ "5f1fbf69e523": {
+  "verdict": "false",
+  "why": "Niche protein bites at 33% — inflated MRP category",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00536"
+ },
+ "ee55bc493b33": {
+  "verdict": "real",
+  "why": "Mainstream MTR coconut burfi, MRP consistent, 33% plausible promo",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00616"
+ },
+ "286e9ecb80fb": {
+  "verdict": "real",
+  "why": "Established GRB soan papdi, routinely discounted, MRP consistent, 33% plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00632"
+ },
+ "45b4068e4c0c": {
+  "verdict": "real",
+  "why": "Mainstream Nestle KitKat, MRP consistent, 32% normal promo",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00017"
+ },
+ "f1650b0edaa5": {
+  "verdict": "real",
+  "why": "Mainstream Nestle KitKat, MRP consistent, 32% normal promo",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00278"
+ },
+ "542a584ad427": {
+  "verdict": "real",
+  "why": "Kaju katli but only 32% — modest, believable promo, MRP consistent",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00567"
  }
 }
