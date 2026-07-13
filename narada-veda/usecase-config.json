@@ -40,7 +40,11 @@
         400
       ],
       "category_specific_use_cases": []
+    },
+    "chocolates": {
+      "benchmark_unit": "100g",
+      "unit_mult": 100,
+      "_source": "Yash sheet 'Chocolates & Sweets' — Price benchmarking (per 100g)"
     }
-  },
-  "_note_chocolates": "chocolates removed 2026-07-13 — was configured but had NO subcategories/data (silent-empty risk). Re-add its benchmark_unit+unit_mult when Akash delivers chocolate data AND it's added to subcategories.py."
+  }
 }

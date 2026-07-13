@@ -52,6 +52,14 @@ def check(cat):
         (ok if norm_subs == len(subs) else warn)(f"normalized.json (Part 2): {norm_subs}/{len(subs)} subcats (missing → those subcats DROPPED from load_all)")
         (ok if seg_subs == len(subs) else bad)(f"_segments_*.json (Part 3 classify): {seg_subs}/{len(subs)} subcats (missing → UC1/UC10/Pack-size get nothing)")
 
+    # 4b) CROSS-APP MATCHES (_shown_groups) — needed for UC2/UC5/UC11 (they compare the SAME product across apps).
+    #     Segments alone only power the load_all UCs (UC1/UC4/UC10/Pack-size/Platform). This gap was found onboarding
+    #     chocolates (2026-07-13): segments existed → preflight said READY, but UC2/5/11 were empty (no matcher run).
+    match_subs = sum(1 for sub in subs if os.path.exists(os.path.join(SC.out_dir(sub), "_shown_groups.json")))
+    if subs:
+        (ok if match_subs else warn)(f"_shown_groups.json (cross-app MATCHER): {match_subs}/{len(subs)} subcats — "
+                                     f"WITHOUT it UC2 (parity), UC5 (fake-MRP), UC11 (availability) produce 0 (run the matcher: mapper.py → judge → certify)")
+
     # 5) brand aliases
     (ok if os.path.exists(os.path.join(catdir, "_brand_aliases.json")) else warn)(
         "_brand_aliases.json (missing → brands not canonicalized: share splits, self-compare risk)")

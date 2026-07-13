@@ -334,6 +334,23 @@
   "shrimp-crackers": "papad-fryum",
   "soya-sticks": "sticks",
   "tapioca-chips": "banana-chips",
-  "veggie-chips": "veggie-grain-chips"
+  "veggie-chips": "veggie-grain-chips",
+  "milk-chocolate": "chocolate",
+  "dark-chocolate": "chocolate",
+  "white-chocolate": "chocolate",
+  "filled-chocolate": "chocolate",
+  "assorted-chocolate-box": "chocolate",
+  "candy": "sugar-candy",
+  "toffee": "sugar-candy",
+  "lollipop": "sugar-candy",
+  "jelly-gummy": "sugar-candy",
+  "marshmallow": "sugar-candy",
+  "gum": "gum-mints",
+  "mints": "gum-mints",
+  "indian-mithai": "indian-sweet",
+  "dry-fruit-sweet": "indian-sweet",
+  "protein-bar": "nutrition-bar",
+  "energy-bar": "nutrition-bar",
+  "granola-cereal-bar": "nutrition-bar"
  }
 }

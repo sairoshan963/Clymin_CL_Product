@@ -321,3 +321,20 @@ never silently recur for THIS category or any future one. See `feedback-audit-ev
   (build_category_knowledge.py) to fill only MISSING pages + skip done ones → a new category can't be left
   half-filled again, and finished work is never redone/clobbered. preflight.py = the "is a category done" gate.
 - New tool build_category_knowledge.py added to the veda-agent's toolkit. All tests green.
+
+## 2026-07-13 · FIRST autonomous new-category run: CHOCOLATES (branch onboard-chocolates) + 2 learnings
+- Ran the full pipeline SOLO on a real new category: config (subcategories.py + usecase-config ₹/100g) → extract
+  (Part 1: chocolates B266/I71/Z38 + 4 subcats) → normalize (Part 2: 1257 cards, mostly high-conf) → segment
+  (765 products AI-classified into milk/dark/white/filled choc, candy/toffee/gum/mints, indian-mithai, protein-bar…)
+  → veda knowledge (family map +17 types/5 families, parent_company +78 brands, brand-aliases 228, size-standards,
+  category pages, rival map 24 segments) → preflight READY → ran the use cases.
+- RESULT: 6 of 9 use cases produced sensible output autonomously — UC1 (765 products, 310 with rivals; e.g. Pulse
+  mango candy ABOVE rivals, Melody AT PAR), UC4 (634 discounts, 98 deep), UC7 (231), UC10 (staged 424 + 550 held),
+  Pack-size, Platform-coverage (203). Config→extract→normalize→segment→knowledge→load_all-UCs ALL work for a new category.
+- ⚠️ LEARNING #1: UC2/UC5/UC11 = 0 — they need CROSS-APP CERTIFIED MATCHES (_shown_groups.json) from the MATCHER
+  pipeline (mapper.py → AI judge → certify), a DISTINCT heavy Part-3 step I hadn't run. Segments alone only power the
+  load_all UCs. So onboarding = segments (for UC1/4/10/pack/platform) PLUS the matcher (for UC2/5/11).
+- ⚠️ LEARNING #2 + FIX: PREFLIGHT GAP — it checked _segments but NOT _shown_groups, so it said READY while UC2/5/11
+  would be empty. FIXED preflight.py to check/warn for cross-app matches per subcat.
+- STATUS: chocolate load_all UCs produced (pre-double-verify). Remaining for full completion: run the matcher
+  (→ UC2/5/11) + the double-verify passes (UC1/UC10/UC4/pack-size). On branch, not merged.
