@@ -321,3 +321,68 @@ never silently recur for THIS category or any future one. See `feedback-audit-ev
   (build_category_knowledge.py) to fill only MISSING pages + skip done ones → a new category can't be left
   half-filled again, and finished work is never redone/clobbered. preflight.py = the "is a category done" gate.
 - New tool build_category_knowledge.py added to the veda-agent's toolkit. All tests green.
+
+## 2026-07-13 · FIRST autonomous new-category run: CHOCOLATES (branch onboard-chocolates) + 2 learnings
+- Ran the full pipeline SOLO on a real new category: config (subcategories.py + usecase-config ₹/100g) → extract
+  (Part 1: chocolates B266/I71/Z38 + 4 subcats) → normalize (Part 2: 1257 cards, mostly high-conf) → segment
+  (765 products AI-classified into milk/dark/white/filled choc, candy/toffee/gum/mints, indian-mithai, protein-bar…)
+  → veda knowledge (family map +17 types/5 families, parent_company +78 brands, brand-aliases 228, size-standards,
+  category pages, rival map 24 segments) → preflight READY → ran the use cases.
+- RESULT: 6 of 9 use cases produced sensible output autonomously — UC1 (765 products, 310 with rivals; e.g. Pulse
+  mango candy ABOVE rivals, Melody AT PAR), UC4 (634 discounts, 98 deep), UC7 (231), UC10 (staged 424 + 550 held),
+  Pack-size, Platform-coverage (203). Config→extract→normalize→segment→knowledge→load_all-UCs ALL work for a new category.
+- ⚠️ LEARNING #1: UC2/UC5/UC11 = 0 — they need CROSS-APP CERTIFIED MATCHES (_shown_groups.json) from the MATCHER
+  pipeline (mapper.py → AI judge → certify), a DISTINCT heavy Part-3 step I hadn't run. Segments alone only power the
+  load_all UCs. So onboarding = segments (for UC1/4/10/pack/platform) PLUS the matcher (for UC2/5/11).
+- ⚠️ LEARNING #2 + FIX: PREFLIGHT GAP — it checked _segments but NOT _shown_groups, so it said READY while UC2/5/11
+  would be empty. FIXED preflight.py to check/warn for cross-app matches per subcat.
+- STATUS: chocolate load_all UCs produced (pre-double-verify). Remaining for full completion: run the matcher
+  (→ UC2/5/11) + the double-verify passes (UC1/UC10/UC4/pack-size). On branch, not merged.
+
+## 2026-07-13 (cont.) · CHOCOLATES completed end-to-end — matcher + double-verify on EVERY UC + 3 bug fixes
+Finished the chocolate run with NO gate skipped (Roshan: "do not miss a single gate, I need trust and accuracy for Yash").
+
+### Matcher gate (the accuracy core) — cross-app certification by 2-judge INTERSECTION
+- mapper.py → mapped.json for 5 subcats → judge_prep_split.py staged HELD clusters (chocolates 17, candies 7,
+  indian-sweets 17) → 2 independent AI judges per subcat (NEUTRAL group-same + ADVERSARIAL split-if-unsure) →
+  judge_apply_split.py intersects (a match is certified only if BOTH judges put the items in the same group).
+- CERTIFIED: chocolates 16, candies-gum-mints 9, indian-sweets 16 = 41 cross-app matches. dark-chocolates &
+  energy-bars had NO cross-app listings (single-platform) → correctly 0. UC2/UC5/UC11 now run on these 41.
+
+### Double-verify passes run on EVERY judgment UC (neutral + skeptic; show only what BOTH accept)
+- UC10 whitespace: 424 high-conf gaps → 8 batches × 2 judges (16 agents) → 71 SHOWN (both-real intersection),
+  174 AI-rejected, 126 coverage-held. Skeptic caught: obscure-gourmet-driven "premium" gaps, "other"-segment
+  mislabels (Colgate/PaperBoat), off-positioning (luxury told to go value), giant-brand platform "absences"
+  (data artifacts), mechanical price-band cutoffs (exactly 0.5x/2x own price), Nutella/Oreo mis-classified as chocolate.
+- Pack-size/format: 74 gaps → 2 judges → 5 SHOWN (Kinder/Milkybar/Tiffany multipack, Avolt/Stroom protein-bar
+  formats). Lesson reaffirmed: a "missing SIZE" is usually NOT a gap (brands pick their own gram points); FORMAT
+  gaps (multipack/on-the-go) backed by many mass rivals are the real signal.
+- UC4 discount anomalies: 56 extreme outliers → 2 judges → 14 double-verified real, 42 flagged ⚠ verify.
+- UC2/UC5 flagged rows: 3 → both judges → all artifacts (Boomer 2% gap = rounding+comparable; Hershey's ₹65 = legit MRP).
+- UC1 risky matches (|vs-rival-avg|≥40%, 45 rows): 2 judges → 26 HELD as bad-match, 19 verified. Skeptic INSIGHT
+  worth a future segmentation refinement: wafer count-lines (KitKat/Munch) vs solid bars (Dairy Milk) have different
+  ₹/g by BUILD, and indian-mithai "baskets" mix laddu/peda/mysore-pak — so an extreme ₹/unit gap there is often a
+  coarse-segment artifact, not a positioning fact. (Candidate: split a `wafer-chocolate` segment next iteration.)
+
+### 3 REAL bugs found + fixed + LOCKED with regression tests (test_uc_fixes.py #6/#7/#8)
+1. judge_apply_split label-prefix: a judge may write "1b" while the other writes "b" → intersection silently 0 →
+   0 certified matches. FIX: parse() strips leading digits (labels are always alpha). GUARD: test #6.
+   Also refactored the script so parse()/pairs()/recover_groups() are importable (body under __main__).
+2. UC2/UC5 ordering: ai_check was computed BEFORE pack_mismatch promoted flag→VERIFY, so a SHOWN verify row
+   silently carried no AI verdict (affects every category's pack-mismatch rows). FIX: compute the AI verdict on the
+   FINAL flag state. GUARD: test #7 (any VERIFY row that has a verdict must show a non-blank ai_check).
+3. UC4 verdict-gap: rows were STAGED for AI-verify via mad_outliers but ai_check was applied via a NARROWER _risky
+   rule → 55/56 judged rows carried no verdict (a client could see a flagged fake discount as clean). FIX: the
+   statistical-anomaly set IS the set we verify AND annotate. GUARD: test #8.
+
+### Stale-test cleanup from the category-folder migration (NOT real regressions — all were wrong paths)
+- lessons_test.py: rows()/mapped()/L5/L8 hardcoded the flat narada-intel/<sub>/ and the drinks veda folder; the
+  architecture moved subcats under narada-intel/<category>/<sub>/. FIXED to resolve via SC.out_dir(sub) +
+  SC.CONFIG[sub]["category"]. L4 anchor was hardcoded to soft-drinks (empty this snapshot) → now anchors on the
+  first non-empty verified.csv. check() coerces bool. Result: 17/17 lessons hold.
+- preflight.py: the "other" catch-all segment now excluded from family-coverage (mapping it would let unrelated
+  items cross-compare — the exact bad-match the UC1 skeptic flagged). chocolates preflight = READY (0 blockers).
+- ⚠️ KNOWN DEBT (not fixed tonight, flagged not hidden): regression_test.py is the OLD flat-architecture full-
+  pipeline smoke test — it re-runs a pipeline with 2 deleted scripts (ai_recover.py, usecase_pricebench.py), the
+  flat narada-intel/soft-drinks path, and the old price_benchmark.csv name. Needs a rewrite for the category
+  architecture; NOT touched tonight to avoid re-running the drinks pipeline and disturbing certified drinks data.

@@ -43,31 +43,38 @@ for pr in PRODUCTS:
     deep_app = max(d, key=d.get); maxd = d[deep_app]
     verdict = "deep" if maxd >= _T["deep"] else ("moderate" if maxd >= _T["moderate"] else "shallow")
     mrp_consistent = "yes" if (len(set(mrps)) <= 1) else "no (check UC5 - discount may be inflated)"
-    _risky = ("no" in mrp_consistent) or maxd >= 70                    # fake-MRP suspect OR extreme → AI-check
-    ai = ai_status2(ai_verdict("UC4", ctx["category"], pr.get("cly_id")),
-                    ai_verdict2("UC4", ctx["category"], pr.get("cly_id"))) if _risky else ""
-    if ai == "artifact":
-        verdict = "⚠ AI: discount likely fake/pack-mixup — verify (" + verdict + ")"
     rows.append({**pr,
         "format": "multipack" if pr.get("is_multipack") else "single",   # explicit single vs pack-of-N (clarity)
         "measure": ctx["measure"],   # ml (volume) or g (weight) — so sizes aren't bare numbers
         "blinkit_disc_pct": d.get("blinkit", ""), "instamart_disc_pct": d.get("instamart", ""), "zepto_disc_pct": d.get("zepto", ""),
-        "deepest_discount_pct": maxd, "deepest_app": deep_app, "verdict": verdict, "mrp_consistent": mrp_consistent, "ai_check": ai})
+        "deepest_discount_pct": maxd, "deepest_app": deep_app, "verdict": verdict, "mrp_consistent": mrp_consistent, "ai_check": ""})
 
 rows.sort(key=lambda r: -r["deepest_discount_pct"])
+
+# ANOMALY ALARM → AI-VERIFY. The statistical-outlier set is the SAME set we AI-verify AND annotate — else the
+# rows we flagged for judging show no verdict (audit uc4-verdict-gap 2026-07-13: staging used mad_outliers but
+# ai_check used a narrower _risky rule → 55/56 judged rows carried no verdict; a client saw a flagged fake as clean).
+_dv = lambda x: x["deepest_discount_pct"]
+vals = sorted(_dv(r) for r in rows); med = vals[len(vals) // 2] if vals else 0
+anom_rows = [r for r in mad_outliers(rows, _dv) if _dv(r) > med]
+anom_ids = {r["cly_id"] for r in anom_rows}
+for r in rows:                                   # AI-verify: statistically anomalous OR rule-suspect (mrp-inconsistent/extreme)
+    if r["cly_id"] not in anom_ids and "no" not in r["mrp_consistent"] and r["deepest_discount_pct"] < 70:
+        continue
+    r["ai_check"] = ai_status2(ai_verdict("UC4", ctx["category"], r.get("cly_id")),
+                               ai_verdict2("UC4", ctx["category"], r.get("cly_id")))
+    if r["ai_check"] == "artifact":
+        r["verdict"] = "⚠ AI: discount likely fake/pack-mixup — verify (" + r["verdict"] + ")"
+
 COLS = ["cly_id","pincode","city","snapshot_date","subcategory","brand","product",
         "format","measure","unit_size","pack_count","pack_size",
         "blinkit_disc_pct","instamart_disc_pct","zepto_disc_pct","deepest_discount_pct","deepest_app","verdict","mrp_consistent","ai_check"]
 write_csv(ctx["catdir"], "UC4_DISCOUNT_DEPTH.csv", COLS, rows)
 
-# ANOMALY ALARM → AI-VERIFY: an extreme discount (high outlier) may be a real clearance OR an
-# inflated-MRP / price error — flag the high-side statistical outliers for the AI judge.
-disc = lambda x: x["deepest_discount_pct"]
-vals = sorted(disc(r) for r in rows); med = vals[len(vals) // 2] if vals else 0
 anom = [{"cly_id": r["cly_id"], "subcategory": r["subcategory"], "brand": r["brand"], "product": r["product"],
          "deepest_discount_pct": r["deepest_discount_pct"], "deepest_app": r["deepest_app"],
          "mrp_consistent": r["mrp_consistent"], "reason": "extreme discount outlier — real clearance or MRP/price error?"}
-        for r in mad_outliers(rows, disc) if disc(r) > med]
+        for r in anom_rows]
 n = dump_verify(ctx["catdir"], "uc4", anom)
 deep = sum(1 for r in rows if r["verdict"] == "deep")
 print(f"[{ctx['category']}] UC4: {len(rows)} products with a discount · {deep} DEEP (>=25%) · 🔔 {n} extreme-discount anomalies → AI-verify → UC4_DISCOUNT_DEPTH.csv")

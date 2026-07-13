@@ -52,13 +52,14 @@ for pr in ctx["products"]:
            "true_mrp_consensus": true_mrp if true_mrp is not None else "(no consensus)",
            "highest_mrp": hi, "inflated_app": inflated_app, "mrp_inflation_pct": infl_pct,
            "verdict": verdict, "flag": flag}
-    _risky = flag == "VERIFY" or "inflated" in verdict.lower() or "unresolved" in verdict.lower() or "disagree" in verdict.lower()
-    row["ai_check"] = ai_status2(ai_verdict("UC5", ctx["category"], pr.get("cly_id")),
-                                 ai_verdict2("UC5", ctx["category"], pr.get("cly_id"))) if _risky else ""
     if pr.get("pack_mismatch"):        # RULE: different pack sizes across apps → MRP gap is a pack artifact, not fakery
         row["verdict"] = "⚠ PACK MISMATCH — apps list different pack sizes; MRP gap not comparable — " + verdict
         row["flag"] = "VERIFY"
-    elif row["ai_check"] == "artifact":
+    # AI double-verify runs on the FINAL flag/verdict state (incl. pack-mismatch) — else a shown VERIFY row has no verdict.
+    _risky = row["flag"] == "VERIFY" or "inflated" in verdict.lower() or "unresolved" in verdict.lower() or "disagree" in verdict.lower()
+    row["ai_check"] = ai_status2(ai_verdict("UC5", ctx["category"], pr.get("cly_id")),
+                                 ai_verdict2("UC5", ctx["category"], pr.get("cly_id"))) if _risky else ""
+    if not pr.get("pack_mismatch") and row["ai_check"] == "artifact":
         row["verdict"] = "⚠ AI: likely bad match/pack mixup, not a real fake discount — " + verdict
     rows.append(row)
     if flag == "VERIFY" or verdict.startswith("MRP inflated") or "unresolved" in verdict:

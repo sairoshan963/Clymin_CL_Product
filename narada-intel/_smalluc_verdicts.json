@@ -262,5 +262,421 @@
  "467a5d7e6cae": {
   "verdict": "unsure",
   "reason": "Combo pack plus 3% trivial; MRP mixup risk, not meaningful"
+ },
+ "8fbdfc5fbb2a": {
+  "verdict": "artifact",
+  "why": "2% gap, both 84g comparable, rounding noise — not a parity finding",
+  "uc": "UC2",
+  "cat": "chocolates",
+  "cly_id": "CLY0004590",
+  "snapshot": "560001@2026-06-29"
+ },
+ "85584791b335": {
+  "verdict": "artifact",
+  "why": "Blinkit 65 = legit real MRP (65-70), Instamart 62 slightly low; no inflation",
+  "uc": "UC5",
+  "cat": "chocolates",
+  "cly_id": "CLY0004405",
+  "snapshot": "560001@2026-06-29"
+ },
+ "90f5c822bd61": {
+  "verdict": "artifact",
+  "why": "Both MRP 50 agree; pack-mismatch caveat only; no fake MRP",
+  "uc": "UC5",
+  "cat": "chocolates",
+  "cly_id": "CLY0004590",
+  "snapshot": "560001@2026-06-29"
+ },
+ "ecf001c5e462": {
+  "verdict": "real",
+  "why": "57% on a perishable Indian sweet (petha); MRP agrees across apps, plausible clearance",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00506"
+ },
+ "09a351bd7c5d": {
+  "verdict": "real",
+  "why": "52% on Candyman celebration pack; MRP consistent, bulk candy packs routinely deep-discounted",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00359"
+ },
+ "f25152c9927f": {
+  "verdict": "real",
+  "why": "51% on Candyman celebration pack; MRP consistent, bulk candy clearance believable",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00358"
+ },
+ "bb71918756ec": {
+  "verdict": "real",
+  "why": "51% on gajak (seasonal perishable sweet); MRP consistent, off-season clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00535"
+ },
+ "1532fd44d8e0": {
+  "verdict": "real",
+  "why": "50% on niche premium dark chocolate; MRP consistent, slow-mover clearance believable",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00050"
+ },
+ "34563c628832": {
+  "verdict": "real",
+  "why": "50% on niche sugar-free dark bar; MRP consistent, slow-mover clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00051"
+ },
+ "0036f16a7669": {
+  "verdict": "real",
+  "why": "50% on niche 75% dark bar; MRP consistent, low-turnover clearance believable",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00053"
+ },
+ "4c55d0501301": {
+  "verdict": "real",
+  "why": "50% on niche specialty chocolate; MRP consistent, slow-mover clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00102"
+ },
+ "4c4d75edbb9f": {
+  "verdict": "real",
+  "why": "50% on Candyman celebration pack; MRP consistent, bulk candy clearance believable",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00468"
+ },
+ "5c48a46a0bc6": {
+  "verdict": "real",
+  "why": "50% on perishable thekua; MRP consistent, short-shelf-life clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00530"
+ },
+ "ac4d25aff197": {
+  "verdict": "real",
+  "why": "50% on perishable thekua; MRP consistent, short-shelf-life clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00531"
+ },
+ "b0f456cdc36f": {
+  "verdict": "real",
+  "why": "50% on protein wafer bar; MRP consistent, promo/near-expiry clearance believable",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00684"
+ },
+ "9794978f5301": {
+  "verdict": "real",
+  "why": "49% on perishable kaju katli; MRP consistent, freshness-driven clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00570"
+ },
+ "2e8afaebc876": {
+  "verdict": "real",
+  "why": "48% on kaju katli; MRP consistent, perishable sweet clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00515"
+ },
+ "723ea00b327e": {
+  "verdict": "real",
+  "why": "46% on Nutella B-Ready; MRP consistent, promo depth believable for mainstream item",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00130"
+ },
+ "21601e0720b4": {
+  "verdict": "real",
+  "why": "45% on Lindt dark; MRP consistent, seasonal/promo depth plausible for premium chocolate",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00286"
+ },
+ "d9abaab224ea": {
+  "verdict": "real",
+  "why": "44% on Dark Fantasy wafer roll; MRP consistent, promo believable",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00103"
+ },
+ "3802ac1aa5a5": {
+  "verdict": "real",
+  "why": "44% on perishable cham cham; MRP consistent, freshness clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00496"
+ },
+ "1fd0bac1bbf3": {
+  "verdict": "real",
+  "why": "44% on perishable burfi; MRP consistent, freshness clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00498"
+ },
+ "c1d6ada9caa2": {
+  "verdict": "real",
+  "why": "44% on perishable malpua; MRP consistent, short-shelf-life clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00604"
+ },
+ "898630a37dc7": {
+  "verdict": "real",
+  "why": "43% on perishable gulab jamun; MRP consistent, freshness clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00566"
+ },
+ "48f70f49129e": {
+  "verdict": "real",
+  "why": "43% on perishable rasgulla; MRP consistent, freshness clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00568"
+ },
+ "21d708c6a6d4": {
+  "verdict": "real",
+  "why": "42% on kaju katli; MRP consistent, perishable sweet clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00509"
+ },
+ "62cb7a9eeb1f": {
+  "verdict": "real",
+  "why": "42% on panjeeri laddu; MRP consistent, promo/clearance believable",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00510"
+ },
+ "f69433cb4cdb": {
+  "verdict": "real",
+  "why": "41% on badam ghee laddu; MRP consistent, perishable clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00492"
+ },
+ "cda385ce51ce": {
+  "verdict": "real",
+  "why": "41% on mysore pak; MRP consistent, perishable sweet clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00493"
+ },
+ "4b77f0ffb86e": {
+  "verdict": "real",
+  "why": "41% on dates laddu; MRP consistent, promo/clearance believable",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00505"
+ },
+ "480636d074d5": {
+  "verdict": "artifact",
+  "why": "MRP disagrees across apps (mrp_consistent=no) on doodh peda; discount likely inflated by bad MRP",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00508"
+ },
+ "df72e363b228": {
+  "verdict": "real",
+  "why": "41% on perishable burfi; MRP consistent, freshness clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00532"
+ },
+ "7ef376527d73": {
+  "verdict": "real",
+  "why": "40% on niche premium milk chocolate; MRP consistent, slow-mover promo plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00059"
+ },
+ "ecae4f2fc025": {
+  "verdict": "real",
+  "why": "40% on niche premium milk chocolate; MRP consistent, slow-mover promo plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00061"
+ },
+ "ee20fe03ccf0": {
+  "verdict": "real",
+  "why": "40% on Sunfeast chocolate; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00196"
+ },
+ "19be77ce31ff": {
+  "verdict": "real",
+  "why": "40% on dry petha; MRP consistent, sweet clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00521"
+ },
+ "44ad56880fda": {
+  "verdict": "real",
+  "why": "39% on kaju katli; MRP consistent, perishable clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00525"
+ },
+ "9b590d4a8cde": {
+  "verdict": "real",
+  "why": "38% on besan laddu; MRP consistent, standard promo/clearance",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00585"
+ },
+ "0d0ba71137b7": {
+  "verdict": "real",
+  "why": "38% on soan cake; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00631"
+ },
+ "322a65c0ca37": {
+  "verdict": "real",
+  "why": "37% on no-preservative burfi; MRP consistent, freshness clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00615"
+ },
+ "8d8dcf86866c": {
+  "verdict": "real",
+  "why": "36% on coffee spread; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00039"
+ },
+ "8215c7f2452a": {
+  "verdict": "real",
+  "why": "36% on kids choco stix; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00158"
+ },
+ "de86070148d5": {
+  "verdict": "real",
+  "why": "36% on gur chana; MRP consistent, standard promo/clearance",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00519"
+ },
+ "a5a260282a35": {
+  "verdict": "real",
+  "why": "36% on protein balls; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00725"
+ },
+ "4fec71a895f1": {
+  "verdict": "real",
+  "why": "35% on mint candies; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00330"
+ },
+ "a34a4eb3ff2f": {
+  "verdict": "real",
+  "why": "35% on peru papad candy; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00340"
+ },
+ "be92b8f99521": {
+  "verdict": "real",
+  "why": "35% on sugar-free mints; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00421"
+ },
+ "fbd266bec8dd": {
+  "verdict": "real",
+  "why": "34% on Cadbury Dairy Milk mini treats; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00210"
+ },
+ "89db6c7041e9": {
+  "verdict": "real",
+  "why": "34% on strawberry papad candy; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00341"
+ },
+ "c6ab2e361b6a": {
+  "verdict": "real",
+  "why": "34% on besan laddu; MRP consistent, standard promo/clearance",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00523"
+ },
+ "34c82d6f04f8": {
+  "verdict": "real",
+  "why": "34% on Yoga Bar protein bar; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00716"
+ },
+ "f833165c09a0": {
+  "verdict": "real",
+  "why": "33% on perishable palkova; MRP consistent, freshness clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00494"
+ },
+ "f445369e7f6e": {
+  "verdict": "real",
+  "why": "33% on besan laddu; MRP consistent, standard promo/clearance",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00527"
+ },
+ "5f1fbf69e523": {
+  "verdict": "real",
+  "why": "33% on protein bites; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00536"
+ },
+ "ee55bc493b33": {
+  "verdict": "real",
+  "why": "33% on MTR coconut burfi; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00616"
+ },
+ "286e9ecb80fb": {
+  "verdict": "real",
+  "why": "33% on soan papdi; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00632"
+ },
+ "45b4068e4c0c": {
+  "verdict": "real",
+  "why": "32% on KitKat pops; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00017"
+ },
+ "f1650b0edaa5": {
+  "verdict": "real",
+  "why": "32% on KitKat pops; MRP consistent, standard promo depth",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00278"
+ },
+ "542a584ad427": {
+  "verdict": "real",
+  "why": "32% on kaju katli; MRP consistent, perishable clearance plausible",
+  "uc": "UC4",
+  "cat": "chocolates",
+  "cly_id": "ALL-00567"
  }
 }

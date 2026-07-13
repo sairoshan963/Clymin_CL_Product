@@ -19,6 +19,7 @@ SUBS = list(SC.CONFIG)   # auto-tracks every configured subcategory (never goes 
 
 checks = []
 def check(name, ok, detail=""):
+    ok = bool(ok)                 # coerce: some checks pass a list/int expr (e.g. `vanilla and choc`) → keep sum() valid
     checks.append(ok)
     mark = "✓" if ok else "✗"
     print(f"  {mark} {name}" + (f"  — {detail}" if detail and not ok else ""))
@@ -26,10 +27,10 @@ def check(name, ok, detail=""):
 def jload(p, default=None):
     return json.load(open(p)) if os.path.exists(p) else default
 def rows(sub, fn):
-    p = os.path.join(INTEL, sub, fn)
+    p = os.path.join(SC.out_dir(sub), fn)     # resolve via out_dir → narada-intel/<category>/<sub>/ (category-folder migration)
     return list(csv.DictReader(open(p))) if os.path.exists(p) else []
 def mapped(sub):
-    return jload(os.path.join(INTEL, sub, "mapped.json"), [])
+    return jload(os.path.join(SC.out_dir(sub), "mapped.json"), [])
 
 print("Narada · LESSONS regression suite\n" + "="*52)
 
@@ -54,13 +55,14 @@ for s in SUBS:
 check("L3 no blank platform cells in verified.csv", blanks == 0, f"{blanks} blanks")
 
 # ---- L4  verified.csv carries image + link evidence columns ----
-r0 = rows("soft-drinks", "verified.csv")
+# anchor on the FIRST subcat that has verified rows (soft-drinks can be empty in a given snapshot → brittle anchor)
+r0 = next((rr for s in SUBS for rr in [rows(s, "verified.csv")] if rr), [])
 cols = set(r0[0].keys()) if r0 else set()
 need = {"blinkit_img", "instamart_img", "zepto_img", "blinkit_link", "instamart_link", "zepto_link"}
 check("L4 verified.csv has image + link columns", need <= cols, f"missing {need - cols}")
 
 # ---- L5  every subcategory has a veda knowledge file ----
-missing_k = [s for s in SUBS if not os.path.exists(os.path.join(VEDA, "categories", "cold-drinks-juices", f"{s}.md"))]
+missing_k = [s for s in SUBS if not os.path.exists(os.path.join(VEDA, "categories", SC.CONFIG[s]["category"], f"{s}.md"))]
 check("L5 every subcategory has a veda knowledge file", not missing_k, f"missing {missing_k}")
 
 # ---- L6  brand registry is cumulative (first_seen/last_seen present) ----
@@ -81,7 +83,7 @@ inv_total = 0
 for s in SUBS:
     clean_ids = set()
     for p in ("blinkit", "instamart", "zepto"):
-        for r in jload(os.path.join(INTEL, s, f"{p}_clean.json"), []):
+        for r in jload(os.path.join(SC.out_dir(s), f"{p}_clean.json"), []):
             clean_ids.add((p, str(r["source_id"])))
     for m in mapped(s):
         for p, e in m["matches"].items():

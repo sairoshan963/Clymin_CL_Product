@@ -40,6 +40,15 @@ def _ze_chip(n): return os.path.join(DATA_ROOT, "zepto_56001", "munchies", f"mun
 def _chip(bl, ins, ze):
     return {"category": "chips-namkeen", "blinkit_dir": _bl_chip(bl), "instamart_dir": _in_chip(ins), "zepto_file": _ze_chip(ze)}
 
+# --- CHOCOLATES & SWEETS category (2026-07-13). ₹/100g. Blinkit sweets-chocolates/*, Instamart snacks-drinks/*
+#     (only 'chocolates' + 'sweet-corner'), Zepto sweet-cravings_*.html. EXCLUDE merchandising overlaps
+#     (premium, gift-pack, chocolate-packs, top-picks, zepto-cafe, syrups, pastries) — they double-count. ---
+def _bl_choc(f): return os.path.join(DATA_ROOT, "Blinkit_raw_responses_560001", "raw_responsessssssss", "sweets-chocolates", f) if f else None
+def _in_choc(f): return os.path.join(DATA_ROOT, "Instamart_raw_responses_560001", "raw_responses", "snacks-drinks", f) if f else None
+def _ze_choc(n): return os.path.join(DATA_ROOT, "zepto_56001", "sweet-cravings", f"sweet-cravings_{n}.html") if n else None
+def _choc(bl, ins, ze):
+    return {"category": "chocolates", "blinkit_dir": _bl_choc(bl), "instamart_dir": _in_choc(ins), "zepto_file": _ze_choc(ze)}
+
 # Subcategories of Cold Drinks & Juices (folder names aligned across platforms;
 # None = that platform doesn't have this subcategory → extractor yields empty, pipeline uses fewer platforms).
 # The 14 REAL product buckets. Merchandising/overlap shelves are deliberately EXCLUDED (they'd double-count
@@ -73,6 +82,12 @@ CONFIG = {
     "namkeens":             _chip("namkeen-snacks",    "chips-and-namkeens",      "namkeens"),
     "nachos":               _chip("nachos",            "chips-and-namkeens",      "nachos"),
     "popcorn":              _chip("popcorn",           "chips-and-namkeens",      "popcorn"),
+    # --- CHOCOLATES & SWEETS (2026-07-13) — real buckets only; overlaps excluded ---
+    "chocolates":           _choc("chocolates",        "chocolates",              "chocolates"),
+    "dark-chocolates":      _choc(None,                None,                      "dark-chocolates"),
+    "candies-gum-mints":    _choc("candies-gum",       None,                      "candies-gums-mints"),
+    "indian-sweets":        _choc("indian-sweets",     "sweet-corner",            "indian-mithai"),
+    "energy-bars":          _choc("energy-bars",       None,                      None),
 }
 
 def cfg():
