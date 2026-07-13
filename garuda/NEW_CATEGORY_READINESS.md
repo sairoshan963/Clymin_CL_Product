@@ -77,7 +77,15 @@ Method: dry-ran all 9 UCs on `chocolates` (configured but no data) + code review
 7. SCOPE (only if the category has out-of-category contamination — MEASURE first): define category-appropriate
    out-of-scope patterns (NOT the drinks alcohol/syrup regex), AI-confirm suspects, write `_scope.json`.
    Measured 2026-07-13: chips = clean (skip); biscuits = ~15 minor (spreads/ragi-chips) — low priority, gate catches downstream.
-8. `python3 preflight.py` → must be READY (no blockers) before running use cases.
-9. Run the 9 UCs, then the AI double-verify passes (judge#1 + judge#2) so shown rows are trusted.
+8. **CROSS-APP MATCHER** (needed for UC2/UC5/UC11 — they compare the SAME product across apps): `mapper.py` →
+   `mapped.json` → `judge_prep_split.py` stages held clusters → 2 AI judges (NEUTRAL group-same + ADVERSARIAL
+   split-if-unsure) → `judge_apply_split.py` intersects → `_shown_groups.json` (a match is certified only if BOTH
+   judges agree). Segments alone only power the load_all UCs (UC1/UC4/UC10/Pack-size/Platform).
+9. **MATCHED_PRODUCTS.html** — MANDATORY per category: `GARUDA_CATEGORY=<cat> python3 make_matched_page.py` builds
+   the visual proof page (every certified match: images + link + reason + how-verified) a human can eyeball.
+10. `python3 preflight.py` → must be READY (no blockers) before running use cases. It also WARNS if matches are
+    certified but the match page or _shown_groups are missing.
+11. Run the UCs (that category's set from its sheet), then the AI double-verify passes (judge#1 + judge#2) on EVERY
+    judgment UC (UC1/UC2/UC4/UC5/UC10/Pack-size) so shown rows are trusted (both judges must accept → shown).
 
 ## Parent-company: biscuits + chips now mapped (ITC/Britannia/Parle/Mondelez/PepsiCo groups) → parent_company.json 139 brands.

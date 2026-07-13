@@ -60,6 +60,14 @@ def check(cat):
         (ok if match_subs else warn)(f"_shown_groups.json (cross-app MATCHER): {match_subs}/{len(subs)} subcats — "
                                      f"WITHOUT it UC2 (parity), UC5 (fake-MRP), UC11 (availability) produce 0 (run the matcher: mapper.py → judge → certify)")
 
+    # 4c) MATCHED_PRODUCTS.html — the visual proof page (every certified match with images + link + reason).
+    #     MANDATORY for every category (Roshan, 2026-07-13): once matches are certified you MUST build the page a
+    #     human can eyeball. Missed for chocolates → flagged. Build it: GARUDA_CATEGORY=<cat> python3 make_matched_page.py
+    if match_subs:
+        (ok if os.path.exists(os.path.join(catdir, "MATCHED_PRODUCTS.html")) else warn)(
+            "MATCHED_PRODUCTS.html (visual match-proof page) — matches are certified but the page isn't built "
+            "(run make_matched_page.py) — MANDATORY per category")
+
     # 5) brand aliases
     (ok if os.path.exists(os.path.join(catdir, "_brand_aliases.json")) else warn)(
         "_brand_aliases.json (missing → brands not canonicalized: share splits, self-compare risk)")
