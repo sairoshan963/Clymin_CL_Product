@@ -1,0 +1,143 @@
+================================================================================
+   🧭  N A R A D A  —  Q-Commerce Competitive-Intelligence Mapping Engine
+   Resolves the SAME product across Blinkit · Instamart · Zepto into ONE
+   verified "golden" product — then turns it into decisions brands pay for.
+   MEASURED: 14 subcategories · 216 matches · 100% precision · 84% recall
+================================================================================
+
+
+▓▓▓ 1. THE BIG IDEA (30 seconds) ▓▓▓
+
+  Blinkit    "Coca-Cola Zero Sugar Soft Drink"        ┐
+  Instamart  "Coca-Cola Zero Soft drink Pet Bottle"   ├──►  ┌───────────────────────────┐
+  Zepto      "Coca-Cola Zero Sugar, Low-Calorie"      ┘     │ 🥤 GOLDEN PRODUCT         │
+                                                            │ Coca-Cola Zero Sugar·750ml│
+  Three platforms name it 3 ways. We fuse them into        │ id: CLY0000144            │
+  one golden record — and never show a match we're         └───────────────────────────┘
+  not sure of.
+
+
+▓▓▓ 2. THE WORKFLOW (how a product flows) ▓▓▓
+
+     3 platforms
+          │
+          ▼
+   1 EXTRACT     → clean list per platform (name·brand·price·size·image)
+          ▼
+   2 NORMALIZE   → standardize brand·size·variant  → comparable "fingerprints"
+          ▼
+   3 BLOCK       → bucket by size + pack (only compare within a bucket = scale)
+          ▼
+   4 MATCH       → gates: brand·size·pack·flavour  ── any fail ──► ❌ NOT a match
+          │                                           all pass → fuzzy name → conf .75–.95
+          ▼
+   5 CLUSTER     → union-find → ONE master product + stable id (CLY…)
+          ▼
+   6 GUARDS      → prices disagree ≥35% ? ── yes ──► 🔒 hold (review)
+          │ no
+          ▼
+   7 AI-VERIFY   → "truly the same product?" ── unsure ──► 🔒 needs_review (hidden)
+          │ certain
+          ▼
+   ✅ verified.csv  (SHOWN · 100% precision)
+          ▼
+   8 GOLDEN TITLE → "Coca-Cola Zero Sugar · 750 ml"  (+ images + links)
+          ▼
+   USE-CASES → 💰 price · 🏷️ discount · 📦 out-of-stock · 🔍 white-space · 📊 shelf
+
+   🔁 self-learning loop wraps it all: every mistake → a permanent rule + test → never repeats.
+
+
+▓▓▓ 3. THE MATCHING AGENT (the brain — 4 layers, must survive all) ▓▓▓
+
+   LAYER 1 · ATTRIBUTE GATES  brand·size·pack·flavour   (hard — any fail = ❌)
+   LAYER 2 · FUZZY NAME       Ratcliff-Obershelp → confidence 0.75–0.95
+   LAYER 3 · PRICE SANITY     prices disagree ≥35% → 🔒 hold
+   LAYER 4 · AI VERIFY        semantic "same product?" → unsure 🔒 held / certain ✅ shown
+
+   KEY: attributes are the FINGERPRINT (hard gates); the name only sets confidence.
+        So "Coke Zero" never matches "Coke Cherry Zero" just because words look alike.
+
+
+▓▓▓ 4. WHY OURS IS BETTER (vs typical matching tools) ▓▓▓
+
+┌─────────────────┬─────────────────────────────┬──────────────────────────────────┐
+│ Dimension       │ Typical CI tool             │ Garuda                           │
+├─────────────────┼─────────────────────────────┼──────────────────────────────────┤
+│ Match basis     │ name / fuzzy / black-box ML │ fingerprint FIRST (brand+size+   │
+│                 │                             │ pack+flavour); name=confidence   │
+│ Wrong matches   │ over-merge & get shown      │ NEVER shown - held back          │
+│                 │                             │ (measured 100% precision)        │
+│ Uncertainty     │ hidden or shown as fact     │ explicitly held + a reason       │
+│ Each match has  │ often just a price          │ confidence+reason+images+links   │
+│ Missing data    │ a blank cell                │ labeled: not-listed/OOS/gap      │
+│ Learning        │ periodic model retrains     │ every fix -> permanent rule+test │
+│ Self-check      │ manual QA                   │ 17 auto tests, green-to-ship     │
+│ Transparency    │ black box                   │ fully open: rules + logged       │
+│ Accuracy        │ 'high' (unproven)           │ MEASURED: 100% prec / 84% rec    │
+└─────────────────┴─────────────────────────────┴──────────────────────────────────┘
+
+   THE 5 EDGES:
+   1. Fingerprint-first, not name-first  (no look-alike false merges)
+   2. Precision-first hold-back          (we'd rather hide than show a wrong match)
+   3. A brain that compounds             (learn once, never forget — time is the moat)
+   4. It reviews itself                  (17 auto tests catch regressions before humans)
+   5. Provable, not claimed              (measured vs a human answer key)
+
+
+▓▓▓ 5. HOW WE PROVE ACCURACY (the gold set) ▓▓▓
+
+   Garuda        = the student taking the exam (matching products)
+   Gold set      = the human answer key (product pairs marked SAME / DIFFERENT)
+   score         = grading the exam → precision & recall
+
+   PRECISION = of matches we SHOW, how many are truly same   → 100% (never show wrong)
+   RECALL    = of all true matches, how many we caught       → 84%  (rest held / to recover)
+   Bar: precision ≥99% (hard gate) · recall ≥70%.  "Trust us" → "measured 100% precision."
+
+
+▓▓▓ 6. THE FIVE HOMES ▓▓▓
+
+   📥 garuda-data   INPUT      raw scrapes (local, read-only)
+   ⚙️ garuda        ENGINE     the pipeline code + technical record
+   🧠 garuda-veda   KNOWLEDGE  brands·flavours·rules (cumulative, never forgets)
+   📤 garuda-intel  OUTPUT     verified products + use-cases
+   💡 garuda-idea   STORY      diagrams, strategy, pitch (this)
+
+
+▓▓▓ 7. THE NUMBERS (measured today) ▓▓▓
+
+   Category coverage ........ cold-drinks-juices — COMPLETE (14 subcategories)
+   Certified matches shown .. 216
+   Precision (on shown) ..... 100%   (bar ≥99%)
+   Recall ................... 84%    (bar ≥70%)
+   Brands known (cumulative)  215+
+   Flavours/types in vocab .. 33
+   Automated self-checks .... 17 / 17 green
+
+
+▓▓▓ 8. HONEST — WHERE WE'RE NOT AHEAD YET (and the plan) ▓▓▓
+
+   • Data freshness / history  — one snapshot        → daily pulls (data team)
+   • Multiple locations        — one pincode         → multi-pincode pulls
+   • Image / barcode signals   — none (pHash failed; barcode unavailable) → vision-AI on hard cases
+   • Dashboards / alerts       — CSV + HTML          → build the delivery layer
+   Ahead on: matching RIGOR, PRECISION, LEARNING, TRANSPARENCY.  Gaps: data-breadth + packaging.
+
+
+▓▓▓ 9. QUICK FAQ ▓▓▓
+
+   Q: Why not match on names?        A: names lie — fingerprint first, name only for confidence.
+   Q: Why no barcode?               A: q-commerce platforms don't publish it (checked).
+   Q: Recall 84% — too low?         A: by design; precision-first, we hold the uncertain 16%.
+   Q: New data next week?           A: re-run; brain is cumulative — adds new, never forgets.
+   Q: Scalable?                     A: yes — blocking keeps it count-independent; engine is generic.
+   Q: What's the moat?              A: proprietary labeled data + compounding knowledge, not the algorithm.
+   Q: If it makes a mistake?        A: held back + becomes a permanent rule + test (never repeats).
+   Q: Needs live internet?          A: no — runs on provided data, offline (closed system).
+
+
+================================================================================
+  ONE LINE:  Many messy listings in → one verified golden product out.
+  Rules for scale · AI for accuracy · never show a match we're not sure of — measured.
+================================================================================

@@ -98,7 +98,7 @@ Still open (minor): which categories/use-cases to prioritize first; first target
 - Current data = ONE snapshot only (pincode 560001, date 2026-06-29). Enough for cross-platform price benchmarking; NOT enough for time or location use-cases.
 - **Multiple DAYS of data** (daily scrapes) → unlocks repricing-speed, promo-calendar, price trends, OOS-frequency (all impossible from one snapshot).
 - **Multiple PINCODES** → unlocks hyperlocal pricing/coverage.
-- Narada is already prepared for both (stable CLY ids link products across days; pincode is a field) — just needs the data to arrive.
+- Garuda is already prepared for both (stable CLY ids link products across days; pincode is a field) — just needs the data to arrive.
 
 ## 8. Competitor / market study (who does this in India — learn from them)
 
@@ -132,8 +132,8 @@ Also active (smaller q-commerce trackers): MetricsCart, Paxcom, Nova9, GobbleCub
 - `QCommerce_Learning_Conversation.md` — full learning transcript
 - `PROJECT_NOTES.md` — this file
 - `MAPPING.md` — deep dive on product mapping (the core problem): the always-on mapping engine design, agent-fleet plan, phased crawl→walk→run, competitor methods
-- `narada/` — the mapping engine (8 agents, knowledge, tests). Start with `narada/CONSTITUTION.md` (all governing principles) and `narada/AGENTS.md`.
-- `narada-intel/` — all generated results & reports (Phase 1 soft-drinks done)
+- `garuda/` — the mapping engine (8 agents, knowledge, tests). Start with `garuda/CONSTITUTION.md` (all governing principles) and `garuda/AGENTS.md`.
+- `garuda-intel/` — all generated results & reports (Phase 1 soft-drinks done)
 - `Trippyin/` — 🚫 read-only reference repos (brahma etc.)
 
 ---
