@@ -48,7 +48,9 @@ for pr in ctx["products"]:
     row = {**pr,
            "format": "multipack" if pr.get("is_multipack") else "single",   # explicit single vs pack-of-N (clarity)
            "measure": unit_for(ctx, pr["subcategory"])[2],   # ml (volume) or g (weight) — so sizes aren't bare numbers
-           "blinkit_mrp": mrp.get("blinkit", ""), "instamart_mrp": mrp.get("instamart", ""), "zepto_mrp": mrp.get("zepto", ""),
+           "blinkit_price": price.get("blinkit", ""), "blinkit_mrp": mrp.get("blinkit", ""),
+           "instamart_price": price.get("instamart", ""), "instamart_mrp": mrp.get("instamart", ""),
+           "zepto_price": price.get("zepto", ""), "zepto_mrp": mrp.get("zepto", ""),
            "true_mrp_consensus": true_mrp if true_mrp is not None else "(no consensus)",
            "highest_mrp": hi, "inflated_app": inflated_app, "mrp_inflation_pct": infl_pct,
            "verdict": verdict, "flag": flag}
@@ -70,7 +72,8 @@ for pr in ctx["products"]:
 rows.sort(key=lambda r: -r["mrp_inflation_pct"])
 COLS = ["cly_id", "pincode", "city", "snapshot_date", "subcategory", "brand", "product",
         "format", "measure", "unit_size", "pack_count", "pack_size",
-        "blinkit_mrp", "instamart_mrp", "zepto_mrp", "true_mrp_consensus", "highest_mrp", "inflated_app",
+        "blinkit_price", "blinkit_mrp", "instamart_price", "instamart_mrp", "zepto_price", "zepto_mrp",
+        "true_mrp_consensus", "highest_mrp", "inflated_app",
         "mrp_inflation_pct", "verdict", "flag", "ai_check"]
 write_csv(ctx["catdir"], "UC5_FAKE_DISCOUNT.csv", COLS, rows)
 n = dump_verify(ctx["catdir"], "uc5", flagged)             # AI-VERIFY layer (was missing — policy fix)
