@@ -54,20 +54,25 @@ for sub in SUBS:
             "subcategory": sub, "brand": b,
             "blinkit_skus": cnt["blinkit"][b], "instamart_skus": cnt["instamart"][b], "zepto_skus": cnt["zepto"][b],
             "total_skus": tot,
+            # DENOMINATOR — total SKUs in this subcategory on each app, so every share % is verifiable (8 of 44 = 18.2%)
+            "blinkit_cat_skus": ptot["blinkit"], "instamart_cat_skus": ptot["instamart"], "zepto_cat_skus": ptot["zepto"],
+            "total_cat_skus": grand,
             "blinkit_share_pct": round(cnt["blinkit"][b]/ptot["blinkit"]*100,1) if ptot["blinkit"] else 0,
             "instamart_share_pct": round(cnt["instamart"][b]/ptot["instamart"]*100,1) if ptot["instamart"] else 0,
             "zepto_share_pct": round(cnt["zepto"][b]/ptot["zepto"]*100,1) if ptot["zepto"] else 0,
             "total_share_pct": round(tot/grand*100,1),
-            # honesty guard (rule, not AI): share = % of SCRAPED listings, and a brand present on only one
-            # app is sensitive to scrape depth. Flag single-app brands so nobody over-reads their share.
-            "data_caveat": ("share based on 1 app only — sensitive to scrape depth"
-                            if sum(1 for p in PLATS if cnt[p][b]) == 1 else ""),
+            # honesty guard (rule, not AI): share = % of SCRAPED listings by COUNT (not sales), and a brand present
+            # on only one app is sensitive to scrape depth. State both so nobody over-reads the share.
+            "data_caveat": ("count-based share (SKU count, not sales)"
+                            + ("; based on 1 app only — sensitive to scrape depth"
+                               if sum(1 for p in PLATS if cnt[p][b]) == 1 else "")),
         })
 
 rows.sort(key=lambda r: (r["subcategory"], -r["total_share_pct"]))
 os.makedirs(CATDIR, exist_ok=True)
-COLS = ["pincode","city","snapshot_date","subcategory","brand","blinkit_skus","instamart_skus","zepto_skus",
-        "total_skus","blinkit_share_pct","instamart_share_pct","zepto_share_pct","total_share_pct","data_caveat"]
+COLS = ["pincode","city","snapshot_date","subcategory","brand","blinkit_skus","instamart_skus","zepto_skus","total_skus",
+        "blinkit_cat_skus","instamart_cat_skus","zepto_cat_skus","total_cat_skus",
+        "blinkit_share_pct","instamart_share_pct","zepto_share_pct","total_share_pct","data_caveat"]
 with open(os.path.join(CATDIR, "UC7_SHARE_OF_SHELF.csv"), "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=COLS, extrasaction="ignore"); w.writeheader(); w.writerows(rows)
 
