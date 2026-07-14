@@ -32,20 +32,29 @@ def build(csv_path):
     cols = list(rows[0].keys())
     name = os.path.basename(csv_path).replace(".csv", "")
     # rivals join for UC1
-    rivals = {}
+    rivals = {}; rival_prod_map = {}
     if "PRICE_BENCHMARK" in name:
         pr = os.path.join(CATDIR, "PRODUCT_RIVALS.csv")
         if os.path.exists(pr):
-            rmap = collections.defaultdict(list); rnames = collections.defaultdict(list)
+            rnames = collections.defaultdict(list); rprod = collections.defaultdict(list)
             for r in csv.DictReader(open(pr)):
-                rmap[r["your_product"]].append(f'{r["rival_brand"]} · {r["rival_product"]} [{r["match"]}]')
-                rnames[r["your_product"]].append(r["rival_brand"])          # names-only (brand)
-            rivals = {k: list(dict.fromkeys(v)) for k, v in rmap.items()}
-            rivals_names = {k: list(dict.fromkeys(v)) for k, v in rnames.items()}
+                rnames[r["your_product"]].append(r["rival_brand"])          # names-only (brand) for the column
+                rprod[r["your_product"]].append(r["rival_product"])         # full rival product → drill-down
+            rivals = {k: list(dict.fromkeys(v)) for k, v in rnames.items()}
+            rival_prod_map = {k: list(dict.fromkeys(v)) for k, v in rprod.items()}
+    # index every row + product→indices, so a click can pull each rival's FULL record from the same data
+    for i, r in enumerate(rows): r["_i"] = i
+    by_product = collections.defaultdict(list)
+    for r in rows: by_product[r.get("product", "")].append(r["_i"])
     for r in rows:
-        r["_rivals"] = rivals.get(r.get("product", ""), []) if rivals else []
-        if rivals:                                                          # visible names-only column
-            r["rivals"] = "; ".join(rivals_names.get(r.get("product", ""), []))
+        if rivals:
+            r["rivals"] = "; ".join(rivals.get(r.get("product", ""), []))   # visible names column
+            idx = []
+            for rp in rival_prod_map.get(r.get("product", ""), []):
+                idx += by_product.get(rp, [])
+            r["_rival_idx"] = sorted(set(idx))                              # rival rows' indices (full data)
+        else:
+            r["_rival_idx"] = []
     if rivals and "rivals" not in cols:
         cols.append("rivals")
     # which columns are numeric (right-align) and which make good filters (low-cardinality text)
@@ -76,7 +85,7 @@ TEMPLATE = r'''<title>__TITLE__</title>
 :root[data-theme=dark]{--bg:#0f1418;--surface:#171d24;--border:#2a333d;--text:#e7ebef;--muted:#8b97a6;--surface2:#1c242c;--accent:#41b8c2;--pos:#f0776a;--neg:#5fd196;--posbg:#3a201d;--negbg:#183026;}
 *{box-sizing:border-box}
 body,.wrap{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:var(--bg)}
-.wrap{padding:22px 22px 60px;max-width:1240px;margin:0 auto}
+.wrap{padding:22px 26px 60px;max-width:none;margin:0}
 h1{font-size:19px;margin:0 0 3px;letter-spacing:-.01em;text-wrap:balance}
 .sub{color:var(--muted);font-size:13px;margin:0 0 18px}
 .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5}
@@ -97,9 +106,13 @@ tr.clickable{cursor:pointer}
 .gap-pos{color:var(--pos);font-weight:600}.gap-neg{color:var(--neg);font-weight:600}
 .chev{color:var(--muted);font-size:10px;margin-right:5px}
 tr.detail td{background:var(--surface2);padding:11px 15px;white-space:normal}
-.rlab{color:var(--muted);text-transform:uppercase;font-size:10px;letter-spacing:.05em;margin-bottom:6px}
-.chip{display:inline-block;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:3px 8px;margin:2px 5px 2px 0;font-size:12px}
-.chip.cat{opacity:.7}
+.rlab{color:var(--muted);text-transform:uppercase;font-size:10px;letter-spacing:.05em;margin-bottom:8px}
+.subwrap{overflow-x:auto;border:1px solid var(--border);border-radius:9px;background:var(--surface)}
+table.sub{border-collapse:collapse;width:100%;font-size:12px}
+table.sub th{background:var(--surface);text-align:left;padding:7px 9px;font-size:10px;text-transform:uppercase;
+  letter-spacing:.03em;color:var(--muted);border-bottom:1px solid var(--border);white-space:nowrap}
+table.sub td{padding:6px 9px;border-bottom:1px solid var(--border);white-space:nowrap}
+table.sub tr:last-child td{border-bottom:none}
 .foot{color:var(--muted);font-size:11px;margin-top:14px}
 </style>
 <div class="wrap">
@@ -161,9 +174,18 @@ function render(){
     tb.appendChild(tr);
     if(P.hasRivals&&open.has(id)){
       const dr=document.createElement("tr");dr.className="detail";
-      const rv=r._rivals||[];
-      const chips=rv.length?rv.map(x=>`<span class="chip ${x.includes("[category]")?"cat":""}">${x.replace(" [exact]","").replace(" [category]","").replace(/</g,"&lt;")}</span>`).join(""):"<i>no rival matched (uncontested)</i>";
-      dr.innerHTML=`<td colspan="${P.cols.length}"><div class="rlab">Rivals compared (${rv.length})</div>${chips}</td>`;
+      const rrows=(r._rival_idx||[]).map(i=>P.rows[i]);
+      const sc=P.cols.filter(c=>c!=="rivals");   // full fields, minus the names-only col
+      let inner;
+      if(rrows.length){
+        inner=`<div class="rlab">Rivals compared (${rrows.length}) — full data</div>`+
+          `<div class="subwrap"><table class="sub"><thead><tr>`+
+          sc.map(c=>`<th class="${isNum(c)?"num":""}">${c.replace(/_/g," ")}</th>`).join("")+
+          `</tr></thead><tbody>`+
+          rrows.map(rr=>`<tr>`+sc.map(c=>cell(rr,c)).join("")+`</tr>`).join("")+
+          `</tbody></table></div>`;
+      } else inner=`<div class="rlab">no rival matched (uncontested)</div>`;
+      dr.innerHTML=`<td colspan="${P.cols.length}">${inner}</td>`;
       tb.appendChild(dr);
     }
   });
