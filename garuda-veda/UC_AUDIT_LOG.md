@@ -424,3 +424,37 @@ This category MIXES units — powders/leaves benchmark per **100g**, ready-to-dr
   the fix across all 5 categories = the regression guard.
 - NOTE (known limitation, not fixed): rivals are matched only within a subcategory, so a product type scattered
   across subcat folders (kids-nutrition) won't cross-compare. Inherent to the per-subcat design; acceptable.
+
+## 2026-07-14 · MEASURED matcher precision + fixed the ONE real defect (twins) — "measure before fixing" paid off
+Roshan pushed on "are we really above 90%?" after an external analysis claimed ~90% precision on the shown set
+and flagged a "multipack crisis." Instead of believing either the rosy HTML or the scary estimate, MEASURED it.
+
+### The measurement (independent, read-only, whole shown set)
+- 574 shown cross-app matches across all 5 categories. Rule-scanned for pack/twin/size risk → 128 flagged (23%).
+- AI-judged ALL 128 flagged (correct / wrong / hold) + a 60-sample of the 446 "clean" → **2 wrong, 0 in the clean
+  sample**. Measured precision-on-shown = **572/574 ≈ 99.6%**.
+- The "multipack crisis" was mostly a FALSE ALARM: 112 of 127 pack-flags were cosmetic text-order ("2 x 75g" vs
+  "75g x 2") — same multipack both sides, right price. The engine already matches multipacks correctly (a
+  "Pack of 10" ↔ the 1.5L listing = same total). Had we built the proposed aggressive "hold-if-ambiguous" gate,
+  we'd have HELD hundreds of correct matches and tanked recall for ZERO precision gain. Measuring first killed that.
+
+### The one real defect: same-platform TWINS (2 of 574)
+- biscuits Oreo Chocolate & Vanilla: a group held the correct Instamart single (125g ₹34) AND a "125g x 2" 2-pack
+  (₹68) — a different sellable unit in the same "same-product" match. `twin_detector.py` was DEPRECATED (never
+  ran) → twins weren't caught at all.
+- FIX (`dedupe_shown_twins.py`): enforce the invariant "a shown match has ≤1 listing per platform." When a platform
+  has 2+ members, keep the one whose PRICE is closest to what the OTHER platforms agree on (the base unit); drop the
+  extra (multipack twin or redundant dup). PRICE drives it, NOT a size parse — my first attempt used a pack_text
+  size parser that turned "1 pc (250 ml)"→6 and "100 g"→6000 and would have FALSELY DROPPED correct bl+ze pairs
+  (caught it in --check before writing). A platform's SOLE member is never touched → a real cross-app pair can never
+  be destroyed. Result: 13 groups trimmed (2 real Oreo twins + 11 harmless dups), 0 dropped, 0 twins remain.
+- WIRED into judge_apply_split.py (new categories clean by construction) + REGRESSION TEST (test_uc_fixes #9:
+  every _shown_groups match has ≤1 listing per platform).
+
+### Honest state now
+- Both known errors eliminated → shown-set precision now ≈ 99.8%+ (2 fixed; residual = unsampled clean set, which
+  sampled at 0/60 wrong). This is PRECISION (of what we show), not recall (missed pairs — not measured). One
+  snapshot, judged from name+size+price (strong, not barcode-certain).
+- Takeaway (Elon "measure, don't assume"): the external 90% estimate was low (sampled clean subcats); the HTML
+  "looks 100%" was high (hides held + subtle). The truth was 99.6%, and the fix was surgical (2 twins), not the
+  big multipack overhaul both narratives implied.

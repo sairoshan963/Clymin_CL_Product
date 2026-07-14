@@ -77,5 +77,15 @@ if __name__ == "__main__":
         grp += [[e["platform"], str(e["source_id"])] for e in m.get("extras", [])]
         shown.append(grp)
 
+    # TWIN/SIZE guard: a shown match must have ≤1 listing per platform (drop same-platform multipack twins).
+    from dedupe_shown_twins import clean_group
+    import glob as _glob
+    rec = {}
+    for cf in _glob.glob(os.path.join(OUT, "*_clean.json")):
+        plat = os.path.basename(cf).split("_")[0]
+        for r in json.load(open(cf)): rec[(plat, str(r.get("source_id")))] = r
+    shown = [clean_group(g, rec) for g in shown]
+    shown = [g for g in shown if len({m[0] for m in g}) >= 2]   # keep only true cross-app matches
+
     json.dump(shown, open(os.path.join(OUT, "_shown_groups.json"), "w"))
     print(f"{SUB}: clean clusters={len(cert)} + recovered sub-groups={recovered} = {len(shown)} shown groups")

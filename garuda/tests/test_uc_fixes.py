@@ -94,5 +94,14 @@ for f in glob.glob(os.path.join(ROOT, "garuda-intel", "*", "_uc4_verify.json")):
         if k in _V1 or k in _V2:
             assert ai.get(cid), f"UC4 staged anomaly {cid} ({cat}) has a verdict but blank ai_check (verdict-gap bug)"
 
+# 9) SHOWN-GROUPS twin/size invariant (2026-07-14 precision fix): a cross-app "same product" match must contain
+#    AT MOST ONE listing per platform. A same-platform extra = a multipack twin (biscuits Oreo single + "x2" 2-pack)
+#    or a redundant duplicate — either way it contaminates the match. dedupe_shown_twins enforces it in the matcher.
+for f in glob.glob(os.path.join(ROOT, "garuda-intel", "*", "*", "_shown_groups.json")):
+    for g in json.load(open(f)):
+        plats = [m[0] for m in g]
+        assert len(plats) == len(set(plats)), (
+            f"shown match with 2+ listings on one platform (twin leak) in {os.path.relpath(f, ROOT)}: {g}")
+
 print("=== ✅ UC-FIXES TESTS PASS — clone-guard · load_all deduped · UC5 consensus · UC4 collapsed · UC2+UC11 guarded · "
-      "split-label-robust · UC2/5 pack-mismatch verdict shown · UC4 verdict-gap closed ===")
+      "split-label-robust · UC2/5 pack-mismatch verdict shown · UC4 verdict-gap closed · shown-groups one-per-platform ===")
