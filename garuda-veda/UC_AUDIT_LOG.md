@@ -474,3 +474,15 @@ That immediately exposed a correctness bug:
 - GUARD: test_uc_fixes #10 (notation-agnostic _packnum + no false pack_mismatch). Re-ran UC2/UC5 + viewers all 5 cats.
 - Lesson: this is the CSV-as-foundation principle in action — a completeness column (per-app pack) surfaced a
   correctness bug that had been silently hiding real findings.
+
+## 2026-07-14 · Judge-consistency: re-judged biscuits + chips (UC10 + Pack-size) + built a permanent audit
+Found (Roshan pushed): judgment UCs (UC10, Pack-size) were inconsistent across categories — cold-drinks/biscuits/chips
+had been judged by an OLD SEQUENTIAL process (judge#1 scores all, judge#2 only scores judge#1's passers → judge#2 had
+far fewer verdicts → starved shown counts: cold-drinks UC10=2, biscuits=1, chips=5), while chocolates/tea-coffee were
+judged THIS session with both judges scoring ALL gaps in parallel (71/44). FIX: re-judged cold-drinks (earlier),
+biscuits, chips with the parallel neutral+skeptic process. New consistent shown: cold-drinks UC10 14/pack 9,
+biscuits 6/1, chips 2/3, chocolates 71/5, tea-coffee 44/14. Low biscuits/chips counts are HONEST — their gaps are
+mostly mechanical price-band + giant-brand-absence noise the double-verify correctly rejects (candidate future fix:
+UC10 price-band generation emits mechanical 0.5x/2x candidates → tighten it).
+GUARD (so it can't repeat): `garuda/src/audit_judge_consistency.py` flags any category×UC where judge#2 count < 80%
+of judge#1 (the tell of the old sequential process). Added to onboarding playbook (step 11b). All 10 combos now pass.
