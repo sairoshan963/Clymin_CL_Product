@@ -678,5 +678,397 @@
   "uc": "UC4",
   "cat": "chocolates",
   "cly_id": "ALL-00567"
+ },
+ "4ba3459771f6": {
+  "verdict": "real",
+  "why": "67% steep but <75% and MRP consistent; obscure herbal-tea brand deep clearance is plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00227"
+ },
+ "eca525165a42": {
+  "verdict": "real",
+  "why": "MRP consistent; niche health-drink clearance believable at 61%",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00572"
+ },
+ "93c35e2472a0": {
+  "verdict": "real",
+  "why": "RTD milkshake short shelf-life, clearance discounts common; MRP consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00600"
+ },
+ "f20e1d3e5099": {
+  "verdict": "real",
+  "why": "RTD milkshake short shelf-life clearance; MRP consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00616"
+ },
+ "e993c1a4ba0b": {
+  "verdict": "real",
+  "why": "small-brand instant coffee, MRP consistent, 54% plausible promo",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00174"
+ },
+ "0a6a6c6bd828": {
+  "verdict": "artifact",
+  "why": "mrp_consistent=no, discount flagged as inflated (UC5); likely fake MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00127"
+ },
+ "f5e5d5fc5e0a": {
+  "verdict": "real",
+  "why": "MRP consistent; herbal infusion clearance believable at 51%",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00242"
+ },
+ "5fae1ad8c896": {
+  "verdict": "real",
+  "why": "Zepto Cafe private-label RTD deep discounts routine; MRP consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00530"
+ },
+ "22c820adeab3": {
+  "verdict": "real",
+  "why": "MRP consistent, moderate 46% herbal infusion promo",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00245"
+ },
+ "4072d0e7d398": {
+  "verdict": "real",
+  "why": "MRP consistent; RTD latte 45% clearance plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00499"
+ },
+ "a8d8b81e00d9": {
+  "verdict": "real",
+  "why": "MRP consistent, 44% tea promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00054"
+ },
+ "69fcb6284b00": {
+  "verdict": "real",
+  "why": "MRP consistent; premium specialty tea deep promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00059"
+ },
+ "e0c246b7d7b0": {
+  "verdict": "real",
+  "why": "kombucha short shelf-life clearance; MRP consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00381"
+ },
+ "3edad56a9aa0": {
+  "verdict": "real",
+  "why": "MRP consistent; RTD iced tea 43% promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00440"
+ },
+ "f644dc3805a1": {
+  "verdict": "real",
+  "why": "MRP consistent; RTD iced tea 43% promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00466"
+ },
+ "cb9d816806aa": {
+  "verdict": "artifact",
+  "why": "mrp_consistent=no, discount flagged inflated (UC5); suspect fake MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00221"
+ },
+ "5ba676fb6728": {
+  "verdict": "real",
+  "why": "MRP consistent; cocoa powder 42% promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00301"
+ },
+ "392c0e3cd93d": {
+  "verdict": "real",
+  "why": "MRP consistent; cocoa powder 42% promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00308"
+ },
+ "8c336183604e": {
+  "verdict": "real",
+  "why": "RTD cold brew short shelf-life clearance; MRP consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00471"
+ },
+ "8d43dee5171f": {
+  "verdict": "real",
+  "why": "MRP consistent; instant coffee 40% promo normal",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00158"
+ },
+ "84afbea7d837": {
+  "verdict": "real",
+  "why": "MRP consistent; filter coffee 40% promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00256"
+ },
+ "7ac48bd6a6b3": {
+  "verdict": "real",
+  "why": "MRP consistent; hot chocolate mix 40% promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00374"
+ },
+ "7607d45d0182": {
+  "verdict": "real",
+  "why": "kombucha short shelf-life clearance; MRP consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00391"
+ },
+ "157de476a909": {
+  "verdict": "real",
+  "why": "RTD boba drink short shelf-life clearance; MRP consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00437"
+ },
+ "8327d5ae9706": {
+  "verdict": "real",
+  "why": "kombucha short shelf-life clearance; MRP consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00531"
+ },
+ "03174bda4bd9": {
+  "verdict": "real",
+  "why": "MRP consistent; matcha 38% promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00224"
+ },
+ "50cff04a5e14": {
+  "verdict": "real",
+  "why": "kombucha short shelf-life clearance; MRP consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00393"
+ },
+ "5d42abc58c37": {
+  "verdict": "real",
+  "why": "MRP consistent; kids nutrition mix 38% promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00554"
+ },
+ "582cd22ba054": {
+  "verdict": "real",
+  "why": "MRP consistent; green tea bags 37% promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00215"
+ },
+ "e008607ed0c7": {
+  "verdict": "real",
+  "why": "MRP consistent; iced tea premix 36% promo normal",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00312"
+ },
+ "9eb58e252b36": {
+  "verdict": "real",
+  "why": "MRP consistent; iced tea premix 36% promo normal",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00482"
+ },
+ "16e843d7f5ea": {
+  "verdict": "real",
+  "why": "MRP consistent; 34% mainstream tea promo normal",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00049"
+ },
+ "335e75228c28": {
+  "verdict": "real",
+  "why": "MRP consistent; 34% instant coffee promo normal",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00167"
+ },
+ "5cab618b89f9": {
+  "verdict": "real",
+  "why": "MRP consistent; 34% flavoured instant coffee promo normal",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00184"
+ },
+ "ca9f4ec476bf": {
+  "verdict": "real",
+  "why": "Pack-of-3 but 34% moderate and MRP consistent; no per-unit/pack confusion evident",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00287"
+ },
+ "69b998c8c6f6": {
+  "verdict": "real",
+  "why": "MRP consistent; 34% nutrition powder promo normal",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00355"
+ },
+ "e8b613c0be6b": {
+  "verdict": "real",
+  "why": "MRP consistent; 34% nutrition powder promo normal",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00356"
+ },
+ "083e59b93f18": {
+  "verdict": "real",
+  "why": "RTD cold coffee clearance; MRP consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00487"
+ },
+ "869ddbbcf7d5": {
+  "verdict": "real",
+  "why": "MRP consistent; 33% matcha promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00040"
+ },
+ "8d6335b7a85b": {
+  "verdict": "real",
+  "why": "MRP consistent; 33% blue pea tea promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00219"
+ },
+ "4d58511f435f": {
+  "verdict": "real",
+  "why": "MRP consistent; 33% kids nutrition mix promo plausible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00555"
+ },
+ "72b7debdfe94": {
+  "verdict": "real",
+  "why": "Same single 220ml pack, no mismatch; 67% gap (zepto 88 vs instamart 147) is a genuine like-for-like parity difference",
+  "uc": "UC2",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005897"
+ },
+ "6baa00a02609": {
+  "verdict": "artifact",
+  "why": "Pack-mismatch flag; apps list different pack sizes so 11% gap is not like-for-like",
+  "uc": "UC2",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005910"
+ },
+ "20cc75a0a068": {
+  "verdict": "artifact",
+  "why": "Pack mismatch + only 7% gap, verdict already consistent — pack noise, not real",
+  "uc": "UC2",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005928"
+ },
+ "4b25f15ca280": {
+  "verdict": "artifact",
+  "why": "Pack mismatch + 4% gap, consistent — not a real parity issue",
+  "uc": "UC2",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005606"
+ },
+ "63d391d76839": {
+  "verdict": "artifact",
+  "why": "Pack mismatch + 1% gap, consistent — noise",
+  "uc": "UC2",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005531"
+ },
+ "5c27cfc07671": {
+  "verdict": "artifact",
+  "why": "Pack mismatch + 1% gap across three apps, consistent — noise",
+  "uc": "UC2",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005871"
+ },
+ "ef6dc5401cc9": {
+  "verdict": "real",
+  "why": "Single 50g, no pack mismatch; 16% MRP disagreement (blinkit 600 vs zepto 699) is a genuine inflated-MRP finding",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005602"
+ },
+ "6a73f480a709": {
+  "verdict": "artifact",
+  "why": "Pack mismatch + only 5% MRP gap, not comparable pack sizes",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005606"
+ },
+ "701717877c1a": {
+  "verdict": "artifact",
+  "why": "0% inflation, MRPs identical (320/320) — no issue",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005362"
+ },
+ "31d4e79c3221": {
+  "verdict": "artifact",
+  "why": "0% inflation, MRPs identical (312/312) — no issue",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005531"
+ },
+ "52174fd1a396": {
+  "verdict": "artifact",
+  "why": "0% inflation, all three apps 150 — no issue",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005871"
+ },
+ "98f57ea4e115": {
+  "verdict": "artifact",
+  "why": "0% inflation, MRPs identical (230/230) — no issue",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005910"
+ },
+ "1c7134731a72": {
+  "verdict": "artifact",
+  "why": "0% inflation, MRPs identical (130/130) — no issue",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005929"
+ },
+ "b3dd6f3e62fb": {
+  "verdict": "artifact",
+  "why": "0% inflation, MRPs identical (130/130) — no issue",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005928"
+ },
+ "042c3796c00a": {
+  "verdict": "artifact",
+  "why": "0% inflation, MRPs identical (150/150) — no issue",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005856"
  }
 }

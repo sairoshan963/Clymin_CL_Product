@@ -16,7 +16,7 @@ Run: GARUDA_CATEGORY=<cat> python3 uc_price_positioning.py  → PRICE_POSITIONIN
 """
 import os, json, csv, glob, hashlib
 from collections import defaultdict
-from uc_common import load_all, size_band, ai_status2
+from uc_common import load_all, size_band, ai_status2, unit_for
 from uc_guards import rules as _rules, spread, standards_for
 
 R = _rules()
@@ -27,7 +27,7 @@ SNAP_TOL = R.get("size_snap_tol", 0.1)
 APPS = ("blinkit", "instamart", "zepto")
 RIVAL_ROWS = []   # rivals-only companion output: one row per (your product × real rival)
 
-ctx = load_all(); CAT = ctx["category"]; MULT = ctx["unit_mult"]
+ctx = load_all(); CAT = ctx["category"]; MULT = ctx["unit_mult"]   # MULT = category default; per-subcat resolved in build_sub
 # AI-VERIFY: match-check verdicts for RISKY (|vs-avg|>=40%) rows — bad-match rows get HELD (misleading # not shown)
 _MV = {}
 _mvp = os.path.join(os.path.dirname(ctx["catdir"]), "_uc1_match_verdicts.json")
@@ -53,6 +53,7 @@ def nf(p):                                                 # "regular"/blank fla
 def build_sub(sub, seg):
     global STDS
     STDS = standards_for(R, CAT, sub)                      # this subcategory's OWN standard sizes
+    _ulabel, _mult, _meas, _bands = unit_for(ctx, sub)     # per-subcat unit (tea-coffee: powders ₹/100g, RTD ₹/litre)
     prods = []
     for pr in ctx["products"]:
         if pr["subcategory"] != sub: continue
@@ -61,7 +62,7 @@ def build_sub(sub, seg):
         pr["brand"] = canon_brand(pr["brand"])
         if c.get("brand"): pr["brand"] = c["brand"]
         q = pr["pack_size"]
-        rs = {a: round(d["price"] * MULT / q, 1) for a, d in pr["apps"].items() if d["price"] and d["price"] > 0}
+        rs = {a: round(d["price"] * _mult / q, 1) for a, d in pr["apps"].items() if d["price"] and d["price"] > 0}
         if not rs: continue
         pr["_rs"] = rs; pr["_seg"] = c["type"]
         pr["_key"] = (c["type"], pr["sugar"], "multi" if pr["is_multipack"] else "single")   # NO tier
@@ -85,9 +86,9 @@ def build_sub(sub, seg):
         row = {"cly_id": pr["cly_id"], "pincode": pr["pincode"], "city": pr["city"], "snapshot_date": pr["snapshot_date"],
                "subcategory": sub, "brand": pr["brand"], "product": pr["product"], "segment": pr["_seg"],
                "flavour": pr.get("flavour"), "sugar": pr["sugar"], "format": "multipack" if pr["is_multipack"] else "single",
-               "measure": ctx["measure"],
+               "measure": _meas, "benchmark_unit": _ulabel,
                "match_level": "", "unit_size": pr["unit_size"], "pack_count": pr["pack_count"],
-               "size_band": size_band(pr["pack_size"], ctx["size_bands"])}
+               "size_band": size_band(pr["pack_size"], _bands)}
         ncmp = 0; above = []; below = []; verdict = ""
         if isp > INTRA:
             verdict = f"held: per-app price inconsistent — ₹/unit varies {isp:.1f}× (>{INTRA}) across apps — likely a bad match"
@@ -169,7 +170,7 @@ for r in all_rows:
     else:                            r["action"] = "at par with rivals — hold"
 
 cols = ["cly_id", "pincode", "city", "snapshot_date", "subcategory", "brand", "product", "segment", "flavour", "sugar",
-        "format", "measure", "match_level", "unit_size", "pack_count", "size_band"] + \
+        "format", "measure", "benchmark_unit", "match_level", "unit_size", "pack_count", "size_band"] + \
        [f"{a}_{k}" for a in APPS for k in ("price", "mrp", "rs", "rival_avg", "vs_rivals_pct", "cheapest_rival")] + \
        ["n_platforms_compared", "ai_match_check", "verdict", "action"]
 out = os.path.join(ctx["catdir"], "UC1_PRICE_BENCHMARK.csv")   # ONE per-category file (Yash's name: "UC1 Price Benchmark")
@@ -181,7 +182,8 @@ for pat in ("UC1_PRICE_BENCHMARK_ALL_*.csv", "PRICE_POSITIONING.csv"):
         os.remove(old)
 
 # C5 — LONG / CLIENT view: ONE row per product × platform (matches Yash's PRD table). Wide file above is the analyst view.
-_UNIT = ctx["unit_label"]     # benchmark unit for the column name: "litre" (drinks) / "100g" (food) — NOT the base ml/g
+# Unit columns are GENERIC (your_rs_per_unit) + an explicit benchmark_unit column per row — because a mixed-unit
+# category (tea-coffee) benchmarks powders per 100g but ready-to-drink per litre in the SAME file.
 long_rows = []
 for r in all_rows:
     if str(r.get("verdict", "")).lower().startswith("held"): continue   # held (inconsistent OR AI bad-match) → not shown to client
@@ -202,13 +204,14 @@ for r in all_rows:
             "subcategory": r["subcategory"], "brand": r["brand"], "product": r["product"], "segment": r["segment"],
             "flavour": r["flavour"], "sugar": r["sugar"], "format": r["format"], "measure": r["measure"],
             "unit_size": r["unit_size"], "pack_count": r["pack_count"], "match_level": r["match_level"],
-            "platform": a, "your_price": price, f"your_rs_per_{_UNIT}": myrs,
-            f"rival_avg_per_{_UNIT}": avg, "vs_rivals_pct": pct, "cheapest_rival": r.get(f"{a}_cheapest_rival", ""),
+            "platform": a, "your_price": price, "benchmark_unit": r.get("benchmark_unit", ""),
+            "your_rs_per_unit": myrs, "rival_avg_per_unit": avg,
+            "vs_rivals_pct": pct, "cheapest_rival": r.get(f"{a}_cheapest_rival", ""),
             "position": pos, "action": act,
         })
 lcols = ["cly_id", "pincode", "city", "snapshot_date", "subcategory", "brand", "product", "segment", "flavour",
          "sugar", "format", "measure", "unit_size", "pack_count", "match_level", "platform", "your_price",
-         f"your_rs_per_{_UNIT}", f"rival_avg_per_{_UNIT}", "vs_rivals_pct", "cheapest_rival", "position", "action"]
+         "benchmark_unit", "your_rs_per_unit", "rival_avg_per_unit", "vs_rivals_pct", "cheapest_rival", "position", "action"]
 lout = os.path.join(ctx["catdir"], "UC1_PRICE_BENCHMARK_CLIENT.csv")
 with open(lout, "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=lcols, extrasaction="ignore"); w.writeheader(); w.writerows(long_rows)

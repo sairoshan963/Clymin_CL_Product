@@ -8,7 +8,7 @@ Honest scope: POINT-IN-TIME only (who's OOS right now, on which app). The "over 
 NOTE: a not-listed app is left BLANK, never called "OOS" — we only assert OOS when in_stock=False.
 Run: GARUDA_CATEGORY=cold-drinks-juices python3 uc11_availability.py
 """
-from uc_common import load, write_csv, dump_verify
+from uc_common import load, write_csv, dump_verify, unit_for
 
 APPS = ("blinkit", "instamart", "zepto")
 ctx = load()
@@ -35,7 +35,7 @@ for pr in ctx["products"]:
         caveat = "OOS trustworthy (in stock on another app)"
     rows.append({**pr,
         "format": "multipack" if pr.get("is_multipack") else "single",   # explicit single vs pack-of-N (clarity)
-        "measure": ctx["measure"],   # ml (volume) or g (weight) — so sizes aren't bare numbers
+        "measure": unit_for(ctx, pr["subcategory"])[2],   # ml (volume) or g (weight) — so sizes aren't bare numbers
         "blinkit_stock": cell("blinkit"), "instamart_stock": cell("instamart"), "zepto_stock": cell("zepto"),
         "in_stock_on": ",".join(in_on), "out_of_stock_on": ",".join(oos_on),
         "oos_count": len(oos_on), "verdict": verdict, "data_caveat": caveat})

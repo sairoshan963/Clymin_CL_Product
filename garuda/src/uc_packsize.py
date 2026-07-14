@@ -9,7 +9,7 @@ Run: GARUDA_CATEGORY=<cat> python3 uc_packsize.py  → UC_PACKSIZE_FORMAT.csv
 """
 import os, json, glob, hashlib
 from collections import defaultdict
-from uc_common import load_all, write_csv
+from uc_common import load_all, write_csv, unit_for
 from uc_guards import rules as _rules, standards_for, thresholds_for
 
 R = _rules()
@@ -64,7 +64,7 @@ for pr in ctx["products"]:
     sb_sizes[(sub, s, b)].add(usz); sb_formats[(sub, s, b)].add(fmt)
     seg_size_brands[(sub, s)][usz].add(b); seg_fmt_brands[(sub, s)][fmt].add(b)
     if pr.get("pack_size"):
-        brand_lv[(sub, s, b)].append(min(prices) * MULT / pr["pack_size"])
+        brand_lv[(sub, s, b)].append(min(prices) * unit_for(ctx, sub)[1] / pr["pack_size"])   # per-subcat unit_mult
     brand_skus[(sub, b)] += 1
 
 def _med(xs): xs = sorted(xs); return xs[len(xs)//2] if xs else None
@@ -106,7 +106,7 @@ for sub in ctx["subs"]:
                 if len(riv) >= MIN_RIVALS:
                     miss.append(sz); riv_union |= riv
             if miss:
-                szs = " / ".join(f"{int(x)}{MEAS}" for x in sorted(miss))
+                szs = " / ".join(f"{int(x)}{unit_for(ctx, sub)[2]}" for x in sorted(miss))   # per-subcat measure (g vs ml)
                 add(sub, s, brand, "Size",
                     f"📏 Missing pack size(s) {szs} in {s.replace('-',' ').title()} — rivals sell them, you don't. Consider adding.",
                     riv_union)

@@ -578,5 +578,397 @@
   "uc": "UC4",
   "cat": "chocolates",
   "cly_id": "ALL-00567"
+ },
+ "4ba3459771f6": {
+  "verdict": "false",
+  "why": "67% implausibly high; obscure herbal brand, classic inflated/fake MRP pattern",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00227"
+ },
+ "eca525165a42": {
+  "verdict": "false",
+  "why": "61% implausibly high on niche health drink; fake MRP likely",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00572"
+ },
+ "93c35e2472a0": {
+  "verdict": "false",
+  "why": "55% too steep even for perishable milkshake; price-error/inflated MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00600"
+ },
+ "f20e1d3e5099": {
+  "verdict": "false",
+  "why": "55% too steep; same pattern as sibling Cavin's SKU, not clearly believable",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00616"
+ },
+ "e993c1a4ba0b": {
+  "verdict": "false",
+  "why": "54% on obscure flavoured instant coffee; inflated MRP pattern",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00174"
+ },
+ "0a6a6c6bd828": {
+  "verdict": "false",
+  "why": "mrp_consistent=no; discount inflated per UC5 flag",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00127"
+ },
+ "f5e5d5fc5e0a": {
+  "verdict": "false",
+  "why": "51% >50% threshold on niche herbal infusion; fake MRP suspected",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00242"
+ },
+ "5fae1ad8c896": {
+  "verdict": "real",
+  "why": "Zepto own-label fresh cold coffee; house brand + perishable clearance makes 47% plausible, mrp consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00530"
+ },
+ "22c820adeab3": {
+  "verdict": "false",
+  "why": "46% on obscure chamomile brand; implausibly high, inflated MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00245"
+ },
+ "4072d0e7d398": {
+  "verdict": "false",
+  "why": "45% high on shelf-stable matcha latte mix; not clearly believable",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00499"
+ },
+ "a8d8b81e00d9": {
+  "verdict": "false",
+  "why": "44% on obscure 'Marvel' tea; inflated MRP pattern",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00054"
+ },
+ "69fcb6284b00": {
+  "verdict": "false",
+  "why": "44% high on premium specialty tea; deep discount not credible",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00059"
+ },
+ "e0c246b7d7b0": {
+  "verdict": "false",
+  "why": "43% on niche craft kombucha; premium brands inflate MRP, too high",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00381"
+ },
+ "3edad56a9aa0": {
+  "verdict": "false",
+  "why": "43% high on shelf-stable iced tea; not clearly believable",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00440"
+ },
+ "f644dc3805a1": {
+  "verdict": "false",
+  "why": "43% high on shelf-stable iced tea; not clearly believable",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00466"
+ },
+ "cb9d816806aa": {
+  "verdict": "false",
+  "why": "mrp_consistent=no; discount inflated per UC5 flag",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00221"
+ },
+ "5ba676fb6728": {
+  "verdict": "false",
+  "why": "42% on obscure cocoa powder; inflated MRP pattern",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00301"
+ },
+ "392c0e3cd93d": {
+  "verdict": "false",
+  "why": "42% duplicate obscure cocoa SKU; inflated MRP pattern",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00308"
+ },
+ "8c336183604e": {
+  "verdict": "false",
+  "why": "41% on niche cold brew; too high, inflated MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00471"
+ },
+ "8d43dee5171f": {
+  "verdict": "false",
+  "why": "40% on lesser-known instant coffee; inflated MRP suspected",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00158"
+ },
+ "84afbea7d837": {
+  "verdict": "false",
+  "why": "40% on obscure filter coffee brand; inflated MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00256"
+ },
+ "7ac48bd6a6b3": {
+  "verdict": "false",
+  "why": "40% on niche hot-chocolate mix; inflated MRP pattern",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00374"
+ },
+ "7607d45d0182": {
+  "verdict": "false",
+  "why": "40% on niche craft kombucha; inflated MRP, too high",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00391"
+ },
+ "157de476a909": {
+  "verdict": "false",
+  "why": "40% on novelty boba drink; niche premium, inflated MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00437"
+ },
+ "8327d5ae9706": {
+  "verdict": "false",
+  "why": "40% on niche craft kombucha; inflated MRP, too high",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00531"
+ },
+ "03174bda4bd9": {
+  "verdict": "false",
+  "why": "38% on obscure superfood matcha; notoriously inflated MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00224"
+ },
+ "50cff04a5e14": {
+  "verdict": "false",
+  "why": "38% on niche kombucha; premium craft inflated MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00393"
+ },
+ "5d42abc58c37": {
+  "verdict": "false",
+  "why": "38% on obscure kids nutrition mix; inflated MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00554"
+ },
+ "582cd22ba054": {
+  "verdict": "false",
+  "why": "37% on obscure flavoured green tea bags; inflated MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00215"
+ },
+ "e008607ed0c7": {
+  "verdict": "real",
+  "why": "Wagh Bakri mainstream brand, ~36% is a plausible normal promo on premix, mrp consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00312"
+ },
+ "9eb58e252b36": {
+  "verdict": "real",
+  "why": "Wagh Bakri mainstream brand, ~36% plausible promo on premix, mrp consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00482"
+ },
+ "16e843d7f5ea": {
+  "verdict": "real",
+  "why": "Twinings mainstream, 34% is a normal q-commerce promo depth, mrp consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00049"
+ },
+ "335e75228c28": {
+  "verdict": "real",
+  "why": "Tata Coffee Gold mainstream, 34% normal promo, mrp consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00167"
+ },
+ "5cab618b89f9": {
+  "verdict": "real",
+  "why": "Tata Coffee Gold mainstream, 34% normal promo, mrp consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00184"
+ },
+ "ca9f4ec476bf": {
+  "verdict": "false",
+  "why": "'Pack of 3' combo — per-unit vs pack MRP confusion; refute",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00287"
+ },
+ "69b998c8c6f6": {
+  "verdict": "real",
+  "why": "ENSURE (Abbott) mainstream, 34% plausible promo, mrp consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00355"
+ },
+ "e8b613c0be6b": {
+  "verdict": "real",
+  "why": "Ensure (Abbott) mainstream, 34% plausible promo, mrp consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00356"
+ },
+ "083e59b93f18": {
+  "verdict": "real",
+  "why": "perishable RTD cold coffee, 34% moderate clearance depth plausible, mrp consistent",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00487"
+ },
+ "869ddbbcf7d5": {
+  "verdict": "false",
+  "why": "33% on obscure superfood matcha; inflated MRP pattern",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00040"
+ },
+ "8d6335b7a85b": {
+  "verdict": "false",
+  "why": "33% on niche novelty blue-pea tea; inflated MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00219"
+ },
+ "4d58511f435f": {
+  "verdict": "false",
+  "why": "33% on obscure kids nutrition mix; inflated MRP",
+  "uc": "UC4",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00555"
+ },
+ "72b7debdfe94": {
+  "verdict": "real",
+  "why": "Single 220ml SKU, like-for-like, no pack mismatch; 88 vs 147 = 67% gap, sizable and client-worthy price-parity find.",
+  "uc": "UC2",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005897"
+ },
+ "6baa00a02609": {
+  "verdict": "false",
+  "why": "Pack mismatch flagged + only 11% (19rs) on multipack; not like-for-like, artifact.",
+  "uc": "UC2",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005910"
+ },
+ "20cc75a0a068": {
+  "verdict": "false",
+  "why": "Pack mismatch + 7% gap; within rounding/noise, not comparable.",
+  "uc": "UC2",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005928"
+ },
+ "4b25f15ca280": {
+  "verdict": "false",
+  "why": "Pack mismatch + 4% gap; noise, not like-for-like.",
+  "uc": "UC2",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005606"
+ },
+ "63d391d76839": {
+  "verdict": "false",
+  "why": "Pack mismatch + 1% (3rs) gap; effectively consistent.",
+  "uc": "UC2",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005531"
+ },
+ "5c27cfc07671": {
+  "verdict": "false",
+  "why": "Pack mismatch + 1% (1rs) gap; rounding-level, consistent.",
+  "uc": "UC2",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005871"
+ },
+ "ef6dc5401cc9": {
+  "verdict": "real",
+  "why": "Single 50g matcha, no pack mismatch; stated MRP 600 vs 699 (16%) on same SKU = genuine MRP disagreement, one app misstating.",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005602"
+ },
+ "6a73f480a709": {
+  "verdict": "false",
+  "why": "Pack mismatch + only 5% MRP gap; not comparable, artifact.",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005606"
+ },
+ "701717877c1a": {
+  "verdict": "false",
+  "why": "0% inflation, MRP consistent (320/320); no finding.",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005362"
+ },
+ "31d4e79c3221": {
+  "verdict": "false",
+  "why": "0% inflation, MRP consistent (312/312); no finding.",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005531"
+ },
+ "52174fd1a396": {
+  "verdict": "false",
+  "why": "0% inflation, MRP consistent (150 across 3 apps); no finding.",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005871"
+ },
+ "98f57ea4e115": {
+  "verdict": "false",
+  "why": "0% inflation, MRP consistent (230/230); no finding.",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005910"
+ },
+ "1c7134731a72": {
+  "verdict": "false",
+  "why": "0% inflation, MRP consistent (130/130); no finding.",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005929"
+ },
+ "b3dd6f3e62fb": {
+  "verdict": "false",
+  "why": "0% inflation, MRP consistent (130/130); no finding.",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005928"
+ },
+ "042c3796c00a": {
+  "verdict": "false",
+  "why": "0% inflation, MRP consistent (150/150); no finding.",
+  "uc": "UC5",
+  "cat": "tea-coffee",
+  "cly_id": "CLY0005856"
  }
 }

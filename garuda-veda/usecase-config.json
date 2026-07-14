@@ -45,6 +45,18 @@
       "benchmark_unit": "100g",
       "unit_mult": 100,
       "_source": "Yash sheet 'Chocolates & Sweets' — Price benchmarking (per 100g)"
+    },
+    "tea-coffee": {
+      "yash_sheet": "Tea, Coffee & Milk Drinks",
+      "benchmark_unit": "100g",
+      "unit_mult": 100,
+      "size_bands": [100, 250, 500],
+      "_source": "Yash sheet 'Tea, Coffee & Milk Drinks' — 'Price benchmarking (per 100g / per unit)'. MIXED UNITS: powders per 100g; ready-to-drink per litre → see subcat_units.",
+      "subcat_units": {
+        "cold-coffee-iced-tea-rtd": {"benchmark_unit": "litre", "unit_mult": 1000, "size_bands": [250, 600, 1200]},
+        "milk-drinks": {"benchmark_unit": "litre", "unit_mult": 1000, "size_bands": [250, 600, 1200]}
+      },
+      "category_specific_use_cases": ["Ratings & reviews", "Premiumisation & price-ladder", "Listing-position"]
     }
   }
 }

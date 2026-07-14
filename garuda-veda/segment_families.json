@@ -351,6 +351,26 @@
   "dry-fruit-sweet": "indian-sweet",
   "protein-bar": "nutrition-bar",
   "energy-bar": "nutrition-bar",
-  "granola-cereal-bar": "nutrition-bar"
+  "granola-cereal-bar": "nutrition-bar",
+  "black-tea": "tea",
+  "tea-bags": "tea",
+  "instant-tea": "tea",
+  "green-tea": "green-herbal-tea",
+  "herbal-tea": "green-herbal-tea",
+  "white-tea": "green-herbal-tea",
+  "oolong-tea": "green-herbal-tea",
+  "instant-coffee": "coffee",
+  "filter-coffee": "coffee",
+  "coffee-beans": "coffee",
+  "coffee-premix": "coffee",
+  "decaf-coffee": "coffee",
+  "cold-coffee-rtd": "rtd-coffee-tea",
+  "iced-tea-rtd": "rtd-coffee-tea",
+  "malted-drink": "health-food-drink",
+  "adult-nutrition": "health-food-drink",
+  "kids-nutrition": "health-food-drink",
+  "hot-chocolate": "health-food-drink",
+  "milkshake-rtd": "rtd-milk",
+  "flavoured-milk-rtd": "rtd-milk"
  }
 }

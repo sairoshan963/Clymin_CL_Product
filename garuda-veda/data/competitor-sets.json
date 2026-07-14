@@ -502,15 +502,14 @@
      "Center Fresh",
      "Chupa Chups",
      "Happydent",
+     "Hubba Bubba",
      "Impact",
      "Mentos",
      "Orbit",
-     "Trident",
-     "Wrigley's Hubba Bubba"
+     "Trident"
     ],
     "candies-gum-mints::jelly-gummy": [
      "Alpenliebe",
-     "Alpenliebe Juzt Jelly",
      "CandiExotics",
      "Chupa Chups",
      "Cocon",
@@ -529,10 +528,8 @@
     "candies-gum-mints::mints": [
      "Doublemint",
      "Impact",
-     "Impact Mint",
      "Mentos",
-     "Ultra Mintz",
-     "Wrigley's Doublemint"
+     "Ultra Mintz"
     ],
     "candies-gum-mints::other": [
      "Chandan",
@@ -549,8 +546,8 @@
     "candies-gum-mints::toffee": [
      "Alpenliebe",
      "Cadbury",
-     "Cadbury Choclairs",
      "Candyman",
+     "Choclairs",
      "Fruittella",
      "Mentos",
      "Parle",
@@ -566,15 +563,13 @@
     ],
     "chocolates::candy": [
      "Cadbury",
-     "Cadbury Dairy Milk",
-     "Cadbury Gems"
+     "Gems"
     ],
     "chocolates::dark-chocolate": [
      "Amul",
      "Bournville",
-     "Cadbury Bournville",
      "Choko La",
-     "Darkins Chocolates",
+     "Darkins",
      "Didier & Frank",
      "E.Wedel",
      "Galaxy",
@@ -593,52 +588,41 @@
      "Yalla Delights"
     ],
     "chocolates::filled-chocolate": [
+     "5 Star",
      "Bounty",
      "Butlers",
      "Cadbury",
-     "Cadbury (Imported)",
-     "Cadbury 5 Star",
-     "Cadbury Dairy Milk",
-     "Cadbury Dairy Milk Silk",
-     "Cadbury Fuse",
-     "Cadbury Perk",
-     "Cadbury Temptations",
      "Delfi",
      "Deseo",
      "Dukes",
      "Fabelle",
+     "Feastables",
+     "Fuse",
      "Hanuta",
      "Hershey's",
      "Karachi Bakery",
      "Kinder",
-     "Kinder Joy",
-     "Kit-Kat",
-     "KitKat Delights",
-     "Kitkat",
+     "KitKat",
      "Lindt Lindor",
      "Loacker",
      "Loyka",
      "Mars",
      "Melted Joy",
      "Milkybar",
-     "Mr Beast",
      "Munch",
-     "Munch Max",
      "Nestle",
      "Nestle Classic",
-     "Nestle KitKat",
-     "Nestle Munch",
-     "Nestlé Munch",
      "Nova Nova",
      "Nutella",
      "Oreo",
-     "SMOOR",
+     "Perk",
      "Skinny",
      "Smoor",
      "Snickers",
      "Sunfeast",
      "Sunfeast Dark Fantasy",
      "Sunfeast Fantastik",
+     "Temptations",
      "Tiffany",
      "Twix",
      "Unibic",
@@ -646,27 +630,24 @@
     ],
     "chocolates::milk-chocolate": [
      "Cadbury",
-     "Cadbury Dairy Milk",
-     "Cadbury Dairy Milk Silk",
-     "Cadbury Temptations",
      "Choc Coin",
      "Fabelle",
      "Galaxy",
-     "Kit-Kat",
+     "KitKat",
      "Manam Chocolate",
      "Skinny",
+     "Temptations",
      "The Select Aisle"
     ],
     "chocolates::other": [
      "Beanly",
      "Choki Choki",
      "Milkybar",
-     "Open Secret PF"
+     "Open Secret"
     ],
     "chocolates::white-chocolate": [
      "Hershey's",
      "Milkybar",
-     "Nestle Milkybar",
      "The Select Aisle",
      "Yalla Delights"
     ],
@@ -681,7 +662,7 @@
     ],
     "dark-chocolates::filled-chocolate": [
      "Amul",
-     "Kit-Kat",
+     "KitKat",
      "Toblerone"
     ],
     "energy-bars::dry-fruit-sweet": [
@@ -693,7 +674,7 @@
      "Hullo",
      "Monkey Bar",
      "RiteBite",
-     "Ritebite Max Protein Roots",
+     "RiteBite Roots",
      "The Whole Truth",
      "Yoga Bar"
     ],
@@ -709,12 +690,12 @@
      "Phab",
      "Prolicious",
      "RiteBite",
-     "Ritebite Max Protein Roots",
+     "RiteBite Roots",
      "Stroom",
      "SuperYou",
      "Supply6",
      "The Whole Truth",
-     "Upnourish by Pluckk",
+     "Upnourish",
      "Yoga Bar"
     ],
     "indian-sweets::dry-fruit-sweet": [
@@ -728,7 +709,6 @@
      "Jabsons",
      "Jaggic",
      "Let's Try",
-     "PAPER BOAT",
      "Paaramparik Naturals",
      "Paper Boat",
      "Sahu Gajak Bhandar",
@@ -741,7 +721,6 @@
     "indian-sweets::indian-mithai": [
      "A2B",
      "Amul",
-     "Anand",
      "Anand Sweets",
      "Anjani Chirawa Wala",
      "Artinci",
@@ -752,7 +731,6 @@
      "Chaknow",
      "Charliee",
      "Chheda's",
-     "Chitale",
      "Chitale Bandhu",
      "Chokhi Dhani",
      "DMB Sweets",
@@ -762,22 +740,17 @@
      "From Granny",
      "GO DESi",
      "GRB",
-     "GRB Sweets",
      "Gits",
-     "Go Desi",
      "Haldiram's",
-     "Haldiram's Nagpur",
      "Heeralal's",
      "Heritage",
      "Karachi Bakery",
      "LMB",
-     "Lal",
      "Lal Sweets",
      "Let's Try",
      "MTR",
      "Modern Kitchens",
      "MomsMade",
-     "Mtr",
      "NOICE",
      "Nandini",
      "Neenu's Natural",
@@ -794,7 +767,7 @@
      "Wholicious"
     ],
     "indian-sweets::other": [
-     "Anand",
+     "Anand Sweets",
      "Asha"
     ]
    }
@@ -1698,6 +1671,302 @@
     "water-ice-cubes::sparkling-mineral-water": [
      "Aava",
      "Himalayan"
+    ]
+   }
+  },
+  "tea-coffee": {
+   "_source": "derived from verified _segments (build_competitor_sets.py)",
+   "_confirmed": false,
+   "segments": {
+    "adult-nutrition::adult-nutrition": [
+     "ENSURE",
+     "Ensure",
+     "Horlicks",
+     "Manna",
+     "Muscleblaze",
+     "Only What's needed",
+     "Optimum Nutrition",
+     "Protinex",
+     "The Whole Truth"
+    ],
+    "adult-nutrition::kids-nutrition": [
+     "Little Joys",
+     "Manna",
+     "Pediasure"
+    ],
+    "adult-nutrition::malted-drink": [
+     "Horlicks",
+     "The Divine Foods"
+    ],
+    "adult-nutrition::other": [
+     "Liquid IV",
+     "Swee10"
+    ],
+    "coffee::coffee-beans": [
+     "Blue Tokai",
+     "Home Blend",
+     "Lavazza",
+     "Ninety Two",
+     "SOWIK",
+     "The Bean Co Roasters",
+     "Toffee Coffee Roasters",
+     "Vaishnavi Estate"
+    ],
+    "coffee::filter-coffee": [
+     "Bayar's",
+     "Bili Hu Coffees",
+     "Blue Tokai",
+     "Bru",
+     "Colombian Brew Coffee",
+     "Continental",
+     "Cothas",
+     "Home Blend",
+     "Lavazza",
+     "Levista",
+     "Mathas Coffee",
+     "Narasu's",
+     "Panduranga Coffee",
+     "Tata Coffee",
+     "The Bean Co Roasters",
+     "The Divine Foods",
+     "iD"
+    ],
+    "coffee::instant-coffee": [
+     "Bevzilla",
+     "Bru",
+     "Bru Gold",
+     "Caffino",
+     "Colombian Brew Coffee",
+     "Continental",
+     "Country Bean",
+     "Davidoff",
+     "Doppio By Korebi Coffee",
+     "Impulse coffees",
+     "Kents Coffee",
+     "Levista",
+     "Mama Beans",
+     "Moccona",
+     "Movenpick",
+     "Narasu's",
+     "Nescafe",
+     "Nescafe Classic",
+     "Nescafe Gold",
+     "Nescafe Sunrise",
+     "Sleepy Owl",
+     "TATA Coffee",
+     "Tata Coffee",
+     "Tata Coffee Gold",
+     "Tchibo",
+     "Toffee Coffee Roasters",
+     "iD"
+    ],
+    "cold-coffee-iced-tea-rtd::cold-coffee-rtd": [
+     "Amul",
+     "Artisanal",
+     "Blue Tokai",
+     "Bru",
+     "Cavin's",
+     "Cothas",
+     "Kings Coffee",
+     "La Bonte",
+     "Nescafe",
+     "Nuvie",
+     "Pokka",
+     "Sleepy Owl",
+     "Starbucks",
+     "Sunbean",
+     "Tata Coffee",
+     "Tata Coffee Grand",
+     "Zepto Cafe"
+    ],
+    "cold-coffee-iced-tea-rtd::flavoured-milk-rtd": [
+     "Amul Kool Cafe",
+     "Smoodh"
+    ],
+    "cold-coffee-iced-tea-rtd::iced-tea-rtd": [
+     "Borecha",
+     "Jade Forest",
+     "Lipton",
+     "Moi Soi",
+     "Raw Pressery",
+     "Sleepy Owl",
+     "Society"
+    ],
+    "cold-coffee-iced-tea-rtd::instant-tea": [
+     "Guppy Mom's",
+     "Wagh Bakri"
+    ],
+    "drink-mixes::hot-chocolate": [
+     "Cadbury",
+     "Christopher Cocoa"
+    ],
+    "drink-mixes::kids-nutrition": [
+     "Little Joys",
+     "Pediasure",
+     "Slurrp Farm"
+    ],
+    "drink-mixes::malted-drink": [
+     "Boost",
+     "Bournvita",
+     "Cadbury Bournvita",
+     "Horlicks"
+    ],
+    "drink-mixes::other": [
+     "Mtr",
+     "Swee10"
+    ],
+    "filter-ground-coffee::coffee-beans": [
+     "Blue Tokai",
+     "Colombian Brew Coffee"
+    ],
+    "filter-ground-coffee::filter-coffee": [
+     "Bayar's Coffee",
+     "Blue Tokai",
+     "Bru",
+     "Continental",
+     "Cothas",
+     "NOICE",
+     "SUMA COFFEE",
+     "TATA Coffee",
+     "iD Fresh"
+    ],
+    "green-herbal-tea::black-tea": [
+     "Bagicha By Jay Shree Tea",
+     "Society Tea"
+    ],
+    "green-herbal-tea::green-tea": [
+     "1950 origins",
+     "Bree Matcha",
+     "Colombian Brew",
+     "Curio Lifestyle",
+     "Heapwell Superfoods",
+     "Lipton",
+     "Naturgized",
+     "Organic India",
+     "Tetley",
+     "The Tea Trove",
+     "Twinings",
+     "Vahdam",
+     "tencha"
+    ],
+    "green-herbal-tea::herbal-tea": [
+     "Blendart",
+     "Blue Tea",
+     "Lluvia",
+     "NYI Nature Yield international"
+    ],
+    "herbal-infusion::herbal-tea": [
+     "Blendart",
+     "Blue Tea",
+     "Chayam Tea",
+     "Curio Lifestyle",
+     "Kasika",
+     "Organic India"
+    ],
+    "hot-chocolate::hot-chocolate": [
+     "Cadbury",
+     "Christopher",
+     "Cocosutra",
+     "Hershey's",
+     "Mevano",
+     "The Divine Foods"
+    ],
+    "milk-drinks::adult-nutrition": [
+     "Ensure",
+     "Klean Nutrition",
+     "Protinex"
+    ],
+    "milk-drinks::flavoured-milk-rtd": [
+     "Amul",
+     "Nestle Milo"
+    ],
+    "milk-drinks::kids-nutrition": [
+     "Gritzo",
+     "Little Joys",
+     "Manna",
+     "Mevano",
+     "Nestle Lactogrow",
+     "Nestle NANGROW",
+     "PediaSure"
+    ],
+    "milk-drinks::malted-drink": [
+     "Amul Pro",
+     "Boost",
+     "Bournvita",
+     "Complan",
+     "Horlicks",
+     "Junior Horlicks",
+     "Milo",
+     "Nestle Milo"
+    ],
+    "milk-drinks::milkshake-rtd": [
+     "Boost",
+     "Cavin's",
+     "Epigamia",
+     "Hershey's",
+     "Maiva Fresh",
+     "Maiva Pro",
+     "NOICE",
+     "Phab",
+     "Ritebite Max Protein",
+     "Sunfeast",
+     "Yogabar"
+    ],
+    "milk-drinks::other": [
+     "Manna",
+     "Palm Era"
+    ],
+    "premixes::black-tea": [
+     "Society Tea",
+     "Taj Mahal",
+     "Tata Tea"
+    ],
+    "premixes::instant-tea": [
+     "Chaayos",
+     "Nestea",
+     "Wagh Bakri"
+    ],
+    "tea::black-tea": [
+     "1950 origins",
+     "3 Roses",
+     "AVT",
+     "Amyra Farms",
+     "Bagicha By Jay Shree Tea",
+     "Brooke Bond 3 Roses",
+     "Brooke Bond Red Label",
+     "Brooke Bond Taaza",
+     "Brooke Bond Taj Mahal",
+     "Chaayos",
+     "DHT",
+     "Dabur",
+     "Freshleaf",
+     "Glenburn",
+     "Kesar",
+     "Koodi Tea",
+     "Lipton",
+     "Marvel",
+     "Mathas Coffee",
+     "Red Label",
+     "Red Label Natural Care",
+     "Society",
+     "Society Tea",
+     "Taj Mahal",
+     "Tata Tea",
+     "Tata Tea Agni",
+     "Tata Tea Chakra Gold",
+     "Tata Tea Gold",
+     "Tata Tea Gold Care",
+     "Tata Tea Kanan Devan",
+     "Tata Tea Premium",
+     "Teabox",
+     "Teamonk Global",
+     "The Divine Foods",
+     "Twinings",
+     "Wagh Bakri"
+    ],
+    "tea::instant-tea": [
+     "Chai Point",
+     "Hyvita Tea"
     ]
    }
   }

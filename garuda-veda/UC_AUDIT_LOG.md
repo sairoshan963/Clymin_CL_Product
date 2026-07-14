@@ -386,3 +386,41 @@ Finished the chocolate run with NO gate skipped (Roshan: "do not miss a single g
   pipeline smoke test — it re-runs a pipeline with 2 deleted scripts (ai_recover.py, usecase_pricebench.py), the
   flat garuda-intel/soft-drinks path, and the old price_benchmark.csv name. Needs a rewrite for the category
   architecture; NOT touched tonight to avoid re-running the drinks pipeline and disturbing certified drinks data.
+
+## 2026-07-14 · SECOND autonomous new-category: TEA, COFFEE & MILK DRINKS (the "medium" one) — MIXED UNITS
+Onboarded from Yash's own "Tea, Coffee & Milk Drinks" sheet (17 UCs; ran the proven set + double-verify, same as
+other categories per Roshan). 12 buckets designed → 11 kept (kids-nutrition dropped: Zepto-only + empty scrape).
+
+### NEW capability: PER-SUBCATEGORY UNITS (the medium-difficulty wrinkle)
+This category MIXES units — powders/leaves benchmark per **100g**, ready-to-drink (cold-coffee, milkshakes) per
+**litre** — in ONE category. Yash's sheet even says "per 100g / per unit". Built it generally:
+- `usecase-config.json`: a category can now carry `subcat_units` overrides ({subcat: {benchmark_unit, unit_mult,
+  size_bands}}). tea-coffee: cold-coffee-iced-tea-rtd + milk-drinks → litre; everything else → 100g.
+- `uc_common.unit_for(ctx, subcat)` resolves (unit_label, unit_mult, measure, size_bands) per subcat, falling back
+  to the category default. Wired through UC1 (₹/unit + size_band per sub), UC2/4/5/11 (measure column per sub),
+  pack-size (unit_mult + size display per sub). Other categories unaffected (no subcat_units → category default).
+- UC1 CLIENT csv: unit columns are now GENERIC (`your_rs_per_unit`, `rival_avg_per_unit`) + an explicit
+  `benchmark_unit` column per row — because one file now holds both ₹/100g and ₹/litre rows. Verified: cold-coffee
+  rows show ₹/litre (Nescafe Iced Latte ₹294/L), tea rows ₹/100g (Red Label ₹45/100g).
+
+### RESULTS (all gated + double-verified)
+- Matcher: 122 cross-app certified (tea 23, coffee 31, green-herbal 17, cold-coffee-rtd 50, adult-nutrition 1;
+  premixes/milk-drinks 0 cross-app — strict matching, load_all UCs still cover them).
+- UC1: 611 products, 332 with rivals; 29 risky matches HELD as bad-match, 27 double-verified.
+- UC10: 44 double-verified whitespace (304 judged, 221 AI-rejected). UC4: 9 real / 32 flagged. Pack-size: 14 shown.
+  UC2: 1 real / 5 artifact. UC5: 1 real / 8 artifact. UC7: 308 rows. UC11: 122. Platform: 226.
+
+### Learnings / fixes
+- ⚠️ SCOPE: kombucha (18) reconciled to `exclude` — it's a fermented drink tracked under the DRINKS category
+  (kombucha-iced-tea subcat), NOT tea-coffee. Also excluded: Yakult (probiotic), oat/soy plant-milk, electrolytes
+  (Liquid IV), syrups/sharbat (Hershey's, Rooh Afza), sweeteners. Segmenter agents flagged these consistently.
+- ⚠️ EMPTY-BUCKET rule: kids-nutrition was Zepto-only and that scrape page was empty (2 product markers vs tea's
+  145) → 0 products anywhere → DROPPED from config (don't keep an empty bucket; it makes false preflight blockers).
+- 🐛 GUARD FIX — `audit_match_level` (test_price_positioning): its key omitted SUBCATEGORY, but UC1 matches rivals
+  only WITHIN a subcategory. Tea-coffee is the FIRST category where a segment-type spans two subcats (kids-nutrition
+  in milk-drinks + adult-nutrition; instant-tea in premixes + cold-coffee-rtd) → the guard wrongly demanded an
+  "exact" match for a cross-subcat pair the build correctly never compares (2 false violations). Fixed: added
+  subcategory to the guard's key so it mirrors the build's real matching scope. test_price_positioning now runs
+  the fix across all 5 categories = the regression guard.
+- NOTE (known limitation, not fixed): rivals are matched only within a subcategory, so a product type scattered
+  across subcat folders (kids-nutrition) won't cross-compare. Inherent to the per-subcat design; acceptable.
