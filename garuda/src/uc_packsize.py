@@ -74,7 +74,7 @@ def price_ok(sub, s, brand, rival):                                 # rival pric
     return (1/PROX) <= lr/lb <= PROX
 
 rows = []
-def add(sub, s, brand, gtype, opp, rivals):
+def add(sub, s, brand, gtype, opp, rivals, mine):
     myp = parent_of(brand)
     rv = sorted(r for r in rivals if r.lower() != brand.lower() and parent_of(r) != myp)   # true rivals, no siblings
     if len(rv) < MIN_RIVALS: return
@@ -84,6 +84,7 @@ def add(sub, s, brand, gtype, opp, rivals):
     rows.append({
         "pincode": ctx["pincode"], "city": ctx["city"], "snapshot_date": ctx["snapshot_date"],
         "subcategory": sub.replace("-", " ").title(), "brand": brand, "type": gtype,
+        "your_range": mine or "—",                              # what the brand ALREADY sells → gap = have (this) vs missing (opportunity)
         "opportunity": opp, "rivals_who_have_it": riv_txt, "rival_count": len(rv),
         "priority": "STRONG" if len(rv) >= _STRONG else "Worth checking",
         "data_caveat": "based on scraped sizes — a size we didn't capture would show as a false gap"
@@ -107,9 +108,10 @@ for sub in ctx["subs"]:
                     miss.append(sz); riv_union |= riv
             if miss:
                 szs = " / ".join(f"{int(x)}{unit_for(ctx, sub)[2]}" for x in sorted(miss))   # per-subcat measure (g vs ml)
+                _mine = " / ".join(f"{int(x)}{unit_for(ctx, sub)[2]}" for x in sorted(mine_sizes)) if mine_sizes else ""
                 add(sub, s, brand, "Size",
                     f"📏 Missing pack size(s) {szs} in {s.replace('-',' ').title()} — rivals sell them, you don't. Consider adding.",
-                    riv_union)
+                    riv_union, _mine)
             # FORMAT gap — single vs multipack that rivals offer, you don't
             mine_fmt = sb_formats[(sub, s, brand)]
             for fmt in ("single", "multipack"):
@@ -119,7 +121,7 @@ for sub in ctx["subs"]:
                     label = "on-the-go single" if fmt == "single" else "multipack / value pack"
                     add(sub, s, brand, "Format",
                         f"📦 No {label} in {s.replace('-',' ').title()} — rivals offer it, you only sell the other format.",
-                        riv)
+                        riv, ", ".join(sorted(mine_fmt)))
 
 rows.sort(key=lambda r: (0 if r["priority"] == "STRONG" else 1, r["subcategory"], r["brand"], -r["rival_count"]))
 
@@ -151,7 +153,7 @@ stage = [{"key": k, "subcategory": r["subcategory"], "brand": r["brand"], "type"
          for k, r in need_ai]
 json.dump(stage, open(os.path.join(ctx["catdir"], "_packsize_verify.json"), "w"), indent=1, ensure_ascii=False)
 
-COLS = ["pincode", "city", "snapshot_date", "subcategory", "brand", "type", "opportunity",
+COLS = ["pincode", "city", "snapshot_date", "subcategory", "brand", "type", "your_range", "opportunity",
         "rivals_who_have_it", "rival_count", "priority", "data_caveat"]
 write_csv(ctx["catdir"], "UC_PACKSIZE_FORMAT.csv", COLS, shown)
 write_csv(ctx["catdir"], "UC_PACKSIZE_FORMAT_HELD.csv", COLS + ["status", "reason"], held)
