@@ -156,5 +156,40 @@ The immediate list is the highest-ROI work: biggest trust-gain for least effort,
 
 ---
 
+## 11. Will the PM changes BREAK the working system? + safe sequence
+
+Honest headline: **the PM changes are the LOWEST-risk of all three reviews** — because most of them **aren't code at all** (decisions, framing, targeting). You can't break a codebase by choosing a buyer or freezing scope.
+
+### PM changes by blast radius
+| PM recommendation | Touches code? | Breaks system? | Why |
+|---|---|---|---|
+| Freeze scope (1 category deep) | ❌ decision | 🟢 None | Stop *adding*; existing code untouched. |
+| Pick the ONE buyer (challenger FMCG brand) | ❌ strategy | 🟢 None | Targeting decision. |
+| Kill "100%" in the demo | ❌ how you talk | 🟢 None | Change words to Yash, not the engine. |
+| Data-dependency caveat (scrape depth ⇒ share-of-shelf/OOS) | ❌ a caveat | 🟢 None | Label the limit; caution, not code. |
+| Honest accuracy number (independent gold set) | 🟡 new eval | 🟢 None functional | Eval only; engine unchanged; only the *number* changes. |
+| Brand-filtered dashboard + alerts | ✅ new surface | 🟢 None | Additive view *reading* existing outputs; pipeline untouched. |
+| Raise insight density (hide "hold/uncontested" noise) | ✅ presentation filter | 🟢 Low | Filter the *shown* set; additive. |
+| Fix the 7UP ₹199 false positive | ✅ targeted fix | 🟡 Careful | Root-cause why it slipped through so you don't hide good rows too. |
+| Time-series / append-only history | ✅ storage | 🟡 Biggest one | Every downstream reads `mapped.json`. Safe if additive (dated copies alongside, migrate readers one at a time). |
+
+### Two kinds of "break" (same rule)
+- **Real break** = a working thing stops → only the 7UP fix (if sloppy) and the history retrofit (if you rip out `mapped.json` before readers migrate). Both avoidable.
+- **Truth break** (intentional wins): the "100%" drops to the real number; the "14 categories" story shrinks to focused depth. Honesty + focus, not damage.
+
+**Key difference from the engineer/agent reviews:** those touched the core matching + eval *spine* (higher risk). The PM changes are mostly *around* the engine — decisions, a dashboard, framing, filtering. Lower blast radius.
+
+### Safe sequence
+1. **Decisions first (zero risk, today):** freeze scope · pick the buyer · rewrite the demo line (drop "100%").
+2. **Independent gold set** — measure the real number (eval only).
+3. **Fix the 7UP FP** — root-cause + add a `lessons_test` assertion so it can't return.
+4. **Append-only history — additive** — dated snapshots *alongside* the current overwrite; keep `mapped.json` working; migrate UC readers one by one; remove the overwrite only once all readers point at the dated store.
+5. **Insight-density filter** — hide noise in the *shown* view (keep raw).
+6. **Dashboard last** — a new surface over the now-honest, now-historical data.
+
+> **Golden rule (all three reviews):** additive alongside → compare → switch. Never remove the working path until the replacement beats it on the gold set.
+
+---
+
 ## The bottom line
 Talented baby with world-class instincts + rare honesty — who mistook the hardest, most-unfinished problem (provable automated accuracy at scale) for the finished one. Pour the real foundation (honest measurement → history → automation), climb one rung at a time, and the discipline you already have makes this a real company.

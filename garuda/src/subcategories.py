@@ -49,6 +49,17 @@ def _ze_choc(n): return os.path.join(DATA_ROOT, "zepto_56001", "sweet-cravings",
 def _choc(bl, ins, ze):
     return {"category": "chocolates", "blinkit_dir": _bl_choc(bl), "instamart_dir": _in_choc(ins), "zepto_file": _ze_choc(ze)}
 
+# --- TEA, COFFEE & MILK DRINKS category (2026-07-13). MIXED UNITS (Yash sheet "per 100g / per unit"):
+#     powders (tea/coffee/green/mixes/nutrition) = ₹/100g; ready-to-drink (cold-coffee/iced-tea, milk-drinks/
+#     shakes) = ₹/litre → per-subcat units in usecase-config. Blinkit tea-coffee-milk-drinks/*, Instamart
+#     snacks-drinks/tea-coffee-and-milk-drinks/*, Zepto tea-coffee-more_*.html. EXCLUDE merchandising overlaps
+#     (premium, top-deals, top-picks, imported, regional-favourites, zepto-cafe, syrups-mixes, cookies-and-rusks). ---
+def _bl_tc(f): return os.path.join(DATA_ROOT, "Blinkit_raw_responses_560001", "raw_responsessssssss", "tea-coffee-milk-drinks", f) if f else None
+def _in_tc(f): return os.path.join(DATA_ROOT, "Instamart_raw_responses_560001", "raw_responses", "snacks-drinks", "tea-coffee-and-milk-drinks", f) if f else None
+def _ze_tc(n): return os.path.join(DATA_ROOT, "zepto_56001", "tea-coffee-more", f"tea-coffee-more_{n}.html") if n else None
+def _tc(bl, ins, ze):
+    return {"category": "tea-coffee", "blinkit_dir": _bl_tc(bl), "instamart_dir": _in_tc(ins), "zepto_file": _ze_tc(ze)}
+
 # Subcategories of Cold Drinks & Juices (folder names aligned across platforms;
 # None = that platform doesn't have this subcategory → extractor yields empty, pipeline uses fewer platforms).
 # The 14 REAL product buckets. Merchandising/overlap shelves are deliberately EXCLUDED (they'd double-count
@@ -88,6 +99,19 @@ CONFIG = {
     "candies-gum-mints":    _choc("candies-gum",       None,                      "candies-gums-mints"),
     "indian-sweets":        _choc("indian-sweets",     "sweet-corner",            "indian-mithai"),
     "energy-bars":          _choc("energy-bars",       None,                      None),
+    # --- TEA, COFFEE & MILK DRINKS (2026-07-13) — 12 real buckets; powders ₹/100g, RTD ₹/litre (per-subcat units) ---
+    "tea":                  _tc("tea",                 "tea",                     "tea"),
+    "coffee":               _tc("coffee",              "instant-coffee",          "coffee"),
+    "green-herbal-tea":     _tc("green-tea",           "green-herbal-tea",        "green-herbal-tea"),
+    "herbal-infusion":      _tc("herbal-infusion",     None,                      None),
+    "filter-ground-coffee": _tc(None,                  "filter-ground-coffee",    None),
+    "drink-mixes":          _tc(None,                  "drink-mixes",             "drink-mixes"),
+    "premixes":             _tc("bags-premixes",       "premixes",                None),
+    "adult-nutrition":      _tc(None,                  "adult-nutrition",         "adult-nutrition"),
+    # kids-nutrition DROPPED — only on Zepto, and that scrape page is empty (0 products) → no data anywhere (2026-07-13)
+    "hot-chocolate":        _tc("hot-chocolate",       None,                      None),
+    "cold-coffee-iced-tea-rtd": _tc("cold-coffee-ice-tea", "cold-coffee",         "cold-coffee-iced-tea"),
+    "milk-drinks":          _tc("milk-drinks",         "milkshake-smoothie",      None),
 }
 
 def cfg():

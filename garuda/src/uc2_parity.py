@@ -6,7 +6,7 @@ Runs on CERTIFIED matches only (inherits the match's trust). OOS apps excluded, 
 Run: GARUDA_CATEGORY=cold-drinks-juices python3 uc2_parity.py
 """
 import json, os
-from uc_common import load, price_view, write_csv, ai_verdict, ai_verdict2, ai_status2
+from uc_common import load, price_view, write_csv, ai_verdict, ai_verdict2, ai_status2, unit_for
 from uc_guards import thresholds_for
 
 ctx = load()
@@ -31,7 +31,7 @@ for pr in ctx["products"]:
     if ai == "artifact": note = ("⚠ AI: likely bad match / pack mixup — do not trust this gap. " + note).strip()
     rows.append({**pr,
         "format": "multipack" if pr.get("is_multipack") else "single",   # explicit single vs pack-of-N (clarity)
-        "measure": ctx["measure"],   # ml (volume) or g (weight) — so sizes aren't bare numbers
+        "measure": unit_for(ctx, pr["subcategory"])[2],   # ml (volume) or g (weight) — so sizes aren't bare numbers
         "blinkit": valid.get("blinkit", ""), "instamart": valid.get("instamart", ""), "zepto": valid.get("zepto", ""),
         "cheapest_app": lo_p, "gap_rs": gap_rs, "gap_pct": gap_pct, "verdict": verdict,
         "out_of_stock_on": ",".join(oos), "flag": flag, "ai_check": ai,

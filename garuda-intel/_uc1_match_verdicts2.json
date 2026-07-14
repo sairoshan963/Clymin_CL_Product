@@ -624,5 +624,341 @@
   "reason": "jaggery sattu dry-fruit laddu vs jaggery besan laddu + jaggery coconut laddu + jaggery burfi; coherent jaggery dense-sweet basket, mostly laddu",
   "cat": "chocolates",
   "cly_id": "ALL-00608"
+ },
+ "142c23f971b2": {
+  "verdict": "false",
+  "reason": "malted women's mix vs 2 Protinex protein supplements (category tags); cross-type, thin",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00351"
+ },
+ "5495bb07a5f7": {
+  "verdict": "false",
+  "reason": "single rival, and it is Protinex Diabetes-Care specialty vs general Ensure",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00359"
+ },
+ "abfca769ef7e": {
+  "verdict": "false",
+  "reason": "only 2 mixed rivals (diabetes + regular malt); heterogeneous adult-nutrition, gap likely tier not match",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00360"
+ },
+ "92b08839b5f4": {
+  "verdict": "real",
+  "reason": "7 exact instant-coffee rivals; same segment, premium is small-pack effect not mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00099"
+ },
+ "412788aef799": {
+  "verdict": "real",
+  "reason": "7 exact filter-coffee (chicory-blend) rivals; unmistakably same product",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00103"
+ },
+ "0bf5378d0117": {
+  "verdict": "real",
+  "reason": "2 exact premium freeze-dried rivals (Bru Gold, Nescafe Gold) match Davidoff premium tier",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00111"
+ },
+ "9aecfd206cf0": {
+  "verdict": "real",
+  "reason": "5 exact premium instant-coffee rivals; imported-premium gap is real positioning",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00112"
+ },
+ "f3c8c9bf0a42": {
+  "verdict": "real",
+  "reason": "5 exact premium instant-coffee rivals; same segment",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00117"
+ },
+ "a8eeb996fda9": {
+  "verdict": "false",
+  "reason": "single rival drives average",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00119"
+ },
+ "ade3f9080e5a": {
+  "verdict": "real",
+  "reason": "5 exact instant-coffee rivals; cheaper positioning real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00127"
+ },
+ "b9d51ca37477": {
+  "verdict": "false",
+  "reason": "single rival Nescafe Classic (mainstream) vs Davidoff premium; tier mismatch + 1 rival",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00134"
+ },
+ "1d368d4f2271": {
+  "verdict": "false",
+  "reason": "single rival drives average",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00161"
+ },
+ "4eb42a816fda": {
+  "verdict": "false",
+  "reason": "100% premium ground vs 2 cheap chicory-blend filter coffees; type/tier mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00162"
+ },
+ "6eaf89a3c9a3": {
+  "verdict": "real",
+  "reason": "7 premium instant-coffee rivals; same segment (category tags but consistent)",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00163"
+ },
+ "d84077558b49": {
+  "verdict": "false",
+  "reason": "premium Italian 100% roast vs 2 cheap South-Indian filter-kaapi; type mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00172"
+ },
+ "6a2753b54bcc": {
+  "verdict": "false",
+  "reason": "single category rival; flavoured choco-hazelnut vs plain Nescafe",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00183"
+ },
+ "44d6546e5c9b": {
+  "verdict": "false",
+  "reason": "single rival (cheap Amul Kool can) drives 93% gap; tier/type mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00397"
+ },
+ "4870d7c2bd36": {
+  "verdict": "false",
+  "reason": "single rival Amul Kool drives 93% gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00419"
+ },
+ "390d7b31d7b9": {
+  "verdict": "false",
+  "reason": "single rival Amul Kool drives gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00420"
+ },
+ "43c1a1a2efd4": {
+  "verdict": "real",
+  "reason": "3 same-type flavoured milk RTD cold coffee rivals; premium gap plausible",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00439"
+ },
+ "63b7ed091006": {
+  "verdict": "real",
+  "reason": "2 premium RTD cold-coffee-can rivals (Sleepy Owl); same specialty type",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00452"
+ },
+ "c168250d467b": {
+  "verdict": "false",
+  "reason": "single rival Amul Kool drives 93% gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00455"
+ },
+ "9caa3f75ebb8": {
+  "verdict": "false",
+  "reason": "single rival Amul Kool drives gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00456"
+ },
+ "69847a564757": {
+  "verdict": "false",
+  "reason": "single rival; black unsweetened cold-brew vs milk frappe; type mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00471"
+ },
+ "4b731370cf5a": {
+  "verdict": "real",
+  "reason": "6 RTD cold-coffee rivals; well-populated same type",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00493"
+ },
+ "25c89c7685c5": {
+  "verdict": "real",
+  "reason": "3 exact RTD cold-coffee rivals; same type",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00498"
+ },
+ "b61713ed2422": {
+  "verdict": "real",
+  "reason": "5 RTD cold-coffee rivals; Amul budget positioning is real not mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00507"
+ },
+ "7d22c7bd4ea0": {
+  "verdict": "real",
+  "reason": "8 RTD cold-coffee rivals; same type",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00512"
+ },
+ "bf7579f956f6": {
+  "verdict": "false",
+  "reason": "women's nutrition mix vs kids Boost/Bournvita malted; type mismatch, 2 category rivals",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00288"
+ },
+ "0a713f8fc0ac": {
+  "verdict": "real",
+  "reason": "2 exact green-tea rivals; homogeneous product, premium whole-leaf gap plausible",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00218"
+ },
+ "bf3d7a1587b4": {
+  "verdict": "real",
+  "reason": "3 exact green-tea rivals; mainstream-cheap positioning real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00220"
+ },
+ "1834afe0037a": {
+  "verdict": "false",
+  "reason": "herbal-tea catch-all: chamomile vs blue-pea vs stamina blend, 2 disparate rivals",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00225"
+ },
+ "5844637371f0": {
+  "verdict": "false",
+  "reason": "single rival, premium saffron kehwa vs mainstream Lipton; mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00226"
+ },
+ "8665cbb03cc9": {
+  "verdict": "false",
+  "reason": "single rival; premium saffron kehwa vs mainstream Lipton",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00230"
+ },
+ "dd9d8dae7d4f": {
+  "verdict": "false",
+  "reason": "single category rival drives -49% gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00235"
+ },
+ "2dda1983fdaf": {
+  "verdict": "false",
+  "reason": "single category rival drives gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00236"
+ },
+ "00db1d76f1c0": {
+  "verdict": "false",
+  "reason": "single rival; premium tulsi vs mainstream Tetley, +84% tier gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00239"
+ },
+ "5de3d1a13120": {
+  "verdict": "false",
+  "reason": "2 single-brand Tetley Slim-Care rivals; imported premium vs mass, tier gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00240"
+ },
+ "1ec6bf52749c": {
+  "verdict": "false",
+  "reason": "single sibling rival (Nangrow); huge gap between two Nestle stages signals mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00543"
+ },
+ "2575daf86b68": {
+  "verdict": "false",
+  "reason": "single sibling rival (Lactogrow); +76% between two Nestle products, mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00550"
+ },
+ "c160feb930c4": {
+  "verdict": "false",
+  "reason": "single rival; maternal Mother's Plus vs kids Junior Horlicks; type mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00557"
+ },
+ "f4ffc5642a03": {
+  "verdict": "false",
+  "reason": "single rival; kids vs maternal, type mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00574"
+ },
+ "73b52e6401a7": {
+  "verdict": "real",
+  "reason": "3 exact chocolate malted-drink rivals; same type, cheaper positioning real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00578"
+ },
+ "4bf4dddb0263": {
+  "verdict": "false",
+  "reason": "single category rival drives +48% gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00310"
+ },
+ "72a206c43322": {
+  "verdict": "real",
+  "reason": "9 exact black-tea rivals; well-populated same segment",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00009"
+ },
+ "7084aa317177": {
+  "verdict": "real",
+  "reason": "3 exact black-tea rivals; small-pack premium not mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00013"
+ },
+ "c19ca91c76ae": {
+  "verdict": "real",
+  "reason": "12 exact black-tea rivals; clearly same product",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00021"
+ },
+ "192e55143d09": {
+  "verdict": "real",
+  "reason": "3 exact black-tea rivals; premium Taj Mahal positioning real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00022"
+ },
+ "644c589564ad": {
+  "verdict": "real",
+  "reason": "5 exact black-tea rivals incl Darjeeling; premium positioning real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00039"
+ },
+ "eeb68a7d87b2": {
+  "verdict": "real",
+  "reason": "12 exact black-tea rivals; same segment",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00049"
+ },
+ "ebb80dd8f3df": {
+  "verdict": "real",
+  "reason": "12 exact black-tea rivals; well-populated",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00065"
+ },
+ "cf3d08c99558": {
+  "verdict": "real",
+  "reason": "12 exact black-tea rivals; well-populated",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00070"
+ },
+ "0d52c198fc4d": {
+  "verdict": "real",
+  "reason": "12 exact black-tea rivals; well-populated",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00079"
+ },
+ "015400a5a5be": {
+  "verdict": "real",
+  "reason": "12 exact black-tea rivals; ayurvedic-variant premium is real positioning",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00081"
+ },
+ "c0821a2b4b9b": {
+  "verdict": "false",
+  "reason": "single rival; premium Darjeeling long-leaf vs Assam CTC, +72% mismatch",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00090"
+ },
+ "a877ff7bf818": {
+  "verdict": "real",
+  "reason": "12 exact black-tea rivals; well-populated",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00097"
  }
 }

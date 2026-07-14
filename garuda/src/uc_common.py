@@ -94,6 +94,7 @@ def load(category=None):
         "category": CATEGORY, "subs": SUBS, "unit_label": _UCFG[CATEGORY]["benchmark_unit"],
         "measure": measure_of(_UCFG[CATEGORY]["benchmark_unit"]),
         "unit_mult": _UCFG[CATEGORY]["unit_mult"], "size_bands": _UCFG[CATEGORY].get("size_bands", []),
+        "subcat_units": _UCFG[CATEGORY].get("subcat_units", {}),   # per-subcat unit overrides (mixed-unit categories, e.g. tea-coffee)
         "catdir": CATDIR,
         "pincode": PINCODE, "city": CITY, "snapshot_date": SNAPSHOT_DATE, "products": products,
     }
@@ -172,6 +173,7 @@ def load_all(category=None):
         "category": CATEGORY, "subs": SUBS, "unit_label": _UCFG[CATEGORY]["benchmark_unit"],
         "measure": measure_of(_UCFG[CATEGORY]["benchmark_unit"]),
         "unit_mult": _UCFG[CATEGORY]["unit_mult"], "size_bands": _UCFG[CATEGORY].get("size_bands", []),
+        "subcat_units": _UCFG[CATEGORY].get("subcat_units", {}),   # per-subcat unit overrides (mixed-unit categories, e.g. tea-coffee)
         "catdir": CATDIR, "pincode": PINCODE, "city": CITY, "snapshot_date": SNAPSHOT_DATE, "products": products,
     }
 
@@ -233,6 +235,15 @@ def measure_of(unit_label):
     """The base measure a size is counted in — derived from the category's benchmark_unit
     (litre/ml → 'ml' for volume; 100g/kg/g → 'g' for weight). Category rule, not per-product."""
     return "ml" if "l" in (unit_label or "").lower() else "g"
+
+def unit_for(ctx, subcat):
+    """Resolve the benchmark unit for a SUBCATEGORY (handles mixed-unit categories like tea-coffee, where
+    powders are ₹/100g but ready-to-drink is ₹/litre). Returns (unit_label, unit_mult, measure, size_bands).
+    Falls back to the category default when the subcat has no override."""
+    o = ctx.get("subcat_units", {}).get(subcat)
+    if o:
+        return o["benchmark_unit"], o["unit_mult"], measure_of(o["benchmark_unit"]), o.get("size_bands", ctx["size_bands"])
+    return ctx["unit_label"], ctx["unit_mult"], ctx["measure"], ctx["size_bands"]
 
 def size_band(size, cuts):
     """Bucket a total pack size into a like-for-like band label from tunable cutpoints."""

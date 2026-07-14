@@ -676,5 +676,341 @@
   "reason": "jaggery sattu laddu vs jaggery burfi/besan-laddu/coconut-laddu, all jaggery indian mithai",
   "cat": "chocolates",
   "cly_id": "ALL-00608"
+ },
+ "142c23f971b2": {
+  "verdict": "bad-match",
+  "reason": "Horlicks Women's Plus is a malt-based women's health drink; rivals are all Protinex protein supplements - different formulation/use, gap is a mismatch artifact not clean positioning",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00351"
+ },
+ "5495bb07a5f7": {
+  "verdict": "legit",
+  "reason": "Ensure and Protinex are both premium complete adult-nutrition drink mixes; same form, +46% is real positioning",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00359"
+ },
+ "abfca769ef7e": {
+  "verdict": "legit",
+  "reason": "Ensure Diabetes vs Horlicks Diabetes Plus + Protinex - all diabetes/adult nutrition powder drink mixes, coherent, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00360"
+ },
+ "92b08839b5f4": {
+  "verdict": "legit",
+  "reason": "Bru instant vs all instant-coffee rivals; same form, Bru priced premium, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00099"
+ },
+ "412788aef799": {
+  "verdict": "legit",
+  "reason": "Cothas filter coffee vs all filter-coffee (coffee+chicory) rivals; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00103"
+ },
+ "0bf5378d0117": {
+  "verdict": "legit",
+  "reason": "Davidoff Premium vs Bru Gold + Nescafe Gold freeze-dried; all premium instant, real premium gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00111"
+ },
+ "9aecfd206cf0": {
+  "verdict": "legit",
+  "reason": "Moccona vs premium instant coffees (Movenpick/Davidoff/Nescafe Gold/Bru Gold); same form, real premium gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00112"
+ },
+ "f3c8c9bf0a42": {
+  "verdict": "legit",
+  "reason": "Impulse espresso instant vs premium instant coffee rivals; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00117"
+ },
+ "a8eeb996fda9": {
+  "verdict": "legit",
+  "reason": "Lavazza vs Bili Hu - both pure roasted ground coffee; same form, imported-premium gap is real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00119"
+ },
+ "ade3f9080e5a": {
+  "verdict": "legit",
+  "reason": "Continental Xtra vs all instant coffee rivals; same form, Continental cheaper, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00127"
+ },
+ "b9d51ca37477": {
+  "verdict": "legit",
+  "reason": "Davidoff Espresso vs Nescafe Classic, both 45g instant; same form/size, +91% premium vs mass is real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00134"
+ },
+ "1d368d4f2271": {
+  "verdict": "legit",
+  "reason": "Bili Hu vs Lavazza - both pure roasted ground coffee (reverse of 119); same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00161"
+ },
+ "4eb42a816fda": {
+  "verdict": "legit",
+  "reason": "Colombian Brew pure ground vs Cothas/Tata filter (chicory blends); all ground filter coffee, gap = pure vs chicory, real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00162"
+ },
+ "6eaf89a3c9a3": {
+  "verdict": "legit",
+  "reason": "Impulse Mocha instant vs premium instant coffee rivals; same instant-coffee form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00163"
+ },
+ "d84077558b49": {
+  "verdict": "legit",
+  "reason": "Lavazza vs Narasu's + Divine Foods filter coffee; all ground filter coffee, imported premium gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00172"
+ },
+ "6a2753b54bcc": {
+  "verdict": "legit",
+  "reason": "Caffino vs Nescafe Sunrise, both instant coffee; same form, Caffino cheaper, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00183"
+ },
+ "44d6546e5c9b": {
+  "verdict": "legit",
+  "reason": "Nescafe Cafe Style vs Amul Kool - both canned RTD cold coffee; same form, Amul budget vs Nescafe premium is a real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00397"
+ },
+ "4870d7c2bd36": {
+  "verdict": "legit",
+  "reason": "Nescafe Classic Latte vs Amul Kool RTD cold coffee; same form, real budget-vs-premium gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00419"
+ },
+ "390d7b31d7b9": {
+  "verdict": "legit",
+  "reason": "Nescafe pack of 3 vs Amul RTD cold coffee; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00420"
+ },
+ "43c1a1a2efd4": {
+  "verdict": "legit",
+  "reason": "Sleepy Owl vs Nescafe Cafe Style - both RTD cold coffee; same form, premium cold brew gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00439"
+ },
+ "63b7ed091006": {
+  "verdict": "legit",
+  "reason": "Blue Tokai vs Sleepy Owl - both premium RTD cold coffee cans; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00452"
+ },
+ "c168250d467b": {
+  "verdict": "legit",
+  "reason": "Nescafe Caramel Latte vs Amul Kool RTD cold coffee; same form, real budget-vs-premium gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00455"
+ },
+ "9caa3f75ebb8": {
+  "verdict": "legit",
+  "reason": "Nescafe Caramel pack of 3 vs Amul RTD cold coffee; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00456"
+ },
+ "69847a564757": {
+  "verdict": "legit",
+  "reason": "Sunbean cold brew vs Nescafe iced frappe - both RTD coffee; premium artisanal gap is real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00471"
+ },
+ "4b731370cf5a": {
+  "verdict": "legit",
+  "reason": "Tata Grand Belgian Choc vs Cavin's + Nescafe RTD cold coffee; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00493"
+ },
+ "25c89c7685c5": {
+  "verdict": "legit",
+  "reason": "Artisanal frappe vs Bru/Nescafe/Cavin's RTD cold coffee; same form, premium gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00498"
+ },
+ "b61713ed2422": {
+  "verdict": "legit",
+  "reason": "Amul Kool vs Nescafe Cafe Style RTD cold coffee (reverse of 397); same form, Amul budget, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00507"
+ },
+ "7d22c7bd4ea0": {
+  "verdict": "legit",
+  "reason": "Tata Grand French Vanilla vs Nescafe + Cavin's RTD cold coffee; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00512"
+ },
+ "bf7579f956f6": {
+  "verdict": "legit",
+  "reason": "Horlicks Women's Plus vs Boost + Bournvita - all malted health drink powders; same form, premium gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00288"
+ },
+ "0a713f8fc0ac": {
+  "verdict": "legit",
+  "reason": "Naturgized vs Lipton + Tetley green tea; all green tea, whole-leaf premium gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00218"
+ },
+ "bf3d7a1587b4": {
+  "verdict": "legit",
+  "reason": "Tetley Immune vs Lipton/Naturgized/Organic India green teas; all green tea, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00220"
+ },
+ "1834afe0037a": {
+  "verdict": "legit",
+  "reason": "Blendart chamomile vs Lluvia blue pea + NYI herbal - all caffeine-free herbal infusions; same segment, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00225"
+ },
+ "5844637371f0": {
+  "verdict": "bad-match",
+  "reason": "Lipton plain green tea's sole rival is a saffron Kehwa specialty (Curio Zafrani) - saffron categorically changes price basis, not a comparable plain green tea; HOLD",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00226"
+ },
+ "8665cbb03cc9": {
+  "verdict": "bad-match",
+  "reason": "Curio saffron Kehwa vs plain Lipton green tea only; saffron premium specialty is not comparable to plain green tea, extreme is a product-specialness artifact",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00230"
+ },
+ "dd9d8dae7d4f": {
+  "verdict": "legit",
+  "reason": "Tetley Slim Care vs Twinings - both green tea bags; same form, imported premium gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00235"
+ },
+ "2dda1983fdaf": {
+  "verdict": "legit",
+  "reason": "Tetley Slim Care vs Twinings green tea bags; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00236"
+ },
+ "00db1d76f1c0": {
+  "verdict": "legit",
+  "reason": "Organic India tulsi green vs Tetley Immune green - both functional green teas; same form, premium gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00239"
+ },
+ "5de3d1a13120": {
+  "verdict": "legit",
+  "reason": "Twinings pure green vs Tetley Slim Care green tea bags; same form, imported premium gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00240"
+ },
+ "1ec6bf52749c": {
+  "verdict": "legit",
+  "reason": "Nestle Lactogrow vs Nangrow - both Nestle growing-up kids milk; same type, different age-stage pricing is real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00543"
+ },
+ "2575daf86b68": {
+  "verdict": "legit",
+  "reason": "Nestle Nangrow vs Lactogrow (reverse); same kids-nutrition type, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00550"
+ },
+ "c160feb930c4": {
+  "verdict": "legit",
+  "reason": "Horlicks Mother's Plus vs Junior Horlicks - both Horlicks malted drink mixes; same form, maternal premium gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00557"
+ },
+ "f4ffc5642a03": {
+  "verdict": "legit",
+  "reason": "Junior Horlicks vs Mother's Plus (reverse); same malted drink mix form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00574"
+ },
+ "73b52e6401a7": {
+  "verdict": "legit",
+  "reason": "Amul Pro vs Bournvita/Complan/Boost - all chocolate malted health drinks; same form, Amul cheaper, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00578"
+ },
+ "4bf4dddb0263": {
+  "verdict": "legit",
+  "reason": "Nestea vs Wagh Bakri - both ice tea premix powders; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00310"
+ },
+ "72a206c43322": {
+  "verdict": "legit",
+  "reason": "Kanan Devan vs large set of black teas; all black tea, economy tier cheaper, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00009"
+ },
+ "7084aa317177": {
+  "verdict": "legit",
+  "reason": "3 Roses Top Star vs Red Label/Taj Mahal/Tata Gold black teas; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00013"
+ },
+ "c19ca91c76ae": {
+  "verdict": "legit",
+  "reason": "3 Roses Dust vs broad black-tea set; all black tea, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00021"
+ },
+ "192e55143d09": {
+  "verdict": "legit",
+  "reason": "Taj Mahal vs Red Label/Tata Gold/Premium black teas; same form, premium gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00022"
+ },
+ "644c589564ad": {
+  "verdict": "legit",
+  "reason": "Glenburn Darjeeling vs Taj Mahal/Twinings/other black teas; all black tea, premium Darjeeling gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00039"
+ },
+ "eeb68a7d87b2": {
+  "verdict": "legit",
+  "reason": "Twinings Assam CTC vs broad black-tea set; same form, imported premium gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00049"
+ },
+ "ebb80dd8f3df": {
+  "verdict": "legit",
+  "reason": "Taj Mahal vs Society/Wagh Bakri/Tata/Red Label black teas; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00065"
+ },
+ "cf3d08c99558": {
+  "verdict": "legit",
+  "reason": "3 Roses Dust vs broad black-tea set; all black tea, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00070"
+ },
+ "0d52c198fc4d": {
+  "verdict": "legit",
+  "reason": "3 Roses Dust 250g vs broad black-tea set; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00079"
+ },
+ "015400a5a5be": {
+  "verdict": "legit",
+  "reason": "Red Label Natural Care vs broad black-tea set; ayurvedic black tea still black tea, premium gap real, many rivals",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00081"
+ },
+ "c0821a2b4b9b": {
+  "verdict": "legit",
+  "reason": "Lipton Darjeeling long-leaf vs Twinings Assam CTC; both black tea leaf, orthodox premium gap real",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00090"
+ },
+ "a877ff7bf818": {
+  "verdict": "legit",
+  "reason": "3 Roses Dust 500g vs broad black-tea set; same form, real gap",
+  "cat": "tea-coffee",
+  "cly_id": "ALL-00097"
  }
 }

@@ -125,7 +125,11 @@ def audit_match_level(rows):
     # a correct "category" row (Gatorade lemon-zero vs Fast&Up orange-zero). Include sugar in the key.
     # key mirrors the BUILD's exact-peer filter: same segment + size + format + sugar + TIER (mass≠premium).
     # (omitting tier gave a false positive: Bru mass vs Sleepy Owl premium cold-coffee flagged as should-be-exact.)
-    def k(r): return (str(r.get("brand", "")).lower(), r.get("segment"), r.get("unit_size"), r.get("pack_count"), r.get("format"), r.get("sugar"), r.get("tier"))
+    # NOTE: include SUBCATEGORY — UC1 matches rivals only WITHIN a subcategory (build_sub loops per-sub), so the
+    # guard must too. Without it, a segment-type that spans two subcats (tea-coffee: kids-nutrition in milk-drinks
+    # AND adult-nutrition; instant-tea in premixes AND cold-coffee-rtd) yields a false "should be exact" for a pair
+    # the build correctly never compares (2026-07-14). Key mirrors the build's exact-peer scope.
+    def k(r): return (str(r.get("brand", "")).lower(), r.get("subcategory"), r.get("segment"), r.get("unit_size"), r.get("pack_count"), r.get("format"), r.get("sugar"), r.get("tier"))
     idx = {}
     for r in rows:
         idx.setdefault(k(r), set()).add(_norm_flav(r))
@@ -136,7 +140,7 @@ def audit_match_level(rows):
             cell = r.get(f"{a}_cheapest_rival", "")
             if not cell: continue
             rb = re.sub(r"\s*[\d.]+\s*$", "", cell).strip().lower()
-            rk = (rb, r.get("segment"), r.get("unit_size"), r.get("pack_count"), r.get("format"), r.get("sugar"), r.get("tier"))
+            rk = (rb, r.get("subcategory"), r.get("segment"), r.get("unit_size"), r.get("pack_count"), r.get("format"), r.get("sugar"), r.get("tier"))
             if _norm_flav(r) in idx.get(rk, set()):
                 bad.append(f"{r.get('cly_id')} {a}: 'category' but rival {rb} shares flavour '{_norm_flav(r)}' at same size — should be exact")
     return bad

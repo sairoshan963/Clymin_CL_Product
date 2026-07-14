@@ -10,7 +10,7 @@ never blame an app that may be at the correct MRP. Every flagged/unresolved row 
 Run: GARUDA_CATEGORY=cold-drinks-juices python3 uc5_mrp.py
 """
 from collections import Counter
-from uc_common import load, write_csv, dump_verify, ai_verdict, ai_verdict2, ai_status2
+from uc_common import load, write_csv, dump_verify, ai_verdict, ai_verdict2, ai_status2, unit_for
 from uc_guards import thresholds_for
 
 ctx = load()
@@ -47,7 +47,7 @@ for pr in ctx["products"]:
             verdict = "minor MRP variance"
     row = {**pr,
            "format": "multipack" if pr.get("is_multipack") else "single",   # explicit single vs pack-of-N (clarity)
-           "measure": ctx["measure"],   # ml (volume) or g (weight) — so sizes aren't bare numbers
+           "measure": unit_for(ctx, pr["subcategory"])[2],   # ml (volume) or g (weight) — so sizes aren't bare numbers
            "blinkit_mrp": mrp.get("blinkit", ""), "instamart_mrp": mrp.get("instamart", ""), "zepto_mrp": mrp.get("zepto", ""),
            "true_mrp_consensus": true_mrp if true_mrp is not None else "(no consensus)",
            "highest_mrp": hi, "inflated_app": inflated_app, "mrp_inflation_pct": infl_pct,

@@ -8,7 +8,7 @@ load_all() (every in-stock listing), not the certified subset — else it bins ~
 (The "how deep RIVALS go" + "over time" parts wait on Yash's rival definition + time-series — see batch.)
 Run: GARUDA_CATEGORY=cold-drinks-juices python3 uc4_discount.py
 """
-from uc_common import load_all, write_csv, mad_outliers, dump_verify, ai_verdict, ai_verdict2, ai_status2
+from uc_common import load_all, write_csv, mad_outliers, dump_verify, ai_verdict, ai_verdict2, ai_status2, unit_for
 from uc_guards import thresholds_for
 
 def disc(mrp, price):
@@ -45,7 +45,7 @@ for pr in PRODUCTS:
     mrp_consistent = "yes" if (len(set(mrps)) <= 1) else "no (check UC5 - discount may be inflated)"
     rows.append({**pr,
         "format": "multipack" if pr.get("is_multipack") else "single",   # explicit single vs pack-of-N (clarity)
-        "measure": ctx["measure"],   # ml (volume) or g (weight) — so sizes aren't bare numbers
+        "measure": unit_for(ctx, pr["subcategory"])[2],   # ml (volume) or g (weight) — so sizes aren't bare numbers
         "blinkit_disc_pct": d.get("blinkit", ""), "instamart_disc_pct": d.get("instamart", ""), "zepto_disc_pct": d.get("zepto", ""),
         "deepest_discount_pct": maxd, "deepest_app": deep_app, "verdict": verdict, "mrp_consistent": mrp_consistent, "ai_check": ""})
 
