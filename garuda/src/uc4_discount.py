@@ -43,11 +43,14 @@ for pr in PRODUCTS:
     deep_app = max(d, key=d.get); maxd = d[deep_app]
     verdict = "deep" if maxd >= _T["deep"] else ("moderate" if maxd >= _T["moderate"] else "shallow")
     mrp_consistent = "yes" if (len(set(mrps)) <= 1) else "no (check UC5 - discount may be inflated)"
+    _deep = pr["apps"].get(deep_app, {})                              # inputs behind the headline % (verifiable in ₹)
     rows.append({**pr,
         "format": "multipack" if pr.get("is_multipack") else "single",   # explicit single vs pack-of-N (clarity)
         "measure": unit_for(ctx, pr["subcategory"])[2],   # ml (volume) or g (weight) — so sizes aren't bare numbers
         "blinkit_disc_pct": d.get("blinkit", ""), "instamart_disc_pct": d.get("instamart", ""), "zepto_disc_pct": d.get("zepto", ""),
-        "deepest_discount_pct": maxd, "deepest_app": deep_app, "verdict": verdict, "mrp_consistent": mrp_consistent, "ai_check": ""})
+        "deepest_discount_pct": maxd, "deepest_app": deep_app,
+        "deepest_mrp": _deep.get("mrp", ""), "deepest_price": _deep.get("price", ""),
+        "verdict": verdict, "mrp_consistent": mrp_consistent, "ai_check": ""})
 
 rows.sort(key=lambda r: -r["deepest_discount_pct"])
 
@@ -68,7 +71,8 @@ for r in rows:                                   # AI-verify: statistically anom
 
 COLS = ["cly_id","pincode","city","snapshot_date","subcategory","brand","product",
         "format","measure","unit_size","pack_count","pack_size",
-        "blinkit_disc_pct","instamart_disc_pct","zepto_disc_pct","deepest_discount_pct","deepest_app","verdict","mrp_consistent","ai_check"]
+        "blinkit_disc_pct","instamart_disc_pct","zepto_disc_pct","deepest_discount_pct","deepest_app",
+        "deepest_mrp","deepest_price","verdict","mrp_consistent","ai_check"]
 write_csv(ctx["catdir"], "UC4_DISCOUNT_DEPTH.csv", COLS, rows)
 
 anom = [{"cly_id": r["cly_id"], "subcategory": r["subcategory"], "brand": r["brand"], "product": r["product"],
