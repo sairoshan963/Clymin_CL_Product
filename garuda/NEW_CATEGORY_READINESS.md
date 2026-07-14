@@ -87,5 +87,10 @@ Method: dry-ran all 9 UCs on `chocolates` (configured but no data) + code review
     certified but the match page or _shown_groups are missing.
 11. Run the UCs (that category's set from its sheet), then the AI double-verify passes (judge#1 + judge#2) on EVERY
     judgment UC (UC1/UC2/UC4/UC5/UC10/Pack-size) so shown rows are trusted (both judges must accept → shown).
+    NOTE: every UC's columns (rival_count, gap_rs, per-app price/MRP, denominator, your_range, rivals_on_missing,
+    the notation-safe pack_mismatch, etc.) are BAKED INTO the UC scripts — a new category gets them automatically.
+12. **BUILD THE VIEWERS:** `GARUDA_CATEGORY=<cat> python3 make_uc_viewer.py` → one clean browsable HTML per UC CSV in
+    `garuda-intel/<cat>/_viewers/`. Re-run anytime the CSVs change (re-reads live files). This is how a human eyeballs
+    the foundation ([[feedback-csv-is-the-foundation]]).
 
 ## Parent-company: biscuits + chips now mapped (ITC/Britannia/Parle/Mondelez/PepsiCo groups) → parent_company.json 139 brands.
