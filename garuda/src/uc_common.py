@@ -178,14 +178,26 @@ def load_all(category=None):
     }
 
 import re as _re
-_PACK_RE = _re.compile(r"pack of (\d+)|(\d+)\s*[x×]\s*\d", _re.I)
+_UNIT_RE = r"ml|l|ltr|litre|g|gm|kg"
 def _packnum(name):
-    m = _PACK_RE.search(name or "")
-    return int(m.group(1) or m.group(2)) if m else 1
+    """Pack COUNT from a name, robust to BOTH notations (2026-07-14 fix): 'pack of N', 'N x <size>' (count-first),
+    and '<size> x N' (size-first). Previously only count-first parsed → '300 ml x 4' read as 1 → false pack-mismatch
+    vs '4 x 300 ml' (same pack, different word order) — which hid real cross-app price gaps in UC2/UC5."""
+    n = (name or "").lower()
+    m = _re.search(r"pack of\s*(\d+)", n);                            _ = m and 0
+    if m: return int(m.group(1))
+    m = _re.search(r"(\d+)\s*[x×]\s*\d+\s*(?:" + _UNIT_RE + r")\b", n)   # "4 x 300 ml"  → count first
+    if m: return int(m.group(1))
+    m = _re.search(r"(?:" + _UNIT_RE + r")\s*[x×]\s*(\d+)", n)           # "300 ml x 4"  → count last
+    if m: return int(m.group(1))
+    m = _re.search(r"(\d+)\s*[x×]\s*\d", n)                              # generic "N x M"
+    if m: return int(m.group(1))
+    return 1
 def pack_mismatch(detail):
     """True if a matched group's per-app product names imply DIFFERENT pack counts (e.g. an 8-pack on Blinkit
     matched to a single on Zepto) → the cross-app price gap is a pack artifact, not a real difference."""
-    packs = {d["app"]: _packnum(d.get("name")) for d in (detail or [])}
+    # read pack from NAME + pack_text (size): one app may put "Pack of 4" in the name, another "300 ml x 4" in pack_text
+    packs = {d["app"]: _packnum(f"{d.get('name','')} {d.get('size','')}") for d in (detail or [])}
     return len(set(packs.values())) > 1
 
 def scope_excludes(catdir):

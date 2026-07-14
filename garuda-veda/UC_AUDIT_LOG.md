@@ -458,3 +458,19 @@ and flagged a "multipack crisis." Instead of believing either the rosy HTML or t
 - Takeaway (Elon "measure, don't assume"): the external 90% estimate was low (sampled clean subcats); the HTML
   "looks 100%" was high (hides held + subtle). The truth was 99.6%, and the fix was surgical (2 twins), not the
   big multipack overhaul both narratives implied.
+
+## 2026-07-14 · UC2 per-app pack columns EXPOSED a pack-mismatch bug (notation-blind) — fixed
+Reviewing UC2 in the foundation viewer, added per-app pack columns (blinkit_pack/instamart_pack/zepto_pack = each
+app's own pack_text) so a "PACK MISMATCH" is VERIFIABLE, not just asserted ([[feedback-csv-is-the-foundation]]).
+That immediately exposed a correctness bug:
+- `_packnum` / `pack_mismatch` only understood COUNT-FIRST notation ("4 x 300 ml") → SIZE-FIRST ("300 ml x 4") read
+  as pack=1 → false mismatch vs the same pack written differently across apps. AND pack_mismatch read only the NAME,
+  but the pack often lives in pack_text (one app: name "Pack of 4"; other app: pack_text "300 ml x 4").
+- Effect: ~41 of 42 cold-drinks UC2 "PACK MISMATCH" flags were FALSE — and they were HIDING real cross-app price
+  gaps (e.g. Schweppes Tonic 4×300ml: Blinkit ₹238 vs Instamart ₹185 = a genuine 29% gap, suppressed as "artifact").
+- FIX (uc_common): `_packnum` now parses count-first + size-first + "pack of N"; `pack_mismatch` reads NAME + pack_text.
+  Result: cold-drinks UC2 pack-mismatch flags 42 → 1 (the 1 remaining is legit: Blinkit source says both "Pack of 6"
+  AND "2 x 1 ltr" — contradictory data, correctly flagged). ~41 real parity gaps unmasked. Same fix helps UC5.
+- GUARD: test_uc_fixes #10 (notation-agnostic _packnum + no false pack_mismatch). Re-ran UC2/UC5 + viewers all 5 cats.
+- Lesson: this is the CSV-as-foundation principle in action — a completeness column (per-app pack) surfaced a
+  correctness bug that had been silently hiding real findings.

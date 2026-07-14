@@ -103,5 +103,16 @@ for f in glob.glob(os.path.join(ROOT, "garuda-intel", "*", "*", "_shown_groups.j
         assert len(plats) == len(set(plats)), (
             f"shown match with 2+ listings on one platform (twin leak) in {os.path.relpath(f, ROOT)}: {g}")
 
+# 10) pack-count parse is NOTATION-AGNOSTIC (2026-07-14): "4 x 300ml" (count-first) and "300ml x 4" (size-first)
+#     must yield the SAME count — else pack_mismatch false-fires on cosmetic word-order and HIDES real price gaps.
+from uc_common import _packnum, pack_mismatch
+for a, b in [("4 x 300 ml", "300 ml x 4"), ("10 x 150 ml", "150 ml x 10"), ("2 x 1 ltr", "1 ltr x 2"),
+             ("Pack of 6", "1 pack (6 x 250 ml)")]:
+    assert _packnum(a) == _packnum(b) > 1, f"_packnum notation mismatch: {a}={_packnum(a)} vs {b}={_packnum(b)}"
+# same pack in different notation across apps → NOT a mismatch (pack reads from name+pack_text)
+assert not pack_mismatch([{"app": "blinkit", "name": "X - Pack of 4", "size": "4 x 300 ml"},
+                          {"app": "instamart", "name": "X", "size": "300 ml x 4"}]), "false pack-mismatch on notation"
+
 print("=== ✅ UC-FIXES TESTS PASS — clone-guard · load_all deduped · UC5 consensus · UC4 collapsed · UC2+UC11 guarded · "
-      "split-label-robust · UC2/5 pack-mismatch verdict shown · UC4 verdict-gap closed · shown-groups one-per-platform ===")
+      "split-label-robust · UC2/5 pack-mismatch verdict shown · UC4 verdict-gap closed · shown-groups one-per-platform · "
+      "pack-count notation-agnostic ===")

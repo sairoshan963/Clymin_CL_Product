@@ -29,17 +29,22 @@ for pr in ctx["products"]:
                     ai_verdict2("UC2", ctx["category"], pr.get("cly_id"))) if flag == "VERIFY" else ""
     if ai == "verify-1judge": note = ("(1 of 2 AI judges confirmed — treat as tentative) " + note).strip()
     if ai == "artifact": note = ("⚠ AI: likely bad match / pack mixup — do not trust this gap. " + note).strip()
+    # per-app PACK TEXT (from each app's own listing) — makes a "pack mismatch" VERIFIABLE, not just asserted
+    packtext = {d["app"]: (d.get("size") or "") for d in pr.get("detail", [])}
     rows.append({**pr,
         "format": "multipack" if pr.get("is_multipack") else "single",   # explicit single vs pack-of-N (clarity)
         "measure": unit_for(ctx, pr["subcategory"])[2],   # ml (volume) or g (weight) — so sizes aren't bare numbers
         "blinkit": valid.get("blinkit", ""), "instamart": valid.get("instamart", ""), "zepto": valid.get("zepto", ""),
+        "blinkit_pack": packtext.get("blinkit", ""), "instamart_pack": packtext.get("instamart", ""),
+        "zepto_pack": packtext.get("zepto", ""),
         "cheapest_app": lo_p, "gap_rs": gap_rs, "gap_pct": gap_pct, "verdict": verdict,
         "out_of_stock_on": ",".join(oos), "flag": flag, "ai_check": ai,
         "note": note})
 
 rows.sort(key=lambda r: -r["gap_pct"])
 COLS = ["cly_id","pincode","city","snapshot_date","subcategory","brand","product",
-        "format","measure","unit_size","pack_count","pack_size","blinkit","instamart","zepto",
+        "format","measure","unit_size","pack_count","pack_size",
+        "blinkit","instamart","zepto","blinkit_pack","instamart_pack","zepto_pack",
         "cheapest_app","gap_rs","gap_pct","verdict","out_of_stock_on","flag","ai_check","note"]
 write_csv(ctx["catdir"], "UC2_PRICE_PARITY.csv", COLS, rows)
 
