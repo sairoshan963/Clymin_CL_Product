@@ -264,7 +264,8 @@ json.dump(stage, open(os.path.join(ctx["catdir"], "_uc10_verify.json"), "w"), in
 
 SHOW_COLS = ["pincode", "city", "snapshot_date", "subcategory", "brand", "type", "opportunity",
              "rivals_who_have_it", "rival_count", "priority", "note", "ai_reason"]
-Q_COLS = ["subcategory", "brand", "type", "opportunity", "rival_count", "priority", "status", "reason"]
+Q_COLS = ["pincode", "city", "snapshot_date", "subcategory", "brand", "type", "opportunity",
+          "rivals_who_have_it", "rival_count", "priority", "status", "reason"]   # location + rivals → held file is a complete audit trail
 write_csv(ctx["catdir"], "UC10_WHITESPACE.csv", SHOW_COLS, shown)          # ONLY AI-verified opportunities
 write_csv(ctx["catdir"], "UC10_QUARANTINE.csv", Q_COLS, quarantine)        # everything held, with the reason
 from collections import Counter as _C
