@@ -36,12 +36,18 @@ def build(csv_path):
     if "PRICE_BENCHMARK" in name:
         pr = os.path.join(CATDIR, "PRODUCT_RIVALS.csv")
         if os.path.exists(pr):
-            rmap = collections.defaultdict(list)
+            rmap = collections.defaultdict(list); rnames = collections.defaultdict(list)
             for r in csv.DictReader(open(pr)):
-                rmap[r["your_product"]].append(f'{r["rival_brand"]} · {r["rival_product"][:30]} [{r["match"]}]')
+                rmap[r["your_product"]].append(f'{r["rival_brand"]} · {r["rival_product"]} [{r["match"]}]')
+                rnames[r["your_product"]].append(r["rival_brand"])          # names-only (brand)
             rivals = {k: list(dict.fromkeys(v)) for k, v in rmap.items()}
+            rivals_names = {k: list(dict.fromkeys(v)) for k, v in rnames.items()}
     for r in rows:
         r["_rivals"] = rivals.get(r.get("product", ""), []) if rivals else []
+        if rivals:                                                          # visible names-only column
+            r["rivals"] = "; ".join(rivals_names.get(r.get("product", ""), []))
+    if rivals and "rivals" not in cols:
+        cols.append("rivals")
     # which columns are numeric (right-align) and which make good filters (low-cardinality text)
     numcols = [c for c in cols if numeric([r.get(c) for r in rows])]
     _elig = [c for c in cols if c not in numcols
@@ -138,7 +144,7 @@ function cell(r,c){
   let v=r[c]==null||r[c]===""?"—":r[c];
   if((c==="gap_rs_per_unit"||c==="vs_rivals_pct")&&num(r[c])!=null){
     const g=num(r[c]);return `<td class="num ${g>0?"gap-pos":"gap-neg"}">${g>0?"+":""}${v}</td>`;}
-  const cls=isNum(c)?"num":(c==="product"||c==="opportunity"||c==="rivals_who_have_it"||c==="action"?"wrap-cell":"");
+  const cls=isNum(c)?"num":(c==="product"||c==="opportunity"||c==="rivals_who_have_it"||c==="action"||c==="rivals"?"wrap-cell":"");
   return `<td class="${cls}">${String(v).replace(/</g,"&lt;")}</td>`;
 }
 function render(){
