@@ -98,6 +98,7 @@ def build_sub(sub, seg):
             row[f"{a}_mrp"] = d.get("mrp") if d else ""
             rs = pr["_rs"].get(a); row[f"{a}_rs"] = rs if rs else ""
             row[f"{a}_rival_avg"] = ""; row[f"{a}_vs_rivals_pct"] = ""; row[f"{a}_cheapest_rival"] = ""
+            row[f"{a}_rival_count"] = ""; row[f"{a}_gap_rs"] = ""
             if verdict.startswith("held") or rs is None: continue
             # PRICE-PROXIMITY: a rival counts only if its ₹/unit is within PROX× of mine (price = the separator)
             apeers = [(x["brand"], x["_rs"][a]) for x in rivals
@@ -109,6 +110,8 @@ def build_sub(sub, seg):
             pct = round((rs - avg) / avg * 100)
             row[f"{a}_rival_avg"] = round(avg, 1); row[f"{a}_vs_rivals_pct"] = pct
             row[f"{a}_cheapest_rival"] = f"{cb} {cv}"
+            row[f"{a}_rival_count"] = len(apeers)              # how many rivals back the average (trust signal)
+            row[f"{a}_gap_rs"] = round(rs - avg, 1)            # absolute ₹/unit gap (+ above / − below), not just %
             ncmp += 1
             if pct > IN_LINE: above.append(a)          # AT-PAR band = ±IN_LINE% (veda); beyond = above/below
             elif pct < -IN_LINE: below.append(a)
@@ -171,7 +174,7 @@ for r in all_rows:
 
 cols = ["cly_id", "pincode", "city", "snapshot_date", "subcategory", "brand", "product", "segment", "flavour", "sugar",
         "format", "measure", "benchmark_unit", "match_level", "unit_size", "pack_count", "size_band"] + \
-       [f"{a}_{k}" for a in APPS for k in ("price", "mrp", "rs", "rival_avg", "vs_rivals_pct", "cheapest_rival")] + \
+       [f"{a}_{k}" for a in APPS for k in ("price", "mrp", "rs", "rival_avg", "gap_rs", "vs_rivals_pct", "rival_count", "cheapest_rival")] + \
        ["n_platforms_compared", "ai_match_check", "verdict", "action"]
 out = os.path.join(ctx["catdir"], "UC1_PRICE_BENCHMARK.csv")   # ONE per-category file (Yash's name: "UC1 Price Benchmark")
 with open(out, "w", newline="") as f:
@@ -206,12 +209,14 @@ for r in all_rows:
             "unit_size": r["unit_size"], "pack_count": r["pack_count"], "match_level": r["match_level"],
             "platform": a, "your_price": price, "benchmark_unit": r.get("benchmark_unit", ""),
             "your_rs_per_unit": myrs, "rival_avg_per_unit": avg,
-            "vs_rivals_pct": pct, "cheapest_rival": r.get(f"{a}_cheapest_rival", ""),
+            "gap_rs_per_unit": r.get(f"{a}_gap_rs", ""), "vs_rivals_pct": pct,
+            "rival_count": r.get(f"{a}_rival_count", ""), "cheapest_rival": r.get(f"{a}_cheapest_rival", ""),
             "position": pos, "action": act,
         })
 lcols = ["cly_id", "pincode", "city", "snapshot_date", "subcategory", "brand", "product", "segment", "flavour",
          "sugar", "format", "measure", "unit_size", "pack_count", "match_level", "platform", "your_price",
-         "benchmark_unit", "your_rs_per_unit", "rival_avg_per_unit", "vs_rivals_pct", "cheapest_rival", "position", "action"]
+         "benchmark_unit", "your_rs_per_unit", "rival_avg_per_unit", "gap_rs_per_unit", "vs_rivals_pct",
+         "rival_count", "cheapest_rival", "position", "action"]
 lout = os.path.join(ctx["catdir"], "UC1_PRICE_BENCHMARK_CLIENT.csv")
 with open(lout, "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=lcols, extrasaction="ignore"); w.writeheader(); w.writerows(long_rows)
