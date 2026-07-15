@@ -1,0 +1,2 @@
+# built CSV exports are derived from the JSON source-of-truth; keep them out of git
+data/*.csv

@@ -1,0 +1,20 @@
+services:
+  garuda-db:
+    image: postgres:16
+    container_name: garuda-db
+    environment:
+      POSTGRES_USER: garuda
+      POSTGRES_PASSWORD: garuda
+      POSTGRES_DB: garuda
+    ports:
+      - "5435:5432"          # host 5435 → container 5432 (5432/5433/5434 taken by other projects)
+    volumes:
+      - garuda_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U garuda -d garuda"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  garuda_pgdata:
