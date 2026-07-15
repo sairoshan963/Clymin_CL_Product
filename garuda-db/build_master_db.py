@@ -27,6 +27,7 @@ SNAPSHOT_DATE = os.environ.get("GARUDA_SNAPSHOT_DATE", "2026-06-29")
 CITY = "Bangalore"
 PLATFORM_CODE = {"blinkit": "BL", "instamart": "IN", "zepto": "ZE"}
 CATEGORIES = ["cold-drinks-juices", "biscuits", "chips-namkeen", "chocolates", "tea-coffee"]
+EXTRA_MIN_SIM = 0.5   # an 'extra' listing is kept only if its name is this similar to the product
 
 
 def load(p):
@@ -175,6 +176,7 @@ def main():
     prod_meta = {}                        # cly -> product attrs
     prod_src = defaultdict(list)          # cly -> [{status, flag_reason}] (may be >1 across subcats)
     claims = defaultdict(list)            # (platform, sid, pincode) -> [{cly, price, mrp, in_stock, image, lname}]
+    dropped_extras = []                   # over-grouped 'extra' listings removed (name ≠ product)
 
     for mf in sorted(glob.glob(os.path.join(INTEL, "*", "*", "mapped.json"))):
         subdir = os.path.dirname(mf)
@@ -217,20 +219,27 @@ def main():
                     qty_ml_or_g=m.get("qty_ml_or_g", ""), pack_count=m.get("pack_count", ""),
                     confidence=m.get("confidence", ""), review_status=m.get("review_status", ""),
                     flag_reason=m.get("flag_reason", ""))
-            entries = [(p, e) for p, e in m["matches"].items()]
+            entries = [(p, e, True) for p, e in m["matches"].items()]         # primary matches: always
             for ex in m.get("extras", []):
                 if ex.get("platform") and ex.get("source_id"):
-                    entries.append((ex["platform"], ex))
-            for platform, e in entries:
+                    entries.append((ex["platform"], ex, False))                # extras: name-gated below
+            for platform, e, is_match in entries:
                 if platform not in PLATFORM_CODE:
                     continue
                 sid = str(e["source_id"])
                 rec = norm.get((platform, sid), {})
+                lname = rec.get("norm_name") or rec.get("name") or m.get("display_name", "")
+                # An 'extra' is a secondary card the matcher lumped under this master. Keep it ONLY if
+                # its name matches the product — otherwise it's a DIFFERENT SKU bundled in (over-grouping).
+                if not is_match and name_sim(lname, m.get("display_name", "")) < EXTRA_MIN_SIM:
+                    dropped_extras.append(dict(platform=platform, source_id=sid,
+                                               listing_name=lname, from_product=m.get("display_name", ""),
+                                               score=round(name_sim(lname, m.get("display_name", "")), 2)))
+                    continue
                 pincode = rec.get("pincode") or "560001"
                 claims[(platform, sid, pincode)].append(dict(
                     cly=cly, price=e.get("price", ""), mrp=e.get("mrp", ""),
-                    in_stock=e.get("in_stock", ""), image=rec.get("image_url", ""),
-                    lname=(rec.get("norm_name") or rec.get("name") or m.get("display_name", ""))))
+                    in_stock=e.get("in_stock", ""), image=rec.get("image_url", ""), lname=lname))
 
     # ---- Phase B: merge same-identity + same-name products across subcategories (Blocker 2) ----
     def ident(c):
@@ -260,13 +269,21 @@ def main():
                                                           for cc in canons if cc != win["canon"]})),
                                   score=round(name_sim(win["lname"], prod_meta[win["canon"]]["display_name"]), 2)))
         resolved[key] = dict(cly=win["canon"], price=win["price"], mrp=win["mrp"],
-                             in_stock=win["in_stock"], image=win["image"])
+                             in_stock=win["in_stock"], image=win["image"], lname=win["lname"])
 
     # product status from its FINAL owned listings (single / matched / unsure / held)
     owned = defaultdict(list)
+    plat_core = defaultdict(lambda: defaultdict(set))     # cly -> platform -> {core names}
     for key, r in resolved.items():
         owned[r["cly"]].append(key[0])
+        plat_core[r["cly"]][key[0]].add(core_name(r["lname"]))
+    # SAFETY NET: a product owning 2+ different-named listings on ONE platform is over-grouped
+    # (different SKUs bundled) → quarantine to 'held' so it's never shown as matched/single.
+    overgrouped = {c for c, pc in plat_core.items() if any(len(n) > 1 for n in pc.values())}
+
     def prod_status(canon):
+        if canon in overgrouped:
+            return "held"
         if len({*owned.get(canon, [])}) <= 1:
             return "single"
         srcs = [s for c in groups[ident(canon)] for s in prod_src.get(c, [])]
@@ -295,8 +312,10 @@ def main():
             brand_id=d_brand.get(pm["brand"] or "(unknown)", {"brand": pm["brand"] or "(unknown)"}),
             segment_id=seg_id, variant=pm["variant"], flavour=pm["flavour"], sugar=pm["sugar"],
             add_in=pm["add_in"], form=pm["form"], qty_ml_or_g=pm["qty_ml_or_g"],
-            pack_count=pm["pack_count"], confidence=pm["confidence"],
-            review_status=pm["review_status"], flag_reason=pm["flag_reason"], _status=prod_status(canon))
+            pack_count=pm["pack_count"], confidence=pm["confidence"], review_status=pm["review_status"],
+            flag_reason=("over-grouped: multiple SKUs on one platform" if canon in overgrouped
+                         else pm["flag_reason"]),
+            _status=prod_status(canon))
     for key, r in resolved.items():
         platform, sid, pincode = key
         lst = mint_lst(lstcat, platform, sid, pincode)
@@ -304,7 +323,7 @@ def main():
                    {"snapshot_date": SNAPSHOT_DATE, "pincode": pincode, "city": CITY})
         listings.append(dict(lst_id=lst, cly_id=r["cly"], platform_id=d_plat.ids[platform],
                              source_id=sid, pincode=pincode, image_url=r["image"],
-                             status=products[r["cly"]]["_status"]))
+                             listing_name=r["lname"], status=products[r["cly"]]["_status"]))
         observations.append(dict(lst_id=lst, snapshot_date=SNAPSHOT_DATE, pincode=pincode,
                                  price=r["price"], mrp=r["mrp"], in_stock=r["in_stock"]))
     for p in products.values():
@@ -330,7 +349,7 @@ def main():
       ["cly_id", "display_name", "category_id", "brand_id", "segment_id", "variant",
        "flavour", "sugar", "add_in", "form", "qty_ml_or_g", "pack_count",
        "confidence", "review_status", "flag_reason"])
-    w("listings.csv", ul, ["lst_id", "cly_id", "platform_id", "source_id", "pincode", "image_url", "status"])
+    w("listings.csv", ul, ["lst_id", "cly_id", "platform_id", "source_id", "pincode", "image_url", "listing_name", "status"])
     w("observations.csv", uo, ["lst_id", "snapshot_date", "pincode", "price", "mrp", "in_stock"])
 
     # ---- Stage 1 (clean) + Stage 2 (normalized): every listing, lst_id resolved from the catalog ----
@@ -361,6 +380,8 @@ def main():
     w("build_conflicts.csv", conflicts,
       ["platform", "source_id", "pincode", "listing_name", "winner", "winner_name", "losers", "score"])
     w("build_dropped_products.csv", dropped, ["cly_id", "display_name"])
+    w("build_dropped_extras.csv", dropped_extras,
+      ["platform", "source_id", "listing_name", "from_product", "score"])
 
     build_veda_csvs(w)   # mirror the veda dictionary into reference CSVs
 
@@ -369,8 +390,8 @@ def main():
     print(f"\ncategories : {len(d_cat.rows)}   brands : {len(d_brand.rows)}   "
           f"segments : {len(d_seg.rows)}   platforms : {len(d_plat.rows)}   snapshots : {len(d_snap.rows)}")
     print(f"products   : {len(products)}   (identity-merged {merged} across subcats; "
-          f"{len(conflicts)} listing conflicts resolved by name; {len(dropped)} products dropped-with-log; "
-          f"segment set on {seg_hit}, none on {seg_miss})")
+          f"{len(conflicts)} listing conflicts resolved by name; {len(dropped_extras)} over-grouped extras removed; "
+          f"{len(dropped)} products dropped-with-log; segment set on {seg_hit}, none on {seg_miss})")
     print(f"listings   : {len(ul)}")
     print(f"observations: {len(uo)}  (snapshot {SNAPSHOT_DATE})")
 

@@ -98,9 +98,9 @@ GROUP BY 1 ORDER BY 2 DESC LIMIT 10;
 
 ## Current load (snapshot 2026-06-29, Bangalore 560001)
 - 40 subcategories · 801 brands · 151 segments · 3 platforms · 1 snapshot
-- products **5,943** · listings **6,878** · observations **6,878**
-- build resolved: 1,075 cross-subcat identity merges · 158 listing conflicts (name-matched, logged) · 16 products dropped-with-log
-- integrity: 0 orphans · 1 product per physical listing · matching accuracy 100% / 96.7% (cold-drinks gold set)
+- products **5,943** · listings **6,811** · observations **6,811**
+- build resolved: 1,075 cross-subcat identity merges · 155 listing conflicts (name-matched, logged) · 71 over-grouped extras removed · 16 products dropped-with-log
+- integrity: 0 orphans · 1 product per physical listing · 0 shown products bundle multiple SKUs · matching accuracy 100% / 96.7% (cold-drinks gold set)
 - segment set on **5,196 / 5,943** products; the rest are out-of-stock/unmatched brands with no in-stock group to inherit a segment from.
 
 ## Refresh behaviour (add / edit / delete)
@@ -114,6 +114,7 @@ Caveat: the id catalogs (`listing_catalog.json`, `master_catalog.json`) are appe
 ## Honest notes
 - `status` on a listing = matched / single / unsure / held. It is uniform per product (one verdict per CLY).
 - **Over-merge fix + name-aware ownership:** empty `variant` had let different products share one CLY (split by name, precision-safe); and the same physical listing scraped under multiple shelves is attached to the name-matching product (`build_conflicts.csv`), not silently dropped. Deeper cure = fuller flavour vocab + cross-subcategory matching upstream (ongoing).
+- **Over-grouping quarantine (precision-first):** the matcher's `extras` sometimes bundled different SKUs under one product. The build drops name-mismatched extras (`build_dropped_extras.csv`), and as a safety net any product still owning 2+ different-named listings on one platform is forced to `held` (flag_reason "over-grouped…") so it's never shown as matched/single. The guard fails if any shown product bundles multiple SKUs.
 - **Time-series is live but lightly exercised** — the append-only mechanism works (verified by loading a 2nd date), but only 1 real snapshot exists so far. `snapshot_date` is still supplied via `GARUDA_SNAPSHOT_DATE` (default in build) — wire it from real scrape metadata before multi-date production. Range-partitioning `observations` by date is the next scale step (not needed at current size).
 - **Creds** (`garuda/garuda`, port 5435) are local-dev only; override via `DATABASE_URL` before any shared/remote use. No automated backups yet — once history lives only in the DB, add `pg_dump` on a schedule.
 - `segment` enrichment and product links are future additions.

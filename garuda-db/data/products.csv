@@ -163,7 +163,7 @@ CLY0000225,Pepsi Zero Sugar · 300 ml,28,33,13,zerosugar,regular,zero,,,300,1,0.
 CLY0000227,Pepsi Zero Sugar · 300 ml (Pack of 2),28,33,13,zerosugar,regular,zero,,,300,2,,single,
 CLY0000229,Pepsi Zero Sugar · 300 ml (Pack of 4),28,33,13,zerosugar,regular,zero,,,300,4,,single,
 CLY0000230,Pepsi · 300 ml (Pack of 6),28,33,13,regular,regular,regular,,,300,6,,single,
-CLY0000231,Pepsi Zero Sugar · 300 ml (Pack of 6),28,33,13,zerosugar,regular,zero,,,300,6,0.85,human,
+CLY0000231,Pepsi Zero Sugar · 300 ml (Pack of 6),28,33,13,zerosugar,regular,zero,,,300,6,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0000232,Pepsi Zero Lemon · 320 ml,28,33,,lemon+zerosugar,lemon,zero,,,320,1,,single,
 CLY0000233,Pepsi Vietnam Raspberry Zero Sugar · 320 ml,28,33,13,zerosugar,regular,zero,,,320,1,,single,
 CLY0000234,Pepsi Lime Zero Sugar · 330 ml,28,33,13,lime+zerosugar,lime,zero,,,330,1,,single,
@@ -174,7 +174,7 @@ CLY0000238,Pepsi Zero Sugar · 400 ml,28,33,13,zerosugar,regular,zero,,,400,1,,s
 CLY0000239,Pepsi Zero Sugar · 400 ml (Pack of 3),28,33,13,zerosugar,regular,zero,,,400,3,,single,
 CLY0000240,Pepsi · 750 ml,28,33,13,regular,regular,regular,,,750,1,,single,
 CLY0000242,Pepsi · 750 ml (Pack of 4),28,33,13,regular,regular,regular,,bottle,750,4,,single,
-CLY0000243,Perrier Sparkling Water · 330 ml,28,34,4,regular,regular,regular,,,330,1,,single,
+CLY0000243,Perrier Sparkling Water · 330 ml,28,34,4,regular,regular,regular,,,330,1,,single,over-grouped: multiple SKUs on one platform
 CLY0000244,Perrier Sparkling Water (Sparkling Water) · 330 ml (Pack of 4),28,34,4,regular,regular,regular,,,330,4,,single,
 CLY0000245,Plix Apple Aura Fizzy Prebiotic Soda · 250 ml,28,35,2,apple,apple,regular,prebiotic,,250,1,0.85,agent,
 CLY0000246,Plix Grape Fizzy Prebiotic Soda · 250 ml,28,35,2,grape,grape,regular,prebiotic,,250,1,0.85,agent,
@@ -190,7 +190,7 @@ CLY0000258,Raw Pressery Aam Panna · 750 ml,28,36,14,regular,regular,regular,,,7
 CLY0000266,Schweppes Zero Calorie Sparkling Water (Cranberry) · 600 ml,28,37,2,cranberry+zerosugar,cranberry,zero,,,600,1,0.95,auto,
 CLY0000267,Schweppes Zero Calories Sparkling Water (Zesty Lime) · 600 ml,28,37,2,lime+zerosugar,lime,zero,,,600,1,,single,
 CLY0000268,Schweppes Zero Calories Sparkling Drink (Peach) · 600 ml,28,37,2,peach+zerosugar,peach,zero,,,600,1,,single,
-CLY0000269,Schweppes Zero Calories Sparkling Water Peach · 600 ml (Pack of 2),28,37,2,peach+zerosugar,peach,zero,,,600,2,,single,
+CLY0000269,Schweppes Zero Calories Sparkling Water Peach · 600 ml (Pack of 2),28,37,2,peach+zerosugar,peach,zero,,,600,2,,single,over-grouped: multiple SKUs on one platform
 CLY0000270,Sepoy & Co. Premium Ginger Non-Alcoholic Beer · 200 ml,28,38,3,ginger,ginger,regular,,,200,1,,single,
 CLY0000271,Sepoy & Co. Pink Rose Lemonade Sparkling Drink · 200 ml,28,38,2,lemonade,lemonade,regular,,,200,1,,single,
 CLY0000272,Sepoy & Co. Peach Lemonade Sparkling Drink · 200 ml,28,38,2,lemonade+peach,lemonade+peach,regular,,,200,1,,single,
@@ -271,7 +271,7 @@ CLY0000366,Coca-Cola Cherry · 330 ml,28,12,13,cola,cola,regular,,,330,1,,single
 CLY0000367,Coca-Cola Diet Coke · 330 ml,28,12,13,cola+diet,cola,diet,,,330,1,,single,
 CLY0000368,Coca-Cola Lemon · 330 ml,28,12,,cola+lemon,cola+lemon,regular,,,330,1,,single,
 CLY0000369,Coca-Cola Vanilla (Zero Sugar) · 330 ml,28,12,13,cola+vanilla+zerosugar,cola+vanilla,zero,,,330,1,,single,
-CLY0000370,Coca-Cola Cherry Zero Sugar Can · 330 ml,28,12,13,cola+zerosugar,cola,zero,,can,330,1,0.85,human,prices disagree 409% across platforms — verify match/data
+CLY0000370,Coca-Cola Cherry Zero Sugar Can · 330 ml,28,12,13,cola+zerosugar,cola,zero,,can,330,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0000371,Coca-Cola Diet Coke · 330 ml (Pack of 6),28,12,13,cola+diet,cola,diet,,,330,6,,single,
 CLY0000372,Coca-Cola Vanilla · 500 ml,28,12,13,cola+vanilla,cola+vanilla,regular,,,500,1,,single,
 CLY0000373,Coca-Cola · 750 ml (Pack of 12),28,12,13,cola,cola,regular,,bottle,750,12,,single,
@@ -410,7 +410,7 @@ CLY0000509,Mogu Grape Fruit Drink with Nata De Coco + Mango Drink · 320 ml,20,6
 CLY0000510,Mogu Grape Fruit Drink with Nata De Coco + Orange Fruit Drink · 320 ml,20,67,17,grape+orange,grape+orange,regular,,,320,1,,single,
 CLY0000511,Mogu Grape Fruit Drink with Nata De Coco + Pineapple Fruit Drink · 320 ml,20,67,17,grape+pineapple,grape+pineapple,regular,,,320,1,,single,
 CLY0000512,Mogu Grape Fruit Drink with Nata De Coco + Strawberry Fruit Drink · 320 ml,20,67,17,grape+strawberry,grape+strawberry,regular,,,320,1,,single,
-CLY0000513,Mogu Lychee Fruit Drink with Nata De Coco + Blackcurrant Fruit Drink with Nata De Coco · 320 ml,20,67,17,litchi,litchi,regular,,,320,1,0.95,human,
+CLY0000513,Mogu Lychee Fruit Drink with Nata De Coco + Blackcurrant Fruit Drink with Nata De Coco · 320 ml,20,67,17,litchi,litchi,regular,,,320,1,0.95,human,over-grouped: multiple SKUs on one platform
 CLY0000514,Mogu Lychee Fruit Drink with Nata De Coco + Mango Drink · 320 ml,20,67,17,litchi+mango,litchi+mango,regular,,,320,1,,single,
 CLY0000515,Mogu Lychee Fruit Drink with Nata De Coco + Orange Fruit Drink · 320 ml,20,67,17,litchi+orange,litchi+orange,regular,,,320,1,,single,
 CLY0000516,Mogu Lychee Fruit Drink with Nata De Coco + Pineapple Fruit Drink · 320 ml,20,67,17,litchi+pineapple,litchi+pineapple,regular,,,320,1,,single,
@@ -539,7 +539,7 @@ CLY0000638,Puramio Fruit Crush · 250 ml (Pack of 4),20,77,16,regular,regular,re
 CLY0000639,Raw Pressery Alphonso Mango Drink · 1 L,20,36,19,mango,mango,regular,,,1000,1,0.95,auto,
 CLY0000640,Raw Pressery Valencia Orange Fruit Juice · 1 L,20,36,7,orange,orange,regular,,,1000,1,0.95,auto,
 CLY0000641,Raw Pressery Pomegranate Fruit Juice · 1 L,20,36,7,pomegranate,pomegranate,regular,,,1000,1,0.95,auto,
-CLY0000642,Raw Pressery Mixed Fruit Juice · 1 L,20,36,7,regular,regular,regular,,can,1000,1,0.85,human,
+CLY0000642,Raw Pressery Mixed Fruit Juice · 1 L,20,36,7,regular,regular,regular,,can,1000,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0000643,RAW Pressery Alphonso Mango Juice · 1 L (Pack of 2),20,36,7,mango,mango,regular,,,1000,2,,single,
 CLY0000644,Raw Pressery Valencia Orange Juice · 1 L (Pack of 2),20,36,7,orange,orange,regular,,,1000,2,,single,
 CLY0000645,Raw Pressery Sugarcane Juice · 1 L (Pack of 2),20,36,7,regular,regular,regular,,can,1000,2,,single,
@@ -595,13 +595,13 @@ CLY0000696,Real Fruit Power Cranberry Juice · 1 L,20,80,7,cranberry,cranberry,r
 CLY0000697,Real Fruit Power Guava Juice · 1 L,20,80,7,guava,guava,regular,,,1000,1,,single,
 CLY0000698,Real Fruit Power Masala Guava Juice · 1 L,20,80,,guava+masala,guava+masala,regular,,,1000,1,,single,
 CLY0000699,Real Fruit Power Litchi Juice · 1 L,20,80,7,litchi,litchi,regular,,,1000,1,0.95,auto,
-CLY0000700,Real Fruit Power Alphonso Nectar Mango Drink · 1 L,20,80,19,mango,mango,regular,,,1000,1,0.95,auto,
+CLY0000700,Real Fruit Power Alphonso Nectar Mango Drink · 1 L,20,80,19,mango,mango,regular,,,1000,1,0.95,auto,over-grouped: multiple SKUs on one platform
 CLY0000701,Real Fruit Power Masala Mixed Fruit Juice · 1 L,20,80,7,masala,masala,regular,,,1000,1,,single,
 CLY0000702,Real Fruit Power Masala Pomegranate Juice · 1 L,20,80,7,masala+pomegranate,masala+pomegranate,regular,,,1000,1,,single,
-CLY0000703,Real Fruit Power Orange Juice · 1 L,20,80,7,orange,orange,regular,,,1000,1,0.85,human,
+CLY0000703,Real Fruit Power Orange Juice · 1 L,20,80,7,orange,orange,regular,,,1000,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0000704,Real Fruit Power Pineapple Juice · 1 L,20,80,7,pineapple,pineapple,regular,,,1000,1,0.95,auto,
-CLY0000705,Real Fruit Power Pomegranate Juice · 1 L,20,80,7,pomegranate,pomegranate,regular,,,1000,1,0.85,human,
-CLY0000706,Real Fruit Power Activ 100% Mixed Fruit Juice · 1 L,20,80,7,regular,regular,regular,,,1000,1,0.75,human,
+CLY0000705,Real Fruit Power Pomegranate Juice · 1 L,20,80,7,pomegranate,pomegranate,regular,,,1000,1,0.85,human,over-grouped: multiple SKUs on one platform
+CLY0000706,Real Fruit Power Activ 100% Mixed Fruit Juice · 1 L,20,80,7,regular,regular,regular,,,1000,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0000707,Real Fruit Power Activ 100% Apple Juice · 1 L (Pack of 2),20,80,7,apple,apple,regular,,,1000,2,,single,
 CLY0000708,Real Fruit Power Cranberry Juice · 1 L (Pack of 2),20,80,7,cranberry,cranberry,regular,,,1000,2,0.75,human,
 CLY0000709,Real Activ 100% Orange Juice · 1 L (Pack of 2),20,80,7,orange,orange,regular,,,1000,2,,single,
@@ -636,9 +636,9 @@ CLY0000737,Yu Cranberry Juice with Berry Pieces 100% Fruit Juice · 250 ml (Pack
 CLY0000738,Yu 100% Orange Juice · 250 ml (Pack of 2),20,87,,orange,orange,regular,,,250,2,,single,
 CLY0000739,Yu Tropical Punch 100% Mixed Fruit Juice With Coconut Bits · 250 ml (Pack of 2),20,87,,regular,regular,regular,,,250,2,,single,
 CLY0000740,ActivHippy Ginger Lemon Daily Energy Drink Shots · 60 ml (Pack of 6),19,88,21,ginger+lemon,ginger+lemon,regular,,,60,6,,single,
-CLY0000741,Adrenaline Rush Energy Drink Ultimate Performance · 300 ml,19,89,21,regular,regular,regular,,,300,1,0.95,human,
-CLY0000742,Adrenaline Rush Energy Drink Ultimate Performance · 300 ml (Pack of 2),19,89,21,regular,regular,regular,,,300,2,0.85,human,
-CLY0000743,Adrenaline Rush Energy Drink Ultimate Performance · 300 ml (Pack of 4),19,89,21,regular,regular,regular,,,300,4,0.95,human,
+CLY0000741,Adrenaline Rush Energy Drink Ultimate Performance · 300 ml,19,89,21,regular,regular,regular,,,300,1,0.95,human,over-grouped: multiple SKUs on one platform
+CLY0000742,Adrenaline Rush Energy Drink Ultimate Performance · 300 ml (Pack of 2),19,89,21,regular,regular,regular,,,300,2,0.85,human,over-grouped: multiple SKUs on one platform
+CLY0000743,Adrenaline Rush Energy Drink Ultimate Performance · 300 ml (Pack of 4),19,89,21,regular,regular,regular,,,300,4,0.95,human,over-grouped: multiple SKUs on one platform
 CLY0000744,Aqua Mist Hydrogen Rich Alkaline Water · 1 L,19,90,22,regular,regular,regular,alkaline,,1000,1,,single,
 CLY0000745,Arth By Emcure Electrolyte (Lemon Ice Tea) · 20 ml (Pack of 20),19,91,23,lemon,lemon,regular,,,20,20,,single,
 CLY0000746,Atmosphere Studio Hydrating Electrolyte Drink (Zero Sugar) · 6 ml,19,92,23,zerosugar,regular,zero,,,6,1,,single,
@@ -728,9 +728,9 @@ CLY0000829,Liquid IV Sugar Free Mango Pineapple Electrolyte Drink Mix,19,105,,ma
 CLY0000830,Liquid IV Hydration Multiplier Brazilian Orange Electrolyte,19,105,23,orange,orange,regular,,,,1,,single,
 CLY0000831,Liquid IV Sugar Free Juicy Peach Electrolyte Drink Mix,19,105,,peach+zerosugar,peach,zero,,,,1,,single,
 CLY0000832,Liquid IV Sugar Free Raspberry Melon Electrolyte Drink Mix,19,105,,zerosugar,regular,zero,,,,1,,single,
-CLY0000833,Monster Pipeline Punch Energy Drink · 350 ml,19,106,21,regular,regular,regular,,,350,1,0.75,human,
+CLY0000833,Monster Pipeline Punch Energy Drink · 350 ml,19,106,21,regular,regular,regular,,,350,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0000834,Monster Zero Sugar Ultra Energy Drink · 350 ml,19,106,21,zerosugar,regular,zero,,,350,1,0.95,auto,
-CLY0000835,Monster Pipeline Punch Energy Drink · 350 ml (Pack of 2),19,106,21,regular,regular,regular,,,350,2,0.75,human,
+CLY0000835,Monster Pipeline Punch Energy Drink · 350 ml (Pack of 2),19,106,21,regular,regular,regular,,,350,2,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0000836,Monster Energy Ultra · 350 ml (Pack of 4),19,106,21,regular,regular,regular,,,350,4,0.85,agent,
 CLY0000837,Monster Zero Sugar Ultra Energy Drink · 350 ml (Pack of 4),19,106,21,zerosugar,regular,zero,,,350,4,,single,
 CLY0000838,Monster Energy Drink · 350 ml (Pack of 6),19,106,21,regular,regular,regular,,,350,6,0.95,auto,
@@ -745,7 +745,7 @@ CLY0000846,Monster Energy Drink (Ultra Golden Pineapple) · 500 ml,19,106,,pinea
 CLY0000847,Monster Khaotic Energy Drink · 500 ml,19,106,21,regular,regular,regular,,,500,1,,single,
 CLY0000848,Monster Ultra Strawberry Dreams Energy Drink · 500 ml,19,106,21,strawberry,strawberry,regular,,,500,1,,single,
 CLY0000849,Monster Zero Sugar Ultra Watermelon Energy Drink · 500 ml,19,106,,watermelon+zerosugar,watermelon,zero,,,500,1,,single,
-CLY0000850,Monster Ultra Zero Sugar Lando Norris Energy Drink · 500 ml,19,106,21,zerosugar,regular,zero,,,500,1,0.85,human,
+CLY0000850,Monster Ultra Zero Sugar Lando Norris Energy Drink · 500 ml,19,106,21,zerosugar,regular,zero,,,500,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0000851,Morning Fresh Hangover Solution (Cola) · 60 ml,19,107,,cola,cola,regular,,,60,1,,single,
 CLY0000852,Morning Fresh Strawberry Hangover Solution · 60 ml,19,107,,strawberry,strawberry,regular,,,60,1,,single,
 CLY0000853,Morning Fresh Hangover Solution (Assorted) · 60 ml (Pack of 4),19,107,,regular,regular,regular,,,60,4,,single,
@@ -781,7 +781,7 @@ CLY0000884,O'cean Strawberry & Lime Water · 500 ml (Pack of 4),19,72,20,lime+st
 CLY0000886,O'cean Mango & Passion Fruit Water · 500 ml (Pack of 4),19,72,20,mango+passion,mango+passion,regular,,,500,4,,single,
 CLY0000887,O'cean Peach & Passion Fruit Water · 500 ml (Pack of 4),19,72,20,passion+peach,passion+peach,regular,,,500,4,,single,
 CLY0000888,Powerade Fruit Punch · 250 ml,19,111,25,regular,regular,regular,,pet,250,1,,single,
-CLY0000889,Powerade Mountain Blast Energy Drink · 500 ml,19,111,25,regular,regular,regular,,,500,1,0.75,human,
+CLY0000889,Powerade Mountain Blast Energy Drink · 500 ml,19,111,25,regular,regular,regular,,,500,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0000890,Powerade Mountain Blast · 500 ml (Pack of 2),19,111,25,regular,regular,regular,,pet,500,2,,single,
 CLY0000891,Predator Energy Drink · 300 ml,19,112,21,regular,regular,regular,,,300,1,,single,
 CLY0000892,Predator Energy Drink Can · 300 ml,19,113,21,regular,regular,regular,,can,300,1,0.95,auto,
@@ -817,22 +817,22 @@ CLY0000921,Raw Pressery Red Energy Drink · 250 ml,19,36,,regular,regular,regula
 CLY0000922,Raw Pressery Crazy Cola Energy Drink · 250 ml (Pack of 2),19,36,21,cola,cola,regular,,,250,2,,single,
 CLY0000923,Raw Pressery Red Energy Drink · 250 ml (Pack of 2),19,36,,regular,regular,regular,,,250,2,,single,
 CLY0000924,Red Bull Extra Energy Drink · 170 ml,19,116,21,regular,regular,regular,,,170,1,,single,
-CLY0000925,Red Bull The Yellow Edition Energy Drink · 250 ml (Pack of 12),19,116,21,regular,regular,regular,,,250,12,0.85,human,
+CLY0000925,Red Bull The Yellow Edition Energy Drink · 250 ml (Pack of 12),19,116,21,regular,regular,regular,,,250,12,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0000926,Red Bull Energy Drink Sugar Free · 250 ml (Pack of 12),19,116,21,zerosugar,regular,zero,,,250,12,,single,
 CLY0000927,Red Bull Energy Drink · 250 ml (Pack of 16),19,116,21,regular,regular,regular,,,250,16,,single,
 CLY0000928,Red Bull Apple & Muscat Grape Energy Drink · 250 ml,19,116,21,apple+grape,apple+grape,regular,,,250,1,,single,
 CLY0000929,Red Bull Mixed Berry Flavor Energy Drink · 250 ml,19,116,21,berry,berry,regular,,,250,1,,single,
 CLY0000930,Red Bull Energy Drink (Blueberry & Blackcurrant) · 250 ml,19,116,,blueberry,blueberry,regular,,,250,1,,single,
-CLY0000931,Red Bull Energy Drink The Red Edition + Energy Drink The Yellow Edition · 250 ml,19,116,21,regular,regular,regular,,,250,1,0.75,human,
+CLY0000931,Red Bull Energy Drink The Red Edition + Energy Drink The Yellow Edition · 250 ml,19,116,21,regular,regular,regular,,,250,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0000932,Red Bull Watermelon Energy Drink · 250 ml,19,116,21,watermelon,watermelon,regular,,,250,1,,single,
-CLY0000933,Red Bull Plus Zero Sugar Energy Drink · 250 ml,19,116,21,zerosugar,regular,zero,,,250,1,0.85,human,
+CLY0000933,Red Bull Plus Zero Sugar Energy Drink · 250 ml,19,116,21,zerosugar,regular,zero,,,250,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0000934,Red Bull Energy Drink · 250 ml (Pack of 24),19,116,21,regular,regular,regular,,,250,24,,single,
 CLY0000935,Red Bull Energy Drink Sugar Free · 250 ml (Pack of 24),19,116,21,zerosugar,regular,zero,,,250,24,,single,
-CLY0000936,Red Bull The Yellow Edition Energy Drink · 250 ml (Pack of 2),19,116,21,regular,regular,regular,,,250,2,0.75,human,
+CLY0000936,Red Bull The Yellow Edition Energy Drink · 250 ml (Pack of 2),19,116,21,regular,regular,regular,,,250,2,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0000937,Red Bull Energy Drink (Sugar Free) · 250 ml (Pack of 2),19,116,21,zerosugar,regular,zero,,,250,2,0.95,auto,
-CLY0000938,Red Bull Energy Drink The Yellow Edition · 250 ml (Pack of 4),19,116,21,regular,regular,regular,,,250,4,0.75,human,
+CLY0000938,Red Bull Energy Drink The Yellow Edition · 250 ml (Pack of 4),19,116,21,regular,regular,regular,,,250,4,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0000939,Red Bull Energy Drink (Sugar Free) · 250 ml (Pack of 4),19,116,21,zerosugar,regular,zero,,,250,4,0.95,auto,
-CLY0000940,"Red Bull Energy Drink, The Pink Edition · 250 ml (Pack of 6)",19,116,21,regular,regular,regular,,,250,6,0.85,human,
+CLY0000940,"Red Bull Energy Drink, The Pink Edition · 250 ml (Pack of 6)",19,116,21,regular,regular,regular,,,250,6,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0000941,Red Bull Energy Drink (Sugar Free) · 250 ml (Pack of 6),19,116,21,zerosugar,regular,zero,,,250,6,0.95,auto,
 CLY0000942,Red Bull Energy Drink · 250 ml (Pack of 8),19,116,21,regular,regular,regular,,,250,8,,single,
 CLY0000943,Red Bull Energy Drink · 350 ml,19,116,21,regular,regular,regular,,,350,1,,single,
@@ -842,7 +842,7 @@ CLY0000946,Red Bull Energy Drink · 355 ml (Pack of 4),19,116,21,regular,regular
 CLY0000947,Red Bull Energy Drink · 355 ml (Pack of 6),19,116,21,regular,regular,regular,,,355,6,0.95,auto,
 CLY0000948,Star Imported Energy Drink · 250 ml,19,117,21,regular,regular,regular,,,250,1,,single,
 CLY0000949,Sting Energy Drink · 180 ml,19,118,21,regular,regular,regular,,,180,1,,single,
-CLY0000950,Sting Gold Night Fuel Energy Drink · 250 ml,19,118,21,regular,regular,regular,,,250,1,0.85,human,
+CLY0000950,Sting Gold Night Fuel Energy Drink · 250 ml,19,118,21,regular,regular,regular,,,250,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0000951,Sting Energy Drink · 250 ml (Pack of 8),19,118,21,regular,regular,regular,,,250,8,,single,
 CLY0000952,Sting Energy Drink · 300 ml,19,118,21,regular,regular,regular,,,300,1,,single,
 CLY0000953,Super Streak Coconut Sparkling Drink · 250 ml (Pack of 4),19,119,2,regular,regular,regular,,,250,4,,single,
@@ -965,11 +965,11 @@ CLY0001075,Moi Soi Matcha Popping Boba Drink · 250 ml,17,68,17,regular,regular,
 CLY0001076,Mossant Craft Blueberry Lemonade Kombucha · 200 ml,17,142,6,blueberry+lemonade,blueberry+lemonade,regular,,,200,1,,single,
 CLY0001077,Mossant Craft Cola Kombucha · 200 ml,17,142,6,cola,cola,regular,,,200,1,,single,
 CLY0001078,"Nescafe Cafe Style Cold Coffee, Iced Latte · 170 ml",17,143,12,latte,latte,regular,,,170,1,0.95,auto,
-CLY0001079,Nescafe Cafe Style Iced Cappuccino Cold Coffee · 170 ml,17,143,12,regular,regular,regular,,,170,1,0.85,human,
+CLY0001079,Nescafe Cafe Style Iced Cappuccino Cold Coffee · 170 ml,17,143,12,regular,regular,regular,,,170,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0001080,"Nescafe Cafe Style Cold Coffee, Iced Latte · 170 ml (Pack of 2)",17,143,12,latte,latte,regular,,,170,2,,single,
 CLY0001081,"Nescafe Cafe Style Cold Coffee, Iced Frappe · 170 ml (Pack of 2)",17,143,12,regular,regular,regular,,,170,2,,single,
 CLY0001082,"Nescafe Cafe Style Cold Coffee, Iced Latte · 170 ml (Pack of 3)",17,143,12,latte,latte,regular,,,170,3,,single,
-CLY0001083,Nescafe Cafe Style Iced Cappuccino Cold Coffee · 170 ml (Pack of 3),17,143,12,regular,regular,regular,,,170,3,0.85,human,
+CLY0001083,Nescafe Cafe Style Iced Cappuccino Cold Coffee · 170 ml (Pack of 3),17,143,12,regular,regular,regular,,,170,3,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0001084,Nescafe Iced Latte Cold Coffee · 170 ml (Pack of 4),17,143,12,latte,latte,regular,,,170,4,,single,
 CLY0001085,Nescafe Ready to Drink Choco Mocha Cold Coffee Milk · 180 ml,17,143,12,chocolate+mocha,chocolate+mocha,regular,,,180,1,0.85,agent,
 CLY0001086,"Nescafe Ready To Drink Coffee Milk, Chilled Latte · 180 ml",17,143,12,latte,latte,regular,,,180,1,0.85,agent,
@@ -1026,7 +1026,7 @@ CLY0001136,Sleepy Owl Caramel Latte Cold Coffee Can · 230 ml (Pack of 2),17,147
 CLY0001137,Sleepy Owl Hazelnut Cold Coffee Can Buy 2 Get 1 Free · 230 ml (Pack of 2),17,147,12,hazelnut,hazelnut,regular,,can,230,2,0.85,human,
 CLY0001138,Sleepy Owl Belgian Mocha Cold Coffee · 230 ml (Pack of 2),17,147,12,mocha,mocha,regular,,,230,2,,single,
 CLY0001139,Sleepy Owl Classic Cold Coffee Can · 230 ml (Pack of 2),17,147,12,regular,regular,regular,,can,230,2,,single,
-CLY0001140,Sleepy Owl French Vanilla Cold Coffee Can Buy 2 Get 1 Free · 230 ml (Pack of 2),17,147,12,vanilla,vanilla,regular,,can,230,2,0.85,human,
+CLY0001140,Sleepy Owl French Vanilla Cold Coffee Can Buy 2 Get 1 Free · 230 ml (Pack of 2),17,147,12,vanilla,vanilla,regular,,can,230,2,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0001141,Sleepy Owl Caramel latte Cold Coffee Can · 230 ml (Pack of 3),17,147,12,caramel+latte,caramel+latte,regular,,can,230,3,,single,
 CLY0001142,Sleepy Owl Hazelnut Cold Coffee · 230 ml (Pack of 3),17,147,12,hazelnut,hazelnut,regular,,,230,3,,single,
 CLY0001143,Sleepy Owl French Vanilla Flavour Cold Coffee · 230 ml (Pack of 3),17,147,12,vanilla,vanilla,regular,,,230,3,,single,
@@ -1127,11 +1127,11 @@ CLY0001281,Evervess Zero Sugar Indian Tonic Water · 300 ml,27,165,10,zerosugar,
 CLY0001282,Evervess Zero Sugar Classic Ginger Ale · 300 ml (Pack of 2),27,165,9,ale+ginger+zerosugar,ale+ginger,zero,,,300,2,,single,
 CLY0001283,Evervess Zero Sugar Indian Tonic Water · 300 ml (Pack of 2),27,165,10,zerosugar,regular,zero,,,300,2,,single,
 CLY0001285,Gordon's Premium Tonic Water (Lemon Flavour) · 330 ml,27,166,,lemon,lemon,regular,,,330,1,,single,
-CLY0001286,Gunsberg Original Ginger Ale (Made with Real Ginger) · 330 ml,27,20,9,ale+ginger,ale+ginger,regular,,,330,1,0.85,human,
+CLY0001286,Gunsberg Original Ginger Ale (Made with Real Ginger) · 330 ml,27,20,9,ale+ginger,ale+ginger,regular,,,330,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0001288,Gunsberg Original Ginger Ale (Made with Real Ginger) · 330 ml (Pack of 2),27,20,9,ale+ginger,ale+ginger,regular,,,330,2,0.85,agent,
 CLY0001292,Himalayan Sparkling Water · 300 ml,27,167,4,regular,regular,regular,,,300,1,,single,
 CLY0001293,Himalayan Sparkling Water · 300 ml (Pack of 2),27,167,4,regular,regular,regular,,,300,2,,single,
-CLY0001294,Himalayan Sparkling Water · 300 ml (Pack of 4),27,167,4,regular,regular,regular,,,300,4,,single,
+CLY0001294,Himalayan Sparkling Water · 300 ml (Pack of 4),27,167,4,regular,regular,regular,,,300,4,,single,over-grouped: multiple SKUs on one platform
 CLY0001295,Jacob's Creek Unvined Shiraz Non-Alcoholic Wine · 187 ml,27,24,,regular,regular,regular,,,187,1,,single,
 CLY0001297,Jade Forest Original Ginger Ale · 250 ml,27,51,,ale+ginger,ale+ginger,regular,,,250,1,,single,
 CLY0001298,Jade Forest Grapefruit Tonic Water · 250 ml,27,51,,regular,regular,regular,,,250,1,,single,
@@ -1146,17 +1146,17 @@ CLY0001313,"Jameson Zero Sugar Ginger, Ale · 250 ml (Pack of 4)",27,52,9,ale+gi
 CLY0001314,Jimmy's Premium Ginger Ale (Original) · 250 ml,27,25,,ale+ginger,ale+ginger,regular,,,250,1,,single,
 CLY0001315,Jimmy's Green Apple Martini Cocktail Mix · 250 ml,27,25,11,apple,apple,regular,,,250,1,,single,
 CLY0001318,Jimmy's Mango Chilli Mojito Cocktail Mix · 250 ml,27,25,11,mango+mojito,mango+mojito,regular,,,250,1,,single,
-CLY0001321,Jimmy's Margarita Non Alcoholic Cocktail Mix · 250 ml,27,25,11,regular,regular,regular,,,250,1,0.75,human,prices disagree 85% across platforms — verify match/data
+CLY0001321,Jimmy's Margarita Non Alcoholic Cocktail Mix · 250 ml,27,25,11,regular,regular,regular,,,250,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0001322,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Melon & Yuzu) · 250 ml,27,25,11,yuzu+zerosugar,yuzu,zero,,,250,1,,single,
 CLY0001323,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Cucumber & Basil) · 250 ml,27,25,10,zerosugar,regular,zero,,,250,1,,single,
 CLY0001324,Jimmy's Green Apple Martini Cocktail Mix · 250 ml (Pack of 2),27,25,11,apple,apple,regular,,,250,2,,single,
-CLY0001328,Jimmy's Margarita Non Alcoholic Cocktail Mix · 250 ml (Pack of 2),27,25,11,regular,regular,regular,,,250,2,0.75,human,prices disagree 85% across platforms — verify match/data
+CLY0001328,Jimmy's Margarita Non Alcoholic Cocktail Mix · 250 ml (Pack of 2),27,25,11,regular,regular,regular,,,250,2,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0001329,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Melon & Yuzu) · 250 ml (Pack of 2),27,25,11,yuzu+zerosugar,yuzu,zero,,,250,2,,single,
 CLY0001330,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Cucumber & Basil) · 250 ml (Pack of 2),27,25,10,zerosugar,regular,zero,,,250,2,,single,
 CLY0001331,Jimmy's Cosmopolitan Cocktail & Mocktail Mixer · 250 ml (Pack of 3),27,25,11,regular,regular,regular,,,250,3,,single,
 CLY0001332,Jimmy's Premium Ginger Ale (Original) · 250 ml (Pack of 4),27,25,,ale+ginger,ale+ginger,regular,,,250,4,,single,
 CLY0001333,Jimmy's Green Apple Martini Cocktail Mix · 250 ml (Pack of 4),27,25,11,apple,apple,regular,,,250,4,,single,
-CLY0001338,Jimmy's Margarita Non Alcoholic Cocktail Mix · 250 ml (Pack of 4),27,25,11,regular,regular,regular,,,250,4,0.75,human,prices disagree 85% across platforms — verify match/data
+CLY0001338,Jimmy's Margarita Non Alcoholic Cocktail Mix · 250 ml (Pack of 4),27,25,11,regular,regular,regular,,,250,4,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0001339,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Melon & Yuzu) · 250 ml (Pack of 4),27,25,11,yuzu+zerosugar,yuzu,zero,,,250,4,,single,
 CLY0001340,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Cucumber & Basil) · 250 ml (Pack of 4),27,25,10,zerosugar,regular,zero,,,250,4,,single,
 CLY0001341,Jimmy's Cosmopolitan Cocktail Mixer · 250 ml (Pack of 6),27,25,11,regular,regular,regular,,,250,6,,single,
@@ -1217,15 +1217,15 @@ CLY0001422,Real Cheers Green Apple Mojito Cocktail Mix · 250 ml (Pack of 2),27,
 CLY0001423,Real Cheers Tonic Water Cocktail Mix · 250 ml (Pack of 2),27,54,11,regular,regular,regular,,,250,2,,single,
 CLY0001425,Real Cheers Green Apple Mojito Cocktail Mix · 250 ml (Pack of 4),27,54,11,apple+mojito,apple+mojito,regular,,,250,4,,single,
 CLY0001426,Real Cheers Tonic Water Cocktail Mix · 250 ml (Pack of 4),27,54,11,regular,regular,regular,,,250,4,,single,
-CLY0001428,Schweppes Indian Tonic Water Can · 300 ml,27,37,10,regular,regular,regular,,,300,1,0.85,human,
+CLY0001428,Schweppes Indian Tonic Water Can · 300 ml,27,37,10,regular,regular,regular,,,300,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0001429,Schweppes Indian Tonic Water Can · 300 ml (Pack of 2),27,37,10,regular,regular,regular,,can,300,2,,single,
 CLY0001431,Schweppes Indian Tonic Water Can · 300 ml (Pack of 4),27,37,10,regular,regular,regular,,,300,4,0.95,auto,
 CLY0001433,Schweppes Indian Tonic Water Can · 300 ml (Pack of 6),27,37,10,regular,regular,regular,,,300,6,0.95,auto,
-CLY0001438,Schweppes Zero Calories Sparkling Water Cranberry · 600 ml (Pack of 2),27,37,2,cranberry+zerosugar,cranberry,zero,,,600,2,,single,
-CLY0001439,Schweppes Zero Calories Sparkling Water Zesty Lime · 600 ml (Pack of 2),27,37,2,lime+zerosugar,lime,zero,,,600,2,,single,
+CLY0001438,Schweppes Zero Calories Sparkling Water Cranberry · 600 ml (Pack of 2),27,37,2,cranberry+zerosugar,cranberry,zero,,,600,2,,single,over-grouped: multiple SKUs on one platform
+CLY0001439,Schweppes Zero Calories Sparkling Water Zesty Lime · 600 ml (Pack of 2),27,37,2,lime+zerosugar,lime,zero,,,600,2,,single,over-grouped: multiple SKUs on one platform
 CLY0001441,Schweppes Zero Calories Sparkling Water Cranberry · 600 ml (Pack of 4),27,37,2,cranberry+zerosugar,cranberry,zero,,,600,4,,single,
 CLY0001442,Schweppes Zero Calories Sparkling Water Zesty Lime · 600 ml (Pack of 4),27,37,2,lime+zerosugar,lime,zero,,,600,4,,single,
-CLY0001443,Schweppes Zero Calories Sparkling Water Peach · 600 ml (Pack of 4),27,37,2,peach+zerosugar,peach,zero,,,600,4,,single,
+CLY0001443,Schweppes Zero Calories Sparkling Water Peach · 600 ml (Pack of 4),27,37,2,peach+zerosugar,peach,zero,,,600,4,,single,over-grouped: multiple SKUs on one platform
 CLY0001444,Schweppes Zero Calories Sparkling Water Cranberry · 600 ml (Pack of 6),27,37,2,cranberry+zerosugar,cranberry,zero,,,600,6,,single,
 CLY0001445,Schweppes Zero Calories Sparkling Water Zesty Lime · 600 ml (Pack of 6),27,37,2,lime+zerosugar,lime,zero,,,600,6,,single,
 CLY0001446,Schweppes Zero Calories Sparkling Water Peach · 600 ml (Pack of 6),27,37,2,peach+zerosugar,peach,zero,,,600,6,,single,
@@ -1363,7 +1363,7 @@ CLY0001730,Clear Premium Drinking Packaged Water with Added Minerals · 6 L,29,1
 CLY0001731,CLEAR Premium Drinking Water with Added Minerals · 6 L (Pack of 2),29,186,22,regular,regular,regular,,,6000,2,,single,
 CLY0001732,Clear Premium Drinking Water,29,186,22,regular,regular,regular,,,,1,,single,
 CLY0001733,Dr Cubes Ice Cubes · 1 L,29,187,,regular,regular,regular,,,1000,1,,single,
-CLY0001734,Dr Cubes Ice Cubes · 1 L (Pack of 2),29,187,,regular,regular,regular,,,1000,2,,single,
+CLY0001734,Dr Cubes Ice Cubes · 1 L (Pack of 2),29,187,,regular,regular,regular,,,1000,2,,single,over-grouped: multiple SKUs on one platform
 CLY0001735,Ice Cubes by Dr. Cubes · 1 L,29,188,,regular,regular,regular,,,1000,1,,single,
 CLY0001736,Dras Ice Cube · 500 ml,29,189,,regular,regular,regular,,,500,1,,single,
 CLY0001737,Evian Natural Mineral Water · 1 L,29,18,22,regular,regular,regular,,,1000,1,0.95,auto,
@@ -1374,7 +1374,7 @@ CLY0001741,Evian Mineral Water · 330 ml (Pack of 6),29,18,22,regular,regular,re
 CLY0001742,Evian Natural Mineral Water · 500 ml,29,18,22,regular,regular,regular,,,500,1,,single,
 CLY0001743,Evian Natural Mineral Water · 500 ml (Pack of 3),29,18,22,regular,regular,regular,,,500,3,,single,
 CLY0001744,Evian Natural Mineral Water · 500 ml (Pack of 6),29,18,22,regular,regular,regular,,,500,6,,single,
-CLY0001745,Evian Sports Cap Mineral Water · 750 ml,29,18,22,regular,regular,regular,,,750,1,0.85,human,
+CLY0001745,Evian Sports Cap Mineral Water · 750 ml,29,18,22,regular,regular,regular,,,750,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0001746,Fresh Ice Icelings Cubes · 1 L,29,190,,regular,regular,regular,,,1000,1,,single,
 CLY0001747,Himalayan Natural Mineral Water · 1 L,29,191,22,regular,regular,regular,,,1000,1,,single,
 CLY0001748,Himalayan Natural Mineral Water (Mildly Alkaline) · 1 L (Pack of 12),29,167,22,regular,regular,regular,alkaline,,1000,12,0.85,agent,
@@ -1399,7 +1399,7 @@ CLY0001796,Sepoy & Co. Pure Natural Mineral Sparkling Water · 200 ml (Pack of 3
 CLY0001797,Tata Copper Plus Water · 1 L,29,194,22,regular,regular,regular,,,1000,1,,single,
 CLY0001798,Frooti Mango Drink · 1.2 L,24,61,19,mango,mango,regular,,,1200,1,0.95,auto,
 CLY0001799,Frooti Mango Drink · 1.5 L,24,61,19,mango,mango,regular,,,1500,1,0.85,agent,
-CLY0001800,Frooti Refreshing Mango Drink · 150 ml (Pack of 10),24,61,19,mango,mango,regular,,,150,10,0.75,human,
+CLY0001800,Frooti Refreshing Mango Drink · 150 ml (Pack of 10),24,61,19,mango,mango,regular,,,150,10,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0001801,Frooti · 150 ml,24,61,19,regular,regular,regular,,tetra,150,1,,single,
 CLY0001802,Frooti Mango Drink · 2 L,24,61,19,mango,mango,regular,,,2000,1,0.95,auto,
 CLY0001803,Frooti Mango Drink · 600 ml,24,61,19,mango,mango,regular,,,600,1,0.95,auto,
@@ -1421,7 +1421,7 @@ CLY0001838,Paper Boat Nata De Coco Mango Fruit Drink · 250 ml,24,31,19,mango,ma
 CLY0001840,Paper Boat Swing Slurpy Mango Juice Enriched With Vitamin D No Gmos · 600 ml,24,31,19,mango,mango,regular,,,600,1,0.75,human,
 CLY0001841,Paper Boat Swing Slurpy Mango Juice Enriched With Vitamin D No Gmos · 600 ml (Pack of 2),24,31,19,mango,mango,regular,,,600,2,0.75,human,
 CLY0001852,Raw Pressery Alphonso Mango Drink · 200 ml (Pack of 6),24,36,19,mango,mango,regular,,,200,6,0.85,agent,
-CLY0001853,RAW Pressery Refreshers Aam Mango Juice · 750 ml,24,36,,mango,regular,regular,,,750,1,0.85,human,
+CLY0001853,RAW Pressery Refreshers Aam Mango Juice · 750 ml,24,36,,mango,regular,regular,,,750,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0001855,Real Fruit Power Mango Drink Juice · 1 L,24,79,19,mango,mango,regular,,,1000,1,,single,
 CLY0001857,Real Fruit Power Mango Juice · 1 L (Pack of 2),24,80,19,mango,mango,regular,,tetra,1000,2,,single,
 CLY0001858,"Real Fruit Juice, Alphonso Mango · 1 L (Pack of 3)",24,80,19,mango,mango,regular,,,1000,3,,single,
@@ -1435,7 +1435,7 @@ CLY0001867,Slice Mango Drink · 1.75 L,24,81,19,mango,mango,regular,,,1750,1,0.9
 CLY0001868,Slice Mango Drink · 1.75 L (Pack of 2),24,81,19,mango,mango,regular,,,1750,2,,single,
 CLY0001870,Slice Mango Drink · 600 ml (Pack of 2),24,81,19,mango,mango,regular,,,600,2,,single,
 CLY0001871,Alo Frut Natural Tender Coconut Water · 200 ml (Pack of 6),16,195,18,regular,regular,regular,,,200,6,,single,
-CLY0001872,B Natural Coconut Water with Litchi · 750 ml,16,46,18,litchi,regular,regular,,,750,1,0.85,human,
+CLY0001872,B Natural Coconut Water with Litchi · 750 ml,16,46,18,litchi,regular,regular,,,750,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0001873,B Natural Select Tender Concentrate Coconut Water · 750 ml (Pack of 2),16,46,18,regular,regular,regular,,,750,2,0.95,auto,
 CLY0001874,COCO CHARGE 100% TENDER COCONUT WATER · 1 L,16,59,18,regular,regular,regular,,,1000,1,,single,
 CLY0001879,Tender Coconut (Elaneer),16,196,,regular,regular,regular,,,,1,,single,
@@ -1457,10 +1457,10 @@ CLY0001894,Paper Boat Swing Tender Coconut Water Drink & Paper Boat Swing Zesty 
 CLY0001895,Plix Tender Coconut Water Premix Powder Sachets,16,35,,regular,regular,regular,,sachet,,1,,single,
 CLY0001896,Pluckk 100% Natural Tender Coconut Water with Malai Chunks · 200 ml,16,74,18,+chunks++malai,regular,regular,chunks+malai,,200,1,0.95,auto,
 CLY0001897,Pluckk Tender Coconut Water · 200 ml,16,74,18,regular,regular,regular,,,200,1,,single,
-CLY0001898,"RAW Pressery Coconut Water Aloe Vera, Lemon · 200 ml",16,36,18,lemon,regular,regular,,,200,1,0.85,human,
+CLY0001898,"RAW Pressery Coconut Water Aloe Vera, Lemon · 200 ml",16,36,18,lemon,regular,regular,,,200,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0001899,Raw Pressery Aloe Vera Coconut Water · 200 ml (Pack of 2),16,36,18,regular,regular,regular,aloe+vera,,200,2,0.85,agent,
 CLY0001900,Raw Pressery Aloe Vera Coconut Water · 200 ml (Pack of 3),16,36,18,regular,regular,regular,aloe+vera,,200,3,,single,
-CLY0001901,Raw Pressery Aloe Vera Coconut Water · 200 ml (Pack of 4),16,36,18,regular,regular,regular,aloe+vera,,200,4,0.85,human,
+CLY0001901,Raw Pressery Aloe Vera Coconut Water · 200 ml (Pack of 4),16,36,18,regular,regular,regular,aloe+vera,,200,4,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0001902,"RAW Pressery Coconut Water Aloe Vera, Lemon · 200 ml (Pack of 6)",16,36,18,lemon,regular,regular,,,200,6,0.85,agent,
 CLY0001903,Raw Pressery Coconut Water · 750 ml,16,36,18,regular,regular,regular,,,750,1,0.95,auto,
 CLY0001904,Raw Pressery Coconut Water · 750 ml (Pack of 2),16,36,18,regular,regular,regular,,,750,2,0.85,agent,
@@ -1502,9 +1502,9 @@ CLY0001939,Dabur Glucoplus-C Orange Instant Energy Glucose Powder · 1 L,22,205,
 CLY0001940,Dabur Glucose-D Instant Energy Powder · 1 L,22,205,24,regular,regular,regular,,powder,1000,1,,single,
 CLY0001941,Dabur Glucose-D Instant Energy Powder · 500 ml,22,205,24,regular,regular,regular,,powder,500,1,,single,
 CLY0001942,Dabur Sharbat E Azam Rose Syrup · 750 ml,22,206,16,regular,regular,regular,,,750,1,,single,
-CLY0001943,"Glucon-D Mango Blast with 3 Benefits of Energy, Recovery, and Immunity · 1 L",22,99,,mango,mango,regular,,,1000,1,,single,
-CLY0001944,"Glucon-D Nimbu Pani with 3 Benefits of Energy, Recovery, and Immunity · 1 L",22,99,24,nimbu,nimbu,regular,,,1000,1,,single,
-CLY0001945,"Glucon-D Tangy Orange with 3 Benefits of Energy, Recovery, and Immunity · 1 L",22,99,24,orange,orange,regular,,,1000,1,,single,
+CLY0001943,"Glucon-D Mango Blast with 3 Benefits of Energy, Recovery, and Immunity · 1 L",22,99,,mango,mango,regular,,,1000,1,,single,over-grouped: multiple SKUs on one platform
+CLY0001944,"Glucon-D Nimbu Pani with 3 Benefits of Energy, Recovery, and Immunity · 1 L",22,99,24,nimbu,nimbu,regular,,,1000,1,,single,over-grouped: multiple SKUs on one platform
+CLY0001945,"Glucon-D Tangy Orange with 3 Benefits of Energy, Recovery, and Immunity · 1 L",22,99,24,orange,orange,regular,,,1000,1,,single,over-grouped: multiple SKUs on one platform
 CLY0001946,"Glucon-D Regular with 3 Benefits of Energy, Recovery, and Immunity · 1 L",22,99,24,regular,regular,regular,,,1000,1,,single,
 CLY0001947,"Glucon-D Nimbu Pani with 3 Benefits of Energy, Recovery, and Immunity · 200 ml",22,99,24,nimbu,nimbu,regular,,,200,1,,single,
 CLY0001948,"Glucon-D Tangy Orange with 3 Benefits of Energy, Recovery, and Immunity · 200 ml",22,99,24,orange,orange,regular,,,200,1,0.75,human,
@@ -1623,7 +1623,7 @@ CLY0002083,Kultur'd Kombucha Apple Cinnamon · 220 ml,23,225,6,apple,apple,regul
 CLY0002084,Kultur'd Kombucha Coffee Orange · 220 ml,23,225,6,orange,orange,regular,,,220,1,,single,
 CLY0002085,Kultur'd Kombucha Apple Cinnamon · 220 ml (Pack of 2),23,225,6,apple,apple,regular,,,220,2,,single,
 CLY0002086,Kultur'd Kombucha Coffee Orange · 220 ml (Pack of 2),23,225,6,orange,orange,regular,,,220,2,,single,
-CLY0002087,Kultur'd Kombucha Apple Cinnamon · 220 ml (Pack of 3),23,225,6,apple,apple,regular,,,220,3,,single,
+CLY0002087,Kultur'd Kombucha Apple Cinnamon · 220 ml (Pack of 3),23,225,6,apple,apple,regular,,,220,3,,single,over-grouped: multiple SKUs on one platform
 CLY0002088,Kultur'd Kombucha Coffee Orange · 220 ml (Pack of 3),23,225,6,orange,orange,regular,,,220,3,,single,
 CLY0002089,KUMBAYAH KOMBUCHA Alphonso Mango · 275 ml,23,226,6,mango,mango,regular,,,275,1,,single,
 CLY0002090,Local Ferment Co. Orange & Vanilla Kombucha · 250 ml,23,227,6,orange+vanilla,orange+vanilla,regular,,,250,1,,single,
@@ -1797,15 +1797,15 @@ CLY0002270,Only Earth Alphonso Mango Shake Oat Beverage · 165 ml (Pack of 3),26
 CLY0002271,Only Earth Cold Coffee Shake Oat Beverage · 165 ml (Pack of 3),26,199,30,oat,oat,regular,,,165,3,,single,
 CLY0002272,Only Earth Strawberry Shake Oat Beverage · 165 ml (Pack of 3),26,199,30,oat+strawberry,oat+strawberry,regular,,,165,3,,single,
 CLY0002273,Only Earth Vanilla Shake Oat Beverage · 165 ml (Pack of 3),26,199,,oat+vanilla,oat+vanilla,regular,,,165,3,,single,
-CLY0002274,Raw Pressery Plain & Unsweetened Almond Beverage · 1 L,26,36,30,almond,almond,regular,,,1000,1,0.85,human,
+CLY0002274,Raw Pressery Plain & Unsweetened Almond Beverage · 1 L,26,36,30,almond,almond,regular,,,1000,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0002275,Raw Pressery Plain & Unsweetened Almond Beverage · 1 L (Pack of 2),26,36,30,almond,almond,regular,,,1000,2,,single,
 CLY0002276,Raw Pressery Plain & Unsweetened Almond Beverage · 1 L (Pack of 3),26,36,30,almond,almond,regular,,,1000,3,,single,
 CLY0002277,Real Thai Unsweetened Coconut Milk · 250 ml,26,277,30,regular,regular,regular,,,250,1,,single,
-CLY0002278,So Good High Protein Almond Plant Based Beverage · 1 L,26,278,30,almond,almond,regular,,,1000,1,0.75,human,
+CLY0002278,So Good High Protein Almond Plant Based Beverage · 1 L,26,278,30,almond,almond,regular,,,1000,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0002279,So Good Vanilla Almond Beverage · 1 L,26,278,30,almond+vanilla,almond+vanilla,regular,,,1000,1,0.85,agent,
 CLY0002280,So Good Caramel Oat Beverage · 1 L,26,278,30,caramel+oat,caramel+oat,regular,,,1000,1,,single,
-CLY0002281,So Good High Protein Oat Plant based Beverage · 1 L,26,278,30,oat,oat,regular,,,1000,1,0.75,human,
-CLY0002282,So Good High Protein Soy Plant Based Beverage · 1 L,26,278,30,soy,soy,regular,,,1000,1,0.85,human,
+CLY0002281,So Good High Protein Oat Plant based Beverage · 1 L,26,278,30,oat,oat,regular,,,1000,1,0.75,human,over-grouped: multiple SKUs on one platform
+CLY0002282,So Good High Protein Soy Plant Based Beverage · 1 L,26,278,30,soy,soy,regular,,,1000,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0002283,So Good Unsweetened Almond Beverage · 1 L (Pack of 2),26,278,30,almond,almond,regular,,,1000,2,,single,
 CLY0002284,So Good Natural Unsweetened Soy Beverage · 1 L (Pack of 2),26,278,30,soy,soy,regular,,,1000,2,,single,
 CLY0002285,So Good Natural Unsweetened Almond Beverage · 200 ml,26,278,30,almond,almond,regular,,,200,1,0.75,human,
@@ -2214,7 +2214,7 @@ CLY0002691,Lotte Koala March Hokkaido Milk Cream Biscuits · 37 ml,3,305,,regula
 CLY0002692,Lotte Koala March Biscuit Vanilla Milk · 37 ml,3,305,,vanilla,vanilla,regular,,,37,1,,single,
 CLY0002693,LOTUS Cream Biscoff Chocolate · 150 ml,3,306,45,chocolate,chocolate,regular,cream,,150,1,,single,
 CLY0002694,Malkist Cappuccino Cracker Biscuit Family Pack · 144 ml,3,355,42,regular,regular,regular,,,144,1,,single,
-CLY0002695,Malkist Double Chocolatey Cracker Biscuit · 150 ml,3,355,42,chocolate,chocolate,regular,,,150,1,0.85,human,
+CLY0002695,Malkist Double Chocolatey Cracker Biscuit · 150 ml,3,355,42,chocolate,chocolate,regular,,,150,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0002696,Malkist Cheese Cracker Biscuits · 150 ml (Pack of 2),3,355,42,regular,regular,regular,,,150,2,,single,
 CLY0002697,Malkist Family Irresistibles Biscuit · 576 ml,3,355,42,regular,regular,regular,,,576,1,,single,
 CLY0002698,McVitie's Digestive Chocolate Sandwich Cream Biscuits · 100 ml,3,309,43,chocolate,chocolate,regular,cream,,100,1,,single,
@@ -2375,7 +2375,7 @@ CLY0002861,Parle-G Original Gluco Biscuits · 250 ml,5,320,50,regular,regular,re
 CLY0002862,Parle Gold Original Milk Glucose Biscuits · 250 ml (Pack of 2),5,320,49,regular,regular,regular,,,250,2,,single,
 CLY0002863,Parle Milk Shakti Biscuit · 350 ml,5,320,49,regular,regular,regular,,,350,1,,single,
 CLY0002864,Parle-G Royale · 360 ml,5,320,49,regular,regular,regular,,,360,1,,single,
-CLY0002865,Parle-G Oats & Berries Biscuits · 800 ml,5,320,49,oat,regular,regular,,,800,1,0.75,human,
+CLY0002865,Parle-G Oats & Berries Biscuits · 800 ml,5,320,49,oat,regular,regular,,,800,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0002866,Parle Gold Original Milk Glucose Biscuits · 800 ml (Pack of 2),5,320,49,regular,regular,regular,,,800,2,0.75,human,
 CLY0002867,Patanjali Marie Biscuit · 210 ml,5,251,50,regular,regular,regular,,,210,1,,single,
 CLY0002868,Patanjali Doodh Biscuit · 255 ml,5,251,50,regular,regular,regular,,,255,1,,single,
@@ -2541,12 +2541,12 @@ CLY0003107,Iyengar's Bakery Rusk (Freshly Baked) · 250 ml,6,388,55,regular,regu
 CLY0003108,Jaggic Gud Rusk · 400 ml,6,378,55,regular,regular,regular,,,400,1,,single,
 CLY0003109,Karachi Bakery Jeera Khari · 200 ml,6,298,,jeera,jeera,regular,,,200,1,,single,
 CLY0003110,Karachi Bakery Masala Khari · 200 ml,6,298,,masala,masala,regular,,,200,1,,single,
-CLY0003111,Karachi Bakery Rusk Elaichi · 200 ml,6,298,34,regular,regular,regular,,,200,1,0.85,human,prices disagree 94% across platforms — verify match/data
+CLY0003111,Karachi Bakery Rusk Elaichi · 200 ml,6,298,34,regular,regular,regular,,,200,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0003112,Let's Try Kaju Almond Cake Rusk · 100 ml,6,301,55,almond+cashew,almond+cashew,regular,,,100,1,,single,
 CLY0003113,Let's Try Almond Kaju Cake Rusk · 200 ml,6,301,55,almond+cashew,almond+cashew,regular,,,200,1,0.95,auto,
 CLY0003114,Let's Try Chocolate Cake Rusk · 200 ml,6,301,,chocolate,chocolate,regular,,,200,1,,single,
 CLY0003115,Let's Try Purani Delhi Atta Jeera Khari · 200 ml,6,301,34,jeera,jeera,regular,,,200,1,,single,
-CLY0003116,Let's Try Fruit Cake Rusk with Goodness of Wheat · 200 ml,6,301,55,regular,regular,regular,,,200,1,0.85,human,prices disagree 39% across platforms — verify match/data
+CLY0003116,Let's Try Fruit Cake Rusk with Goodness of Wheat · 200 ml,6,301,55,regular,regular,regular,,,200,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0003117,Let's Try Almond Kaju Cake Rusk · 200 ml (Pack of 2),6,301,55,almond+cashew,almond+cashew,regular,,,200,2,,single,
 CLY0003118,Loacker Minis Assorted Wafer Chocolate Pack · 10 ml (Pack of 25),6,303,36,chocolate,chocolate,regular,,,10,25,,single,
 CLY0003119,Loacker Quadratini Tiramisu Wafers · 110 ml,6,303,36,regular,regular,regular,,,110,1,,single,
@@ -2572,7 +2572,7 @@ CLY0003142,NOICE Sweet & Salty Biscuits (Zero Palm Oil Cookies) · 200 ml,6,71,5
 CLY0003144,Nutrisum Whole Wheat Toasty Bites Butter Garlic · 150 ml,6,392,55,butter,butter,regular,,,150,1,,single,
 CLY0003145,Nutrisum Whole Wheat Toasty Bites Mexican Herbs · 150 ml,6,392,55,regular,regular,regular,,can,150,1,,single,
 CLY0003146,NUTRISUM Whole Wheat Rusk No added Sugar- Jeera and Ajwain · 180 ml,6,392,55,jeera,jeera,regular,,,180,1,,single,
-CLY0003147,Nutrisum Whole Wheat Rusk No Added Sugar- Cinnamon · 180 ml,6,392,55,regular,regular,regular,,,180,1,0.85,human,
+CLY0003147,Nutrisum Whole Wheat Rusk No Added Sugar- Cinnamon · 180 ml,6,392,55,regular,regular,regular,,,180,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0003148,NUTRISUM Elaichi Whole Wheat Rusk No Added Sugar · 90 ml,6,392,55,regular,regular,regular,,,90,1,0.85,agent,
 CLY0003149,Oreo Chocolate Wafer Roll (Creamy & Munchy) · 54 ml,6,360,36,chocolate,chocolate,regular,,,54,1,,single,
 CLY0003150,Palekar Jeera Masala Khari · 120 ml,6,393,34,jeera+masala,jeera+masala,regular,,,120,1,,single,
@@ -2617,7 +2617,7 @@ CLY0003190,The Baker's Dozen Whole Wheat Butter Garlic Toast · 90 ml (Pack of 2
 CLY0003191,"Butter Garlic Zero Maida Toast, Baked · 90 ml (Pack of 2)",6,335,52,butter+zerosugar,butter,zero,,,90,2,,single,
 CLY0003192,The Health Factory Milk Rusk · 80 ml,6,375,55,regular,regular,zero,,,80,1,,single,
 CLY0003193,The Health Factory Zero Maida Rusk Royal Elaichi · 80 ml,6,375,55,zerosugar,regular,zero,,,80,1,,single,
-CLY0003194,The Health Factory Zero Maida Rusk Classic Milk Rusk · 80 ml (Pack of 2),6,375,55,zerosugar,regular,zero,,,80,2,0.85,human,
+CLY0003194,The Health Factory Zero Maida Rusk Classic Milk Rusk · 80 ml (Pack of 2),6,375,55,zerosugar,regular,zero,,,80,2,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0003195,The Health Factory Zero Maida Rusk Royal Elaichi · 80 ml (Pack of 3),6,375,55,zerosugar,regular,zero,,,80,3,,single,
 CLY0003196,Tiffany Crunch n Cream Wafer Bar Chocolate · 135 ml,6,338,36,chocolate,chocolate,regular,cream,,135,1,,single,
 CLY0003197,Tiffany Crunch n Cream Wafer Bar Strawberry · 135 ml,6,338,36,strawberry,strawberry,regular,cream,,135,1,,single,
@@ -2648,8 +2648,8 @@ CLY0003221,Bisk Farm Biscuits Top Gold · 185 ml,2,366,42,regular,regular,regula
 CLY0003222,Bisk Farm Biscuits Top Gold · 185 ml (Pack of 2),2,366,42,regular,regular,regular,,,185,2,0.85,agent,
 CLY0003223,Bisk Farm Biscuits Top Gold · 185 ml (Pack of 3),2,366,42,regular,regular,regular,,,185,3,,single,
 CLY0003224,Bisk Farm Biscuits Top Gold · 185 ml (Pack of 4),2,366,42,regular,regular,regular,,,185,4,,single,
-CLY0003225,Bisk Farm Chatpata Spicy Biscuit · 200 ml,2,366,42,regular,regular,regular,,,200,1,0.85,human,prices disagree 42% across platforms — verify match/data
-CLY0003226,Bisk Farm Chatpata Spicy Biscuit · 200 ml (Pack of 2),2,366,42,regular,regular,regular,,,200,2,0.85,human,prices disagree 40% across platforms — verify match/data
+CLY0003225,Bisk Farm Chatpata Spicy Biscuit · 200 ml,2,366,42,regular,regular,regular,,,200,1,0.85,human,over-grouped: multiple SKUs on one platform
+CLY0003226,Bisk Farm Chatpata Spicy Biscuit · 200 ml (Pack of 2),2,366,42,regular,regular,regular,,,200,2,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0003227,Bisk Farm Biscuit Chatpata Spicy · 200 ml (Pack of 3),2,366,42,regular,regular,regular,,,200,3,,single,
 CLY0003228,Bisk Farm Biscuit Chatpata Spicy · 200 ml (Pack of 4),2,366,42,regular,regular,regular,,,200,4,,single,
 CLY0003229,Bisk Farm The Top Sweet & Salty Biscuits · 214 ml,2,366,42,regular,regular,regular,,,214,1,,single,
@@ -2736,7 +2736,7 @@ CLY0003315,Parle Monaco Crispy Light Salty Snack · 186 ml (Pack of 2),2,320,42,
 CLY0003316,Parle Monaco Crispy Light Salty Snack · 186 ml (Pack of 4),2,320,42,light,regular,light,,,186,4,,single,
 CLY0003317,Parle Monaco Jeffs Zeera Biscuit · 200 ml,2,320,42,regular,regular,regular,,,200,1,,single,
 CLY0003318,Parle Monaco Cheesling · 300 ml,2,320,42,regular,regular,regular,,,300,1,,single,
-CLY0003319,Parle Monaco Piri Biscuit · 311 ml,2,320,42,regular,regular,regular,,,311,1,0.85,human,
+CLY0003319,Parle Monaco Piri Biscuit · 311 ml,2,320,42,regular,regular,regular,,,311,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0003320,Parle Krackjack Sweet and Salty Biscuits · 353 ml,2,320,42,regular,regular,regular,,,353,1,0.85,agent,
 CLY0003321,Parle Krack Jack Sweet & Salty Crackers · 353 ml (Pack of 2),2,320,42,regular,regular,regular,,,353,2,,single,
 CLY0003322,Parle Monaco Classic Salty Biscuits · 371 ml,2,320,42,regular,regular,regular,,,371,1,0.95,auto,
@@ -2833,9 +2833,9 @@ CLY0003425,Bingo Masala Massacre Potato Chips · 82 ml,7,419,65,masala,masala,re
 CLY0003426,Bingo Potato Chips Knockin' Korean · 82 ml,7,419,65,regular,regular,regular,,,82,1,,single,
 CLY0003427,Bingo Potato Chips Hot & Spicy Korean Style · 82 ml (Pack of 2),7,419,65,regular,regular,regular,,,82,2,,single,
 CLY0003428,Bingo Potato Chips Hot & Spicy Korean Style · 82 ml (Pack of 3),7,419,65,regular,regular,regular,,,82,3,,single,
-CLY0003429,Bingo Original Hot & Spicy Korean Style Potato Chips · 85 ml,7,419,65,regular,regular,regular,,,85,1,0.85,human,
-CLY0003430,Bingo Original Hot & Spicy Korean Style Potato Chips · 85 ml (Pack of 2),7,419,65,regular,regular,regular,,,85,2,0.85,human,
-CLY0003431,Bingo Original Hot & Spicy Korean Style Potato Chips · 85 ml (Pack of 3),7,419,65,regular,regular,regular,,,85,3,0.85,human,
+CLY0003429,Bingo Original Hot & Spicy Korean Style Potato Chips · 85 ml,7,419,65,regular,regular,regular,,,85,1,0.85,human,over-grouped: multiple SKUs on one platform
+CLY0003430,Bingo Original Hot & Spicy Korean Style Potato Chips · 85 ml (Pack of 2),7,419,65,regular,regular,regular,,,85,2,0.85,human,over-grouped: multiple SKUs on one platform
+CLY0003431,Bingo Original Hot & Spicy Korean Style Potato Chips · 85 ml (Pack of 3),7,419,65,regular,regular,regular,,,85,3,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0003432,Bingo Bangin Butter & Garlic Potato Chips · 88 ml,7,419,65,butter,butter,regular,,,88,1,,single,
 CLY0003433,Bingo Hot & Spicy Korean Style Potato Chips · 88 ml,7,419,65,regular,regular,regular,,,88,1,,single,
 CLY0003434,Bingo Hot & Spicy Korean Style Potato Chips · 88 ml (Pack of 2),7,419,65,regular,regular,regular,,,88,2,,single,
@@ -2865,7 +2865,7 @@ CLY0003458,Crax Corn Rings Masala Mania Puffs Snacks with Super Toys · 57 ml,7,
 CLY0003459,Crax Corn Rings Masala Mania Puffs Snacks with Super Toys · 57 ml (Pack of 2),7,423,71,masala,masala,regular,,,57,2,,single,
 CLY0003460,Crax Corn Rings Masala Mania Puffs Snacks with Super Toys · 57 ml (Pack of 3),7,423,71,masala,masala,regular,,,57,3,,single,
 CLY0003461,Crax Corn Rings Masala Mania Puffs · 57 ml (Pack of 4),7,423,71,masala,masala,regular,,,57,4,,single,
-CLY0003462,Crax Fryumms Classic Salted Puffs Ready to Eat · 65 ml,7,423,74,regular,regular,regular,,,65,1,0.75,human,
+CLY0003462,Crax Fryumms Classic Salted Puffs Ready to Eat · 65 ml,7,423,74,regular,regular,regular,,,65,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0003463,Crax Ready to Eat Fryumms Classic Salted Puffs · 65 ml (Pack of 2),7,423,74,regular,regular,regular,,,65,2,,single,
 CLY0003464,Crax Ready to Eat Fryumms Classic Salted Puffs · 65 ml (Pack of 4),7,423,71,regular,regular,regular,,,65,4,,single,
 CLY0003465,Crax Crunchy Pipes Masala Puffs Snacks · 70 ml,7,423,71,masala,masala,regular,,,70,1,,single,
@@ -2954,8 +2954,8 @@ CLY0003547,Lay's India's Magic Masala Potato Chips · 58 ml,7,435,65,masala,masa
 CLY0003548,Lay's West Indies Hot n Sweet Chilli Flavour Potato Chips · 58 ml,7,435,65,regular,regular,regular,,,58,1,,single,
 CLY0003549,Lay's India's Magic Masala Potato Chips · 75 ml,7,435,65,masala,masala,regular,,,75,1,,single,
 CLY0003550,Lay's American Style Cream & Onion Potato Chips · 75 ml,7,435,65,regular,regular,regular,cream,can,75,1,,single,
-CLY0003551,Lay's Hot 'N' Sweet Chilli Potato Chips & Lay's American Style Cream & Onion Chips & Lays Potato Chips India's Magic Masala · 80 ml,7,435,65,masala,masala,regular,,,80,1,0.75,human,
-CLY0003552,Lay's India's Magic Masala Potato Chips Buy 2 Get 1 Free · 80 ml (Pack of 2),7,435,65,masala,masala,regular,,,80,2,0.75,human,
+CLY0003551,Lay's Hot 'N' Sweet Chilli Potato Chips & Lay's American Style Cream & Onion Chips & Lays Potato Chips India's Magic Masala · 80 ml,7,435,65,masala,masala,regular,,,80,1,0.75,human,over-grouped: multiple SKUs on one platform
+CLY0003552,Lay's India's Magic Masala Potato Chips Buy 2 Get 1 Free · 80 ml (Pack of 2),7,435,65,masala,masala,regular,,,80,2,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0003553,Lay's India's Magic Masala Chips · 80 ml (Pack of 3),7,435,65,masala,masala,regular,,,80,3,,single,
 CLY0003554,Lay's (American Style Cream & Onion Flavour) Potato Chips · 80 ml (Pack of 3),7,435,65,regular,regular,regular,cream,can,80,3,,single,
 CLY0003555,Lay'S Magic Masala & Chilli Potato,7,435,65,masala,masala,regular,,,,1,,single,
@@ -3078,7 +3078,7 @@ CLY0003678,Troovy High Protein Makhana Krunchies · 40 ml,7,339,78,regular,regul
 CLY0003679,Troovy Healthy High Protein Ragi Chips · 70 ml,7,339,75,ragi,ragi,regular,,,70,1,,single,
 CLY0003680,Troovy Healthy High Protein Mix Veggie Chips · 70 ml,7,339,66,regular,regular,regular,,,70,1,,single,
 CLY0003681,Uncle Chipps Plain Salted Potato Chips · 53 ml,7,453,65,regular,regular,regular,,,53,1,,single,
-CLY0003682,Uncle Chipps Plain Salted Potato Chips · 80 ml,7,453,65,regular,regular,regular,,,80,1,0.75,human,
+CLY0003682,Uncle Chipps Plain Salted Potato Chips · 80 ml,7,453,65,regular,regular,regular,,,80,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0003683,Uncle Chipps Spicy Treat Potato Chips · 80 ml (Pack of 2),7,453,65,regular,regular,regular,,,80,2,,single,
 CLY0003684,Veerabhadra Banana Chips · 100 ml,7,454,67,regular,regular,regular,,,100,1,,single,
 CLY0003685,VS Mani & Co. Hot Potato Chilli Chips · 30 ml,7,455,65,regular,regular,regular,,,30,1,,single,
@@ -3097,7 +3097,7 @@ CLY0003698,A2B Sirai Pakoda Namkeen Snacks · 100 ml,9,410,91,regular,regular,re
 CLY0003699,A2B Namkeen Snacks · 200 ml,9,410,92,regular,regular,regular,,,200,1,,single,
 CLY0003700,Adukale Benne/Butter Murukku Namkeen · 180 ml,9,411,93,butter,butter,regular,,,180,1,,single,
 CLY0003701,Adukale Masala Groundnuts /Peanuts · 180 ml,9,411,94,masala,masala,regular,,,180,1,,single,
-CLY0003702,Adukale Kayi Kodubale / Cocunut Kodubale / Chakli Rings · 180 ml,9,411,95,regular,regular,regular,,,180,1,0.75,human,
+CLY0003702,Adukale Kayi Kodubale / Cocunut Kodubale / Chakli Rings · 180 ml,9,411,95,regular,regular,regular,,,180,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0003703,Adukale Maddur Vade Namkeen Snacks · 400 ml,9,411,96,regular,regular,regular,,,400,1,,single,
 CLY0003704,Anand Ribbon Chakli · 200 ml,9,233,95,regular,regular,regular,,,200,1,,single,
 CLY0003705,Asha Pepper Thattai Namkeen · 250 ml,9,457,97,regular,regular,regular,,,250,1,,single,
@@ -3117,8 +3117,8 @@ CLY0003719,Bikano Classic Salted Peanuts · 200 ml,9,415,94,regular,regular,regu
 CLY0003720,Bikano Boondi · 225 ml,9,415,100,regular,regular,regular,,,225,1,,single,
 CLY0003724,Bingo Popped Chips Salt n Pepper · 48 ml,9,419,92,regular,regular,regular,,,48,1,,single,
 CLY0003733,Bingo Original Style Chilli Sprinkled Potato Chips · 85 ml,9,419,92,regular,regular,regular,,,85,1,,single,
-CLY0003734,Bingo Original Style Chilli Sprinkled Potato Chips · 85 ml (Pack of 2),9,419,92,regular,regular,regular,,,85,2,,single,
-CLY0003735,Bingo Original Style Chilli Sprinkled Potato Chips · 85 ml (Pack of 3),9,419,92,regular,regular,regular,,,85,3,,single,
+CLY0003734,Bingo Original Style Chilli Sprinkled Potato Chips · 85 ml (Pack of 2),9,419,92,regular,regular,regular,,,85,2,,single,over-grouped: multiple SKUs on one platform
+CLY0003735,Bingo Original Style Chilli Sprinkled Potato Chips · 85 ml (Pack of 3),9,419,92,regular,regular,regular,,,85,3,,single,over-grouped: multiple SKUs on one platform
 CLY0003736,Bingo Kitchen Style Butter Murukku Namkeen · 95 ml,9,419,93,butter,butter,regular,,,95,1,,single,
 CLY0003737,Bingo Kitchen Style Madras Mixture Namkeen · 95 ml,9,419,92,regular,regular,regular,,,95,1,,single,
 CLY0003742,Chacha Chaudhary Dilkhush Mixture Namkeen · 400 ml,9,459,92,regular,regular,regular,,,400,1,,single,
@@ -3206,7 +3206,7 @@ CLY0003829,Let's Try Boondi · 115 ml,9,301,101,regular,regular,regular,,,115,1,
 CLY0003830,Let's Try Masala Peanuts With Rock Salt · 153 ml,9,301,110,masala,masala,regular,,,153,1,,single,
 CLY0003831,Let's try Namkeen Of 6 · 162 ml,9,301,92,regular,regular,regular,,,162,1,,single,
 CLY0003832,Let's Try Butter Murukku · 173 ml,9,301,93,butter,butter,regular,,,173,1,,single,
-CLY0003833,Let's Try Crunchy Party Mix Namkeen Snacks · 173 ml,9,301,91,regular,regular,regular,,,173,1,0.75,human,
+CLY0003833,Let's Try Crunchy Party Mix Namkeen Snacks · 173 ml,9,301,91,regular,regular,regular,,,173,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0003834,Let's Try Purani Delhi Samosa · 180 ml,9,301,113,regular,regular,regular,,,180,1,,single,
 CLY0003835,Let's Try Namkeen · 180 ml (Pack of 2),9,301,92,regular,regular,regular,,,180,2,,single,
 CLY0003836,Let's Try Masala Namak Para · 214 ml,9,301,110,masala,masala,regular,,,214,1,,single,
@@ -3291,7 +3291,7 @@ CLY0003948,4700BC Cheese & Jalapeno Nachos · 40 ml,8,401,,regular,regular,regul
 CLY0003949,"4700BC Cheese Jalapeno, Korean Kimchi & Pineapple Salsa Nachos · 40 ml (Pack of 3)",8,401,,pineapple,pineapple,regular,,,40,3,,single,
 CLY0003950,"4700BC Cheese Jalapeno, Korean Kimchi & Pineapple Salsa Nachos · 40 ml (Pack of 6)",8,401,,pineapple,pineapple,regular,,,40,6,,single,
 CLY0003951,"4700BC Cheese Jalapeno, Korean Kimchi & Pineapple Salsa Nachos · 40 ml (Pack of 9)",8,401,,pineapple,pineapple,regular,,,40,9,,single,
-CLY0003952,4700BC Pineapple Salsa Nachos · 60 ml,8,401,,pineapple,regular,regular,,,60,1,0.85,human,
+CLY0003952,4700BC Pineapple Salsa Nachos · 60 ml,8,401,,pineapple,regular,regular,,,60,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0003954,4700BC Cheese & Jalapeno Nachos · 60 ml (Pack of 2),8,401,64,regular,regular,regular,,,60,2,,single,
 CLY0003956,4700BC Cheese & Jalapeno Nachos · 60 ml (Pack of 3),8,401,64,regular,regular,regular,,,60,3,,single,
 CLY0003957,"Act II Crispy ""n"" Crunchy Nachos (Jalapeno) · 130 ml",8,489,,regular,regular,regular,,,130,1,0.75,human,
@@ -3303,7 +3303,7 @@ CLY0003965,Bingo Cheese Nachos with Free Dip · 42 ml,8,419,,regular,regular,reg
 CLY0003966,Bingo Cheese Nachos with Free Dip · 42 ml (Pack of 2),8,419,,regular,regular,regular,,,42,2,,single,
 CLY0003967,Bingo Cheese Nachos with Free Dip · 42 ml (Pack of 3),8,419,,regular,regular,regular,,,42,3,,single,
 CLY0003985,Cornitos Exotic Flavor Nachos And Salsa · 144 ml,8,490,64,regular,regular,regular,,,144,1,,single,
-CLY0003986,Cornitos Tikka Masala Nachos Chips · 150 ml,8,490,64,masala,regular,regular,,,150,1,0.75,human,
+CLY0003986,Cornitos Tikka Masala Nachos Chips · 150 ml,8,490,64,masala,regular,regular,,,150,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0003987,Cornitos Tikka Masala Nachos Chips · 150 ml (Pack of 2),8,490,,masala,masala,regular,,,150,2,,single,
 CLY0003988,Cornitos Nachos Chips & Dip · 150 ml (Pack of 2),8,490,64,regular,regular,regular,,,150,2,,single,
 CLY0003989,Cornitos Tikka Masala Nachos Chips · 150 ml (Pack of 3),8,490,,masala,masala,regular,,,150,3,,single,
@@ -3316,7 +3316,7 @@ CLY0003995,Cornitos Nachos & Salsa · 55 ml (Pack of 9),8,490,64,regular,regular
 CLY0003996,Cornitos Gourmet Beetroot Nachos (Spicy Pepper) · 62 ml,8,490,64,regular,regular,regular,,,62,1,,single,
 CLY0003997,Cornitos Gourmet Beetroot Nachos (Spicy Pepper) · 62 ml (Pack of 2),8,490,64,regular,regular,regular,,,62,2,,single,
 CLY0003998,Cornitos Gourmet Beetroot Nachos (Spicy Pepper) · 62 ml (Pack of 3),8,490,64,regular,regular,regular,,,62,3,,single,
-CLY0003999,Cornitos Sizzlin Jalapeno Nachos Chips · 65 ml,8,490,64,regular,regular,regular,,,65,1,0.85,human,
+CLY0003999,Cornitos Sizzlin Jalapeno Nachos Chips · 65 ml,8,490,64,regular,regular,regular,,,65,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0004000,Cornitos Cheese & Herbs Nachos Chips · 65 ml (Pack of 2),8,490,64,regular,regular,regular,,,65,2,,single,
 CLY0004001,Cornitos Cheese & Herbs Nachos Chips · 65 ml (Pack of 3),8,490,64,regular,regular,regular,,,65,3,,single,
 CLY0004002,Cornitos Jalapeno Nachos and Salsa Dip Tray · 75 ml,8,490,64,regular,regular,regular,,,75,1,,single,
@@ -3326,7 +3326,7 @@ CLY0004005,Cornitos Sweet Chili Nachos Chips · 78 ml (Pack of 3),8,490,64,regul
 CLY0004006,Cornitos Jalapeno Nachos & Salsa Dip · 79 ml,8,490,64,regular,regular,regular,,,79,1,,single,
 CLY0004007,Cornitos Jalapeno Nachos & Salsa Dip · 79 ml (Pack of 2),8,490,64,regular,regular,regular,,,79,2,,single,
 CLY0004008,Cornitos Jalapeno Nachos & Salsa Dip · 79 ml (Pack of 3),8,490,64,regular,regular,regular,,,79,3,,single,
-CLY0004009,Doritos Sweet Chilli Flavour Nachos · 142 ml,8,491,64,regular,regular,regular,,,142,1,0.75,human,
+CLY0004009,Doritos Sweet Chilli Flavour Nachos · 142 ml,8,491,64,regular,regular,regular,,,142,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0004010,Doritos Sweet Chilli Flavour Nachos · 142 ml (Pack of 2),8,491,64,regular,regular,regular,,,142,2,,single,
 CLY0004011,Doritos Nachos Sweet Chilli Flavour · 44 ml,8,491,64,regular,regular,regular,,,44,1,,single,
 CLY0004012,Doritos Nachos Cheese Flavour · 45 ml,8,491,64,regular,regular,regular,,,45,1,,single,
@@ -3336,7 +3336,7 @@ CLY0004015,Doritos Sweet Chilli · 60 ml,8,491,64,regular,regular,regular,,,60,1
 CLY0004016,Doritos Dinamita Fiery Lime And Chilli Snack · 65 ml,8,491,,lime,lime,regular,,,65,1,,single,
 CLY0004017,Doritos Dinamita Fiery Lime And Chilli Snack · 65 ml (Pack of 2),8,491,,lime,lime,regular,,,65,2,,single,
 CLY0004018,Doritos Sweet Chilli Nachos · 71 ml,8,491,64,regular,regular,regular,,,71,1,,single,
-CLY0004019,Doritos Sweet Chilli Flavour Nachos · 75 ml,8,491,64,regular,regular,regular,,,75,1,0.75,human,
+CLY0004019,Doritos Sweet Chilli Flavour Nachos · 75 ml,8,491,64,regular,regular,regular,,,75,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0004020,Doritos Cheese Nachos · 75 ml (Pack of 2),8,491,64,regular,regular,regular,,,75,2,,single,
 CLY0004021,Doritos Sizzlin' Hot Nachos · 78 ml (Pack of 2),8,491,64,regular,regular,regular,,,78,2,,single,
 CLY0004022,Habanero Mango Chilli Nachos · 70 ml,8,492,,mango,mango,regular,,,70,1,,single,
@@ -3350,7 +3350,7 @@ CLY0004045,Senor Pepito Jalapeno Nachos · 60 ml (Pack of 3),8,495,,regular,regu
 CLY0004046,Senor Pepito Jalapeno Nachos · 60 ml (Pack of 4),8,495,,regular,regular,regular,,,60,4,,single,
 CLY0004047,Takis Fuego Rolled Tortilla Chips · 28 ml,8,496,,regular,regular,regular,,,28,1,,single,
 CLY0004048,Takis Blue Heat Tortilla Chips · 92 ml,8,496,,regular,regular,regular,,,92,1,,single,
-CLY0004065,"4700BC Himalayan Salt Caramel Popcorn, Gourmet Tin · 125 ml",10,401,120,caramel,caramel,regular,,,125,1,0.95,human,prices disagree 173% across platforms — verify match/data
+CLY0004065,"4700BC Himalayan Salt Caramel Popcorn, Gourmet Tin · 125 ml",10,401,120,caramel,caramel,regular,,,125,1,0.95,human,over-grouped: multiple SKUs on one platform
 CLY0004066,"4700BC Himalayan Salt Caramel Popcorn, Gourmet Tin · 125 ml (Pack of 2)",10,401,120,caramel,caramel,regular,,,125,2,,single,
 CLY0004067,"4700BC Himalayan Salt Caramel Popcorn, Gourmet Tin · 125 ml (Pack of 3)",10,401,120,caramel,caramel,regular,,,125,3,,single,
 CLY0004068,"4700BC Nutty Tuxedo Chocolate Popcorn, Gourmet Tin · 150 ml",10,401,120,chocolate,chocolate,regular,,,150,1,0.95,auto,
@@ -3371,7 +3371,7 @@ CLY0004082,4700BC Nutty Tuxedo Chocolate Gourmet Popcorn Tin · 375 ml,10,401,12
 CLY0004083,4700BC Nutty Tuxedo Chocolate Popcorn Gift Pack · 375 ml (Pack of 2),10,401,120,chocolate,chocolate,regular,,,375,2,,single,
 CLY0004084,4700BC Nutty Tuxedo Chocolate Popcorn Gift Pack · 375 ml (Pack of 3),10,401,120,chocolate,chocolate,regular,,,375,3,,single,
 CLY0004085,4700BC Himalayan Salt Crunchy Corn · 40 ml,10,401,120,regular,regular,regular,,,40,1,,single,
-CLY0004086,4700BC Jumbo Salted Popcorn (Made in Ghee) · 45 ml,10,401,120,regular,regular,regular,,,45,1,0.85,human,
+CLY0004086,4700BC Jumbo Salted Popcorn (Made in Ghee) · 45 ml,10,401,120,regular,regular,regular,,,45,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0004087,4700BC Cheese & Peri Popcorn Jumbo Size · 47 ml (Pack of 2),10,401,120,regular,regular,regular,,,47,2,,single,
 CLY0004088,"4700BC Korean Popcorn (Kimchi Flavour, Jumbo Size) · 48 ml",10,401,120,regular,regular,regular,,,48,1,0.85,agent,
 CLY0004089,4700BC Jumbo Butter Popcorn · 50 ml,10,401,120,butter,butter,regular,,,50,1,0.95,auto,
@@ -3385,7 +3385,7 @@ CLY0004096,4700BC Himalayan Salt Caramel and Butter Popcorn · 55 ml,10,401,120,
 CLY0004097,4700BC Butter Toffee Caramel Popcorn · 60 ml,10,401,120,butter+caramel,butter+caramel,regular,,,60,1,,single,
 CLY0004098,"4700BC Himalayan Salt Caramel Popcorn, Gourmet · 60 ml",10,401,120,caramel,caramel,regular,,,60,1,,single,
 CLY0004099,4700BC Gourmet Popcorn (Belgian Choco Caramel) · 60 ml,10,401,120,caramel+chocolate,caramel+chocolate,regular,,,60,1,,single,
-CLY0004100,"4700BC Netflix Sweet & Salty Popcorn, Jumbo Size · 60 ml",10,401,120,regular,regular,regular,,,60,1,0.75,human,
+CLY0004100,"4700BC Netflix Sweet & Salty Popcorn, Jumbo Size · 60 ml",10,401,120,regular,regular,regular,,,60,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0004101,4700BC Butter Toffee Caramel Popcorn · 60 ml (Pack of 2),10,401,120,butter+caramel,butter+caramel,regular,,,60,2,,single,
 CLY0004102,4700BC Instant Cheese Popcorn Jumbo Size · 60 ml (Pack of 2),10,401,120,regular,regular,regular,,,60,2,,single,
 CLY0004103,4700BC Butter Toffee Caramel Popcorn · 60 ml (Pack of 3),10,401,120,butter+caramel,butter+caramel,regular,,,60,3,,single,
@@ -3453,14 +3453,14 @@ CLY0004197,Poppacorn Gourmet Nutty Choco Delight Popcorn · 150 ml,10,498,120,ch
 CLY0004203,TTP Gourmet Popcorn · 27 ml,10,499,,regular,butter,regular,,,27,1,,single,
 CLY0004218,Amul India Twilight Tryst Single Origin Milk Chocolate Bar · 125 ml,12,129,121,chocolate,chocolate,regular,,,125,1,,single,
 CLY0004219,Amul India Twilight Tryst Single Origin Milk Chocolate Bar · 125 ml (Pack of 2),12,129,121,chocolate,chocolate,regular,,,125,2,,single,
-CLY0004220,Amul I Love You Fruit 'n' Nut Dark Chocolate Bar · 150 ml,12,129,121,chocolate,chocolate,regular,,,150,1,0.85,human,
+CLY0004220,Amul I Love You Fruit 'n' Nut Dark Chocolate Bar · 150 ml,12,129,121,chocolate,chocolate,regular,,,150,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0004221,Amul Tropical Orange Dark Chocolate Bar · 150 ml,12,129,121,chocolate+orange,chocolate+orange,regular,,,150,1,,single,
 CLY0004222,Amul Sugar Free Dark Chocolate Bar · 150 ml,12,129,121,chocolate+zerosugar,chocolate,zero,,,150,1,0.95,auto,
 CLY0004223,Amul 55% Cocoa Dark Chocolate Bar · 150 ml (Pack of 2),12,129,121,chocolate,chocolate,regular,,,150,2,,single,
 CLY0004224,Amul Tropical Orange Dark Chocolate Bar · 150 ml (Pack of 2),12,129,121,chocolate+orange,chocolate+orange,regular,,,150,2,,single,
 CLY0004225,Amul Sugar Free Dark Chocolate Bar · 150 ml (Pack of 2),12,129,121,chocolate+zerosugar,chocolate,zero,,,150,2,,single,
 CLY0004226,Amul Almondo Milk Chocolate Pack · 200 ml,12,129,121,chocolate,chocolate,regular,,,200,1,,single,
-CLY0004227,Amul 55% Cocoa Dark Chocolate Bar · 35 ml,12,129,121,chocolate,chocolate,regular,,,35,1,0.85,human,
+CLY0004227,Amul 55% Cocoa Dark Chocolate Bar · 35 ml,12,129,121,chocolate,chocolate,regular,,,35,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0004228,Amul Sugar Free Dark Chocolate Bar · 35 ml,12,129,121,chocolate+zerosugar,chocolate,zero,,,35,1,0.95,auto,
 CLY0004229,Amul Sugar Free Dark Chocolate Bar · 35 ml (Pack of 2),12,129,121,chocolate+zerosugar,chocolate,zero,,,35,2,,single,
 CLY0004230,Amul Dark Compound Chocolate Bar · 500 ml,12,129,121,chocolate,chocolate,regular,,,500,1,,single,
@@ -3869,7 +3869,7 @@ CLY0004651,GO DESi Fruti Twist Fruit Bar (Kaccha Aam),11,465,,regular,regular,re
 CLY0004652,Gud Gum Natural Sugar Free Chewing Gum · 21 ml (Pack of 4),11,573,,zerosugar,regular,zero,,,21,4,,single,
 CLY0004653,Happydent White Spearmint Sugar Free Chewing Gum · 24 ml,11,574,131,zerosugar,regular,zero,,,24,1,,single,
 CLY0004654,Happydent White Spearmint Sugar Free Chewing Gum · 24 ml (Pack of 2),11,574,131,zerosugar,regular,zero,,,24,2,,single,
-CLY0004655,Happydent Wave Sugarfree Mint Flavour Chewing Gum Pocket · 31 ml,11,574,131,mint+zerosugar,mint,zero,,,31,1,0.85,human,
+CLY0004655,Happydent Wave Sugarfree Mint Flavour Chewing Gum Pocket · 31 ml,11,574,131,mint+zerosugar,mint,zero,,,31,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0004656,Happydent Wave Sugarfree Mint Chewing Gum 18 Pcs · 31 ml (Pack of 2),11,574,131,mint+zerosugar,mint,zero,,,31,2,,single,
 CLY0004657,Happydent Sugar Free Wave Fruit Flavour Chewing Gum · 31 ml (Pack of 2),11,574,131,zerosugar,regular,zero,,,31,2,,single,
 CLY0004658,"Happydent White, Xylitol Sugarfree Spearmint Flavour, Chewing Gum Pocket ·  (Pack of 3)",11,574,131,zerosugar,regular,zero,,bottle,,3,,single,
@@ -3951,7 +3951,7 @@ CLY0004733,NeuroGum Energy & Focus Cinnamon Mint Candies ·  (Pack of 2),11,589,
 CLY0004734,NeuroGum Energy and Focus Peppermint Chewing Gum ·  (Pack of 2),11,589,,regular,regular,regular,,,,2,,single,
 CLY0004735,NeuroGum Energy & Focus Cinnamon Mint Candies ·  (Pack of 3),11,589,,mint,mint,regular,,can,,3,,single,
 CLY0004736,NeuroGum Energy and Focus Peppermint Chewing Gum ·  (Pack of 3),11,589,,regular,regular,regular,,,,3,,single,
-CLY0004737,Orbit Mixed Fruit Flavour Chewing Gum (Sugar Free) · 20 ml,11,590,131,zerosugar,regular,zero,,,20,1,0.85,human,
+CLY0004737,Orbit Mixed Fruit Flavour Chewing Gum (Sugar Free) · 20 ml,11,590,131,zerosugar,regular,zero,,,20,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0004738,Orbit Spearmint Flavour Sugar Free Chewing Gum · 20 ml (Pack of 2),11,590,131,zerosugar,regular,zero,,,20,2,,single,
 CLY0004739,Orbit Spearmint Sugar Free Chewing Gum · 59 ml,11,590,131,zerosugar,regular,zero,,,59,1,0.95,auto,
 CLY0004740,Paper Boat Aam Papad Fruit Bar · 90 ml,11,31,29,regular,regular,regular,,,90,1,,single,
@@ -3974,7 +3974,7 @@ CLY0004756,Parle Bigger Melody Choco · 6 ml (Pack of 46),11,320,129,chocolate,c
 CLY0004757,Perfora Sugar Free Lemon Mint Chewing Gum · 21 ml,11,597,,lemon+mint+zerosugar,lemon+mint,zero,,,21,1,,single,
 CLY0004758,Perfora Sugar Free Watermelon Chewing Gum · 21 ml,11,597,,watermelon+zerosugar,watermelon,zero,,,21,1,,single,
 CLY0004759,Pluffs Blue Raspberry Sours Marshmallow · 110 ml,11,598,132,regular,regular,regular,,,110,1,,single,
-CLY0004760,Pluffs Marshmallow (Pink & White) · 140 ml,11,598,132,regular,regular,regular,,,140,1,0.85,human,
+CLY0004760,Pluffs Marshmallow (Pink & White) · 140 ml,11,598,132,regular,regular,regular,,,140,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0004761,Poko Loko Strawberry Sour Candy · 25 ml,11,76,,strawberry,strawberry,regular,,can,25,1,,single,
 CLY0004762,Poko Loko Strawberry Sour Candy · 25 ml (Pack of 3),11,76,,strawberry,strawberry,regular,,can,25,3,,single,
 CLY0004763,Poko Loko Grape Tape Chewing Gum · 56 ml,11,76,,grape,grape,regular,,,56,1,,single,
@@ -4069,7 +4069,7 @@ CLY0004851,Kaju Dhoda Burfi by Bikano · 400 ml,15,415,134,cashew,cashew,regular
 CLY0004852,Panjeeri Laddu by Bikano · 400 ml,15,415,134,regular,regular,regular,,,400,1,,single,
 CLY0004853,Doodh Peda By Chaknow · 200 ml,15,622,134,regular,regular,regular,,,200,1,,single,
 CLY0004854,Crushed Peanut Chikki by Charliee · 100 ml,15,460,126,regular,regular,regular,,,100,1,,single,
-CLY0004855,Charliee Black Til Laddu · 200 ml,15,460,134,regular,regular,regular,,,200,1,0.85,human,
+CLY0004855,Charliee Black Til Laddu · 200 ml,15,460,134,regular,regular,regular,,,200,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0004856,Gulab Jamun by Chheda's · 1 L,15,422,134,regular,regular,regular,,,1000,1,,single,
 CLY0004857,3 in 1 Chikki by Chheda's · 100 ml,15,422,126,regular,regular,regular,,,100,1,,single,
 CLY0004858,Rajgeera Ladoo by Chheda's,15,422,134,regular,regular,regular,,,,1,,single,
@@ -4119,8 +4119,8 @@ CLY0004901,Mini Gulab Jamun & Rasgulla by Gits · 225 ml,15,629,134,regular,regu
 CLY0004902,Dark Chocolate Kaju Katli GO DESi · 100 ml,15,465,,cashew+chocolate,cashew+chocolate,regular,,,100,1,,single,
 CLY0004903,Crushed Peanut Chikki Bar by GO DESi · 100 ml,15,465,126,regular,regular,regular,,,100,1,,single,
 CLY0004904,Go Desi Dry Fruit Barfi Indian Sweets Mithai · 120 ml,15,465,134,regular,regular,regular,,,120,1,,single,
-CLY0004905,Pure Cow Ghee Besan Laddu by GO DESi · 150 ml,15,465,134,regular,regular,regular,,,150,1,0.75,human,
-CLY0004906,Premium Kaju Katli 61% Cashews by GO DESi · 180 ml,15,465,134,cashew,cashew,regular,,,180,1,0.75,human,
+CLY0004905,Pure Cow Ghee Besan Laddu by GO DESi · 150 ml,15,465,134,regular,regular,regular,,,150,1,0.75,human,over-grouped: multiple SKUs on one platform
+CLY0004906,Premium Kaju Katli 61% Cashews by GO DESi · 180 ml,15,465,134,cashew,cashew,regular,,,180,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0004907,Jaggery Coconut Laddu by GO DESi · 200 ml,15,465,134,jaggery,jaggery,regular,,,200,1,,single,
 CLY0004908,Dry Fruit Chikki by GO DESi · 28 ml,15,465,126,regular,regular,regular,,,28,1,,single,
 CLY0004909,Rasgulla by GO DESi · 500 ml,15,465,134,regular,regular,regular,,,500,1,,single,
@@ -4137,7 +4137,7 @@ CLY0004919,Cardamom Soan Papdi by GRB · 200 ml,15,631,134,regular,regular,regul
 CLY0004920,Rasgulla GRB · 500 ml,15,631,134,regular,regular,regular,,,500,1,,single,
 CLY0004921,Gulab Jamun by Haldiram's Nagpur · 1 L,15,429,134,regular,regular,regular,,,1000,1,,single,
 CLY0004922,Soan Papdi by Haldiram's Nagpur · 500 ml,15,429,134,regular,regular,regular,,,500,1,,single,
-CLY0004923,Agra Taj Petha by Haldiram's · 200 ml,15,295,134,cashew,regular,regular,,pet,200,1,0.75,human,prices disagree 255% across platforms — verify match/data
+CLY0004923,Agra Taj Petha by Haldiram's · 200 ml,15,295,134,cashew,regular,regular,,pet,200,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0004924,HALDIRAM DELHI Dodha Burfi · 350 ml,15,295,134,regular,regular,regular,,,350,1,,single,
 CLY0004925,Chana Dry Fruit Burfi by Haldiram's · 400 ml,15,295,134,regular,regular,regular,,,400,1,,single,
 CLY0004926,Haldiram's Dilruba Kaju Katli · 90 ml,15,295,134,cashew,cashew,regular,,,90,1,,single,
@@ -4153,7 +4153,7 @@ CLY0004935,Besan Mysore Pak by Karachi Bakery · 200 ml,15,298,134,regular,regul
 CLY0004936,Lal Sweets Motichoor Laddu · 200 ml,15,635,134,regular,regular,regular,,,200,1,,single,
 CLY0004937,Sweet Rasgulla by Lal · 1 L,15,300,134,regular,regular,regular,,,1000,1,,single,
 CLY0004938,Kaju Roll by Lal · 150 ml,15,300,134,cashew,cashew,regular,,,150,1,,single,
-CLY0004939,No Added Sugar Kaju Katli by Lal · 200 ml,15,300,134,cashew,cashew,regular,,,200,1,0.75,human,
+CLY0004939,No Added Sugar Kaju Katli by Lal · 200 ml,15,300,134,cashew,cashew,regular,,,200,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0004940,Mango Kalakand by Lal · 200 ml,15,300,134,mango,mango,regular,,,200,1,,single,
 CLY0004941,Motichoor Laddu by Lal · 200 ml,15,300,134,regular,regular,regular,,,200,1,,single,
 CLY0004942,Gur Para By Lal · 250 ml,15,300,134,regular,regular,regular,,,250,1,,single,
@@ -4166,7 +4166,7 @@ CLY0004948,Black Til/Sesame Laddu By Modern Kitchens · 200 ml (Pack of 3),15,43
 CLY0004950,MTR Gulab Jamun Portion Pack · 100 ml,15,345,134,regular,regular,regular,,,100,1,,single,
 CLY0004951,MTR Coconut Burfi · 200 ml,15,345,134,regular,regular,regular,,,200,1,,single,
 CLY0004952,Fresh Kaju Katli Nandini · 200 ml,15,219,134,cashew,cashew,regular,,,200,1,,single,
-CLY0004953,Fresh Mysore Pak by Nandini · 250 ml,15,219,134,regular,regular,regular,,,250,1,0.75,human,
+CLY0004953,Fresh Mysore Pak by Nandini · 250 ml,15,219,134,regular,regular,regular,,,250,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0004954,Besan Laddu Neenu's Natural · 225 ml,15,637,134,regular,regular,regular,,,225,1,,single,
 CLY0004955,NOICE Fresh Kaju Katli (No Preservatives) · 75 ml,15,71,134,cashew,cashew,regular,,,75,1,,single,
 CLY0004956,NOICE Fresh Kaju Katli (No Preservatives) · 75 ml (Pack of 2),15,71,134,cashew,cashew,regular,,,75,2,,single,
@@ -4195,7 +4195,7 @@ CLY0004978,Filter Coffee Burfi by Sweet Karam Coffee · 125 ml (Pack of 2),15,44
 CLY0004979,Filter Coffee Burfi by Sweet Karam Coffee · 125 ml (Pack of 3),15,446,134,regular,regular,regular,,,125,3,,single,
 CLY0004980,Jaggery Coconut Burfi by Sweet Karam Coffee No Preservatives Mithai Sweets · 150 ml,15,446,134,jaggery,jaggery,regular,,,150,1,0.85,human,prices disagree 42% across platforms — verify match/data
 CLY0004981,Ragi Laddu by Sweet Karam Coffee · 150 ml,15,446,134,ragi,ragi,regular,,,150,1,,single,
-CLY0004982,"Sweet Karam Coffee Peanut Chikki Bites No White Sugar, No Liquid Glucose · 150 ml",15,446,126,regular,regular,regular,,,150,1,0.75,human,
+CLY0004982,"Sweet Karam Coffee Peanut Chikki Bites No White Sugar, No Liquid Glucose · 150 ml",15,446,126,regular,regular,regular,,,150,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0004983,Jaggery Coconut Burfi by Sweet Karam Coffee · 150 ml (Pack of 2),15,446,134,jaggery,jaggery,regular,,,150,2,,single,
 CLY0004984,Ragi Laddu by Sweet Karam Coffee · 150 ml (Pack of 2),15,446,134,ragi,ragi,regular,,,150,2,,single,
 CLY0004985,Peanut Chikki by Sweet Karam Coffee · 150 ml (Pack of 2),15,446,126,regular,regular,regular,,,150,2,,single,
@@ -4437,7 +4437,7 @@ CLY0005224,3 Roses Dust Tea · 500 ml,40,665,137,regular,regular,regular,,,500,1
 CLY0005225,Amyra Farms Masala Tea · 250 ml,40,666,137,masala,masala,regular,,,250,1,,single,
 CLY0005226,AVT Premium Garden Fresh CTC Dust Tea · 250 ml,40,667,137,regular,regular,regular,,,250,1,,single,
 CLY0005227,AVT Premium Garden Fresh CTC Dust Tea · 250 ml (Pack of 2),40,667,137,regular,regular,regular,,,250,2,,single,
-CLY0005228,AVT Gold Cup Premium Dust Tea 100% Assam Blend · 500 ml,40,667,137,regular,regular,regular,,,500,1,0.85,human,
+CLY0005228,AVT Gold Cup Premium Dust Tea 100% Assam Blend · 500 ml,40,667,137,regular,regular,regular,,,500,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005229,AVT Premium Garden Fresh Dust Tea · 500 ml (Pack of 2),40,667,137,regular,regular,regular,,,500,2,,single,
 CLY0005230,Bagicha By Jay Shree Tea Roasted Aromatic Darjeeling Black Tea · 100 ml,40,668,137,regular,regular,regular,,,100,1,,single,
 CLY0005231,Bagicha By Jay Shree Tea Roasted Aromatic Darjeeling Black Tea · 250 ml,40,668,137,regular,regular,regular,,,250,1,,single,
@@ -4462,7 +4462,7 @@ CLY0005249,Brooke Bond Taj Mahal Rich & Flavourful Tea · 250 ml,40,672,137,regu
 CLY0005250,Brooke Bond Taj Mahal Rich & Flavourful Tea · 250 ml (Pack of 2),40,672,137,regular,regular,regular,,,250,2,,single,
 CLY0005251,Brooke Bond Taj Mahal Rich and Flavourful Tea · 500 ml,40,672,137,regular,regular,regular,,,500,1,,single,
 CLY0005252,Brooke Bond Taj Mahal Tea Bags,40,672,137,regular,regular,regular,,,,1,,single,
-CLY0005253,Chaayos Adrak Elaichi Tea Premium Desi Chai Patti for Authentic Masala Flavour · 250 ml,40,137,137,masala,masala,regular,,,250,1,0.75,human,
+CLY0005253,Chaayos Adrak Elaichi Tea Premium Desi Chai Patti for Authentic Masala Flavour · 250 ml,40,137,137,masala,masala,regular,,,250,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0005254,Chaayos Adrak Elaichi Tea · 250 ml,40,137,137,regular,regular,regular,,,250,1,,single,
 CLY0005255,Chaayos Adrak Elaichi Desi Tea · 500 ml,40,137,137,regular,regular,regular,,,500,1,,single,
 CLY0005256,Chaayos Instant Tea Premix (Ginger),40,137,,ginger,ginger,regular,,,,1,,single,
@@ -4521,7 +4521,7 @@ CLY0005308,Society Tea · 500 ml,40,148,137,regular,regular,regular,,,500,1,,sin
 CLY0005309,Society Tea · 500 ml (Pack of 2),40,148,137,regular,regular,regular,,,500,2,,single,
 CLY0005310,Taj Mahal Tea · 1 L,40,690,137,regular,regular,regular,,,1000,1,,single,
 CLY0005311,Taj Mahal Rich and Flavourful Tea · 100 ml,40,690,137,regular,regular,regular,,,100,1,,single,
-CLY0005312,Taj Mahal Rich and Flavourful Tea · 250 ml,40,690,137,regular,regular,regular,,,250,1,0.85,human,
+CLY0005312,Taj Mahal Rich and Flavourful Tea · 250 ml,40,690,137,regular,regular,regular,,,250,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005313,Taj Mahal Rich and Flavourful Tea · 250 ml (Pack of 2),40,690,137,regular,regular,regular,,,250,2,,single,
 CLY0005314,Taj Mahal Tea · 500 ml,40,690,137,regular,regular,regular,,,500,1,,single,
 CLY0005315,Tata Tea Agni Strong Leaf 10% Extra Strong Black Tea · 1 L,40,691,137,regular,regular,regular,,,1000,1,0.75,human,
@@ -4566,11 +4566,11 @@ CLY0005355,Twinings The Silk Route Collection Tea Gift Set · 66 ml,40,701,137,r
 CLY0005356,Twinings Mint Green Tea Bags,40,701,,mint,mint,regular,,,,1,,single,
 CLY0005357,Twinings Origins Classic Assam Tea Bags,40,701,137,regular,regular,regular,,,,1,,single,
 CLY0005358,Twinings English Breakfast Tea Bags ·  (Pack of 2),40,701,137,regular,regular,regular,,,,2,,single,
-CLY0005359,Wagh Bakri Navchetan Leaf Tea · 1 L,40,154,137,regular,regular,regular,,,1000,1,0.85,human,prices disagree 148% across platforms — verify match/data
+CLY0005359,Wagh Bakri Navchetan Leaf Tea · 1 L,40,154,137,regular,regular,regular,,,1000,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005360,Wagh Bakri Royale Leaf Tea · 225 ml,40,154,137,regular,regular,regular,,,225,1,,single,
-CLY0005361,"Wagh Bakri Premium Assam Leaf Tea Bold, Aromatic Kadak Chai · 250 ml",40,154,137,regular,regular,regular,,,250,1,0.75,human,
-CLY0005362,Wagh Bakri Premium Leaf Tea Pouch · 250 ml (Pack of 2),40,154,137,regular,regular,regular,,,250,2,0.85,human,
-CLY0005363,"Wagh Bakri Premium Assam Leaf Tea Bold, Aromatic Kadak Chai · 500 ml",40,154,137,regular,regular,regular,,,500,1,0.75,human,
+CLY0005361,"Wagh Bakri Premium Assam Leaf Tea Bold, Aromatic Kadak Chai · 250 ml",40,154,137,regular,regular,regular,,,250,1,0.75,human,over-grouped: multiple SKUs on one platform
+CLY0005362,Wagh Bakri Premium Leaf Tea Pouch · 250 ml (Pack of 2),40,154,137,regular,regular,regular,,,250,2,0.85,human,over-grouped: multiple SKUs on one platform
+CLY0005363,"Wagh Bakri Premium Assam Leaf Tea Bold, Aromatic Kadak Chai · 500 ml",40,154,137,regular,regular,regular,,,500,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0005364,Wagh Bakri Sipz Instant Tea Premix Elaichi + Ginger + Masala,40,154,,ginger+masala,ginger+masala,regular,,,,1,,single,
 CLY0005365,Wagh Bakri Sipz Instant Tea Premix Elaichi + Ginger + Masala ·  (Pack of 2),40,154,,ginger+masala,ginger+masala,regular,,,,2,,single,
 CLY0005366,Ace Blend Reishi Shroom Coffee Relax · 105 ml,31,231,141,regular,regular,regular,,,105,1,,single,
@@ -4582,7 +4582,7 @@ CLY0005371,Bevzilla Hazelnut Instant Coffee Powder Jar · 75 ml,31,703,,hazelnut
 CLY0005372,Bevzilla Hazelnut Instant Coffee Powder Jar · 75 ml (Pack of 2),31,703,,hazelnut,hazelnut,regular,,powder,75,2,,single,
 CLY0005373,Bevzilla Gold Brew Freeze Dried Instant Coffee · 95 ml,31,703,143,regular,regular,regular,,,95,1,,single,
 CLY0005374,Bevzilla Gold Brew Freeze Dried Instant Coffee · 95 ml (Pack of 2),31,703,143,regular,regular,regular,,,95,2,,single,
-CLY0005375,Bevzilla Hazelnut Instant Coffee Sachets,31,703,143,hazelnut,regular,regular,,sachet,,1,0.85,human,prices disagree 4400% across platforms — verify match/data
+CLY0005375,Bevzilla Hazelnut Instant Coffee Sachets,31,703,143,hazelnut,regular,regular,,sachet,,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005376,Bevzilla Hazelnut Instant Coffee Sachets ·  (Pack of 2),31,703,,hazelnut,hazelnut,regular,,sachet,,2,,single,
 CLY0005377,Bevzilla Assorted Instant Coffee Sachets ·  (Pack of 2),31,703,143,regular,regular,regular,,sachet,,2,,single,
 CLY0005378,Bili Hu Coffees Arabica Blend French Press Medium Roast Ground Coffee · 250 ml,31,704,142,regular,regular,regular,,,250,1,,single,
@@ -4599,10 +4599,10 @@ CLY0005388,Bru Gold Freeze Dried Coffee · 200 ml,31,705,143,regular,regular,reg
 CLY0005389,Bru Gold Freeze Dried Caramel Instant Coffee · 55 ml,31,705,143,caramel,caramel,regular,,,55,1,,single,
 CLY0005390,Bru Gold Freeze Dried Hazelnut Instant Coffee · 55 ml,31,705,143,hazelnut,hazelnut,regular,,,55,1,,single,
 CLY0005391,Bru Gold Edition Sachet Box,31,705,143,regular,regular,regular,,sachet,,1,,single,
-CLY0005392,Bru Gold Premium Freeze Dried Coffee · 100 ml,31,135,143,regular,regular,regular,,,100,1,0.75,human,
+CLY0005392,Bru Gold Premium Freeze Dried Coffee · 100 ml,31,135,143,regular,regular,regular,,,100,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0005393,Bru Instant Coffee Powder · 100 ml (Pack of 2),31,135,143,regular,regular,regular,,powder,100,2,,single,
 CLY0005394,Bru Instant Coffee Jar · 150 ml,31,135,143,regular,regular,regular,,,150,1,0.95,auto,
-CLY0005395,Bru Green Label Filter Coffee · 200 ml,31,135,142,regular,regular,regular,,,200,1,0.75,human,prices disagree 103% across platforms — verify match/data
+CLY0005395,Bru Green Label Filter Coffee · 200 ml,31,135,142,regular,regular,regular,,,200,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0005396,Bru Instant Coffee · 200 ml (Pack of 2),31,135,143,regular,regular,regular,,,200,2,,single,
 CLY0005397,Bru Instant Coffee Jar · 40 ml,31,135,143,regular,regular,regular,,,40,1,0.95,auto,
 CLY0005398,Bru Green Label Filter Coffee · 500 ml,31,135,142,regular,regular,regular,,,500,1,,single,
@@ -4629,7 +4629,7 @@ CLY0005418,Continental Xtra South Blend Instant Coffee · 200 ml (Pack of 2),31,
 CLY0005419,Continental Speciale Instant Coffee Sachet · 2 ml (Pack of 20),31,709,143,regular,regular,regular,,sachet,2,20,,single,
 CLY0005420,Continental Xtra Instant Coffee · 2 ml (Pack of 48),31,709,143,regular,regular,regular,,sachet,2,48,,single,
 CLY0005421,Continental Malgudi Fresh 80 Degree Filter Coffee · 500 ml,31,709,143,regular,regular,regular,,,500,1,,single,
-CLY0005422,Continental Speciale Hazelnut Instant Coffee · 50 ml,31,709,143,hazelnut,regular,regular,,,50,1,0.75,human,
+CLY0005422,Continental Speciale Hazelnut Instant Coffee · 50 ml,31,709,143,hazelnut,regular,regular,,,50,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0005423,Continental This is Cappuccino Coffee Premix,31,709,143,regular,regular,regular,,,,1,,single,
 CLY0005424,Cothas Speciality Filter Coffee · 100 ml,31,138,142,regular,regular,regular,,,100,1,,single,
 CLY0005425,Cothas Speciality Blend Filter Coffee · 200 ml,31,138,142,regular,regular,regular,,,200,1,,single,
@@ -4638,12 +4638,12 @@ CLY0005427,Cothas Speciality Blend Filter Coffee · 500 ml,31,138,142,regular,re
 CLY0005428,Country Bean Caramel Coffee · 100 ml,31,710,143,caramel,caramel,regular,,,100,1,,single,
 CLY0005429,Country Bean Original Instant Coffee · 100 ml,31,710,,regular,regular,regular,,,100,1,,single,
 CLY0005430,Country Bean Vanilla Coffee · 100 ml,31,710,,vanilla,vanilla,regular,,,100,1,,single,
-CLY0005431,"Davidoff Rich Aroma Instant Coffee 10/12 Intensity 100% Arabica, 3.53 oz / , Granules · 100 ml",31,711,143,regular,regular,regular,,,100,1,0.75,human,
+CLY0005431,"Davidoff Rich Aroma Instant Coffee 10/12 Intensity 100% Arabica, 3.53 oz / , Granules · 100 ml",31,711,143,regular,regular,regular,,,100,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0005432,"Davidoff Rich Aroma Instant Coffee 10/12 Intensity 100% Arabica, 3.53 oz / , Granules · 100 ml (Pack of 2)",31,711,143,regular,regular,regular,,,100,2,,single,
 CLY0005433,Davidoff Premium Instant Coffee · 200 ml,31,711,143,regular,regular,regular,,,200,1,,single,
 CLY0005434,Davidoff Rich Aroma Instant Coffee Sticks · 2 ml (Pack of 20),31,711,143,regular,regular,regular,,,2,20,,single,
-CLY0005435,Davidoff Espresso 57 Instant Coffee · 45 ml,31,711,143,regular,regular,regular,,,45,1,0.75,human,
-CLY0005436,Davidoff Origins Colombia Flavour Instant Coffee · 90 ml,31,711,143,regular,regular,regular,,,90,1,0.85,human,
+CLY0005435,Davidoff Espresso 57 Instant Coffee · 45 ml,31,711,143,regular,regular,regular,,,45,1,0.75,human,over-grouped: multiple SKUs on one platform
+CLY0005436,Davidoff Origins Colombia Flavour Instant Coffee · 90 ml,31,711,143,regular,regular,regular,,,90,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005437,Davidoff Rich Aroma Coffee Capsules,31,711,143,regular,regular,regular,,,,1,,single,
 CLY0005438,Doppio By Korebi Coffee Hazelnut Liquid Instant Coffee Concentrate · 20 ml (Pack of 5),31,712,,hazelnut,hazelnut,regular,,,20,5,,single,
 CLY0005439,Doppio By Korebi Coffee Original Liquid Instant Coffee Concentrate · 20 ml (Pack of 5),31,712,,regular,regular,regular,,,20,5,,single,
@@ -4652,7 +4652,7 @@ CLY0005441,Fresh Brew Co. Javas Intensity Coffee Capsules,31,713,,regular,regula
 CLY0005442,Greenbrrew Natural Green Instant Coffee,31,714,,regular,regular,regular,,,,1,,single,
 CLY0005443,Home Blend Espresso Grind Medium Dark Roasted Ground Coffee · 150 ml,31,715,142,regular,regular,regular,,,150,1,,single,
 CLY0005444,Home Blend Vienna Roast Coffee Beans · 250 ml,31,715,144,regular,regular,regular,,,250,1,,single,
-CLY0005445,iD Instant Filter Coffee · 150 ml,31,716,142,regular,regular,regular,,,150,1,,single,
+CLY0005445,iD Instant Filter Coffee · 150 ml,31,716,142,regular,regular,regular,,,150,1,,single,over-grouped: multiple SKUs on one platform
 CLY0005446,iD Instant Filter Coffee · 150 ml (Pack of 2),31,716,142,regular,regular,regular,,,150,2,,single,
 CLY0005447,iD Instant Coffee Powder · 50 ml,31,716,143,regular,regular,regular,,powder,50,1,,single,
 CLY0005448,iD Instant Coffee Powder · 50 ml (Pack of 2),31,716,142,regular,regular,regular,,powder,50,2,,single,
@@ -4665,14 +4665,14 @@ CLY0005454,Kroff Baarbara Coffee Capsules,31,719,,regular,regular,regular,,,,1,,
 CLY0005455,Lavazza IL Mattino Vivace Coffee · 200 ml,31,720,142,regular,regular,regular,,,200,1,,single,
 CLY0005456,Lavazza Crema E Gusto Classico Coffee · 250 ml,31,720,142,regular,regular,regular,,,250,1,,single,
 CLY0005457,Lavazza Gusto Crema Coffee Beans · 500 ml,31,720,144,regular,regular,regular,,,500,1,,single,
-CLY0005458,Levista Strong Instant Coffee Chicory Mix 60:40 Pouch · 100 ml,31,721,143,regular,regular,regular,,,100,1,0.85,human,
+CLY0005458,Levista Strong Instant Coffee Chicory Mix 60:40 Pouch · 100 ml,31,721,143,regular,regular,regular,,,100,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005459,Levista Filter Coffee · 200 ml,31,721,142,regular,regular,regular,,,200,1,,single,
 CLY0005460,Levista Filter Coffee · 500 ml,31,721,142,regular,regular,regular,,,500,1,,single,
 CLY0005461,Levista Premium Instant Coffee · 50 ml,31,721,143,regular,regular,regular,,,50,1,,single,
 CLY0005462,Levista Classic Pure Instant Coffee · 90 ml,31,721,143,regular,regular,regular,,,90,1,,single,
 CLY0005463,Mama Beans Hazelnut Instant Coffee · 50 ml,31,722,143,hazelnut,hazelnut,regular,,,50,1,,single,
 CLY0005464,Mathas Coffee Gold Filter Coffee · 500 ml,31,684,142,regular,regular,regular,,,500,1,,single,
-CLY0005465,Moccona Premium Speciality Blend Indulgence Dark Roast Instant Coffee · 100 ml,31,723,143,regular,regular,regular,,,100,1,0.75,human,prices disagree 41% across platforms — verify match/data
+CLY0005465,Moccona Premium Speciality Blend Indulgence Dark Roast Instant Coffee · 100 ml,31,723,143,regular,regular,regular,,,100,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0005466,Moccona Classic Medium Roast Instant Coffee · 100 ml (Pack of 2),31,723,143,regular,regular,regular,,,100,2,,single,
 CLY0005467,Movenpick Gold Original Instant Coffee · 100 ml,31,724,143,regular,regular,regular,,,100,1,,single,
 CLY0005468,Narasu's Special Filter Coffee · 200 ml,31,725,142,regular,regular,regular,,,200,1,,single,
@@ -4698,10 +4698,10 @@ CLY0005487,Nescafe Gold Blend Rich and Smooth Arabica and Robusta Instant Coffee
 CLY0005488,Nescafe Classic Instant Coffee Powder 100% Pure Coffee · 24 ml,31,143,143,regular,regular,regular,,powder,24,1,0.95,auto,
 CLY0005489,Nescafe Classic Instant Coffee Powder 100% Pure Coffee · 24 ml (Pack of 2),31,143,143,regular,regular,regular,,powder,24,2,,single,
 CLY0005490,NESCAFE Classic Instant Coffee · 2 ml (Pack of 30),31,143,143,regular,regular,regular,,sachet,2,30,,single,
-CLY0005491,Nescafe Classic 100% Pure Coffee -Instant Coffee Powder · 45 ml,31,143,143,regular,regular,regular,,powder,45,1,0.85,human,prices disagree 77% across platforms — verify match/data
+CLY0005491,Nescafe Classic 100% Pure Coffee -Instant Coffee Powder · 45 ml,31,143,143,regular,regular,regular,,powder,45,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005492,Nescafe Classic Instant Coffee Powder Jar · 45 ml (Pack of 2),31,143,143,regular,regular,regular,,powder,45,2,,single,
 CLY0005493,Nescafe Gold Blend Rich and Smooth Arabica and Robusta Instant Coffee · 50 ml,31,143,143,regular,regular,regular,,,50,1,,single,
-CLY0005494,Nescafe Classic 100% Pure Coffee -Instant Coffee Powder · 90 ml,31,143,143,regular,regular,regular,,powder,90,1,0.85,human,
+CLY0005494,Nescafe Classic 100% Pure Coffee -Instant Coffee Powder · 90 ml,31,143,143,regular,regular,regular,,powder,90,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005495,Nescafe Classic 100% Pure Coffee -Instant Coffee Powder · 90 ml (Pack of 2),31,143,143,regular,regular,regular,,powder,90,2,,single,
 CLY0005496,Nescafe Roastery Medium Roast Instant Coffee · 95 ml,31,143,143,regular,regular,regular,,,95,1,,single,
 CLY0005497,Nescafe Choco Mocha Coffee Premix Sachets,31,143,,chocolate+mocha,chocolate+mocha,regular,,sachet,,1,,single,
@@ -4711,7 +4711,7 @@ CLY0005500,Nion Madras Filter Coffee & Starter Kit,31,732,,regular,regular,regul
 CLY0005501,Panduranga Coffee Grand Aroma Filter Coffee · 500 ml,31,733,142,regular,regular,regular,,,500,1,,single,
 CLY0005502,Prospera Assorted Drip Coffee Bags,31,734,,regular,regular,regular,,,,1,,single,
 CLY0005503,Sleepy Owl Pure Arabica Hazelnut Medium Roast Instant Coffee · 100 ml,31,147,143,hazelnut,hazelnut,regular,,,100,1,0.85,agent,
-CLY0005504,Sleepy Owl Original Pure Arabica Medium Roast Instant Coffee · 100 ml,31,147,143,regular,regular,regular,,,100,1,0.85,human,prices disagree 63% across platforms — verify match/data
+CLY0005504,Sleepy Owl Original Pure Arabica Medium Roast Instant Coffee · 100 ml,31,147,143,regular,regular,regular,,,100,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005505,Sleepy Owl French Vanilla Pure Arabica Organic Instant Coffee · 100 ml,31,147,143,vanilla,vanilla,regular,,,100,1,0.85,agent,
 CLY0005506,Sleepy Owl French Vanilla 100% Arabica Instant Coffee · 100 ml (Pack of 2),31,147,143,vanilla,vanilla,regular,,,100,2,,single,
 CLY0005507,Sleepy Owl Hot Brew Dark Roast Coffee Bags · 10 ml (Pack of 5),31,147,143,regular,regular,regular,,,10,5,,single,
@@ -4737,7 +4737,7 @@ CLY0005526,Tata Coffee Grand Classic Instant Coffee · 45 ml,31,151,143,regular,
 CLY0005527,Tata Coffee Grand Classic Instant Coffee · 45 ml (Pack of 2),31,151,143,regular,regular,regular,,,45,2,,single,
 CLY0005528,Tata Coffee Grand Filter Coffee · 500 ml,31,151,143,regular,regular,regular,,,500,1,,single,
 CLY0005529,Tata Coffee Grand Filter Coffee · 500 ml (Pack of 2),31,151,143,regular,regular,regular,,,500,2,,single,
-CLY0005530,"Tata Coffee Classic Instant Coffee, Chicory Mix With Strong Taste & Rich Aroma · 50 ml",31,151,143,regular,regular,regular,,,50,1,0.75,human,prices disagree 48% across platforms — verify match/data
+CLY0005530,"Tata Coffee Classic Instant Coffee, Chicory Mix With Strong Taste & Rich Aroma · 50 ml",31,151,143,regular,regular,regular,,,50,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0005531,"Tata Coffee Classic Instant Coffee, Chicory Mix With Strong Taste & Rich Aroma · 50 ml (Pack of 2)",31,151,143,regular,regular,regular,,,50,2,0.85,agent,
 CLY0005532,Tata Coffee Gold Instant Coffee (Original) · 90 ml,31,151,143,regular,regular,regular,,,90,1,,single,
 CLY0005533,Tchibo Gold Selection Instant Coffee · 50 ml,31,738,143,regular,regular,regular,,,50,1,,single,
@@ -4762,7 +4762,7 @@ CLY0005551,Cambridge Tea Party Calm Chamomile Tea Bags,35,747,,regular,regular,r
 CLY0005553,Colombian Brew Matcha Latte Premix · 16 ml (Pack of 3),35,748,139,latte,latte,regular,,sachet,16,3,,single,
 CLY0005554,Curio Lifestyle Kashmir Qahwa Green Tea (Saffron Spice) · 200 ml,35,749,139,regular,regular,regular,,,200,1,,single,
 CLY0005555,Curio Lifestyle Kashmir Zafrani Kehwa Green Tea (Saffron) · 250 ml,35,749,139,regular,regular,regular,,,250,1,,single,
-CLY0005556,Flurys Lemon And Honey Green Tea Bags,35,675,,lemon,lemon,regular,,,,1,0.75,human,
+CLY0005556,Flurys Lemon And Honey Green Tea Bags,35,675,,lemon,lemon,regular,,,,1,0.75,human,over-grouped: multiple SKUs on one platform
 CLY0005557,Flurys Peppermint 20s Tea Bags ·  (Pack of 3),35,675,,regular,regular,regular,,,,3,,single,
 CLY0005558,Girnar Green Tea Detox / Desi Kahwa,35,677,,regular,regular,regular,,,,1,0.95,human,prices disagree 230% across platforms — verify match/data
 CLY0005559,Girnar Detox Desi Kahwa ·  (Pack of 2),35,677,,regular,regular,regular,,,,2,,single,
@@ -4789,7 +4789,7 @@ CLY0005584,NYI Nature Yield international Stamina Premium Herbal Tea (Daily Ener
 CLY0005585,"A TATA Product Organic India Rama, Krishna & Vana Tulsi Green Tea Classic Loose Leaves · 100 ml",35,686,139,regular,regular,regular,organic+tulsi,,100,1,,single,
 CLY0005586,"A TATA Product Organic India Tulsi, Turmeric, Cinnamon, and Pepper Ginger Turmeric 25 Tea Bags",35,686,,ginger,ginger,regular,organic+tulsi+turmeric,,,1,,single,
 CLY0005587,"A TATA Product Organic India Tulsi Green Tea Lemon Ginger 25 Tea Bags, Supports Digestion",35,686,,ginger+lemon,ginger+lemon,regular,organic+tulsi,,,1,0.95,auto,
-CLY0005589,"A TATA Product Organic India Tulsi Detox Kahwa 25 Tea Bags, Rich in Antioxidants",35,686,139,regular,regular,regular,organic+tulsi,,,1,0.85,human,
+CLY0005589,"A TATA Product Organic India Tulsi Detox Kahwa 25 Tea Bags, Rich in Antioxidants",35,686,139,regular,regular,regular,organic+tulsi,,,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005590,Pukka Mint & Ginger Tea Bags (for Digestive Support),35,758,,ginger+mint,ginger+mint,regular,,,,1,,single,
 CLY0005591,Pukka Ashwagandha & Tulsi Tea Bags (for Active Energy),35,758,,regular,regular,regular,tulsi,,,1,,single,
 CLY0005592,Roshi Assorted Green & Herbal Collection Green Tea Bags,35,759,,regular,regular,regular,,,,1,,single,
@@ -4804,8 +4804,8 @@ CLY0005600,Tetley Slim Care Lemon & Honey Green Tea · 2 ml (Pack of 25),35,152,
 CLY0005601,"Tetley Beauty Care Lemon & Honey Green Tea, 25 Teabags · 35 ml",35,152,139,lemon,lemon,regular,,,35,1,,single,
 CLY0005602,"Tetley Japanese Matcha Tea, Sourced From Japan · 50 ml",35,152,139,regular,regular,regular,,powder,50,1,0.85,agent,
 CLY0005603,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Ginger, Mint & Lemon)",35,152,139,ginger+lemon+mint,ginger+lemon+mint,regular,,,,1,0.75,human,
-CLY0005604,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Lemon & Honey)",35,152,139,lemon,lemon,regular,,,,1,0.75,human,
-CLY0005605,Tetley Classic Green Tea Bags (Immune with added Vitamin C),35,152,139,regular,regular,regular,,,,1,0.85,human,
+CLY0005604,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Lemon & Honey)",35,152,139,lemon,lemon,regular,,,,1,0.75,human,over-grouped: multiple SKUs on one platform
+CLY0005605,Tetley Classic Green Tea Bags (Immune with added Vitamin C),35,152,139,regular,regular,regular,,,,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005606,"Tetley Ginger, Mint & Lemon Green Tea (Tea Bags) ·  (Pack of 2)",35,152,139,ginger+lemon+mint,ginger+lemon+mint,regular,,,,2,0.95,auto,
 CLY0005607,Tetley Lemon & Honey Green Tea Bags ·  (Pack of 2),35,152,139,lemon,lemon,regular,,,,2,,single,
 CLY0005608,Tetley Classic Green Tea Bags (Immune with added Vitamin C) ·  (Pack of 2),35,152,139,regular,regular,regular,,,,2,,single,
@@ -4820,7 +4820,7 @@ CLY0005619,Urban Platter Blue Butterfly Pea Flower Tea · 40 ml,35,212,,regular,
 CLY0005620,Vahdam Japanese Matcha Green Tea · 50 ml,35,260,139,regular,regular,regular,,,50,1,0.95,auto,
 CLY0005621,Vahdam Vanilla Matcha Green Tea · 50 ml,35,260,139,vanilla,vanilla,regular,,,50,1,,single,
 CLY0005622,Vahdam Chamomile Mint Citrus Green Tea Bags,35,260,,mint,mint,regular,,,,1,,single,
-CLY0005623,Wagh Bakri Honey and Lemon Green Tea Bags,35,154,,lemon,lemon,regular,,,,1,0.85,human,
+CLY0005623,Wagh Bakri Honey and Lemon Green Tea Bags,35,154,,lemon,lemon,regular,,,,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005625,Avt Premium Dust Tea · 500 ml,39,667,,regular,regular,regular,,,500,1,,single,
 CLY0005630,Chaayos Adrak Elachi Instant Tea Premix Low Sugar · 120 ml,39,137,138,regular,ginger,regular,,,120,1,,single,
 CLY0005631,Chaayos Adrak Elachi Instant Tea Premix Low Sugar · 120 ml (Pack of 2),39,137,138,regular,ginger,regular,,,120,2,,single,
@@ -4860,7 +4860,7 @@ CLY0005707,Boost Protein · 400 ml,30,216,,regular,regular,zero,,,400,1,,single,
 CLY0005708,ENSURE Balanced Vanilla Drink Mix · 200 ml,30,765,146,vanilla,vanilla,regular,,,200,1,,single,
 CLY0005709,ENSURE Diabetes Care Specialized Chocolate Drink Mix · 375 ml,30,765,146,chocolate,chocolate,regular,,,375,1,,single,
 CLY0005710,Ensure Diabetes Care Wholesome Wheat Drink Mix · 375 ml,30,765,146,regular,regular,regular,,,375,1,,single,
-CLY0005711,ENSURE Diabetes Care Vanilla Drink Mix · 375 ml,30,765,146,vanilla,vanilla,regular,,,375,1,0.85,human,
+CLY0005711,ENSURE Diabetes Care Vanilla Drink Mix · 375 ml,30,765,146,vanilla,vanilla,regular,,,375,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005712,Ensure Vanilla Drink Mix · 375 ml (Pack of 2),30,765,146,vanilla,vanilla,regular,,,375,2,,single,
 CLY0005713,Ensure Strength Pro Chocolate High Protein · 400 ml,30,765,146,chocolate,chocolate,regular,,,400,1,,single,
 CLY0005714,ENSURE High Protein Vanilla Drink Mix Powder · 400 ml,30,765,146,vanilla,vanilla,regular,,powder,400,1,,single,
@@ -4920,15 +4920,15 @@ CLY0005860,Nescafe Ready To Drink Coffee Milk Intense Cafe Cappucino Cold Coffee
 CLY0005862,Nescafe Ready To Drink Coffee Milk Iced Latte Cold Coffee · 180 ml (Pack of 2),32,143,12,latte,latte,regular,,,180,2,0.85,agent,
 CLY0005863,Nescafe Ready To Drink Coffee Milk Intense Cafe Cappucino Cold Coffee · 180 ml (Pack of 2),32,143,12,regular,regular,regular,,,180,2,0.85,agent,
 CLY0005866,Nescafe Ready To Drink Coffee Milk Intense Cafe Cappucino Cold Coffee · 180 ml (Pack of 3),32,143,12,regular,regular,regular,,,180,3,0.85,agent,
-CLY0005869,"Nescafe Cafe-Style Cold Coffee, Vietnamese Latte · 200 ml",32,143,12,latte,latte,regular,,,200,1,0.85,human,
-CLY0005872,"Nescafe Cafe-Style Cold Coffee, Vietnamese Latte · 200 ml (Pack of 2)",32,143,12,latte,latte,regular,,,200,2,0.85,human,
-CLY0005875,"Nescafe Cafe-Style Cold Coffee, Vietnamese Latte · 200 ml (Pack of 3)",32,143,12,latte,latte,regular,,,200,3,0.85,human,
+CLY0005869,"Nescafe Cafe-Style Cold Coffee, Vietnamese Latte · 200 ml",32,143,12,latte,latte,regular,,,200,1,0.85,human,over-grouped: multiple SKUs on one platform
+CLY0005872,"Nescafe Cafe-Style Cold Coffee, Vietnamese Latte · 200 ml (Pack of 2)",32,143,12,latte,latte,regular,,,200,2,0.85,human,over-grouped: multiple SKUs on one platform
+CLY0005875,"Nescafe Cafe-Style Cold Coffee, Vietnamese Latte · 200 ml (Pack of 3)",32,143,12,latte,latte,regular,,,200,3,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005879,Nuvie Protein Cold Coffee Cafe Latte · 250 ml,32,774,12,latte,latte,regular,,,250,1,,single,
 CLY0005895,Sleepy Owl Hazelnut Cold Coffee Made with Cold Brew · 200 ml,32,147,12,hazelnut,hazelnut,regular,,,200,1,,single,
 CLY0005897,Sleepy Owl Classic Matcha Latte Can · 220 ml,32,147,15,latte,latte,regular,,,220,1,0.95,human,prices disagree 67% across platforms — verify match/data
 CLY0005898,Sleepy Owl Vanilla Matcha Latte Can · 220 ml,32,147,15,latte+vanilla,latte+vanilla,regular,,can,220,1,,single,
 CLY0005903,Sleepy Owl Belgian Mocha Cold Coffee Can · 230 ml,32,147,12,mocha,mocha,regular,,,230,1,0.95,auto,
-CLY0005904,Sleepy Owl Vietnamese Cold Coffee Can · 230 ml,32,147,12,regular,regular,regular,,can,230,1,0.85,human,
+CLY0005904,Sleepy Owl Vietnamese Cold Coffee Can · 230 ml,32,147,12,regular,regular,regular,,can,230,1,0.85,human,over-grouped: multiple SKUs on one platform
 CLY0005908,Sleepy Owl Belgian Mocha Cold Coffee Buy 2 Get 1 Free · 230 ml (Pack of 2),32,147,12,mocha,mocha,regular,,,230,2,,single,
 CLY0005912,Sleepy Owl Belgian Mocha Cold Coffee Can · 230 ml (Pack of 3),32,147,12,mocha,mocha,regular,,can,230,3,,single,
 CLY0005915,Sleepy Owl Belgian Mocha Cold Coffee Can · 230 ml (Pack of 4),32,147,12,mocha,mocha,regular,,can,230,4,,single,
@@ -4944,7 +4944,7 @@ CLY0005967,Amul Kool Koko Chocolate Milk Can · 200 ml (Pack of 2),38,129,149,ch
 CLY0005968,Amul Kool Koko Chocolate Milk Can · 200 ml (Pack of 3),38,129,149,chocolate,chocolate,regular,,can,200,3,,single,
 CLY0005972,Boost Health & Drink Mix · 200 ml,38,216,147,regular,regular,regular,,,200,1,,single,
 CLY0005973,"Boost Health, Energy & Sports Chocolate Drink Mix · 500 ml",38,216,147,chocolate,chocolate,regular,,,500,1,,single,
-CLY0005974,Boost Energy & Sports Drink Mix · 500 ml,38,216,147,regular,regular,regular,,,500,1,,single,
+CLY0005974,Boost Energy & Sports Drink Mix · 500 ml,38,216,147,regular,regular,regular,,,500,1,,single,over-grouped: multiple SKUs on one platform
 CLY0005975,Boost 3x More Stamina Health Drink (with Free Sipper Inside) · 500 ml (Pack of 2),38,216,147,regular,regular,regular,,,500,2,,single,
 CLY0005976,Boost 3x Stamina Drink Mix · 750 ml,38,216,147,regular,regular,regular,,,750,1,,single,
 CLY0005977,Bournvita Chocolate Drink Mix (Pouch) · 1 L,38,283,147,chocolate,chocolate,regular,,pouch,1000,1,,single,
@@ -4994,8 +4994,8 @@ CLY0006023,Epigamia Cookies & Cream Turbo Protein Milkshake · 250 ml (Pack of 3
 CLY0006024,Epigamia Vanilla Caramel Turbo Protein Milkshake · 250 ml (Pack of 6),38,272,150,caramel+vanilla,caramel+vanilla,regular,,,250,6,,single,
 CLY0006025,Epigamia Cookies & Cream Turbo Protein Milkshake · 250 ml (Pack of 6),38,272,150,regular,regular,regular,cream,,250,6,,single,
 CLY0006026,Gritzo SuperMilk Boy Growth+ Daily Nutrition Supplement · 33 ml (Pack of 5),38,779,148,chocolate,chocolate,regular,,,33,5,,single,
-CLY0006027,Gritzo SuperMilk Boy Growth+ Drink Mix · 400 ml,38,779,148,chocolate,chocolate,regular,,,400,1,,single,
-CLY0006028,Gritzo SuperMilk Growth+ Protein Drink Mix · 400 ml,38,779,,regular,regular,regular,,,400,1,,single,
+CLY0006027,Gritzo SuperMilk Boy Growth+ Drink Mix · 400 ml,38,779,148,chocolate,chocolate,regular,,,400,1,,single,over-grouped: multiple SKUs on one platform
+CLY0006028,Gritzo SuperMilk Growth+ Protein Drink Mix · 400 ml,38,779,,regular,regular,regular,,,400,1,,single,over-grouped: multiple SKUs on one platform
 CLY0006032,Horlicks Refill pack (Chocolate flavor) Drink Mix · 1 L,38,766,147,chocolate,chocolate,regular,,,1000,1,,single,
 CLY0006033,Horlicks Classic Malt Health Drink · 200 ml,38,766,147,regular,regular,regular,,,200,1,,single,
 CLY0006034,Horlicks Women's Plus Caramel Drink Mix (Jar) · 400 ml,38,766,,caramel,caramel,regular,,,400,1,,single,
@@ -5067,7 +5067,7 @@ CLY0006115,Wellbeing Nutrition Chocolate Kids Drink Mix · 400 ml,38,787,,chocol
 CLY0006116,Wellbeing Nutrition Vanilla Kids Drink Mix · 400 ml,38,787,,vanilla,vanilla,regular,,,400,1,,single,
 CLY0006117,Yakult Light Probiotic Drink · 65 ml (Pack of 5),38,788,,light,regular,light,probiotic,,65,5,,single,
 CLY0006118,Yakult Probiotic Drink · 65 ml (Pack of 5),38,788,,regular,regular,regular,probiotic,,65,5,,single,
-CLY0006119,"Yoga Bar Protein Shake Double Chocolate, No Added Sugar, Rich In Calcium, Low Fat · 250 ml",38,789,150,chocolate,chocolate,regular,,,250,1,,single,
+CLY0006119,"Yoga Bar Protein Shake Double Chocolate, No Added Sugar, Rich In Calcium, Low Fat · 250 ml",38,789,150,chocolate,chocolate,regular,,,250,1,,single,over-grouped: multiple SKUs on one platform
 CLY0006120,"Yoga Bar Protein Shake Mango Rizz, No Added Sugar, Rich In Calcium · 250 ml",38,789,150,mango,mango,regular,,,250,1,,single,
 CLY0006121,"Yogabar Protein Shake Cold Coffee, No Added Sugar, Protein Milkshake · 250 ml",38,789,150,regular,regular,regular,,,250,1,,single,
 CLY0006122,"Yoga Bar Protein Shake Double Chocolate, No Added Sugar, Rich In Calcium, Low Fat · 250 ml (Pack of 2)",38,789,150,chocolate,chocolate,regular,,,250,2,,single,
@@ -5708,7 +5708,7 @@ CLY0006848,The Bean Co Roasters Arabica Blend Coffee Beans · 250 ml,31,739,144,
 CLY0006849,Bili Hu Coffees Kalledevarapura Estate Coffee Beans Medium Roast · 250 ml,31,704,142,regular,regular,regular,,,250,1,,single,
 CLY0006850,Sleepy Owl Vietnamese Cold Coffee · 230 ml,31,147,12,regular,regular,regular,,,230,1,,single,
 CLY0006851,Cothas Extra Strong Filter Coffee · 200 ml,31,138,142,regular,regular,regular,,,200,1,,single,
-CLY0006852,Cothas Filter Coffee · 200 ml,31,138,142,regular,regular,regular,,,200,1,,single,
+CLY0006852,Cothas Filter Coffee · 200 ml,31,138,142,regular,regular,regular,,,200,1,,single,over-grouped: multiple SKUs on one platform
 CLY0006853,Cothas Premium Special Filter Coffee · 200 ml,31,138,142,regular,regular,regular,,,200,1,,single,
 CLY0006854,Cothas Extra Strong Filter Coffee · 200 ml (Pack of 2),31,138,142,regular,regular,regular,,,200,2,,single,
 CLY0006855,Cothas Premium Special Filter Coffee · 200 ml (Pack of 2),31,138,142,regular,regular,regular,,,200,2,,single,
@@ -5781,7 +5781,7 @@ CLY0006934,Bournvita 5 Star Magic Chocolate Drink (Pouch) · 500 ml (Pack of 2),
 CLY0006935,Milo Powder Health Drink · 400 ml,38,783,147,regular,regular,regular,,powder,400,1,,single,
 CLY0006936,Protinex Diabetes Care Drink Mix Creamy Vanilla · 400 ml,38,771,146,vanilla,vanilla,regular,,,400,1,,single,
 CLY0006937,Gritzo SuperMilk Boy & Girl Overall Growth Drink Mix · 400 ml,38,779,148,chocolate,chocolate,regular,,,400,1,,single,
-CLY0006938,Gritzo SuperMilk Girl Growth+ Drink Mix · 400 ml,38,779,148,chocolate,chocolate,regular,,,400,1,,single,
+CLY0006938,Gritzo SuperMilk Girl Growth+ Drink Mix · 400 ml,38,779,148,chocolate,chocolate,regular,,,400,1,,single,over-grouped: multiple SKUs on one platform
 CLY0006939,Gritzo Boy & Girl Growth+ Drink Mix · 400 ml,38,779,148,chocolate,chocolate,regular,,,400,1,,single,
 CLY0006941,Ensure Diabetes Care Milk Drink Mix · 375 ml,38,765,146,regular,regular,regular,,,375,1,,single,
 CLY0006942,Little Joys Nutrimix 7+ Years Vanilla Drink Mix · 350 ml,38,767,148,vanilla,vanilla,regular,,,350,1,,single,
@@ -5816,7 +5816,7 @@ CLY0006978,Tata Tea Chakra Gold Premium Leaf Tea · 500 ml,40,692,137,regular,re
 CLY0006980,Tata Tea Kanan Devan Classic Pure & Natural · 500 ml,40,697,137,regular,regular,regular,,,500,1,,single,
 CLY0006981,Brooke Bond Red Label Tea · 250 ml,40,670,137,regular,regular,regular,,,250,1,,single,
 CLY0006982,Brooke Bond Red Label Red Tea · 250 ml (Pack of 2),40,670,137,regular,regular,regular,,,250,2,,single,
-CLY0006983,Brooke Bond Red Label Tea · 250 ml (Pack of 2),40,670,137,regular,regular,regular,,,250,2,,single,
+CLY0006983,Brooke Bond Red Label Tea · 250 ml (Pack of 2),40,670,137,regular,regular,regular,,,250,2,,single,over-grouped: multiple SKUs on one platform
 CLY0006984,Brooke Bond Taj Mahal Tea (Deccan Rose) · 250 ml,40,672,137,regular,regular,regular,,can,250,1,,single,
 CLY0006985,Tata Tea Premium Purani Dilli Ki Mithai Tea · 250 ml (Pack of 2),40,696,137,regular,regular,regular,,,250,2,,single,
 CLY0006986,Brooke Bond 3 Roses Tea · 250 ml,40,669,137,regular,regular,regular,,,250,1,,single,

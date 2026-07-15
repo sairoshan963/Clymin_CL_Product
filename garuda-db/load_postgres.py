@@ -36,7 +36,7 @@ REBUILD = [
     ("clean",        "lst_id,platform,source_id,category,subcategory,name,brand,pack_text,price,mrp,in_stock,image_url,manufacturer,net_weight_g,pincode,raw_ref"),
     ("normalized",   "lst_id,platform,source_id,subcategory,name,norm_name,brand,norm_brand,pack_text,qty_ml_or_g,qty_unit,pack_count,is_multipack,flavour,add_in,sugar,form,net_weight_g,manufacturer,price,mrp,in_stock,card_confidence"),
     ("products",     "cly_id,display_name,category_id,brand_id,segment_id,variant,flavour,sugar,add_in,form,qty_ml_or_g,pack_count,confidence,review_status,flag_reason"),
-    ("listings",     "lst_id,cly_id,platform_id,source_id,pincode,image_url,status"),
+    ("listings",     "lst_id,cly_id,platform_id,source_id,pincode,image_url,listing_name,status"),
 ]
 OBS_COLS = "lst_id,snapshot_date,pincode,price,mrp,in_stock"
 

@@ -123,6 +123,7 @@ CREATE TABLE listings (
     source_id    TEXT NOT NULL,
     pincode      TEXT,
     image_url    TEXT,
+    listing_name TEXT,
     status       TEXT CHECK (status IN ('matched','single','unsure','held')),
     UNIQUE (platform_id, source_id, pincode)
 );

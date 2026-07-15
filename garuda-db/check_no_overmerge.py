@@ -54,6 +54,23 @@ noown = prod_set - owned
 if noown:
     fail.append(f"{len(noown)} products own no listing")
 
+# 5. over-grouping: a SHOWN product must not own 2+ different-named listings on the same platform
+def core(nm):
+    import re
+    return re.sub(r"\s+", " ", re.sub(r"\s*·.*$", "", (nm or "").lower())).strip()
+status_of = {}
+for l in listings:
+    status_of[l["cly_id"]] = l["status"]
+plat_names = defaultdict(lambda: defaultdict(set))     # cly -> platform -> {core names}
+for l in listings:
+    nm = core(l["listing_name"])                        # same name basis the build quarantined on
+    plat_names[l["cly_id"]][l["platform_id"]].add(nm)
+overgrouped = [c for c, pn in plat_names.items()
+               if status_of.get(c) in ("matched", "single")
+               and any(len({n for n in names if n}) > 1 for names in pn.values())]
+if overgrouped:
+    fail.append(f"{len(overgrouped)} SHOWN products own 2+ different-named listings on one platform (over-grouping)")
+
 if fail:
     print("❌ INTEGRITY FAIL:")
     for f in fail:
