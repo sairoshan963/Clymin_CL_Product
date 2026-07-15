@@ -1,2 +1,3 @@
-# built CSV exports are derived from the JSON source-of-truth; keep them out of git
-data/*.csv
+# Built CSVs are committed as the reproducible artifact (the source garuda-intel/ JSON is
+# gitignored, so these CSVs are what lets a fresh clone load the DB). See MASTER_DB_README.md.
+# (nothing ignored here on purpose)

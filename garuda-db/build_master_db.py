@@ -15,6 +15,7 @@ garuda-intel/listing_catalog.json; CLY ids come from the matcher as-is.
 Run:  python3 build_master_db.py
 """
 import json, os, csv, glob, sys
+from collections import defaultdict
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 INTEL = os.path.join(ROOT, "garuda-intel")
@@ -30,6 +31,22 @@ CATEGORIES = ["cold-drinks-juices", "biscuits", "chips-namkeen", "chocolates", "
 
 def load(p):
     return json.load(open(p)) if os.path.exists(p) else None
+
+
+def core_name(display_name):
+    """product name only — drop the ' · <size>' suffix, lowercase, squeeze spaces."""
+    import re
+    s = re.sub(r"\s*·.*$", "", display_name or "").lower()
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def name_sim(a, b):
+    """0..1 similarity between two listing/product names (for resolving ownership)."""
+    from difflib import SequenceMatcher
+    a, b = (a or "").lower(), (b or "").lower()
+    if not a or not b:
+        return 0.0
+    return SequenceMatcher(None, a, b).ratio()
 
 
 def sugar_bucket(sugar, name=""):
@@ -154,8 +171,10 @@ def main():
     for p, code in PLATFORM_CODE.items():           # seed platforms deterministically
         d_plat.get(p, {"platform": p, "code": code})
 
-    products, listings, observations = {}, [], []
-    seg_hit = seg_miss = 0
+    # ---- Phase A: gather every master + every physical-listing CLAIM (no dedup yet) ----
+    prod_meta = {}                        # cly -> product attrs
+    prod_src = defaultdict(list)          # cly -> [{status, flag_reason}] (may be >1 across subcats)
+    claims = defaultdict(list)            # (platform, sid, pincode) -> [{cly, price, mrp, in_stock, image, lname}]
 
     for mf in sorted(glob.glob(os.path.join(INTEL, "*", "*", "mapped.json"))):
         subdir = os.path.dirname(mf)
@@ -170,21 +189,17 @@ def main():
         for g in (load(os.path.join(subdir, "_shown_groups.json")) or []):
             for p, sid in g:
                 shown.add((p, str(sid)))
-
-        cat_id = d_cat.get((category, subcategory),
-                           {"category": category, "subcategory": subcategory})
+        d_cat.get((category, subcategory), {"category": category, "subcategory": subcategory})  # seed all subcats
 
         for m in masters:
             cly = m["master_id"]
-            st = status_of(m, shown)
-            rep = None
-            for p, e in m["matches"].items():
-                rep = norm.get((p, str(e["source_id"])))
-                if rep:
-                    break
-            rep = rep or {}
-
-            if cly not in products:
+            prod_src[cly].append({"status": status_of(m, shown), "flag_reason": m.get("flag_reason") or ""})
+            if cly not in prod_meta:
+                rep = {}
+                for p, e in m["matches"].items():
+                    rep = norm.get((p, str(e["source_id"]))) or {}
+                    if rep:
+                        break
                 brand = m.get("brand", "") or ""
                 flavour = rep.get("flavour") or "regular"
                 sbucket = sugar_bucket(rep.get("sugar"), m.get("display_name"))
@@ -193,21 +208,15 @@ def main():
                 stype = (seg_exact.get((subcategory, bl, flavour, sbucket, pack_size, pc))
                          or seg_mid.get((subcategory, bl, flavour, sbucket))
                          or seg_loose.get((subcategory, bl, flavour)))
-                if stype and stype != "exclude":
-                    seg_id = d_seg.get(stype, {"segment_type": stype}); seg_hit += 1
-                else:
-                    seg_id = ""; seg_miss += 1
-                products[cly] = dict(
+                prod_meta[cly] = dict(
                     cly_id=cly, display_name=m.get("display_name", ""),
-                    category_id=cat_id, brand_id=d_brand.get(brand or "(unknown)", {"brand": brand or "(unknown)"}),
-                    segment_id=seg_id, variant=m.get("variant", ""),
-                    flavour=rep.get("flavour", ""), sugar=rep.get("sugar", ""),
-                    add_in=rep.get("add_in", ""), form=rep.get("form", ""),
+                    category=category, subcategory=subcategory, brand=brand,
+                    segment_type=(stype if stype and stype != "exclude" else ""),
+                    variant=m.get("variant", ""), flavour=rep.get("flavour", ""),
+                    sugar=rep.get("sugar", ""), add_in=rep.get("add_in", ""), form=rep.get("form", ""),
                     qty_ml_or_g=m.get("qty_ml_or_g", ""), pack_count=m.get("pack_count", ""),
                     confidence=m.get("confidence", ""), review_status=m.get("review_status", ""),
-                    flag_reason=m.get("flag_reason", ""),
-                )
-
+                    flag_reason=m.get("flag_reason", ""))
             entries = [(p, e) for p, e in m["matches"].items()]
             for ex in m.get("extras", []):
                 if ex.get("platform") and ex.get("source_id"):
@@ -218,35 +227,93 @@ def main():
                 sid = str(e["source_id"])
                 rec = norm.get((platform, sid), {})
                 pincode = rec.get("pincode") or "560001"
-                lst = mint_lst(lstcat, platform, sid, pincode)
-                snap_id = d_snap.get((SNAPSHOT_DATE, pincode),
-                                     {"snapshot_date": SNAPSHOT_DATE, "pincode": pincode, "city": CITY})
-                listings.append(dict(lst_id=lst, cly_id=cly, platform_id=d_plat.ids[platform],
-                                     source_id=sid, pincode=pincode,
-                                     image_url=rec.get("image_url", ""), status=st))
-                observations.append(dict(lst_id=lst, snapshot_id=snap_id,
-                                         price=e.get("price", ""), mrp=e.get("mrp", ""),
-                                         in_stock=e.get("in_stock", "")))
+                claims[(platform, sid, pincode)].append(dict(
+                    cly=cly, price=e.get("price", ""), mrp=e.get("mrp", ""),
+                    in_stock=e.get("in_stock", ""), image=rec.get("image_url", ""),
+                    lname=(rec.get("norm_name") or rec.get("name") or m.get("display_name", ""))))
 
-    # de-dup listings/observations on their natural keys
-    seen, ul = set(), []
-    for r in listings:
-        if r["lst_id"] in seen:
-            continue
-        seen.add(r["lst_id"]); ul.append(r)
-    seen_o, uo = set(), []
-    for r in observations:
-        k = (r["lst_id"], r["snapshot_id"])
-        if k in seen_o:
-            continue
-        seen_o.add(k); uo.append(r)
+    # ---- Phase B: merge same-identity + same-name products across subcategories (Blocker 2) ----
+    def ident(c):
+        p = prod_meta[c]
+        return (p["brand"].lower(), core_name(p["display_name"]), p["qty_ml_or_g"],
+                p["pack_count"], p["flavour"])
+    groups = defaultdict(list)
+    for c in prod_meta:
+        groups[ident(c)].append(c)
+    remap = {c: min(cl) for cl in groups.values() for c in cl}   # every cly -> canonical (min) cly
+    merged = sum(len(cl) - 1 for cl in groups.values())
 
-    # prune phantom products: a product whose only listing was a cross-shelf duplicate
-    # (kept under another identical product) ends up with no surviving listing → drop it.
-    kept_cly = {r["cly_id"] for r in ul}
-    phantoms = [c for c in products if c not in kept_cly]
-    for c in phantoms:
-        del products[c]
+    # ---- Phase C: resolve each physical listing to ONE product by NAME match (Blocker 1) ----
+    resolved, conflicts = {}, []
+    for key, cand in claims.items():
+        for c in cand:
+            c["canon"] = remap[c["cly"]]
+        canons = {c["canon"] for c in cand}
+        if len(canons) == 1:
+            win = cand[0]
+        else:                       # different products claim the same physical listing → name match + LOG
+            win = max(cand, key=lambda c: name_sim(c["lname"], prod_meta[c["canon"]]["display_name"]))
+            conflicts.append(dict(platform=key[0], source_id=key[1], pincode=key[2],
+                                  listing_name=win["lname"], winner=win["canon"],
+                                  winner_name=prod_meta[win["canon"]]["display_name"],
+                                  losers="|".join(sorted({prod_meta[cc]["display_name"]
+                                                          for cc in canons if cc != win["canon"]})),
+                                  score=round(name_sim(win["lname"], prod_meta[win["canon"]]["display_name"]), 2)))
+        resolved[key] = dict(cly=win["canon"], price=win["price"], mrp=win["mrp"],
+                             in_stock=win["in_stock"], image=win["image"])
+
+    # product status from its FINAL owned listings (single / matched / unsure / held)
+    owned = defaultdict(list)
+    for key, r in resolved.items():
+        owned[r["cly"]].append(key[0])
+    def prod_status(canon):
+        if len({*owned.get(canon, [])}) <= 1:
+            return "single"
+        srcs = [s for c in groups[ident(canon)] for s in prod_src.get(c, [])]
+        if any("prices disagree" in (s["flag_reason"] or "") for s in srcs):
+            return "unsure"
+        if any(s["status"] == "held" for s in srcs):
+            return "held"
+        return "matched"
+
+    # ---- assemble products (only those owning ≥1 listing) + listings + observations ----
+    products, listings, observations = {}, [], []
+    seg_hit = seg_miss = 0
+    for canon in sorted(owned):
+        pm = prod_meta[canon]
+        # a merged product inherits a segment from any sibling if the canonical lacks one
+        seg_t = pm["segment_type"] or next(
+            (prod_meta[c]["segment_type"] for c in groups[ident(canon)] if prod_meta[c]["segment_type"]), "")
+        if seg_t:
+            seg_id = d_seg.get(seg_t, {"segment_type": seg_t}); seg_hit += 1
+        else:
+            seg_id = ""; seg_miss += 1
+        products[canon] = dict(
+            cly_id=canon, display_name=pm["display_name"],
+            category_id=d_cat.get((pm["category"], pm["subcategory"]),
+                                  {"category": pm["category"], "subcategory": pm["subcategory"]}),
+            brand_id=d_brand.get(pm["brand"] or "(unknown)", {"brand": pm["brand"] or "(unknown)"}),
+            segment_id=seg_id, variant=pm["variant"], flavour=pm["flavour"], sugar=pm["sugar"],
+            add_in=pm["add_in"], form=pm["form"], qty_ml_or_g=pm["qty_ml_or_g"],
+            pack_count=pm["pack_count"], confidence=pm["confidence"],
+            review_status=pm["review_status"], flag_reason=pm["flag_reason"], _status=prod_status(canon))
+    for key, r in resolved.items():
+        platform, sid, pincode = key
+        lst = mint_lst(lstcat, platform, sid, pincode)
+        d_snap.get((SNAPSHOT_DATE, pincode),           # seed the snapshots dimension
+                   {"snapshot_date": SNAPSHOT_DATE, "pincode": pincode, "city": CITY})
+        listings.append(dict(lst_id=lst, cly_id=r["cly"], platform_id=d_plat.ids[platform],
+                             source_id=sid, pincode=pincode, image_url=r["image"],
+                             status=products[r["cly"]]["_status"]))
+        observations.append(dict(lst_id=lst, snapshot_date=SNAPSHOT_DATE, pincode=pincode,
+                                 price=r["price"], mrp=r["mrp"], in_stock=r["in_stock"]))
+    for p in products.values():
+        p.pop("_status", None)
+
+    # LOG (never silently drop): canonical products that ended up owning no listing
+    dropped = [dict(cly_id=c, display_name=prod_meta[c]["display_name"])
+               for c in prod_meta if remap[c] == c and c not in products]
+    ul, uo = listings, observations       # already 1 row per physical listing key
 
     def w(name, rows, fields):
         with open(os.path.join(OUT, name), "w", newline="") as f:
@@ -264,7 +331,7 @@ def main():
        "flavour", "sugar", "add_in", "form", "qty_ml_or_g", "pack_count",
        "confidence", "review_status", "flag_reason"])
     w("listings.csv", ul, ["lst_id", "cly_id", "platform_id", "source_id", "pincode", "image_url", "status"])
-    w("observations.csv", uo, ["lst_id", "snapshot_id", "price", "mrp", "in_stock"])
+    w("observations.csv", uo, ["lst_id", "snapshot_date", "pincode", "price", "mrp", "in_stock"])
 
     # ---- Stage 1 (clean) + Stage 2 (normalized): every listing, lst_id resolved from the catalog ----
     def lst_for(r):
@@ -290,13 +357,20 @@ def main():
     w("normalized.csv", norm_rows, ["lst_id"] + NORM_FIELDS)
     print(f"clean rows : {len(clean_rows)}   normalized rows : {len(norm_rows)}")
 
+    # transparency logs — WHY listings moved / products dropped (never silent)
+    w("build_conflicts.csv", conflicts,
+      ["platform", "source_id", "pincode", "listing_name", "winner", "winner_name", "losers", "score"])
+    w("build_dropped_products.csv", dropped, ["cly_id", "display_name"])
+
     build_veda_csvs(w)   # mirror the veda dictionary into reference CSVs
 
     json.dump(lstcat, open(LST_CATALOG, "w"), indent=2)
 
     print(f"\ncategories : {len(d_cat.rows)}   brands : {len(d_brand.rows)}   "
           f"segments : {len(d_seg.rows)}   platforms : {len(d_plat.rows)}   snapshots : {len(d_snap.rows)}")
-    print(f"products   : {len(products)}   (pruned {len(phantoms)} phantom/dup products; segment set on {seg_hit}, none on {seg_miss})")
+    print(f"products   : {len(products)}   (identity-merged {merged} across subcats; "
+          f"{len(conflicts)} listing conflicts resolved by name; {len(dropped)} products dropped-with-log; "
+          f"segment set on {seg_hit}, none on {seg_miss})")
     print(f"listings   : {len(ul)}")
     print(f"observations: {len(uo)}  (snapshot {SNAPSHOT_DATE})")
 

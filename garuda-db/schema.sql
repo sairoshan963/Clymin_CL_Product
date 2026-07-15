@@ -1,13 +1,17 @@
 -- Garuda master database — dimensional (star) schema.
--- 5 dimension tables (the descriptors, each value stored once) + 3 core tables.
 --
---   products ── brand_id ───► brands
---            ── category_id ─► categories        listings ── platform_id ─► platforms
---            ── segment_id ──► segments           observations ── snapshot_id ─► snapshots
+--   products ── brand_id ───► brands        listings ── platform_id ─► platforms
+--            ── category_id ─► categories
+--            ── segment_id ──► segments
 --
--- Design-for-scale: pincode + snapshot_date live in the snapshots dimension →
--- new city / new date = new snapshot row + appended observations. No schema change.
+-- TWO LIFECYCLES (important):
+--   • REBUILD tables (dims, veda, clean, normalized, products, listings) reflect the CURRENT
+--     scrape → dropped & recreated on every load.
+--   • HISTORY table (observations) is APPEND-ONLY → created IF NOT EXISTS, NEVER dropped, so
+--     price/stock history accumulates across snapshots. It carries snapshot_date directly and
+--     references lst_id SOFTLY (no FK) so rebuilding listings can't cascade-delete history.
 
+-- ============ Part 1: rebuild tables (current state) ============
 BEGIN;
 
 DROP TABLE IF EXISTS veda_flavours CASCADE;
@@ -18,7 +22,6 @@ DROP TABLE IF EXISTS veda_sugar_tokens CASCADE;
 DROP TABLE IF EXISTS veda_brand_aliases CASCADE;
 DROP TABLE IF EXISTS veda_segment_families CASCADE;
 DROP TABLE IF EXISTS veda_category_config CASCADE;
-DROP TABLE IF EXISTS observations CASCADE;
 DROP TABLE IF EXISTS listings CASCADE;
 DROP TABLE IF EXISTS products CASCADE;
 DROP TABLE IF EXISTS clean CASCADE;
@@ -28,6 +31,7 @@ DROP TABLE IF EXISTS brands CASCADE;
 DROP TABLE IF EXISTS segments CASCADE;
 DROP TABLE IF EXISTS platforms CASCADE;
 DROP TABLE IF EXISTS snapshots CASCADE;
+-- NOTE: observations is intentionally NOT dropped (append-only history).
 
 -- ---------- dimensions ----------
 CREATE TABLE categories (
@@ -36,23 +40,19 @@ CREATE TABLE categories (
     subcategory  TEXT NOT NULL,
     UNIQUE (category, subcategory)
 );
-
 CREATE TABLE brands (
     brand_id  INTEGER PRIMARY KEY,
     brand     TEXT NOT NULL UNIQUE
 );
-
 CREATE TABLE segments (
     segment_id    INTEGER PRIMARY KEY,
-    segment_type  TEXT NOT NULL UNIQUE      -- cola, energy-drink, potato-chips, black-tea ...
+    segment_type  TEXT NOT NULL UNIQUE
 );
-
 CREATE TABLE platforms (
     platform_id  INTEGER PRIMARY KEY,
     platform     TEXT NOT NULL UNIQUE,
-    code         TEXT NOT NULL              -- BL / IN / ZE
+    code         TEXT NOT NULL
 );
-
 CREATE TABLE snapshots (
     snapshot_id    INTEGER PRIMARY KEY,
     snapshot_date  DATE NOT NULL,
@@ -61,32 +61,27 @@ CREATE TABLE snapshots (
     UNIQUE (snapshot_date, pincode)
 );
 
--- ---------- veda reference (the engine's dictionary, mirrored from garuda-veda/*.json) ----------
--- Files stay the source of truth; these are a rebuilt-on-load copy so the DB is self-describing.
+-- ---------- veda reference (mirrored from garuda-veda/*.json) ----------
 CREATE TABLE veda_flavours          (flavour TEXT PRIMARY KEY);
-CREATE TABLE veda_forms             (form TEXT PRIMARY KEY);                    -- bottle / can / tetra / pouch …
-CREATE TABLE veda_add_ins           (token TEXT PRIMARY KEY, axis TEXT);        -- add_in / enrichment / grade_line
+CREATE TABLE veda_forms             (form TEXT PRIMARY KEY);
+CREATE TABLE veda_add_ins           (token TEXT PRIMARY KEY, axis TEXT);
 CREATE TABLE veda_flavour_synonyms  (synonym TEXT PRIMARY KEY, flavour TEXT);
-CREATE TABLE veda_sugar_tokens      (token TEXT PRIMARY KEY, sugar_class TEXT);   -- zero / diet / light
+CREATE TABLE veda_sugar_tokens      (token TEXT PRIMARY KEY, sugar_class TEXT);
 CREATE TABLE veda_brand_aliases     (alias TEXT PRIMARY KEY, canonical_brand TEXT);
 CREATE TABLE veda_segment_families  (segment_type TEXT PRIMARY KEY, family TEXT);
 CREATE TABLE veda_category_config   (category TEXT PRIMARY KEY, benchmark_unit TEXT, unit_mult NUMERIC);
 
--- ---------- pipeline stages (so the DB mirrors the per-subcategory CSVs) ----------
--- Stage 1: raw scraped fields, exactly as cleaned (one row per app listing per shelf).
+-- ---------- pipeline stages ----------
 CREATE TABLE clean (
     id           BIGSERIAL PRIMARY KEY,
-    lst_id       TEXT,                       -- our listing id once minted (null if never matched)
+    lst_id       TEXT,
     platform     TEXT, source_id TEXT,
     category     TEXT, subcategory TEXT,
     name         TEXT, brand TEXT, pack_text TEXT,
     price        NUMERIC, mrp NUMERIC, in_stock BOOLEAN,
     image_url    TEXT, manufacturer TEXT, net_weight_g NUMERIC, pincode TEXT,
-    raw_ref      TEXT                        -- pointer back to the raw scrape (traceability)
+    raw_ref      TEXT
 );
-
--- Stage 2: the normalized "ID card" (one row per listing) — complete on its own.
--- Only genuine waste is dropped (prov_brand, prov_size, card_flags, single_product_brand, dedupe_key).
 CREATE TABLE normalized (
     id            BIGSERIAL PRIMARY KEY,
     lst_id        TEXT,
@@ -117,40 +112,44 @@ CREATE TABLE products (
     form          TEXT,
     qty_ml_or_g   INTEGER,
     pack_count    INTEGER,
-    confidence    NUMERIC,                    -- match confidence from the mapper
-    review_status TEXT,                       -- agent / auto / …
-    flag_reason   TEXT                        -- why held / flagged (null if clean)
+    confidence    NUMERIC CHECK (confidence IS NULL OR confidence BETWEEN 0 AND 1),
+    review_status TEXT,
+    flag_reason   TEXT
 );
-
 CREATE TABLE listings (
     lst_id       TEXT PRIMARY KEY,
-    cly_id       TEXT REFERENCES products(cly_id),
-    platform_id  INTEGER REFERENCES platforms(platform_id),
+    cly_id       TEXT NOT NULL REFERENCES products(cly_id),
+    platform_id  INTEGER NOT NULL REFERENCES platforms(platform_id),
     source_id    TEXT NOT NULL,
     pincode      TEXT,
     image_url    TEXT,
-    status       TEXT,                       -- matched / single / unsure / held
+    status       TEXT CHECK (status IN ('matched','single','unsure','held')),
     UNIQUE (platform_id, source_id, pincode)
 );
 
-CREATE TABLE observations (
-    id            BIGSERIAL PRIMARY KEY,
-    lst_id        TEXT REFERENCES listings(lst_id),
-    snapshot_id   INTEGER REFERENCES snapshots(snapshot_id),
-    price         NUMERIC,
-    mrp           NUMERIC,
-    in_stock      BOOLEAN,
-    UNIQUE (lst_id, snapshot_id)
-);
-
--- indexes for the common queries
 CREATE INDEX idx_products_brand    ON products (brand_id);
 CREATE INDEX idx_products_cat      ON products (category_id);
 CREATE INDEX idx_products_segment  ON products (segment_id);
 CREATE INDEX idx_listings_cly      ON listings (cly_id);
-CREATE INDEX idx_listings_platform ON listings (platform_id);
+CREATE INDEX idx_listings_pincode  ON listings (pincode);      -- multi-city scale axis
 CREATE INDEX idx_listings_status   ON listings (status);
-CREATE INDEX idx_obs_snapshot      ON observations (snapshot_id);
-CREATE INDEX idx_obs_lst           ON observations (lst_id);
 
 COMMIT;
+
+-- ============ Part 2: append-only history (NEVER dropped) ============
+-- Grain = one listing × one snapshot_date. Soft lst_id ref (no FK) so listings can be
+-- rebuilt without cascading. snapshot_date denormalized here → cheap time filters + future
+-- range-partitioning by date. created_at records when the row landed (audit / rollback).
+CREATE TABLE IF NOT EXISTS observations (
+    id            BIGSERIAL PRIMARY KEY,
+    lst_id        TEXT NOT NULL,
+    snapshot_date DATE NOT NULL,
+    pincode       TEXT,
+    price         NUMERIC CHECK (price IS NULL OR price >= 0),
+    mrp           NUMERIC CHECK (mrp IS NULL OR mrp >= 0),
+    in_stock      BOOLEAN,
+    created_at    TIMESTAMPTZ NOT NULL DEFAULT now(),
+    UNIQUE (lst_id, snapshot_date)
+);
+CREATE INDEX IF NOT EXISTS idx_obs_date ON observations (snapshot_date);
+CREATE INDEX IF NOT EXISTS idx_obs_lst  ON observations (lst_id);

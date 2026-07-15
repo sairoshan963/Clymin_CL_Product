@@ -37,17 +37,18 @@ The single, queryable source of truth built from the pipeline output
 |---|---|---|---|
 | `products` | real product | `cly_id` | brand_id, category_id, segment_id (+ size/pack/flavour/sugar) |
 | `listings` | app listing | `lst_id` (LST-BL/IN/ZE-…) | cly_id, platform_id · `status` = matched/single/unsure/held (Stage 4) |
-| `observations` | listing × snapshot | (`lst_id`,`snapshot_id`) | lst_id, snapshot_id (+ price/mrp/in_stock) |
+| `observations` | listing × snapshot | (`lst_id`,`snapshot_date`) | price/mrp/in_stock + `created_at` · **APPEND-ONLY** |
 
 **Views** (no joins to write): `v_matched` (product × app × price) · `v_single` · `v_unsure`
 · `v_held` (the Stage-4 buckets, each on its own) · `v_stage4_result` (status + price gap per
 product) · `v_stage4_counts` (matched/single/held per subcat) · `v_stage_counts`
 (clean→normalized→matched per subcat). `clean.lst_id` / `normalized.lst_id` tie a listing across all stages.
 
-- **CLY id** = our product id, same product across apps/cities/time.
-- **LST id** = our listing id (`platform|source_id|pincode`; date is a column, not part of the key).
-- **Design-for-scale:** `pincode` + `snapshot_date` live in the `snapshots` dimension → new city / new date = new snapshot row + appended observations. No schema change.
-  Source of truth stays the JSON in `garuda-intel/`; the DB is rebuilt from it on command.
+- **CLY id** = our product id, same product across apps/cities/time. Resolved **across subcategories** — the same product filed under two shelves gets ONE CLY (identity-merge in the build).
+- **LST id** = our listing id (`platform|source_id|pincode`).
+- **Two lifecycles:** rebuild tables (dims, veda, clean, normalized, products, listings) reflect the current scrape and are dropped+rebuilt each load. **`observations` is append-only** — created once, never dropped, so price/stock history genuinely accumulates across snapshots (`INSERT … ON CONFLICT (lst_id, snapshot_date) DO NOTHING`). New city/date → append, no schema change.
+- **Listing→product is name-resolved:** when the same physical listing was scraped under multiple shelves and the matcher mapped it into differently-named products, the build attaches it to the **name-matching** product and logs the rest to `data/build_conflicts.csv` (never a silent drop). Products that end up owning no listing are logged to `data/build_dropped_products.csv`.
+- **Reproducible:** the built `data/*.csv` are committed (the `garuda-intel/` JSON they derive from is gitignored), so a fresh clone can load the DB. The guard fails on an empty build.
 
 ## Setup / run (one time)
 ```bash
@@ -69,8 +70,9 @@ Connect: `PGPASSWORD=garuda psql -h localhost -p 5435 -U garuda -d garuda`
 | `build_master_db.py` | JSON → mint LST ids → `data/*.csv` (no DB needed) |
 | `load_postgres.py` | create schema + `COPY` the CSVs into Postgres |
 | `fix_cly_collisions.py` | one-off: split over-merged CLY ids (already applied) |
-| `check_no_overmerge.py` | regression guard — fails if an over-merge reappears |
-| `schema.sql` | the 18-table schema (6 veda + 5 dims + clean + normalized + 3 core) |
+| `check_no_overmerge.py` | integrity guard on the built CSVs — fails on empty build, listing→>1 product, orphans |
+| `refresh_db.sh` | one command: build → load → guard (run on new category / raw / vocab change) |
+| `schema.sql` | the 18-table schema (6 veda + 5 dims + clean + normalized + 3 core); observations append-only |
 | `views.sql` | convenience views (v_matched, v_single/unsure/held, stage counts) |
 
 ## Example queries
@@ -95,23 +97,23 @@ GROUP BY 1 ORDER BY 2 DESC LIMIT 10;
 ```
 
 ## Current load (snapshot 2026-06-29, Bangalore 560001)
-- 40 subcategories · 801 brands · 154 segments · 3 platforms · 1 snapshot
-- products **5,974** · listings **6,878** · observations **6,878**
-- integrity: 0 orphan rows · 0 over-merges · matching accuracy 100% / 96.7% (cold-drinks gold set)
-- segment set on **5,590 / 5,974** products (94%); the rest are fully out-of-stock/unmatched brands with no in-stock group to inherit a segment from.
+- 40 subcategories · 801 brands · 151 segments · 3 platforms · 1 snapshot
+- products **5,943** · listings **6,878** · observations **6,878**
+- build resolved: 1,075 cross-subcat identity merges · 158 listing conflicts (name-matched, logged) · 16 products dropped-with-log
+- integrity: 0 orphans · 1 product per physical listing · matching accuracy 100% / 96.7% (cold-drinks gold set)
+- segment set on **5,196 / 5,943** products; the rest are out-of-stock/unmatched brands with no in-stock group to inherit a segment from.
 
 ## Refresh behaviour (add / edit / delete)
-`load_postgres.py` **drops and rebuilds every table** on each run, then loads only what's on
-disk now. So the DB is a **full mirror of the current `garuda-intel/` + veda**, not an incremental patch:
-- **Add** a category / raw / flavour → appears after refresh.
-- **Edit** anything → reflected after refresh.
-- **Delete** a category's data → it **disappears from the DB on the next refresh** (nothing stale lingers).
+Run `bash garuda-db/refresh_db.sh`. **Two lifecycles:**
+- **Rebuild tables** (dims, veda, clean, normalized, products, listings) are a **full mirror** of the current `garuda-intel/` + veda — add/edit/delete on disk is reflected exactly after refresh (deleted data disappears, nothing stale lingers).
+- **`observations` is append-only** — a refresh with a NEW `snapshot_date` *adds* rows; existing dates are untouched (`ON CONFLICT DO NOTHING`). Price/stock history accumulates and is never wiped. To truly remove a snapshot's prices you must `DELETE` them explicitly.
 
-Nothing is automatic — the DB changes **only when you run `bash garuda-db/refresh_db.sh`** (manual + visible by design).
-Caveat: the id catalogs (`listing_catalog.json`, `master_catalog.json`) are append-only, so a deleted
-category's old LST/CLY ids stay *reserved* in those files but never appear in the DB (ids are never reused).
+Nothing is automatic — the DB changes **only when you run the refresh** (manual + visible by design).
+Caveat: the id catalogs (`listing_catalog.json`, `master_catalog.json`) are append-only — a deleted category's old ids stay *reserved* but never appear in the DB (ids never reused).
 
 ## Honest notes
-- `status` on a listing = matched / single / unsure / held (from the matcher).
-- **Over-merge fix applied:** where empty `variant` had let different products share one CLY, they're now split by product name (precision-safe: splits rather than merges). Deeper cure = fuller flavour vocab (ongoing).
+- `status` on a listing = matched / single / unsure / held. It is uniform per product (one verdict per CLY).
+- **Over-merge fix + name-aware ownership:** empty `variant` had let different products share one CLY (split by name, precision-safe); and the same physical listing scraped under multiple shelves is attached to the name-matching product (`build_conflicts.csv`), not silently dropped. Deeper cure = fuller flavour vocab + cross-subcategory matching upstream (ongoing).
+- **Time-series is live but lightly exercised** — the append-only mechanism works (verified by loading a 2nd date), but only 1 real snapshot exists so far. `snapshot_date` is still supplied via `GARUDA_SNAPSHOT_DATE` (default in build) — wire it from real scrape metadata before multi-date production. Range-partitioning `observations` by date is the next scale step (not needed at current size).
+- **Creds** (`garuda/garuda`, port 5435) are local-dev only; override via `DATABASE_URL` before any shared/remote use. No automated backups yet — once history lives only in the DB, add `pg_dump` on a schedule.
 - `segment` enrichment and product links are future additions.

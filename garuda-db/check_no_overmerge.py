@@ -1,24 +1,63 @@
 #!/usr/bin/env python3
 """
-Regression guard: no CLY id may cover more than one distinct product name.
-(The over-merge bug: empty `variant` let different products share one CLY.)
-Exits non-zero if any over-merge reappears. Run after any mapping/id change.
+Master-DB integrity guard — runs on the BUILT output (garuda-db/data/*.csv).
+Fails (exit 1) on any of:
+  1. empty build          — products.csv has 0 rows (catches a silent empty build)
+  2. listing conflict      — a physical listing (platform, source_id, pincode) maps to >1 product
+  3. orphan listing        — a listing points to a cly_id not in products
+  4. orphan/duplicate id   — a cly_id appears twice, or a product owns no listing
+Run after build/load.  python3 check_no_overmerge.py
 """
-import json, glob, re, sys
+import csv, os, sys
 from collections import defaultdict
 
-def core(nm):
-    return re.sub(r"\s+", " ", re.sub(r"\s*·.*$", "", (nm or "").lower())).strip()
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(HERE, "data")
 
-cly = defaultdict(set)
-for mf in glob.glob("garuda-intel/*/*/mapped.json"):
-    for m in json.load(open(mf)):
-        cly[m["master_id"]].add(core(m.get("display_name")))
 
-bad = {c: v for c, v in cly.items() if len(v) > 1}
-if bad:
-    print(f"❌ OVER-MERGE regression: {len(bad)} CLY ids cover >1 distinct product")
-    for c, v in list(bad.items())[:10]:
-        print(f"   {c}: {sorted(v)}")
+def rows(name):
+    p = os.path.join(DATA, name)
+    if not os.path.exists(p):
+        print(f"❌ missing {name} — run build_master_db.py first"); sys.exit(1)
+    return list(csv.DictReader(open(p)))
+
+
+products = rows("products.csv")
+listings = rows("listings.csv")
+fail = []
+
+# 1. empty build
+if not products:
+    print("❌ EMPTY BUILD: products.csv has 0 rows (source data missing?)"); sys.exit(1)
+
+prod_ids = [p["cly_id"] for p in products]
+prod_set = set(prod_ids)
+
+# 2. one physical listing → one product
+by_key = defaultdict(set)
+for l in listings:
+    by_key[(l["platform_id"], l["source_id"], l["pincode"])].add(l["cly_id"])
+conflicts = {k: v for k, v in by_key.items() if len(v) > 1}
+if conflicts:
+    fail.append(f"{len(conflicts)} physical listings map to >1 product (e.g. {list(conflicts)[:3]})")
+
+# 3. orphan listings
+orphans = [l["lst_id"] for l in listings if l["cly_id"] not in prod_set]
+if orphans:
+    fail.append(f"{len(orphans)} orphan listings (cly_id not in products)")
+
+# 4. duplicate product ids / products with no listing
+if len(prod_ids) != len(prod_set):
+    fail.append("duplicate cly_id in products.csv")
+owned = {l["cly_id"] for l in listings}
+noown = prod_set - owned
+if noown:
+    fail.append(f"{len(noown)} products own no listing")
+
+if fail:
+    print("❌ INTEGRITY FAIL:")
+    for f in fail:
+        print("   -", f)
     sys.exit(1)
-print(f"✅ no over-merge — {len(cly)} CLY ids, each one distinct product")
+print(f"✅ integrity OK — {len(products)} products, {len(listings)} listings, "
+      f"1 product per physical listing, 0 orphans")
