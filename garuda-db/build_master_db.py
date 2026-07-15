@@ -174,6 +174,8 @@ def main():
                     flavour=rep.get("flavour", ""), sugar=rep.get("sugar", ""),
                     add_in=rep.get("add_in", ""), form=rep.get("form", ""),
                     qty_ml_or_g=m.get("qty_ml_or_g", ""), pack_count=m.get("pack_count", ""),
+                    confidence=m.get("confidence", ""), review_status=m.get("review_status", ""),
+                    flag_reason=m.get("flag_reason", ""),
                 )
 
             entries = [(p, e) for p, e in m["matches"].items()]
@@ -229,7 +231,8 @@ def main():
     w("snapshots.csv", d_snap.rows, ["id", "snapshot_date", "pincode", "city"])
     w("products.csv", list(products.values()),
       ["cly_id", "display_name", "category_id", "brand_id", "segment_id", "variant",
-       "flavour", "sugar", "add_in", "form", "qty_ml_or_g", "pack_count"])
+       "flavour", "sugar", "add_in", "form", "qty_ml_or_g", "pack_count",
+       "confidence", "review_status", "flag_reason"])
     w("listings.csv", ul, ["lst_id", "cly_id", "platform_id", "source_id", "pincode", "image_url", "status"])
     w("observations.csv", uo, ["lst_id", "snapshot_id", "price", "mrp", "in_stock"])
 
@@ -242,7 +245,7 @@ def main():
         for r in (load(cf) or []):
             clean_rows.append(dict(lst_id=lst_for(r), **{k: r.get(k) for k in
                 ["platform", "source_id", "category", "subcategory", "name", "brand", "pack_text",
-                 "price", "mrp", "in_stock", "image_url", "manufacturer", "net_weight_g", "pincode"]}))
+                 "price", "mrp", "in_stock", "image_url", "manufacturer", "net_weight_g", "pincode", "raw_ref"]}))
     NORM_FIELDS = ["platform", "source_id", "subcategory", "name", "norm_name", "brand", "norm_brand",
                    "pack_text", "qty_ml_or_g", "qty_unit", "pack_count", "is_multipack", "flavour",
                    "add_in", "sugar", "form", "net_weight_g", "manufacturer", "price", "mrp",
@@ -253,7 +256,7 @@ def main():
 
     w("clean.csv", clean_rows,
       ["lst_id", "platform", "source_id", "category", "subcategory", "name", "brand", "pack_text",
-       "price", "mrp", "in_stock", "image_url", "manufacturer", "net_weight_g", "pincode"])
+       "price", "mrp", "in_stock", "image_url", "manufacturer", "net_weight_g", "pincode", "raw_ref"])
     w("normalized.csv", norm_rows, ["lst_id"] + NORM_FIELDS)
     print(f"clean rows : {len(clean_rows)}   normalized rows : {len(norm_rows)}")
 

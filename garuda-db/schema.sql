@@ -62,7 +62,8 @@ CREATE TABLE clean (
     category     TEXT, subcategory TEXT,
     name         TEXT, brand TEXT, pack_text TEXT,
     price        NUMERIC, mrp NUMERIC, in_stock BOOLEAN,
-    image_url    TEXT, manufacturer TEXT, net_weight_g NUMERIC, pincode TEXT
+    image_url    TEXT, manufacturer TEXT, net_weight_g NUMERIC, pincode TEXT,
+    raw_ref      TEXT                        -- pointer back to the raw scrape (traceability)
 );
 
 -- Stage 2: the normalized "ID card" (one row per listing) — complete on its own.
@@ -96,7 +97,10 @@ CREATE TABLE products (
     add_in        TEXT,
     form          TEXT,
     qty_ml_or_g   INTEGER,
-    pack_count    INTEGER
+    pack_count    INTEGER,
+    confidence    NUMERIC,                    -- match confidence from the mapper
+    review_status TEXT,                       -- agent / auto / …
+    flag_reason   TEXT                        -- why held / flagged (null if clean)
 );
 
 CREATE TABLE listings (

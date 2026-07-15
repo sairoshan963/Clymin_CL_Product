@@ -24,9 +24,9 @@ TABLES = [
     ("segments",     "segment_id,segment_type"),
     ("platforms",    "platform_id,platform,code"),
     ("snapshots",    "snapshot_id,snapshot_date,pincode,city"),
-    ("clean",        "lst_id,platform,source_id,category,subcategory,name,brand,pack_text,price,mrp,in_stock,image_url,manufacturer,net_weight_g,pincode"),
+    ("clean",        "lst_id,platform,source_id,category,subcategory,name,brand,pack_text,price,mrp,in_stock,image_url,manufacturer,net_weight_g,pincode,raw_ref"),
     ("normalized",   "lst_id,platform,source_id,subcategory,name,norm_name,brand,norm_brand,pack_text,qty_ml_or_g,qty_unit,pack_count,is_multipack,flavour,add_in,sugar,form,net_weight_g,manufacturer,price,mrp,in_stock,card_confidence"),
-    ("products",     "cly_id,display_name,category_id,brand_id,segment_id,variant,flavour,sugar,add_in,form,qty_ml_or_g,pack_count"),
+    ("products",     "cly_id,display_name,category_id,brand_id,segment_id,variant,flavour,sugar,add_in,form,qty_ml_or_g,pack_count,confidence,review_status,flag_reason"),
     ("listings",     "lst_id,cly_id,platform_id,source_id,pincode,image_url,status"),
     ("observations", "lst_id,snapshot_id,price,mrp,in_stock"),
 ]
