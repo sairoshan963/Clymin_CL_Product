@@ -209,6 +209,13 @@ def main():
             continue
         seen_o.add(k); uo.append(r)
 
+    # prune phantom products: a product whose only listing was a cross-shelf duplicate
+    # (kept under another identical product) ends up with no surviving listing → drop it.
+    kept_cly = {r["cly_id"] for r in ul}
+    phantoms = [c for c in products if c not in kept_cly]
+    for c in phantoms:
+        del products[c]
+
     def w(name, rows, fields):
         with open(os.path.join(OUT, name), "w", newline="") as f:
             wr = csv.DictWriter(f, fieldnames=fields); wr.writeheader()
@@ -254,7 +261,7 @@ def main():
 
     print(f"\ncategories : {len(d_cat.rows)}   brands : {len(d_brand.rows)}   "
           f"segments : {len(d_seg.rows)}   platforms : {len(d_plat.rows)}   snapshots : {len(d_snap.rows)}")
-    print(f"products   : {len(products)}   (segment set on {seg_hit}, none on {seg_miss})")
+    print(f"products   : {len(products)}   (pruned {len(phantoms)} phantom/dup products; segment set on {seg_hit}, none on {seg_miss})")
     print(f"listings   : {len(ul)}")
     print(f"observations: {len(uo)}  (snapshot {SNAPSHOT_DATE})")
 

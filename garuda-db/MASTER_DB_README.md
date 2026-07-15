@@ -26,10 +26,10 @@ The single, queryable source of truth built from the pipeline output
 | `listings` | app listing | `lst_id` (LST-BL/IN/ZE-…) | cly_id, platform_id · `status` = matched/single/unsure/held (Stage 4) |
 | `observations` | listing × snapshot | (`lst_id`,`snapshot_id`) | lst_id, snapshot_id (+ price/mrp/in_stock) |
 
-**Views** (no joins to write): `v_matched` (product × app × price), `v_stage4_result`
-(status + price gap per product), `v_stage4_counts` (matched/single/held per subcat),
-`v_stage_counts` (clean→normalized→matched per subcat). `clean.lst_id` / `normalized.lst_id`
-tie a listing across all stages.
+**Views** (no joins to write): `v_matched` (product × app × price) · `v_single` · `v_unsure`
+· `v_held` (the Stage-4 buckets, each on its own) · `v_stage4_result` (status + price gap per
+product) · `v_stage4_counts` (matched/single/held per subcat) · `v_stage_counts`
+(clean→normalized→matched per subcat). `clean.lst_id` / `normalized.lst_id` tie a listing across all stages.
 
 - **CLY id** = our product id, same product across apps/cities/time.
 - **LST id** = our listing id (`platform|source_id|pincode`; date is a column, not part of the key).
@@ -82,9 +82,9 @@ GROUP BY 1 ORDER BY 2 DESC LIMIT 10;
 
 ## Current load (snapshot 2026-06-29, Bangalore 560001)
 - 36 categories · 789 brands · 153 segments · 3 platforms · 1 snapshot
-- products **6,904** · listings **6,762** · observations **6,762**
+- products **5,858** · listings **6,762** · observations **6,762**
 - integrity: 0 orphan rows · 0 over-merges · matching accuracy 100% / 96.7% (cold-drinks gold set)
-- segment set on **5,495 / 6,904** products (80%); the rest are fully out-of-stock/unmatched brands with no in-stock group to inherit a segment from.
+- segment set on **5,495 / 5,858** products (94%); the rest are fully out-of-stock/unmatched brands with no in-stock group to inherit a segment from.
 
 ## Honest notes
 - `status` on a listing = matched / single / unsure / held (from the matcher).

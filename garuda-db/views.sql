@@ -13,6 +13,11 @@ JOIN listings l      ON l.cly_id = p.cly_id
 JOIN platforms pl    ON pl.platform_id = l.platform_id
 JOIN observations o  ON o.lst_id = l.lst_id;
 
+-- Stage 4 buckets — each as its own view (product × app × price), filtered by status.
+CREATE OR REPLACE VIEW v_single AS SELECT * FROM v_matched WHERE status = 'single';
+CREATE OR REPLACE VIEW v_unsure AS SELECT * FROM v_matched WHERE status = 'unsure';
+CREATE OR REPLACE VIEW v_held   AS SELECT * FROM v_matched WHERE status = 'held';
+
 -- Stage 4 — one row per product: status + how many apps + price spread.
 CREATE OR REPLACE VIEW v_stage4_result AS
 SELECT p.cly_id, p.display_name, c.category, c.subcategory,
