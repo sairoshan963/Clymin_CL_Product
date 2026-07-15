@@ -3,16 +3,26 @@
 The single, queryable source of truth built from the pipeline output
 (clean → normalize → match). Powers dashboards, client reports and AI insights.
 
-## What's inside — 3 tables
-| Table | One row per | Key | Holds |
+## What's inside — 8 tables (dimensional / star schema)
+**Dimensions** (each descriptor stored once):
+| Table | Rows | Holds |
+|---|---|---|
+| `categories` | 36 | category + subcategory |
+| `brands` | 789 | each brand once |
+| `segments` | 153 | segment type (rival arena: cola, potato-chips, black-tea…) |
+| `platforms` | 3 | Blinkit / Instamart / Zepto (+ code BL/IN/ZE) |
+| `snapshots` | 1 | snapshot_date + pincode + city |
+
+**Core:**
+| Table | One row per | Key | Points to |
 |---|---|---|---|
-| `products` | real product | `cly_id` (CLY…) | brand, size, pack, flavour, sugar, segment, category |
-| `listings` | app listing | `lst_id` (LST-BL/IN/ZE-…) | platform, source_id, pincode, image, status, → cly_id |
-| `observations` | listing × snapshot | (`lst_id`,`snapshot_date`) | price, mrp, in_stock, date |
+| `products` | real product | `cly_id` | brand_id, category_id, segment_id (+ size/pack/flavour/sugar) |
+| `listings` | app listing | `lst_id` (LST-BL/IN/ZE-…) | cly_id, platform_id |
+| `observations` | listing × snapshot | (`lst_id`,`snapshot_id`) | lst_id, snapshot_id (+ price/mrp/in_stock) |
 
 - **CLY id** = our product id, same product across apps/cities/time.
 - **LST id** = our listing id (`platform|source_id|pincode`; date is a column, not part of the key).
-- **Design-for-scale:** `pincode` + `snapshot_date` are columns → new city / new date just append rows.
+- **Design-for-scale:** `pincode` + `snapshot_date` live in the `snapshots` dimension → new city / new date = new snapshot row + appended observations. No schema change.
   Source of truth stays the JSON in `garuda-intel/`; the DB is rebuilt from it on command.
 
 ## Setup / run (one time)
@@ -40,20 +50,30 @@ Connect: `PGPASSWORD=garuda psql -h localhost -p 5435 -U garuda -d garuda`
 
 ## Example queries
 ```sql
--- a product across all 3 apps
-SELECT p.display_name, l.platform, o.price, o.mrp
-FROM products p JOIN listings l ON l.cly_id=p.cly_id
-JOIN observations o ON o.lst_id=l.lst_id
+-- a product across all 3 apps, dimensions resolved to names
+SELECT p.display_name, b.brand, s.segment_type, pl.platform, o.price, o.mrp
+FROM products p
+JOIN brands b        ON b.brand_id=p.brand_id
+LEFT JOIN segments s ON s.segment_id=p.segment_id
+JOIN listings l      ON l.cly_id=p.cly_id
+JOIN platforms pl    ON pl.platform_id=l.platform_id
+JOIN observations o  ON o.lst_id=l.lst_id
 WHERE p.cly_id='CLY0000375';
 
--- where is Blinkit cheaper than Zepto? (this snapshot)
--- count of products per category
-SELECT category, count(*) FROM products GROUP BY category ORDER BY 2 DESC;
+-- products per category
+SELECT c.category, count(*) FROM products p JOIN categories c ON c.category_id=p.category_id
+GROUP BY c.category ORDER BY 2 DESC;
+
+-- biggest rival arenas
+SELECT s.segment_type, count(*) FROM products p JOIN segments s ON s.segment_id=p.segment_id
+GROUP BY 1 ORDER BY 2 DESC LIMIT 10;
 ```
 
 ## Current load (snapshot 2026-06-29, Bangalore 560001)
-- products **6,904** · listings **6,762** · observations **6,762** · 36 subcategories, 5 categories
-- integrity: 0 orphan listings · 0 over-merges · matching accuracy 100% precision / 96.7% recall (cold-drinks gold set)
+- 36 categories · 789 brands · 153 segments · 3 platforms · 1 snapshot
+- products **6,904** · listings **6,762** · observations **6,762**
+- integrity: 0 orphan rows · 0 over-merges · matching accuracy 100% / 96.7% (cold-drinks gold set)
+- segment set on **5,495 / 6,904** products (80%); the rest are fully out-of-stock/unmatched brands with no in-stock group to inherit a segment from.
 
 ## Honest notes
 - `status` on a listing = matched / single / unsure / held (from the matcher).

@@ -17,10 +17,16 @@ HERE = os.path.dirname(__file__)
 DATA = os.path.join(HERE, "data")
 DSN = os.environ.get("DATABASE_URL", "postgresql://garuda:garuda@localhost:5435/garuda")
 
+# load order matters: dimensions before the core tables that reference them
 TABLES = [
-    ("products",     "cly_id,display_name,brand,variant,flavour,sugar,add_in,form,qty_ml_or_g,pack_count,category,subcategory"),
-    ("listings",     "lst_id,cly_id,platform,source_id,pincode,image_url,status"),
-    ("observations", "lst_id,snapshot_date,price,mrp,in_stock"),
+    ("categories",   "category_id,category,subcategory"),
+    ("brands",       "brand_id,brand"),
+    ("segments",     "segment_id,segment_type"),
+    ("platforms",    "platform_id,platform,code"),
+    ("snapshots",    "snapshot_id,snapshot_date,pincode,city"),
+    ("products",     "cly_id,display_name,category_id,brand_id,segment_id,variant,flavour,sugar,add_in,form,qty_ml_or_g,pack_count"),
+    ("listings",     "lst_id,cly_id,platform_id,source_id,pincode,image_url,status"),
+    ("observations", "lst_id,snapshot_id,price,mrp,in_stock"),
 ]
 
 

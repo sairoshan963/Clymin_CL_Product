@@ -1,63 +1,101 @@
--- Garuda master database — schema (3 tables)
--- products     : one row per REAL product (the golden catalog) — keyed by CLY id
--- listings     : one row per app listing (stable across snapshots) — keyed by LST id
--- observations : one row per listing PER snapshot (the price/stock history)
+-- Garuda master database — dimensional (star) schema.
+-- 5 dimension tables (the descriptors, each value stored once) + 3 core tables.
 --
--- Design-for-scale: pincode + snapshot_date are first-class columns, so more
--- cities / more dates just append rows — no schema change.
+--   products ── brand_id ───► brands
+--            ── category_id ─► categories        listings ── platform_id ─► platforms
+--            ── segment_id ──► segments           observations ── snapshot_id ─► snapshots
+--
+-- Design-for-scale: pincode + snapshot_date live in the snapshots dimension →
+-- new city / new date = new snapshot row + appended observations. No schema change.
 
 BEGIN;
 
 DROP TABLE IF EXISTS observations CASCADE;
 DROP TABLE IF EXISTS listings CASCADE;
 DROP TABLE IF EXISTS products CASCADE;
+DROP TABLE IF EXISTS categories CASCADE;
+DROP TABLE IF EXISTS brands CASCADE;
+DROP TABLE IF EXISTS segments CASCADE;
+DROP TABLE IF EXISTS platforms CASCADE;
+DROP TABLE IF EXISTS snapshots CASCADE;
 
--- 1) WHAT the product is (rarely changes)
+-- ---------- dimensions ----------
+CREATE TABLE categories (
+    category_id  INTEGER PRIMARY KEY,
+    category     TEXT NOT NULL,
+    subcategory  TEXT NOT NULL,
+    UNIQUE (category, subcategory)
+);
+
+CREATE TABLE brands (
+    brand_id  INTEGER PRIMARY KEY,
+    brand     TEXT NOT NULL UNIQUE
+);
+
+CREATE TABLE segments (
+    segment_id    INTEGER PRIMARY KEY,
+    segment_type  TEXT NOT NULL UNIQUE      -- cola, energy-drink, potato-chips, black-tea ...
+);
+
+CREATE TABLE platforms (
+    platform_id  INTEGER PRIMARY KEY,
+    platform     TEXT NOT NULL UNIQUE,
+    code         TEXT NOT NULL              -- BL / IN / ZE
+);
+
+CREATE TABLE snapshots (
+    snapshot_id    INTEGER PRIMARY KEY,
+    snapshot_date  DATE NOT NULL,
+    pincode        TEXT NOT NULL,
+    city           TEXT,
+    UNIQUE (snapshot_date, pincode)
+);
+
+-- ---------- core ----------
 CREATE TABLE products (
-    cly_id        TEXT PRIMARY KEY,     -- our product id (across apps/cities/time)
+    cly_id        TEXT PRIMARY KEY,
     display_name  TEXT,
-    brand         TEXT,
-    variant       TEXT,                 -- e.g. "cola+zerosugar"
+    category_id   INTEGER REFERENCES categories(category_id),
+    brand_id      INTEGER REFERENCES brands(brand_id),
+    segment_id    INTEGER REFERENCES segments(segment_id),   -- nullable (rivals arena)
+    variant       TEXT,
     flavour       TEXT,
     sugar         TEXT,
     add_in        TEXT,
     form          TEXT,
     qty_ml_or_g   INTEGER,
-    pack_count    INTEGER,
-    category      TEXT,
-    subcategory   TEXT
+    pack_count    INTEGER
 );
 
--- 2) WHERE it's sold + link (rarely changes)
 CREATE TABLE listings (
-    lst_id     TEXT PRIMARY KEY,        -- our listing id: LST-BL/IN/ZE-000001
-    cly_id     TEXT REFERENCES products(cly_id),
-    platform   TEXT NOT NULL,
-    source_id  TEXT NOT NULL,           -- the app's own id (for rebuilding the link)
-    pincode    TEXT,
-    image_url  TEXT,
-    status     TEXT,                    -- matched / single / unsure / held
-    UNIQUE (platform, source_id, pincode)
+    lst_id       TEXT PRIMARY KEY,
+    cly_id       TEXT REFERENCES products(cly_id),
+    platform_id  INTEGER REFERENCES platforms(platform_id),
+    source_id    TEXT NOT NULL,
+    pincode      TEXT,
+    image_url    TEXT,
+    status       TEXT,                       -- matched / single / unsure / held
+    UNIQUE (platform_id, source_id, pincode)
 );
 
--- 3) WHAT it cost, WHEN (grows every snapshot — the history)
 CREATE TABLE observations (
     id            BIGSERIAL PRIMARY KEY,
     lst_id        TEXT REFERENCES listings(lst_id),
-    snapshot_date DATE NOT NULL,
+    snapshot_id   INTEGER REFERENCES snapshots(snapshot_id),
     price         NUMERIC,
     mrp           NUMERIC,
     in_stock      BOOLEAN,
-    UNIQUE (lst_id, snapshot_date)
+    UNIQUE (lst_id, snapshot_id)
 );
 
 -- indexes for the common queries
-CREATE INDEX idx_listings_cly       ON listings (cly_id);
-CREATE INDEX idx_listings_platform  ON listings (platform);
-CREATE INDEX idx_listings_pincode   ON listings (pincode);
-CREATE INDEX idx_listings_status    ON listings (status);
-CREATE INDEX idx_products_cat       ON products (category, subcategory);
-CREATE INDEX idx_obs_date           ON observations (snapshot_date);
-CREATE INDEX idx_obs_lst            ON observations (lst_id);
+CREATE INDEX idx_products_brand    ON products (brand_id);
+CREATE INDEX idx_products_cat      ON products (category_id);
+CREATE INDEX idx_products_segment  ON products (segment_id);
+CREATE INDEX idx_listings_cly      ON listings (cly_id);
+CREATE INDEX idx_listings_platform ON listings (platform_id);
+CREATE INDEX idx_listings_status   ON listings (status);
+CREATE INDEX idx_obs_snapshot      ON observations (snapshot_id);
+CREATE INDEX idx_obs_lst           ON observations (lst_id);
 
 COMMIT;
