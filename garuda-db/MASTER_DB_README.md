@@ -3,7 +3,18 @@
 The single, queryable source of truth built from the pipeline output
 (clean → normalize → match). Powers dashboards, client reports and AI insights.
 
-## What's inside — 10 tables (dimensional / star schema + pipeline stages)
+## What's inside — 16 tables (veda dictionary + dimensions + pipeline stages)
+**Veda reference** (the engine's dictionary, mirrored from `garuda-veda/*.json`; files stay the source, DB is a rebuilt copy):
+| Table | Holds |
+|---|---|
+| `veda_flavours` | the 50 known flavours |
+| `veda_flavour_synonyms` | synonym → flavour |
+| `veda_sugar_tokens` | token → zero/diet/light |
+| `veda_brand_aliases` | alias → canonical brand |
+| `veda_segment_families` | segment → family |
+| `veda_category_config` | benchmark unit + mult per category |
+
+
 **Dimensions** (each descriptor stored once):
 | Table | Rows | Holds |
 |---|---|---|

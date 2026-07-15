@@ -10,6 +10,12 @@
 
 BEGIN;
 
+DROP TABLE IF EXISTS veda_flavours CASCADE;
+DROP TABLE IF EXISTS veda_flavour_synonyms CASCADE;
+DROP TABLE IF EXISTS veda_sugar_tokens CASCADE;
+DROP TABLE IF EXISTS veda_brand_aliases CASCADE;
+DROP TABLE IF EXISTS veda_segment_families CASCADE;
+DROP TABLE IF EXISTS veda_category_config CASCADE;
 DROP TABLE IF EXISTS observations CASCADE;
 DROP TABLE IF EXISTS listings CASCADE;
 DROP TABLE IF EXISTS products CASCADE;
@@ -52,6 +58,15 @@ CREATE TABLE snapshots (
     city           TEXT,
     UNIQUE (snapshot_date, pincode)
 );
+
+-- ---------- veda reference (the engine's dictionary, mirrored from garuda-veda/*.json) ----------
+-- Files stay the source of truth; these are a rebuilt-on-load copy so the DB is self-describing.
+CREATE TABLE veda_flavours          (flavour TEXT PRIMARY KEY);
+CREATE TABLE veda_flavour_synonyms  (synonym TEXT PRIMARY KEY, flavour TEXT);
+CREATE TABLE veda_sugar_tokens      (token TEXT PRIMARY KEY, sugar_class TEXT);   -- zero / diet / light
+CREATE TABLE veda_brand_aliases     (alias TEXT PRIMARY KEY, canonical_brand TEXT);
+CREATE TABLE veda_segment_families  (segment_type TEXT PRIMARY KEY, family TEXT);
+CREATE TABLE veda_category_config   (category TEXT PRIMARY KEY, benchmark_unit TEXT, unit_mult NUMERIC);
 
 -- ---------- pipeline stages (so the DB mirrors the per-subcategory CSVs) ----------
 -- Stage 1: raw scraped fields, exactly as cleaned (one row per app listing per shelf).

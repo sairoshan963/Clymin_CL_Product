@@ -73,6 +73,32 @@ def build_segment_lookup():
     return top(exact), top(mid), top(loose)
 
 
+def build_veda_csvs(w):
+    """Mirror the veda dictionary (garuda-veda/*.json) into reference CSVs. Files stay the source."""
+    VD = os.path.join(ROOT, "garuda-veda")
+    vc = load(os.path.join(VD, "data", "variant-config.json")) or {}
+    w("veda_flavours.csv", [{"flavour": f} for f in vc.get("flavours", [])], ["flavour"])
+    w("veda_flavour_synonyms.csv",
+      [{"synonym": s, "flavour": f} for s, f in (vc.get("flavour_synonyms") or {}).items()],
+      ["synonym", "flavour"])
+    sugar = ([("zero", t) for t in vc.get("zerosugar_tokens", []) + vc.get("zerosugar_phrases", [])]
+             + [("diet", t) for t in vc.get("diet_tokens", [])]
+             + [("light", t) for t in vc.get("light_tokens", [])])
+    w("veda_sugar_tokens.csv", [{"token": t, "sugar_class": c} for c, t in sugar], ["token", "sugar_class"])
+    aliases = load(os.path.join(VD, "data", "brand-aliases.json")) or {}
+    w("veda_brand_aliases.csv",
+      [{"alias": a, "canonical_brand": b} for a, b in aliases.items() if not a.startswith("_")],
+      ["alias", "canonical_brand"])
+    fam = (load(os.path.join(VD, "segment_families.json")) or {}).get("families", {})
+    w("veda_segment_families.csv",
+      [{"segment_type": s, "family": f} for s, f in fam.items()], ["segment_type", "family"])
+    cats = (load(os.path.join(VD, "usecase-config.json")) or {}).get("categories", {})
+    w("veda_category_config.csv",
+      [{"category": c, "benchmark_unit": v.get("benchmark_unit"), "unit_mult": v.get("unit_mult")}
+       for c, v in cats.items()], ["category", "benchmark_unit", "unit_mult"])
+    print(f"veda: {len(vc.get('flavours',[]))} flavours · {len(aliases)-1} brand aliases · {len(fam)} segment families")
+
+
 def load_listing_catalog():
     return load(LST_CATALOG) or {"next": {"BL": 1, "IN": 1, "ZE": 1}, "map": {}}
 
@@ -259,6 +285,8 @@ def main():
        "price", "mrp", "in_stock", "image_url", "manufacturer", "net_weight_g", "pincode", "raw_ref"])
     w("normalized.csv", norm_rows, ["lst_id"] + NORM_FIELDS)
     print(f"clean rows : {len(clean_rows)}   normalized rows : {len(norm_rows)}")
+
+    build_veda_csvs(w)   # mirror the veda dictionary into reference CSVs
 
     json.dump(lstcat, open(LST_CATALOG, "w"), indent=2)
 
