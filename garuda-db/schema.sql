@@ -65,14 +65,18 @@ CREATE TABLE clean (
     image_url    TEXT, manufacturer TEXT, net_weight_g NUMERIC, pincode TEXT
 );
 
--- Stage 2: the normalized "ID card" (one row per listing).
+-- Stage 2: the normalized "ID card" (one row per listing) — complete on its own.
+-- Only genuine waste is dropped (prov_brand, prov_size, card_flags, single_product_brand, dedupe_key).
 CREATE TABLE normalized (
     id            BIGSERIAL PRIMARY KEY,
     lst_id        TEXT,
     platform      TEXT, source_id TEXT, subcategory TEXT,
-    norm_name     TEXT, norm_brand TEXT,
+    name          TEXT, norm_name TEXT, brand TEXT, norm_brand TEXT, pack_text TEXT,
     qty_ml_or_g   INTEGER, qty_unit TEXT, pack_count INTEGER, is_multipack BOOLEAN,
-    flavour       TEXT, add_in TEXT, sugar TEXT, form TEXT, card_confidence TEXT
+    flavour       TEXT, add_in TEXT, sugar TEXT, form TEXT,
+    net_weight_g  NUMERIC, manufacturer TEXT,
+    price         NUMERIC, mrp NUMERIC, in_stock BOOLEAN,
+    card_confidence TEXT
 );
 CREATE INDEX idx_clean_lst ON clean (lst_id);
 CREATE INDEX idx_clean_sub ON clean (subcategory);

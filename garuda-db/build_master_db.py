@@ -243,18 +243,18 @@ def main():
             clean_rows.append(dict(lst_id=lst_for(r), **{k: r.get(k) for k in
                 ["platform", "source_id", "category", "subcategory", "name", "brand", "pack_text",
                  "price", "mrp", "in_stock", "image_url", "manufacturer", "net_weight_g", "pincode"]}))
+    NORM_FIELDS = ["platform", "source_id", "subcategory", "name", "norm_name", "brand", "norm_brand",
+                   "pack_text", "qty_ml_or_g", "qty_unit", "pack_count", "is_multipack", "flavour",
+                   "add_in", "sugar", "form", "net_weight_g", "manufacturer", "price", "mrp",
+                   "in_stock", "card_confidence"]
     for nf in sorted(glob.glob(os.path.join(INTEL, "*", "*", "normalized.json"))):
         for r in (load(nf) or []):
-            norm_rows.append(dict(lst_id=lst_for(r), **{k: r.get(k) for k in
-                ["platform", "source_id", "subcategory", "norm_name", "norm_brand", "qty_ml_or_g",
-                 "qty_unit", "pack_count", "is_multipack", "flavour", "add_in", "sugar", "form", "card_confidence"]}))
+            norm_rows.append(dict(lst_id=lst_for(r), **{k: r.get(k) for k in NORM_FIELDS}))
 
     w("clean.csv", clean_rows,
       ["lst_id", "platform", "source_id", "category", "subcategory", "name", "brand", "pack_text",
        "price", "mrp", "in_stock", "image_url", "manufacturer", "net_weight_g", "pincode"])
-    w("normalized.csv", norm_rows,
-      ["lst_id", "platform", "source_id", "subcategory", "norm_name", "norm_brand", "qty_ml_or_g",
-       "qty_unit", "pack_count", "is_multipack", "flavour", "add_in", "sugar", "form", "card_confidence"])
+    w("normalized.csv", norm_rows, ["lst_id"] + NORM_FIELDS)
     print(f"clean rows : {len(clean_rows)}   normalized rows : {len(norm_rows)}")
 
     json.dump(lstcat, open(LST_CATALOG, "w"), indent=2)
