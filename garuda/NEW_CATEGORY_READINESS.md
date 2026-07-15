@@ -100,6 +100,14 @@ Method: dry-ran all 9 UCs on `chocolates` (configured but no data) + code review
 11d. **REGENERATE COUNTS (run whenever a NEW CATEGORY or new raw is added):** `python3 counts_by_category.py` →
     updates garuda-intel/COUNTS_BY_CATEGORY.csv (category → subcategories → per-platform counts + grand total). Also
     `python3 match_coverage.py` for the per-subcat matched/unsure coverage view.
+11e. **REFRESH THE MASTER DB (run whenever a NEW CATEGORY, new raw, or a vocab/segment change happens):**
+    `bash garuda-db/refresh_db.sh` — rebuilds the Postgres master DB from the current clean/normalized/mapped JSON
+    + veda dictionary (build → load → over-merge guard). The build GLOBs all subcategories + re-reads all veda files,
+    so a new category / new flavour / new brand-alias is picked up with ZERO code change — you just run this one
+    command. NOT auto-triggered (kept manual + visible so you always know when the DB changed). The DB is
+    mapping-engine data only (clean→normalized→matched→stage4 + dimensions + veda mirror); NO use-case data. See
+    garuda-db/MASTER_DB_README.md. NOTE: normalize (Stage 2) only re-TAGS products with the current vocab — it does
+    not grow the vocab or set segments; those are separate steps. The DB reflects all of it only after this refresh.
 12. **BUILD THE VIEWERS:** `GARUDA_CATEGORY=<cat> python3 make_uc_viewer.py` → one clean browsable HTML per UC CSV in
     `garuda-intel/<cat>/_viewers/`. Re-run anytime the CSVs change (re-reads live files). This is how a human eyeballs
     the foundation ([[feedback-csv-is-the-foundation]]).
