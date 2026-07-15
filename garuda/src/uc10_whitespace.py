@@ -104,6 +104,11 @@ for pr in ctx["products"]:
     for claim in cl: seg_claim_brands[(sub, s)][claim].add(b)
 
 def _median(xs): xs = sorted(xs); return xs[len(xs) // 2] if xs else None
+def _pct(xs, p):                                           # p-th percentile (linear interpolation) of a price list
+    xs = sorted(x for x in xs if x)
+    if not xs: return None
+    k = (len(xs) - 1) * p / 100.0; f = int(k)
+    return xs[f] if f + 1 >= len(xs) else xs[f] + (xs[f + 1] - xs[f]) * (k - f)
 def level(sub, b):                                         # a brand's price level = median ₹/unit in the subcat
     return _median(brand_rs[sub][b])
 def seg_level(sub, s, b):                                  # a brand's price level WITHIN one segment
@@ -188,21 +193,31 @@ for sub in ctx["subs"]:
                         f"Not listed on {a.title()} for {human(s)} — rivals sell here. List it on {a.title()}.", on)
             # (size gap removed — Yash's UC10 names only platform/price-band/flavour/claim; size lives in the
             #  separate "Pack-size & format" use case. See UC_AUDIT_LOG.)
-            # 4) PRICE-BAND gap — rivals sell {s} in a price band you DON'T cover (well above or below yours)
+            # 4) PRICE-BAND gap — tiers from the SEGMENT's REAL rival price distribution (percentiles), NOT a mechanical
+            #    2x/0.5x of the brand's own price (2026-07-14 fix). Premium tier = top third of segment prices, value
+            #    tier = bottom third — the boundary is where rivals ACTUALLY cluster, so gaps aren't invented artifacts.
             my_lv = seg_level(sub, s, brand)
-            if my_lv:
-                hi = {r for r in seg_brands[sub][s] if r != brand and parent_of(r) != parent_of(brand)
-                      and (seg_level(sub, s, r) or 0) > my_lv * PROX}
-                lo = {r for r in seg_brands[sub][s] if r != brand and parent_of(r) != parent_of(brand)
-                      and 0 < (seg_level(sub, s, r) or 0) < my_lv / PROX}
-                if len(hi) >= MIN_RIVALS:
-                    add(sub, brand, "price-band",
-                        f"No PREMIUM {human(s)} — rivals sell above ~₹{round(my_lv*PROX)}/unit (you're at ~₹{round(my_lv)}). "
-                        f"Consider a premium SKU.", hi)
-                if len(lo) >= MIN_RIVALS:
-                    add(sub, brand, "price-band",
-                        f"No VALUE/entry {human(s)} — rivals sell below ~₹{round(my_lv/PROX)}/unit (you're at ~₹{round(my_lv)}). "
-                        f"Consider an entry SKU.", lo)
+            seg_prices = [seg_level(sub, s, b) for b in seg_brands[sub][s]]
+            seg_prices = [p for p in seg_prices if p]
+            if my_lv and len(seg_prices) >= 5:            # need a real distribution (>=5 brand prices) to define tiers
+                prem_floor = _pct(seg_prices, 70); val_ceil = _pct(seg_prices, 30)
+                # Fire ONLY when the brand sits at ONE extreme and rivals occupy the OTHER — i.e. a genuinely
+                # value-positioned brand missing a populated premium tier (or vice-versa). This is the meaningful,
+                # non-off-positioning case; it naturally limits gaps to the tails, not every below-median brand.
+                if my_lv <= val_ceil:                     # brand is in the VALUE tier → is the PREMIUM tier populated?
+                    hi = {r for r in seg_brands[sub][s] if r != brand and parent_of(r) != parent_of(brand)
+                          and (seg_level(sub, s, r) or 0) >= prem_floor}
+                    if len(hi) >= MIN_RIVALS:
+                        add(sub, brand, "price-band",
+                            f"No PREMIUM {human(s)} — you're a value player (~₹{round(my_lv)}/unit); rivals cluster in a "
+                            f"premium tier above ~₹{round(prem_floor)}/unit. Consider a premium SKU.", hi)
+                if my_lv >= prem_floor:                   # brand is in the PREMIUM tier → is the VALUE tier populated?
+                    lo = {r for r in seg_brands[sub][s] if r != brand and parent_of(r) != parent_of(brand)
+                          and 0 < (seg_level(sub, s, r) or 0) <= val_ceil}
+                    if len(lo) >= MIN_RIVALS:
+                        add(sub, brand, "price-band",
+                            f"No VALUE/entry {human(s)} — you're premium (~₹{round(my_lv)}/unit); rivals cluster in a "
+                            f"value tier below ~₹{round(val_ceil)}/unit. Consider an entry SKU.", lo)
             # 5) CLAIM gap — a functional claim price-comparable rivals offer in {s} that you don't
             my_claims = brand_claims[(sub, s, brand)]
             miss_claims = []; claim_riv = set()

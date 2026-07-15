@@ -486,3 +486,66 @@ mostly mechanical price-band + giant-brand-absence noise the double-verify corre
 UC10 price-band generation emits mechanical 0.5x/2x candidates → tighten it).
 GUARD (so it can't repeat): `garuda/src/audit_judge_consistency.py` flags any category×UC where judge#2 count < 80%
 of judge#1 (the tell of the old sequential process). Added to onboarding playbook (step 11b). All 10 combos now pass.
+
+## 2026-07-14 · UC10 price-band gaps: mechanical 2x/0.5x → DATA-DERIVED percentile tiers (+ full re-judge)
+Follow-up to the candidate fix flagged in the entry above. The old price-band whitespace fired a "no premium SKU"
+gap if any rival sold above `my_price * PROX` (2x) and a "no value SKU" gap below `my_price / PROX` (0.5x) — a
+MECHANICAL multiple of the brand's OWN price, so the ₹ threshold shown to the client was invented, not observed, and
+it fired for ~every below/above-median brand (a flood the judges then rejected wholesale — 0 price-band gaps survived
+in ANY category).
+FIX (uc10_whitespace.py): tiers now come from the SEGMENT's REAL rival price distribution via a new `_pct` percentile
+helper. premium_floor = 70th pct, value_ceil = 30th pct of the segment's brand prices. A gap fires ONLY when the brand
+sits at ONE tail (in the value tier, my_lv <= value_ceil) AND >= MIN_RIVALS credible rivals occupy the OTHER tail
+(premium tier, >= premium_floor) — and symmetrically for premium brands missing a value tier. This is tail-only (not
+every below-median brand), and the ₹ line shown is where rivals ACTUALLY cluster. Message reworded: "you're a value
+player (~₹X/unit); rivals cluster in a premium tier above ~₹Y/unit".
+Effect on candidate volume (cold-drinks): mechanical flood 269 → tail-only 132. Then FULLY RE-JUDGED all 5 categories'
+staged gaps with parallel neutral + skeptic (both score every gap). Double-verified SURVIVORS (both judges "real"):
+cold-drinks 0 · biscuits 1 (Dukes premium cracker missing value tier) · chips 0 · chocolates 2 (Amul & Hershey's
+value dark chocolate missing the real premium dark tier — Lindt/Ferrero) · tea-coffee 1 (Amul Pro value malted missing
+premium malted). HONEST FINDING: price-band whitespace is inherently a LOW-YIELD signal — even done correctly, rivals
+rarely form a credible tier a brand is meaningfully absent from; the double-verify refuses to inflate it (accuracy over
+coverage). The fix's real value = the signal is now HONEST (real ₹, tail-only, no invented multiple) so we never oversell
+it. Byproduct: cold-drinks UC10 shown 14 → 44 as previously un-judged Platform/Claim (listing/label) gaps got certified
+in the same re-judge pass — those ARE high-value actionable gaps ("not listed on Instamart where 9 rivals sell").
+GUARD: test_uc_fixes #11 — every shown price-band gap must use the percentile wording ("cluster in a ... tier"), never
+the retired "sell above/below ~₹X". audit_judge_consistency still 100% across all 10 combos. All tests green.
+
+## 2026-07-14 · TASK 1 — RAW → CLEAN integrity audit (all 5 categories × 3 platforms × 8,103 products)
+Roshan's question: "is the clean CSV I trust EXACTLY the raw data, nothing silently lost during cleaning?"
+Built garuda/src/audit_raw_to_clean.py — re-parses the raw feed INDEPENDENTLY (a broader product detector than each
+extractor uses, so it catches anything the extractor's walker might miss), then:
+  LAYER 1 (100% of data): every distinct raw product (id + name) classified → kept / drop_no_price / drop_no_id /
+    dup_collapsed / MISSED(🚨 has name+price but absent from clean = silent loss).
+  LAYER 2 (every listing): re-derive each clean field from its raw object → value_mismatch / field_dropped.
+RESULT: ✅ NO SILENT LOSS. Every platform×subcat: raw_distinct == clean == kept. 0 MISSED · 0 dropped_no_price ·
+0 field_dropped · 0 field_mismatch across all 8,103 products (biscuits 1194 · chips 1276 · chocolates 1257 ·
+cold-drinks 2902 · tea-coffee 1474). Independent eyeball (raw read DIRECTLY, not via the extractor map) confirmed
+values match (Blinkit ₹50→50; Instamart offerPrice 148/mrp 160→148/160) → not a circular self-agreeing check.
+The 3 legitimate (and here, zero-count) drop rules: missing id, unparseable selling price, duplicate id.
+FINDING (honest, not a bug): we carry every product-identity + price field faithfully, but we DISCARD some secondary
+raw fields we could tap later — Blinkit discards are pure UI chrome (layout_type, bg_color, stepper_data…), but
+Instamart discards a few POTENTIALLY useful signals: secondaryQuantityDescription (alt pack text), superSaver /
+couponLessOffers (offer info), category / subCategoryType (platform's own taxonomy → could aid segmentation),
+volumetricWeight. Not lost data (product+price is complete) — future signal currently left on the table.
+Output: garuda-intel/<cat>/RAW_TO_CLEAN_AUDIT.csv per category. GUARD: script exits 1 on any alarm → add to the
+new-category onboarding playbook so every future category's raw→clean is proven before use.
+
+## 2026-07-15 · Vocab learn-step run (prototype) + known-gap logged: multi-word flavours + vision
+Roshan traced a real weakness: a flavour miss originates at Stage 2 (NORMALIZE) — flavour is extracted by matching
+name tokens against the veda flavour vocab; unknown words → blank → Stage 3 groups → Stage 4 AI catches it (e.g.
+Powerade "Fruit Punch" vs "Mountain Berry Blast" — held correctly, but only by the Stage-4 backstop). Root cause:
+the vocab-LEARN step (bootstrap_vocab + AI-classify hook) is manual/not-automated, so the vocab doesn't self-grow.
+ACTION (prototype, Claude as classifier): ran the learn-step — scanned all product names, and ADDED 5 genuinely-missing,
+distinctive flavour tokens to garuda-veda/data/variant-config.json: chilli · cheese · tomato · cinnamon · honey
+(+ synonyms chili/chillies→chilli). SAFETY: verified ZERO over-split on current matches before adding (a matched pair
+where one app has the flavour word and its twin doesn't = 0). NOT re-run (Roshan's call) → current CEO-ready matched
+data untouched; takes effect next full pipeline run (helps chips/biscuit flavour splits — cheese vs chilli vs tomato —
+land at Stage 3 upfront instead of relying on Stage 4).
+KNOWN GAP (honest, scoped — NOT a wrong-result bug; Stage 4 backstops it):
+ 1. Multi-word / edition flavours ("Fruit Punch", "Mountain Berry Blast", "Pink Edition") do NOT fit the single-token
+    vocab and can't be added safely as tokens ("fruit"/"punch" would over-split). Proper fix = phrase-based flavour
+    detection OR the automated AI-learn hook. Until then they stay on the Stage-4 AI catch (works).
+ 2. TRUE automation of both the vocab-learn AND vision needs an LLM/vision API key (none configured — Gemini key is a
+    placeholder). Deferred. Prototype substitutes: Claude classifies vocab in-chat; Claude does picture-to-picture in-chat.
+    vision_run.py stays built-but-key-ready.

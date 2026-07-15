@@ -66,7 +66,25 @@ def match_card(grp, idx, flagged=False):
       <div class="reason"><b>✅ Same product</b> — {" · ".join(bits)}<br>
       <span class="how">🧠 verified by 2 independent AI judges · double-checked, precision-first</span></div></div>'''
 
-cards_by_sub = {}; flagged_by_sub = {}; total = 0; flagged_total = 0
+def unsure_card(m, idx):
+    """A cross-app pair the RULE matched but HELD because prices disagree a lot — shown WITH THE REASON for verification."""
+    mm = m.get("matches", {})
+    recs = [(p, str(e.get("source_id")), idx.get((p, str(e.get("source_id"))), e)) for p, e in mm.items()]
+    # per-app prices spelled out (the evidence behind the flag)
+    pparts = [f'{p.capitalize()} ₹{e.get("price")}' for p, e in mm.items() if e.get("price")]
+    prices = [e.get("price") for e in mm.values() if e.get("price")]
+    gap = ""
+    if len(prices) >= 2 and min(prices):
+        gap = f" — a {round((max(prices) - min(prices)) / min(prices) * 100)}% gap (₹{min(prices)} vs ₹{max(prices)})"
+    apps = "".join(app_col(p, sid, r) for p, sid, r in recs)
+    return f'''<div class="match unsure"><div class="apps">{apps}</div>
+      <div class="reason warn"><b>⚠️ UNSURE — held, not a confirmed match</b>
+      <div class="ureason">📋 <b>Reason:</b> prices disagree across apps{gap}.</div>
+      <div class="ureason">🏷️ <b>Prices seen:</b> {esc(" · ".join(pparts)) if pparts else "—"}</div>
+      <div class="how">Why held: two listings of the SAME product usually price close. A gap this big can mean a
+      different size/pack, a running promo, or a wrong match — so a human confirms it before we trust it.</div></div>'''
+
+cards_by_sub = {}; flagged_by_sub = {}; unsure_by_sub = {}; total = 0; flagged_total = 0; unsure_total = 0
 for sub in SUBS:
     D = SC.out_dir(sub)
     idx = load_idx(D)
@@ -78,12 +96,23 @@ for sub in SUBS:
     if os.path.exists(ff):
         fc = [match_card(g, idx, flagged=True) for g in json.load(open(ff))]
         if fc: flagged_by_sub[sub] = fc; flagged_total += len(fc)
+    mp = os.path.join(D, "mapped.json")
+    if os.path.exists(mp):
+        us = [unsure_card(m, idx) for m in json.load(open(mp))
+              if m.get("n_platforms", 0) >= 2 and "prices disagree" in (m.get("flag_reason") or "")]
+        if us: unsure_by_sub[sub] = us; unsure_total += len(us)
 
 nav = " ".join(f'<a href="#{s}">{s} ({len(cards_by_sub[s])})</a>' for s in cards_by_sub)
+if unsure_by_sub: nav += f' <a href="#_unsure" style="color:#fb923c">⚠️ unsure ({unsure_total})</a>'
 if flagged_by_sub: nav += f' <a href="#_flagged" style="color:#fbbf24">⏸️ held ({flagged_total})</a>'
 body = ""
 for sub, cards in cards_by_sub.items():
     body += f'<h2 id="{sub}">{sub} <span class="cnt">{len(cards)} matched products</span></h2>' + "".join(cards)
+if unsure_by_sub:
+    body += f'<h2 id="_unsure" style="color:#c2410c;border-color:#fb923c">⚠️ Unsure — price gap across apps ({unsure_total})</h2>'
+    body += '<div style="margin:0 28px 10px;font-size:13px;color:#9a3412">These are paired by the rule but held back because prices differ a lot across apps — a human should confirm they\'re the same product before we trust them.</div>'
+    for sub, us in unsure_by_sub.items():
+        body += f'<h3 style="margin:12px 28px 4px;color:#9a3412;font-size:14px;text-transform:capitalize">{sub}</h3>' + "".join(us)
 if flagged_by_sub:
     body += f'<h2 id="_flagged" style="color:#b45309;border-color:#f59e0b">⏸️ Held for Vision ({flagged_total})</h2>'
     for sub, fc in flagged_by_sub.items():
@@ -104,6 +133,7 @@ open(out, "w").write(f'''<!doctype html><html><head><meta charset="utf-8">
  h2 .cnt{{font-size:12px;color:#64748b;font-weight:400}}
  .match{{background:#fff;border-radius:12px;margin:12px 28px;padding:14px;box-shadow:0 1px 3px #0002}}
  .match.flagged{{border:1px solid #f59e0b}}
+ .match.unsure{{border:1px solid #fb923c}}
  .apps{{display:flex;gap:14px;flex-wrap:wrap}}
  .app-col{{flex:1;min-width:200px;border:1px solid #e5e7eb;border-radius:10px;padding:10px;background:#fafafa}}
  .app-col img{{width:100%;max-width:150px;height:140px;object-fit:contain;background:#fff;border-radius:8px;display:block;margin:0 auto 8px}}
@@ -115,12 +145,14 @@ open(out, "w").write(f'''<!doctype html><html><head><meta charset="utf-8">
  .open{{display:inline-block;margin-top:6px;font-size:12px;color:#2563eb;text-decoration:none}} .open:hover{{text-decoration:underline}}
  .reason{{margin-top:10px;padding:9px 12px;background:#ecfdf5;border-left:4px solid #10b981;border-radius:6px;font-size:13px;color:#065f46}}
  .reason.warn{{background:#fffbeb;border-left-color:#f59e0b;color:#92400e}} .how{{color:#475569;font-size:12px}}
+ .ureason{{font-size:13px;margin:4px 0;color:#7c2d12}}
 </style></head><body>
 <header><h1>🧾 Garuda — Every Matched Product · {esc(CATEGORY)}</h1>
  <div class="sub">Bangalore 560001 · matched across Blinkit / Instamart / Zepto · with reason + links</div>
  <div><span class="stat"><b>{total}</b> matched products</span>
+      <span class="stat"><b>{unsure_total}</b> unsure (price gap)</span>
       <span class="stat"><b>{flagged_total}</b> held for vision</span>
       <span class="stat">precision-first · double-verified · 0 hardcodes</span></div></header>
 <nav>{nav}</nav>
 {body}</body></html>''')
-print(f"[{CATEGORY}] saved {total} matched products ({flagged_total} held) → {out}")
+print(f"[{CATEGORY}] saved {total} matched products ({unsure_total} unsure · {flagged_total} held) → {out}")

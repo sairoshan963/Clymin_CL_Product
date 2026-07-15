@@ -1,0 +1,25 @@
+platform,field,total_products,filled,empty,pct_filled,empty_is_our_drop,reason
+blinkit,name,5438,5438,0,100%,0,complete — every product has it
+blinkit,brand,5438,5425,13,100%,0,source itself left it blank on some products (we preserve it honestly)
+blinkit,pack_text,5438,5438,0,100%,0,complete — every product has it
+blinkit,price,5438,5438,0,100%,0,complete — every product has it
+blinkit,mrp,5438,4344,1094,80%,0,source itself left it blank on some products (we preserve it honestly)
+blinkit,image_url,5438,5438,0,100%,0,complete — every product has it
+blinkit,net_weight_g,5438,0,5438,0%,0,this platform's feed never sends this field (not sent by source)
+blinkit,manufacturer,5438,0,5438,0%,0,this platform's feed never sends this field (not sent by source)
+instamart,name,1825,1825,0,100%,0,complete — every product has it
+instamart,brand,1825,1825,0,100%,0,complete — every product has it
+instamart,pack_text,1825,1825,0,100%,0,complete — every product has it
+instamart,price,1825,1825,0,100%,0,complete — every product has it
+instamart,mrp,1825,1825,0,100%,0,complete — every product has it
+instamart,image_url,1825,1825,0,100%,0,complete — every product has it
+instamart,net_weight_g,1825,1825,0,100%,0,complete — every product has it
+instamart,manufacturer,1825,0,1825,0%,0,this platform's feed never sends this field (not sent by source)
+zepto,name,840,840,0,100%,0,complete — every product has it
+zepto,brand,840,840,0,100%,0,complete — every product has it
+zepto,pack_text,840,840,0,100%,0,complete — every product has it
+zepto,price,840,840,0,100%,0,complete — every product has it
+zepto,mrp,840,840,0,100%,0,complete — every product has it
+zepto,image_url,840,840,0,100%,0,complete — every product has it
+zepto,net_weight_g,840,840,0,100%,0,complete — every product has it
+zepto,manufacturer,840,655,185,78%,0,source itself left it blank on some products (we preserve it honestly)

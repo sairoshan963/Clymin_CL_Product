@@ -5,7 +5,7 @@
 > verified "golden" product**, then turns that into decisions (price gaps, out-of-stock,
 > white-space).
 >
-> **Measured today:** 14 subcategories · 216 certified matches · **100% precision · 84% recall**.
+> **Measured today:** 5 categories · 45 subcats · 574 certified matches · **100% precision · 92.8% recall** (accuracy graded on the cold-drinks gold set — 14 subcats).
 >
 > _Diagrams render automatically on GitHub._
 
@@ -173,7 +173,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-  V["✅ verified golden products<br/>(216 matches)"] --> U1["💰 price comparison<br/>+ positioning"]
+  V["✅ verified golden products<br/>(574 matches)"] --> U1["💰 price comparison<br/>+ positioning"]
   V --> U2["🏷️ discount depth"]
   V --> U3["📦 out-of-stock rate"]
   V --> U4["🔍 assortment gaps<br/>(white-space)"]
@@ -190,10 +190,10 @@ flowchart LR
 
 | Metric | Result |
 |---|---|
-| Category coverage | **cold-drinks-juices — complete (14 subcategories)** |
-| Certified matches shown | **216** |
+| Category coverage | **5 categories complete — cold-drinks, biscuits, chips-namkeen, chocolates, tea-coffee (45 subcategories)** |
+| Certified matches shown | **574** |
 | Precision (on shown) | **100%** ✅ (bar: ≥99%) |
-| Recall | **84%** ✅ (bar: ≥70%) |
+| Recall | **92.8%** ✅ (bar: ≥70%) |
 | Brands known (cumulative) | **215+** |
 | Self-checks (regression) | **17 / 17 green** |
 

@@ -25,12 +25,12 @@ Many competitors don't have these. They're the moat:
 
 | Dimension | Best maintain… | Garuda |
 |---|---|---|
-| Match accuracy | measured precision/recall | ✅ **100% / 84%, measured** |
+| Match accuracy | measured precision/recall | ✅ **100% / 92.8%, measured** |
 | Matching tech | barcode + image + embeddings | ⚠️ attributes + fuzzy + AI (no barcode/vision yet) |
 | Data freshness | daily/hourly refresh | ❌ one snapshot |
 | Multi-location | many cities / dark-stores | ❌ one pincode |
 | History / trends | time-series | ❌ no time dimension |
-| Coverage | all categories | ⚠️ 1 category complete, 3 platforms |
+| Coverage | all categories | ⚠️ 5 categories complete (45 subcats), 3 platforms |
 | Data-quality guards | anomaly detection | ✅ price-fence, reconciler, completeness |
 | Delivery | dashboards + alerts + API | ⚠️ CSVs + HTML (dashboard pending) |
 | Self-review | regression / monitoring | ✅ lessons suite (ahead) |
@@ -73,7 +73,7 @@ Vision-AI/CLIP  🔜 the RIGHT image approach — semantic, on hard cases only
 **The measured number tells us where to invest:**
 ```
 Precision = 100%  → SOLVED. Do not spend on fancier matching for correctness.
-Recall    = 84%   → the lever. Concentrated in price-gap holds (esp. cold-coffee 67%).
+Recall    = 92.8%   → the lever. Concentrated in price-gap holds (mostly held price-gap pairs).
                     → THIS is where vision-AI earns its place: confirm "same bottle"
                       on held pairs and recover them, without breaking precision.
 ```

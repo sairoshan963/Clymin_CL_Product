@@ -17,11 +17,11 @@ pack + flavour) first; the name only adds confidence.
 
 **3. How do you PROVE the accuracy — or is it just a claim?**
 We measure against a **human answer key (gold set)** → precision & recall.
-Today: **100% precision, 84% recall** (measured). See `GOLDSET.md`. Not "trust us" — a number.
+Today: **100% precision, 92.8% recall** (measured). See `GOLDSET.md`. Not "trust us" — a number.
 
-**4. 100% precision but 84% recall — isn't recall low?**
+**4. 100% precision but 92.8% recall — isn't recall low?**
 By design. Precision-first: we **never show a wrong match**, so we hold back the uncertain ones
-(that's the missing 16%). A brand manager can't act on a wrong price; a held one is just "not yet."
+(that's the missing ~7%). A brand manager can't act on a wrong price; a held one is just "not yet."
 Recall grows as we add signals (e.g. vision-AI on held pairs).
 
 **5. Why don't you use the barcode (GTIN) — isn't that the gold standard?**
@@ -35,8 +35,8 @@ brand/flavour it has seen. Day-100 is strictly smarter than day-1.
 
 **7. Is it scalable — to millions of SKUs and more categories?**
 Yes. **Blocking** (compare only within a size+pack bucket) keeps it count-independent, so it doesn't
-blow up with volume. The pipeline is category-agnostic — proven end-to-end on one full category
-(14 subcategories); the next category reuses the same engine + the brand brain it already learned.
+blow up with volume. The pipeline is category-agnostic — proven end-to-end on 5 full categories
+(45 subcategories); each new category reuses the same engine + the brand brain it already learned.
 
 **8. What's the moat? Can't a competitor just copy the algorithm?**
 The algorithm isn't the moat — CLIP/Claude/fuzzy-matching are available to everyone. The moat is

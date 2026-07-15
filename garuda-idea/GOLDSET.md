@@ -21,7 +21,7 @@ That human judgment is the **ground truth**. Garuda is scored against it.
 
 ```
   Without a gold set:  "Garuda is accurate."          ← a claim (unprovable)
-  With a gold set:     "100% precision, 84% recall."  ← a measured fact
+  With a gold set:     "100% precision, 92.8% recall."  ← a measured fact
 ```
 
 | Purpose | What it gives us |
@@ -69,7 +69,7 @@ in the project: it converts the whole thing from "believe me" to "proven."
 | Metric | Definition | Today |
 |--------|------------|-------|
 | **Precision** | of the matches Garuda **showed**, how many the human confirms are truly SAME | **100%** (never show a wrong one) |
-| **Recall** | of all pairs the human marked SAME, how many Garuda **caught** | **84%** (rest held back / to recover) |
+| **Recall** | of all pairs the human marked SAME, how many Garuda **caught** | **92.8%** (rest held back / to recover) |
 
 > Precision is the **trust** metric (a wrong match loses a client). Recall is the **coverage**
 > metric (grows over time). We optimize precision first, then lift recall.

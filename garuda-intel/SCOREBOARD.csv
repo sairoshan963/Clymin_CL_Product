@@ -1,17 +1,52 @@
-subcategory,precision,recall,matches_shown,note
-soft-drinks,100%,94%,26,100% precision ✓
-energy-drinks,100%,75%,17,100% precision ✓
-fruit-juices,100%,82%,32,100% precision ✓
-cold-coffee-iced-tea,100%,73%,29,100% precision ✓
-soda-mixers,100%,84%,33,100% precision ✓
-hydration-drinks,100%,100%,28,100% precision ✓
-water-ice-cubes,100%,80%,16,100% precision ✓
-mango-drinks,100%,75%,19,100% precision ✓
-coconut-water,100%,79%,11,100% precision ✓
-instant-drink-mixes,100%,100%,11,100% precision ✓
-milk-based-drinks,—,—,0,
-kombucha-iced-tea,—,—,0,
-concentrates-syrups,—,—,0,
-plant-milk,100%,69%,9,100% precision ✓
-cookies,—,—,0,no data/answer-key
-OVERALL,100%,83%,231,precision-first · 2026-07-10
+LEGEND — how to read this scoreboard (matching = 'are these 2 listings the same product?')
+TP = True Positive,engine said SAME and they ARE same  → correct match ✅
+FP = False Positive,engine said SAME but they are DIFFERENT  → wrong match ❌ (hurts precision)
+FN = False Negative,engine said NOT same but they ARE same  → missed match ❌ (hurts recall)
+TN = True Negative,engine said NOT same and they are different  → correct reject ✅ (not shown here)
+Precision = TP / (TP + FP),of the matches we SHOWED — how many were correct
+Recall = TP / (TP + FN),of ALL the real matches — how many the engine CAUGHT
+n = TP + FP + FN + TN,total labelled pairs scored for that subcategory
+bar,precision >= 99%  ·  recall >= 70%
+
+category,subcategory,precision,recall,TP,FP,FN,n,gold_set,status
+cold-drinks-juices,soft-drinks,100%,100%,16,0,0,23,yes,✅
+cold-drinks-juices,energy-drinks,100%,100%,16,0,0,28,yes,✅
+cold-drinks-juices,fruit-juices,100%,100%,17,0,0,28,yes,✅
+cold-drinks-juices,cold-coffee-iced-tea,100%,100%,22,0,0,28,yes,✅
+cold-drinks-juices,soda-mixers,100%,85%,17,0,3,28,yes,✅
+cold-drinks-juices,hydration-drinks,100%,100%,19,0,0,27,yes,✅
+cold-drinks-juices,water-ice-cubes,100%,93%,14,0,1,24,yes,✅
+cold-drinks-juices,mango-drinks,100%,94%,16,0,1,24,yes,✅
+cold-drinks-juices,coconut-water,100%,100%,14,0,0,24,yes,✅
+cold-drinks-juices,instant-drink-mixes,100%,100%,11,0,0,17,yes,✅
+cold-drinks-juices,milk-based-drinks,—,—,0,0,0,6,yes,✅
+cold-drinks-juices,kombucha-iced-tea,—,—,0,0,0,6,yes,✅
+cold-drinks-juices,concentrates-syrups,—,—,0,0,0,6,yes,✅
+cold-drinks-juices,plant-milk,100%,92%,12,0,1,19,yes,✅
+biscuits,cookies,,,,,,,no,no gold set
+biscuits,cream-biscuits,,,,,,,no,no gold set
+biscuits,glucose-marie,,,,,,,no,no gold set
+biscuits,digestive-biscuits,,,,,,,no,no gold set
+biscuits,rusks-wafers,,,,,,,no,no gold set
+biscuits,crackers-salted,,,,,,,no,no gold set
+chips-namkeen,chips-wafers,,,,,,,no,no gold set
+chips-namkeen,namkeens,,,,,,,no,no gold set
+chips-namkeen,nachos,,,,,,,no,no gold set
+chips-namkeen,popcorn,,,,,,,no,no gold set
+chocolates,chocolates,,,,,,,no,no gold set
+chocolates,dark-chocolates,,,,,,,no,no gold set
+chocolates,candies-gum-mints,,,,,,,no,no gold set
+chocolates,indian-sweets,,,,,,,no,no gold set
+chocolates,energy-bars,,,,,,,no,no gold set
+tea-coffee,tea,,,,,,,no,no gold set
+tea-coffee,coffee,,,,,,,no,no gold set
+tea-coffee,green-herbal-tea,,,,,,,no,no gold set
+tea-coffee,herbal-infusion,,,,,,,no,no gold set
+tea-coffee,filter-ground-coffee,,,,,,,no,no gold set
+tea-coffee,drink-mixes,,,,,,,no,no gold set
+tea-coffee,premixes,,,,,,,no,no gold set
+tea-coffee,adult-nutrition,,,,,,,no,no gold set
+tea-coffee,hot-chocolate,,,,,,,no,no gold set
+tea-coffee,cold-coffee-iced-tea-rtd,,,,,,,no,no gold set
+tea-coffee,milk-drinks,,,,,,,no,no gold set
+OVERALL,(measured subcats),100.0%,96.7%,174,0,6,288,,

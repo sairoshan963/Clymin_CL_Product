@@ -7,7 +7,7 @@ and prints ✅ ready / ⚠️ quality-gap / ❌ blocker, with the exact step to 
 Run:  GARUDA_CATEGORY=<cat> python3 preflight.py        (one category)
       python3 preflight.py --all                        (summary for every configured category)
 """
-import os, sys, json, glob
+import os, sys, json, glob, csv
 import subcategories as SC
 
 ROOT = SC.ROOT
@@ -51,6 +51,23 @@ def check(cat):
         (ok if data_subs == len(subs) else bad)(f"clean data (Part 1): {data_subs}/{len(subs)} subcats have {{app}}_clean.json")
         (ok if norm_subs == len(subs) else warn)(f"normalized.json (Part 2): {norm_subs}/{len(subs)} subcats (missing → those subcats DROPPED from load_all)")
         (ok if seg_subs == len(subs) else bad)(f"_segments_*.json (Part 3 classify): {seg_subs}/{len(subs)} subcats (missing → UC1/UC10/Pack-size get nothing)")
+
+    # 3b) RAW → CLEAN INTEGRITY (Task-1 audit) — the clean data must faithfully represent Akash's raw scrape.
+    #     Enforced here so a NEW category / NEW raw drop can't ship until proven lossless. Run when raw changes:
+    #     python3 audit_raw_to_clean.py   (also produces the empty-field report via audit_empty_fields.py).
+    rtc = os.path.join(catdir, "RAW_TO_CLEAN_AUDIT.csv")
+    if not os.path.exists(rtc):
+        warn("RAW_TO_CLEAN_AUDIT.csv missing — run audit_raw_to_clean.py to PROVE raw→clean loses nothing (Task-1 gate)")
+    else:
+        arows = list(csv.DictReader(open(rtc)))
+        missed = sum(int(r.get("MISSED", 0) or 0) for r in arows)
+        fdrop = sum(int(r.get("field_dropped", 0) or 0) for r in arows)
+        fmis = sum(int(r.get("field_mismatch", 0) or 0) for r in arows)
+        if missed or fdrop or fmis:
+            bad(f"raw→clean integrity FAILED: {missed} products MISSED · {fdrop} fields dropped · {fmis} mismatched "
+                f"(re-check the extractor; see RAW_TO_CLEAN_AUDIT.csv)")
+        else:
+            ok(f"raw→clean integrity: {len(arows)} platform×subcat rows all faithful (0 lost / 0 dropped / 0 mismatch)")
 
     # 4b) CROSS-APP MATCHES (_shown_groups) — needed for UC2/UC5/UC11 (they compare the SAME product across apps).
     #     Segments alone only power the load_all UCs (UC1/UC4/UC10/Pack-size/Platform). This gap was found onboarding

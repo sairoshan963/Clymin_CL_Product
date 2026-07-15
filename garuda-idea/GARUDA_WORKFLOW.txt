@@ -151,7 +151,7 @@ ________________
 
 🟢 PHASE 8 — USE-CASES (the product)
 ┌─────────────────────────────────────┐
-│   ✅ Verified golden products (216) │
+│   ✅ Verified golden products (574) │
 └──────────────────┬──────────────────┘
                    │
       ┌────────────┼────────────┬──────────────┐
@@ -198,13 +198,13 @@ Home
 Metric
 	Result
 	Category coverage
-	cold-drinks-juices — COMPLETE (14 subcategories)
+	5 categories COMPLETE — cold-drinks, biscuits, chips-namkeen, chocolates, tea-coffee (45 subcategories)
 	Certified matches shown
-	216
+	574
 	Precision (on what we show)
 	100%   (bar ≥ 99%)
 	Recall
-	84%    (bar ≥ 70%)
+	92.8%    (bar ≥ 70%)
 	Brands known (cumulative)
 	215+
 	Automated self-checks

@@ -1,0 +1,15 @@
+MAPPING BREAKDOWN — where every LISTING ends up after the mapping engine (buckets add up to total)
+single,product on only ONE app → no twin to match to (not a failure)
+matched,confirmed SAME product across apps (certified) — these listings are paired
+unsure,rule matched but HELD: prices disagree a lot across apps → verify
+other_held,"rule grouped but double-verify HELD it (mostly over-merged different products, e.g. Red Bull Pink vs Yellow)"
+matched_groups,count of certified cross-app products (each = 2-3 listings)
+note,single + matched + unsure + other_held = total
+
+category,total,single,matched,unsure,other_held,matched_groups
+biscuits,1194,1016,144,14,20,70
+chips-namkeen,1276,1114,92,4,66,46
+chocolates,1257,1135,85,14,23,42
+cold-drinks-juices,2902,2148,640,20,94,306
+tea-coffee,1474,1130,273,19,52,123
+ALL CATEGORIES,8103,6543,1234,71,255,587

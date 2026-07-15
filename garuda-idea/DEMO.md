@@ -13,7 +13,7 @@
 | `garuda-idea/architecture_offline.html` | the 8 workflow diagrams (how it works) | ❌ No — self-contained |
 | `garuda-intel/<subcat>/verified.csv` | the real matched golden products | ❌ No — opens in Excel/LibreOffice |
 | `garuda-intel/<subcat>/usecases/*.csv` | the decisions (price gaps, OOS, share) | ❌ No |
-| `garuda/tests/` → run `score_all.py` | live accuracy: 100% precision / 84% recall | ❌ No |
+| `garuda/tests/` → run `score_all.py` | live accuracy: 100% precision / 92.8% recall | ❌ No |
 
 ## What needs internet (nice-to-have, pre-open to be safe) 📶
 
@@ -41,13 +41,13 @@
              (scroll the 8 diagrams)
 
 2. PROOF   → verified.csv  (or VERIFY_HOME.html if images loaded)
-             "Here's it actually working — 216 matched products across 14 subcategories."
+             "Here's it actually working — 574 matched products across 5 categories."
 
 3. DECISIONS → usecases/uc1_price_comparison.csv
              "And here's what a brand manager buys: who's cheapest, by how much."
 
 4. TRUST   → run score_all.py live
-             "Measured: 100% precision — we never show a wrong match. Recall 84%, growing."
+             "Measured: 100% precision — we never show a wrong match. Recall 92.8%, growing."
 
 5. MOAT (if asked 'how did you build this?') → architecture diagram #6 (self-learning loop)
              "Every mistake becomes a permanent rule + test. It gets smarter every run."

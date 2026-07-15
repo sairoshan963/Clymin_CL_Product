@@ -67,7 +67,7 @@ ________________
 │                 │                             │ rule + test; never forgets       │
 │ Self-check      │ manual QA                   │ 17 auto tests, green-before-ship │
 │ Transparency    │ black box                   │ fully open: rules + logged       │
-│ Accuracy        │ 'high' (unproven)           │ MEASURED: 100% prec / 84% rec    │
+│ Accuracy        │ 'high' (unproven)           │ MEASURED: 100% prec / 92.8% rec    │
 └─────────────────┴─────────────────────────────┴──────────────────────────────────┘
 
 
@@ -91,7 +91,7 @@ ________________
        (caught a real one — "Perrier Imported" — on the first run).
 
   5. PROVABLE, not claimed
-     → measured against a human answer key: 100% precision · 84% recall.
+     → measured against a human answer key: 100% precision · 92.8% recall.
 
 
 ________________

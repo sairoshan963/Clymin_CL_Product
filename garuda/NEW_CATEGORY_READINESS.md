@@ -92,6 +92,14 @@ Method: dry-ran all 9 UCs on `chocolates` (configured but no data) + code review
 11b. **AUDIT JUDGE CONSISTENCY:** `python3 audit_judge_consistency.py` — every category's UC10 + Pack-size must be
     double-verified by the SAME process (both judges score ALL staged gaps → judge#2 count ≈ judge#1). Catches the
     old sequential process that starved a category (found 2026-07-14: cold-drinks/biscuits/chips). Exit 1 = re-judge.
+11c. **AUDIT RAW → CLEAN (run whenever NEW RAW is added):** `python3 audit_raw_to_clean.py` — proves the clean files
+    faithfully represent Akash's raw scrape (no product silently lost, no field dropped/mangled). Independently
+    re-parses raw; exit 1 on any alarm. THEN `python3 audit_empty_fields.py` → writes garuda-intel/EMPTY_FIELDS_REPORT.csv
+    (every empty cell proven to be empty in raw too, not our drop). **preflight.py now ENFORCES this** — it reads
+    RAW_TO_CLEAN_AUDIT.csv and BLOCKS if any product is MISSED / field dropped. (Task-1 audit, 2026-07-14 — 8,103 faithful.)
+11d. **REGENERATE COUNTS (run whenever a NEW CATEGORY or new raw is added):** `python3 counts_by_category.py` →
+    updates garuda-intel/COUNTS_BY_CATEGORY.csv (category → subcategories → per-platform counts + grand total). Also
+    `python3 match_coverage.py` for the per-subcat matched/unsure coverage view.
 12. **BUILD THE VIEWERS:** `GARUDA_CATEGORY=<cat> python3 make_uc_viewer.py` → one clean browsable HTML per UC CSV in
     `garuda-intel/<cat>/_viewers/`. Re-run anytime the CSVs change (re-reads live files). This is how a human eyeballs
     the foundation ([[feedback-csv-is-the-foundation]]).

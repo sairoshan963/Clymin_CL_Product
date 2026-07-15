@@ -23,20 +23,20 @@ def score(sub):
     # PRECISION-ON-SHOWN: two items are "engine says same" only if they're in the same
     # CERTIFIED master (what we actually show). Held/uncertain clusters are NOT counted as
     # a match (we withheld them) — a held true-match becomes a RECALL miss, not a precision hit.
-    import csv as _csv
-    vp = os.path.join(OUT, "verified.csv")
-    certified = {r["master_id"] for r in _csv.DictReader(open(vp))} if os.path.exists(vp) else set()
+    # CERTIFIED = what we ACTUALLY SHOW = _shown_groups.json (current judge-split + recall pipeline), NOT the
+    # stale verified.csv (old ai_verify pipeline, which under-counted → fake-low recall). Fix 2026-07-14.
+    sgp = os.path.join(OUT, "_shown_groups.json")
+    shown = json.load(open(sgp)) if os.path.exists(sgp) else []
     cluster = {}
     present = set()   # every item that was extracted (exists in any master) — for skip
     for m in masters:
         for p, e in m["matches"].items():
             present.add((p, str(e["source_id"])))
-            if m["master_id"] in certified:
-                cluster[(p, str(e["source_id"]))] = m["master_id"]
         for e in m.get("extras", []):
             present.add((e["platform"], str(e["source_id"])))
-            if m["master_id"] in certified:
-                cluster[(e["platform"], str(e["source_id"]))] = m["master_id"]
+    for gi, grp in enumerate(shown):
+        for p, sid in grp:
+            cluster[(p, str(sid))] = f"g{gi}"
     TP = FP = FN = TN = skip = 0
     for pr in gt["pairs"]:
         a = (pr["a"]["platform"], str(pr["a"]["source_id"]))

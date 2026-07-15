@@ -119,6 +119,15 @@ Each part is checked before the next.
 **Locked principles for this rebuild:**
 - **Precision-first** — never show a wrong match; when unsure, HOLD.
 - **Hybrid** — rules do the bulk (fast/cheap); AI only checks/fixes the tricky or doubtful bits ("nurse vs doctor").
+- **Escalation ladder (2026-07-15, code: `escalate.py`)** — every doubtful decision runs down 4 rungs, each firing
+  only when the one above can't decide (cheap→expensive, precision-first): **①RULES** (confident/structured) →
+  **②CLAUDE(AI)** (doubt Claude can judge from name+attributes) → **③WEB SEARCH** (residual Claude doesn't know —
+  new/niche product) → **④HOLD** (nothing sure → hold, never guess). GUARDRAIL: web is a JUDGE not a SUPPLIER —
+  it CONFIRMS a fact (type/same-ness), NEVER pulls a number into our data; web/AI "unsure" → HOLD. STATUS: rungs
+  1&4 live in code; rungs 2 (AI) & 3 (web) run HUMAN-IN-THE-LOOP in the prototype — Claude judges in-chat and, on a
+  new/niche product, web-searches to confirm the type (verify-only) — works NOW for small volumes. The AUTOMATED
+  hands-free version (scripts calling an LLM / web-search API) needs keys → build after MEASURING how often
+  rules+Claude fail (ROI first). Same pattern as vision_run.py + picture-to-picture: prototype = Claude in-chat, automate for scale.
 - **Redundancy** — cross-check each field with 2+ sources; agree → trust, disagree → FLAG (never guess).
 - **No blind trust** — AI reviews the rules' work (no silent mistakes).
 - **No hardcodes / no silent shortcuts** — the engine earns its result; any shortcut is labelled out loud.

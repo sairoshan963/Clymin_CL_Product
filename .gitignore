@@ -21,3 +21,7 @@ OlD_Agent/
 *.apk
 scratch_imgs.py
 scratch_regress/
+
+# Generated HTML viewers (regenerable from make_demo_page.py / make_held_resolution_page.py)
+garuda-intel/GARUDA_DEMO.html
+garuda-intel/HELD_RESOLUTION.html

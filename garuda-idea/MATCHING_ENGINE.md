@@ -58,7 +58,7 @@ sets confidence. Names can't override the fingerprint — so "Coke Zero" never m
 | **Learning** | periodic model retrains | **every correction → a permanent rule + regression test**, cumulative, never forgets |
 | **Catches its own mistakes** | manual QA | **17 automated regression tests**, must be green before shipping |
 | **Transparency** | black box | **fully open** — rules in `garuda-veda`, every decision logged (D-001…) |
-| **Accuracy** | "high" (unproven) | **measured against a human gold set: 100% precision · 84% recall** |
+| **Accuracy** | "high" (unproven) | **measured against a human gold set: 100% precision · 92.8% recall** |
 
 ---
 
@@ -81,7 +81,7 @@ Being credible means naming the gaps too:
 | Data freshness / history | one snapshot | daily/repeated pulls (data team) |
 | Multiple locations | one pincode | multi-pincode pulls |
 | Scale (millions of SKUs) | proven on one category | blocking already makes it scalable; prove at scale |
-| Image / barcode signals | not used (barcode unavailable; pHash tested & failed) | **vision-AI on hard cases** — the one justified matching upgrade |
+| Image / barcode signals | not used yet (barcode unavailable in q-commerce; pHash tested & failed) | **picture-to-picture check on the doubtful "beeps" only** → same=VERIFIED / different=SINGLE. Prototype = Claude's own vision in-chat (small sets); automated vision (`vision_run.py`) is built but NOT switched on — the scale upgrade to lift recall |
 | Dashboards / alerts | CSV + HTML | build the delivery layer |
 
 > **The honest read:** on **matching rigor, precision, learning and transparency we're ahead of legacy tools.** Our gaps are **data-breadth and packaging** — not the brain.

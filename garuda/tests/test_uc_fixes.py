@@ -113,6 +113,19 @@ for a, b in [("4 x 300 ml", "300 ml x 4"), ("10 x 150 ml", "150 ml x 10"), ("2 x
 assert not pack_mismatch([{"app": "blinkit", "name": "X - Pack of 4", "size": "4 x 300 ml"},
                           {"app": "instamart", "name": "X", "size": "300 ml x 4"}]), "false pack-mismatch on notation"
 
+# #11 — UC10 price-band gaps must use DATA-DERIVED percentile tiers, not the old mechanical 2x/0.5x threshold.
+# Guards the 2026-07-14 fix: every shown "Price band" gap must speak of rivals "cluster in a ... tier" (real
+# distribution), never the retired "rivals sell above/below ~₹X/unit" phrasing minted from the brand's own price.
+_pb_files = glob.glob(os.path.join(ROOT, "garuda-intel", "*", "UC10_WHITESPACE.csv"))
+_pb_bad = 0
+for _f in _pb_files:
+    for _r in csv.DictReader(open(_f)):
+        if _r.get("type") == "Price band":
+            _opp = _r.get("opportunity", "")
+            if "cluster in a" not in _opp or "sell above" in _opp or "sell below" in _opp:
+                _pb_bad += 1
+assert _pb_bad == 0, f"{_pb_bad} shown price-band gaps use the retired mechanical wording — percentile-tier fix regressed"
+
 print("=== ✅ UC-FIXES TESTS PASS — clone-guard · load_all deduped · UC5 consensus · UC4 collapsed · UC2+UC11 guarded · "
       "split-label-robust · UC2/5 pack-mismatch verdict shown · UC4 verdict-gap closed · shown-groups one-per-platform · "
-      "pack-count notation-agnostic ===")
+      "pack-count notation-agnostic · UC10 price-band uses percentile tiers ===")

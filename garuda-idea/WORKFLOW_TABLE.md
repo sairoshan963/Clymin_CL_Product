@@ -273,10 +273,10 @@ Then the fuzzy name (Ratcliff–Obershelp / `difflib.SequenceMatcher`) sets conf
 
 | Metric | Result | Bar |
 |--------|--------|-----|
-| Category coverage | cold-drinks-juices — **complete (14 subcategories)** | — |
-| Certified matches shown | **216** | — |
+| Category coverage | **5 categories complete (45 subcategories)** | — |
+| Certified matches shown | **574** | — |
 | Precision (on shown) | **100%** ✅ | ≥ 99% |
-| Recall | **84%** ✅ | ≥ 70% |
+| Recall | **92.8%** ✅ | ≥ 70% |
 | Brands known (cumulative) | **215+** | — |
 | Flavours / types in vocab | 33 | — |
 | Automated self-checks | **17 / 17 green** | all pass |

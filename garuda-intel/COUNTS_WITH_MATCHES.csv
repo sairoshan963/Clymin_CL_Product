@@ -1,0 +1,47 @@
+category,subcategory,blinkit,instamart,zepto,total_listings,matched,unsure,single
+biscuits,cookies,270,33,34,337,10,0,317
+biscuits,crackers-salted,88,52,27,167,14,2,134
+biscuits,cream-biscuits,125,43,33,201,13,1,168
+biscuits,digestive-biscuits,106,52,25,183,14,4,154
+biscuits,glucose-marie,31,52,19,102,4,0,88
+biscuits,rusks-wafers,132,39,33,204,15,4,155
+biscuits,— category TOTAL —,752,271,171,1194,70,11,1016
+chips-namkeen,chips-wafers,415,62,39,516,13,1,463
+chips-namkeen,nachos,110,62,34,206,15,0,161
+chips-namkeen,namkeens,267,62,33,362,4,0,333
+chips-namkeen,popcorn,98,62,32,192,14,1,157
+chips-namkeen,— category TOTAL —,890,248,138,1276,46,2,1114
+chocolates,candies-gum-mints,287,0,32,319,9,0,297
+chocolates,chocolates,266,71,38,375,16,1,334
+chocolates,dark-chocolates,0,0,31,31,0,0,31
+chocolates,energy-bars,227,0,0,227,0,0,227
+chocolates,indian-sweets,242,31,32,305,17,6,246
+chocolates,— category TOTAL —,1022,102,133,1257,42,7,1135
+cold-drinks-juices,coconut-water,44,44,0,88,15,1,47
+cold-drinks-juices,cold-coffee-iced-tea,187,80,0,267,41,0,172
+cold-drinks-juices,concentrates-syrups,106,0,0,106,0,0,106
+cold-drinks-juices,energy-drinks,253,74,23,350,38,0,237
+cold-drinks-juices,fruit-juices,297,58,32,387,40,0,287
+cold-drinks-juices,hydration-drinks,124,72,32,228,29,0,162
+cold-drinks-juices,instant-drink-mixes,0,36,32,68,11,0,46
+cold-drinks-juices,kombucha-iced-tea,0,112,0,112,0,0,112
+cold-drinks-juices,mango-drinks,42,61,0,103,23,2,48
+cold-drinks-juices,milk-based-drinks,0,77,0,77,0,0,77
+cold-drinks-juices,plant-milk,84,0,27,111,16,0,76
+cold-drinks-juices,soda-mixers,343,77,33,453,45,5,338
+cold-drinks-juices,soft-drinks,336,29,32,397,28,2,336
+cold-drinks-juices,water-ice-cubes,50,87,18,155,20,2,104
+cold-drinks-juices,— category TOTAL —,1866,807,229,2902,306,12,2148
+tea-coffee,adult-nutrition,0,31,32,63,1,0,60
+tea-coffee,coffee,236,35,32,303,31,7,213
+tea-coffee,cold-coffee-iced-tea-rtd,187,70,39,296,50,1,176
+tea-coffee,drink-mixes,0,35,0,35,0,0,0
+tea-coffee,filter-ground-coffee,0,35,0,35,0,0,0
+tea-coffee,green-herbal-tea,88,26,33,147,17,2,78
+tea-coffee,herbal-infusion,47,0,0,47,0,0,0
+tea-coffee,hot-chocolate,13,0,0,13,0,0,0
+tea-coffee,milk-drinks,120,84,0,204,0,0,204
+tea-coffee,premixes,62,43,0,105,0,0,105
+tea-coffee,tea,155,38,33,226,24,1,164
+tea-coffee,— category TOTAL —,908,397,169,1474,123,11,1000
+ALL CATEGORIES,═ GRAND TOTAL ═,5438,1825,840,8103,587,43,6413

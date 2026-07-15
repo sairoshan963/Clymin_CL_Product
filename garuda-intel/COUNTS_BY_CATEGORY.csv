@@ -1,0 +1,47 @@
+category,subcategory,blinkit,instamart,zepto,total
+biscuits,cookies,270,33,34,337
+biscuits,crackers-salted,88,52,27,167
+biscuits,cream-biscuits,125,43,33,201
+biscuits,digestive-biscuits,106,52,25,183
+biscuits,glucose-marie,31,52,19,102
+biscuits,rusks-wafers,132,39,33,204
+biscuits,— category TOTAL —,752,271,171,1194
+chips-namkeen,chips-wafers,415,62,39,516
+chips-namkeen,nachos,110,62,34,206
+chips-namkeen,namkeens,267,62,33,362
+chips-namkeen,popcorn,98,62,32,192
+chips-namkeen,— category TOTAL —,890,248,138,1276
+chocolates,candies-gum-mints,287,0,32,319
+chocolates,chocolates,266,71,38,375
+chocolates,dark-chocolates,0,0,31,31
+chocolates,energy-bars,227,0,0,227
+chocolates,indian-sweets,242,31,32,305
+chocolates,— category TOTAL —,1022,102,133,1257
+cold-drinks-juices,coconut-water,44,44,0,88
+cold-drinks-juices,cold-coffee-iced-tea,187,80,0,267
+cold-drinks-juices,concentrates-syrups,106,0,0,106
+cold-drinks-juices,energy-drinks,253,74,23,350
+cold-drinks-juices,fruit-juices,297,58,32,387
+cold-drinks-juices,hydration-drinks,124,72,32,228
+cold-drinks-juices,instant-drink-mixes,0,36,32,68
+cold-drinks-juices,kombucha-iced-tea,0,112,0,112
+cold-drinks-juices,mango-drinks,42,61,0,103
+cold-drinks-juices,milk-based-drinks,0,77,0,77
+cold-drinks-juices,plant-milk,84,0,27,111
+cold-drinks-juices,soda-mixers,343,77,33,453
+cold-drinks-juices,soft-drinks,336,29,32,397
+cold-drinks-juices,water-ice-cubes,50,87,18,155
+cold-drinks-juices,— category TOTAL —,1866,807,229,2902
+tea-coffee,adult-nutrition,0,31,32,63
+tea-coffee,coffee,236,35,32,303
+tea-coffee,cold-coffee-iced-tea-rtd,187,70,39,296
+tea-coffee,drink-mixes,0,35,0,35
+tea-coffee,filter-ground-coffee,0,35,0,35
+tea-coffee,green-herbal-tea,88,26,33,147
+tea-coffee,herbal-infusion,47,0,0,47
+tea-coffee,hot-chocolate,13,0,0,13
+tea-coffee,milk-drinks,120,84,0,204
+tea-coffee,premixes,62,43,0,105
+tea-coffee,tea,155,38,33,226
+tea-coffee,— category TOTAL —,908,397,169,1474
+ALL CATEGORIES,═ GRAND TOTAL (per platform) ═,5438,1825,840,8103
