@@ -51,6 +51,32 @@ CREATE TABLE snapshots (
     UNIQUE (snapshot_date, pincode)
 );
 
+-- ---------- pipeline stages (so the DB mirrors the per-subcategory CSVs) ----------
+-- Stage 1: raw scraped fields, exactly as cleaned (one row per app listing per shelf).
+CREATE TABLE clean (
+    id           BIGSERIAL PRIMARY KEY,
+    lst_id       TEXT,                       -- our listing id once minted (null if never matched)
+    platform     TEXT, source_id TEXT,
+    category     TEXT, subcategory TEXT,
+    name         TEXT, brand TEXT, pack_text TEXT,
+    price        NUMERIC, mrp NUMERIC, in_stock BOOLEAN,
+    image_url    TEXT, manufacturer TEXT, net_weight_g NUMERIC, pincode TEXT
+);
+
+-- Stage 2: the normalized "ID card" (one row per listing).
+CREATE TABLE normalized (
+    id            BIGSERIAL PRIMARY KEY,
+    lst_id        TEXT,
+    platform      TEXT, source_id TEXT, subcategory TEXT,
+    norm_name     TEXT, norm_brand TEXT,
+    qty_ml_or_g   INTEGER, qty_unit TEXT, pack_count INTEGER, is_multipack BOOLEAN,
+    flavour       TEXT, add_in TEXT, sugar TEXT, form TEXT, card_confidence TEXT
+);
+CREATE INDEX idx_clean_lst ON clean (lst_id);
+CREATE INDEX idx_clean_sub ON clean (subcategory);
+CREATE INDEX idx_norm_lst  ON normalized (lst_id);
+CREATE INDEX idx_norm_sub  ON normalized (subcategory);
+
 -- ---------- core ----------
 CREATE TABLE products (
     cly_id        TEXT PRIMARY KEY,

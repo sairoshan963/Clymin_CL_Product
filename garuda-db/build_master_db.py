@@ -226,6 +226,30 @@ def main():
     w("listings.csv", ul, ["lst_id", "cly_id", "platform_id", "source_id", "pincode", "image_url", "status"])
     w("observations.csv", uo, ["lst_id", "snapshot_id", "price", "mrp", "in_stock"])
 
+    # ---- Stage 1 (clean) + Stage 2 (normalized): every listing, lst_id resolved from the catalog ----
+    def lst_for(r):
+        return lstcat["map"].get(f"{r['platform']}|{r['source_id']}|{r.get('pincode') or '560001'}", "")
+
+    clean_rows, norm_rows = [], []
+    for cf in sorted(glob.glob(os.path.join(INTEL, "*", "*", "*_clean.json"))):
+        for r in (load(cf) or []):
+            clean_rows.append(dict(lst_id=lst_for(r), **{k: r.get(k) for k in
+                ["platform", "source_id", "category", "subcategory", "name", "brand", "pack_text",
+                 "price", "mrp", "in_stock", "image_url", "manufacturer", "net_weight_g", "pincode"]}))
+    for nf in sorted(glob.glob(os.path.join(INTEL, "*", "*", "normalized.json"))):
+        for r in (load(nf) or []):
+            norm_rows.append(dict(lst_id=lst_for(r), **{k: r.get(k) for k in
+                ["platform", "source_id", "subcategory", "norm_name", "norm_brand", "qty_ml_or_g",
+                 "qty_unit", "pack_count", "is_multipack", "flavour", "add_in", "sugar", "form", "card_confidence"]}))
+
+    w("clean.csv", clean_rows,
+      ["lst_id", "platform", "source_id", "category", "subcategory", "name", "brand", "pack_text",
+       "price", "mrp", "in_stock", "image_url", "manufacturer", "net_weight_g", "pincode"])
+    w("normalized.csv", norm_rows,
+      ["lst_id", "platform", "source_id", "subcategory", "norm_name", "norm_brand", "qty_ml_or_g",
+       "qty_unit", "pack_count", "is_multipack", "flavour", "add_in", "sugar", "form", "card_confidence"])
+    print(f"clean rows : {len(clean_rows)}   normalized rows : {len(norm_rows)}")
+
     json.dump(lstcat, open(LST_CATALOG, "w"), indent=2)
 
     print(f"\ncategories : {len(d_cat.rows)}   brands : {len(d_brand.rows)}   "

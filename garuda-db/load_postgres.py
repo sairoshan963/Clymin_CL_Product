@@ -24,6 +24,8 @@ TABLES = [
     ("segments",     "segment_id,segment_type"),
     ("platforms",    "platform_id,platform,code"),
     ("snapshots",    "snapshot_id,snapshot_date,pincode,city"),
+    ("clean",        "lst_id,platform,source_id,category,subcategory,name,brand,pack_text,price,mrp,in_stock,image_url,manufacturer,net_weight_g,pincode"),
+    ("normalized",   "lst_id,platform,source_id,subcategory,norm_name,norm_brand,qty_ml_or_g,qty_unit,pack_count,is_multipack,flavour,add_in,sugar,form,card_confidence"),
     ("products",     "cly_id,display_name,category_id,brand_id,segment_id,variant,flavour,sugar,add_in,form,qty_ml_or_g,pack_count"),
     ("listings",     "lst_id,cly_id,platform_id,source_id,pincode,image_url,status"),
     ("observations", "lst_id,snapshot_id,price,mrp,in_stock"),
@@ -43,6 +45,10 @@ def main():
                         copy.write(chunk)
                 cur.execute(f"SELECT count(*) FROM {table}")
                 print(f"loaded {table:14} : {cur.fetchone()[0]} rows")
+            views = os.path.join(HERE, "views.sql")
+            if os.path.exists(views):
+                cur.execute(open(views).read())
+                print("applied views.sql")
         conn.commit()
     print(f"\ndone → {DSN}")
 

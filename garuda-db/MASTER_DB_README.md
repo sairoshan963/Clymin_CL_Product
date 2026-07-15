@@ -13,12 +13,23 @@ The single, queryable source of truth built from the pipeline output
 | `platforms` | 3 | Blinkit / Instamart / Zepto (+ code BL/IN/ZE) |
 | `snapshots` | 1 | snapshot_date + pincode + city |
 
-**Core:**
+**Pipeline stages** (the DB mirrors the per-subcategory CSVs — every stage is queryable):
+| Table | = which CSV | One row per |
+|---|---|---|
+| `clean` | `*_clean.json` (Stage 1 raw) | app listing per shelf |
+| `normalized` | `normalized.json` (Stage 2 ID card) | app listing |
+
+**Core** (Stage 3 matched + Stage 4 verify):
 | Table | One row per | Key | Points to |
 |---|---|---|---|
 | `products` | real product | `cly_id` | brand_id, category_id, segment_id (+ size/pack/flavour/sugar) |
-| `listings` | app listing | `lst_id` (LST-BL/IN/ZE-…) | cly_id, platform_id |
+| `listings` | app listing | `lst_id` (LST-BL/IN/ZE-…) | cly_id, platform_id · `status` = matched/single/unsure/held (Stage 4) |
 | `observations` | listing × snapshot | (`lst_id`,`snapshot_id`) | lst_id, snapshot_id (+ price/mrp/in_stock) |
+
+**Views** (no joins to write): `v_matched` (product × app × price), `v_stage4_result`
+(status + price gap per product), `v_stage4_counts` (matched/single/held per subcat),
+`v_stage_counts` (clean→normalized→matched per subcat). `clean.lst_id` / `normalized.lst_id`
+tie a listing across all stages.
 
 - **CLY id** = our product id, same product across apps/cities/time.
 - **LST id** = our listing id (`platform|source_id|pincode`; date is a column, not part of the key).
