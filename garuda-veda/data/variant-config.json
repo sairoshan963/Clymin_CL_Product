@@ -83,5 +83,16 @@
   "light_tokens": [
     "light",
     "lite"
+  ],
+  "_forms_note": "Pack format vocab (was hardcoded in normalizer.py; moved here so it's config, not code). 'glass bottle' → 'glass'.",
+  "forms": [
+    "glass bottle",
+    "tetra",
+    "pouch",
+    "sachet",
+    "powder",
+    "can",
+    "bottle",
+    "pet"
   ]
 }

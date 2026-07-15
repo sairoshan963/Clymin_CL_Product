@@ -78,6 +78,10 @@ def build_veda_csvs(w):
     VD = os.path.join(ROOT, "garuda-veda")
     vc = load(os.path.join(VD, "data", "variant-config.json")) or {}
     w("veda_flavours.csv", [{"flavour": f} for f in vc.get("flavours", [])], ["flavour"])
+    w("veda_forms.csv", [{"form": ("glass" if f == "glass bottle" else f)} for f in vc.get("forms", [])], ["form"])
+    ax = (load(os.path.join(VD, "data", "formulation-axis.json")) or {}).get("axes", {})
+    w("veda_add_ins.csv",
+      [{"token": t, "axis": axis} for axis, toks in ax.items() for t in toks], ["token", "axis"])
     w("veda_flavour_synonyms.csv",
       [{"synonym": s, "flavour": f} for s, f in (vc.get("flavour_synonyms") or {}).items()],
       ["synonym", "flavour"])

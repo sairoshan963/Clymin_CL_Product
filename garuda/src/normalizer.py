@@ -30,7 +30,7 @@ try:
     _ADDINS = set(sum(_AX.values(), []))          # malai, masala, probiotic, organic, ...
 except Exception:
     _ADDINS = set()
-_FORMS = ["glass bottle", "tetra", "pouch", "sachet", "powder", "can", "bottle", "pet"]
+_FORMS = _VC.get("forms", ["glass bottle", "tetra", "pouch", "sachet", "powder", "can", "bottle", "pet"])
 
 def _toks(s):
     return set(t for t in re.split(r"[^a-z0-9]+", (s or "").lower()) if t)

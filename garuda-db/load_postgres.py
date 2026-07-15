@@ -20,6 +20,8 @@ DSN = os.environ.get("DATABASE_URL", "postgresql://garuda:garuda@localhost:5435/
 # load order matters: dimensions before the core tables that reference them
 TABLES = [
     ("veda_flavours",         "flavour"),
+    ("veda_forms",            "form"),
+    ("veda_add_ins",          "token,axis"),
     ("veda_flavour_synonyms", "synonym,flavour"),
     ("veda_sugar_tokens",     "token,sugar_class"),
     ("veda_brand_aliases",    "alias,canonical_brand"),

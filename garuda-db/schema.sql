@@ -11,6 +11,8 @@
 BEGIN;
 
 DROP TABLE IF EXISTS veda_flavours CASCADE;
+DROP TABLE IF EXISTS veda_forms CASCADE;
+DROP TABLE IF EXISTS veda_add_ins CASCADE;
 DROP TABLE IF EXISTS veda_flavour_synonyms CASCADE;
 DROP TABLE IF EXISTS veda_sugar_tokens CASCADE;
 DROP TABLE IF EXISTS veda_brand_aliases CASCADE;
@@ -62,6 +64,8 @@ CREATE TABLE snapshots (
 -- ---------- veda reference (the engine's dictionary, mirrored from garuda-veda/*.json) ----------
 -- Files stay the source of truth; these are a rebuilt-on-load copy so the DB is self-describing.
 CREATE TABLE veda_flavours          (flavour TEXT PRIMARY KEY);
+CREATE TABLE veda_forms             (form TEXT PRIMARY KEY);                    -- bottle / can / tetra / pouch …
+CREATE TABLE veda_add_ins           (token TEXT PRIMARY KEY, axis TEXT);        -- add_in / enrichment / grade_line
 CREATE TABLE veda_flavour_synonyms  (synonym TEXT PRIMARY KEY, flavour TEXT);
 CREATE TABLE veda_sugar_tokens      (token TEXT PRIMARY KEY, sugar_class TEXT);   -- zero / diet / light
 CREATE TABLE veda_brand_aliases     (alias TEXT PRIMARY KEY, canonical_brand TEXT);
