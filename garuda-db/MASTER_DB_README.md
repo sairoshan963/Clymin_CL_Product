@@ -100,6 +100,17 @@ GROUP BY 1 ORDER BY 2 DESC LIMIT 10;
 - integrity: 0 orphan rows · 0 over-merges · matching accuracy 100% / 96.7% (cold-drinks gold set)
 - segment set on **5,590 / 5,974** products (94%); the rest are fully out-of-stock/unmatched brands with no in-stock group to inherit a segment from.
 
+## Refresh behaviour (add / edit / delete)
+`load_postgres.py` **drops and rebuilds every table** on each run, then loads only what's on
+disk now. So the DB is a **full mirror of the current `garuda-intel/` + veda**, not an incremental patch:
+- **Add** a category / raw / flavour → appears after refresh.
+- **Edit** anything → reflected after refresh.
+- **Delete** a category's data → it **disappears from the DB on the next refresh** (nothing stale lingers).
+
+Nothing is automatic — the DB changes **only when you run `bash garuda-db/refresh_db.sh`** (manual + visible by design).
+Caveat: the id catalogs (`listing_catalog.json`, `master_catalog.json`) are append-only, so a deleted
+category's old LST/CLY ids stay *reserved* in those files but never appear in the DB (ids are never reused).
+
 ## Honest notes
 - `status` on a listing = matched / single / unsure / held (from the matcher).
 - **Over-merge fix applied:** where empty `variant` had let different products share one CLY, they're now split by product name (precision-safe: splits rather than merges). Deeper cure = fuller flavour vocab (ongoing).
