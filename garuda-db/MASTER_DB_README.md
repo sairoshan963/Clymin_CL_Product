@@ -7,9 +7,9 @@ The single, queryable source of truth built from the pipeline output
 **Dimensions** (each descriptor stored once):
 | Table | Rows | Holds |
 |---|---|---|
-| `categories` | 36 | category + subcategory |
-| `brands` | 789 | each brand once |
-| `segments` | 153 | segment type (rival arena: cola, potato-chips, black-tea…) |
+| `categories` | 40 | category + subcategory |
+| `brands` | 801 | each brand once |
+| `segments` | 154 | segment type (rival arena: cola, potato-chips, black-tea…) |
 | `platforms` | 3 | Blinkit / Instamart / Zepto (+ code BL/IN/ZE) |
 | `snapshots` | 1 | snapshot_date + pincode + city |
 
@@ -82,10 +82,10 @@ GROUP BY 1 ORDER BY 2 DESC LIMIT 10;
 ```
 
 ## Current load (snapshot 2026-06-29, Bangalore 560001)
-- 36 categories · 789 brands · 153 segments · 3 platforms · 1 snapshot
-- products **5,858** · listings **6,762** · observations **6,762**
+- 40 subcategories · 801 brands · 154 segments · 3 platforms · 1 snapshot
+- products **5,974** · listings **6,878** · observations **6,878**
 - integrity: 0 orphan rows · 0 over-merges · matching accuracy 100% / 96.7% (cold-drinks gold set)
-- segment set on **5,495 / 5,858** products (94%); the rest are fully out-of-stock/unmatched brands with no in-stock group to inherit a segment from.
+- segment set on **5,590 / 5,974** products (94%); the rest are fully out-of-stock/unmatched brands with no in-stock group to inherit a segment from.
 
 ## Honest notes
 - `status` on a listing = matched / single / unsure / held (from the matcher).
