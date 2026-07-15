@@ -70,7 +70,7 @@ Connect: `PGPASSWORD=garuda psql -h localhost -p 5435 -U garuda -d garuda`
 | `load_postgres.py` | create schema + `COPY` the CSVs into Postgres |
 | `fix_cly_collisions.py` | one-off: split over-merged CLY ids (already applied) |
 | `check_no_overmerge.py` | regression guard — fails if an over-merge reappears |
-| `schema.sql` | the 10-table schema (5 dims + clean + normalized + 3 core) |
+| `schema.sql` | the 18-table schema (6 veda + 5 dims + clean + normalized + 3 core) |
 | `views.sql` | convenience views (v_matched, v_single/unsure/held, stage counts) |
 
 ## Example queries
