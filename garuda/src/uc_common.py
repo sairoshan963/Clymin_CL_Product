@@ -162,6 +162,8 @@ def load_all(category=None):
                 if g is None:
                     g = groups[key] = {
                         "cly_id": f"ALL-{len(groups)+1:05d}", "pincode": PINCODE, "city": CITY,
+                        # content fingerprint for the SEGMENT join (stable — can't rot like the positional cly_id)
+                        "seg_key": f"{sub}|{brand.lower()}|{total}|{pc}|{flavour}|{sugar}",
                         "snapshot_date": SNAPSHOT_DATE, "subcategory": sub, "brand": brand,
                         "product": (r.get("name") or "")[:60], "flavour": flavour, "sugar": sugar,
                         "measure": measure_from_unit(nr.get("qty_unit")),

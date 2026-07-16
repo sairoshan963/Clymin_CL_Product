@@ -57,7 +57,7 @@ def build_sub(sub, seg):
     prods = []
     for pr in ctx["products"]:
         if pr["subcategory"] != sub: continue
-        c = seg.get(pr["cly_id"])
+        c = seg.get(pr.get("seg_key")) or seg.get(pr["cly_id"])   # content key (stable), fallback legacy ALL-N
         if not c or c.get("type") == "exclude": continue
         pr["brand"] = canon_brand(pr["brand"])
         if c.get("brand"): pr["brand"] = c["brand"]
