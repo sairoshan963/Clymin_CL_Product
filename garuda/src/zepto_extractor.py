@@ -17,7 +17,8 @@ CATEGORY = C["category"]
 
 import sys
 _COLS_HDR = "platform,category,subcategory,source_id,name,brand,pack_text,price,mrp,in_stock,image_url,raw_ref,pincode\n"
-if not RAW_FILE or not os.path.exists(RAW_FILE):   # Zepto doesn't carry this subcategory
+RAW_FILES = [f for f in (RAW_FILE if isinstance(RAW_FILE, list) else [RAW_FILE]) if f and os.path.exists(f)]
+if not RAW_FILES:   # Zepto doesn't carry this subcategory
     json.dump([], open(os.path.join(OUT_DIR, "zepto_clean.json"), "w"))
     open(os.path.join(OUT_DIR, "zepto_clean.csv"), "w").write(_COLS_HDR)
     print(f"GARUDA · Zepto {TARGET}: not carried on this platform → 0 products")
@@ -55,7 +56,7 @@ def first_image(pv):
     if isinstance(f, dict): return f.get("path") or f.get("id")
     return str(f)
 
-raw = open(RAW_FILE, encoding="utf-8", errors="ignore").read()
+raw = "\n".join(open(f, encoding="utf-8", errors="ignore").read() for f in RAW_FILES)
 txt = raw.replace('\\"', '"')
 
 records = {}

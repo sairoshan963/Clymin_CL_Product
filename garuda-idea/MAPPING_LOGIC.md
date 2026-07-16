@@ -27,12 +27,14 @@ For two listings to even be considered the same product, they go through 7 check
 | 1 | **Size** | same volume | 330ml vs 750ml → not same |
 | 2 | **Pack** | same pack count | single vs pack-of-6 → not same |
 | 3 | **Brand** | same brand | Coke vs Pepsi → not same |
-| 4 | **Flavour + sugar** | same flavour & sugar type | cola vs lemon; Coke vs Coke Zero → not same |
+| 4 | **Flavour + sugar** | same flavour & sugar type | cola vs lemon; peri-peri vs tikka; Coke vs Coke Zero → not same |
 | 5 | **Add-in** | same add-on | plain vs "with masala" → not same |
 | 6 | **Name** | name looks close enough | totally different titles → doubt |
 | 7 | **Price** | *(not a pass/fail gate — a tripwire)* | see below |
 
 **Rule: if any of gates 1–6 fails, we do NOT match them.** The product stays on its own. We would rather miss a match than make a wrong one.
+
+**How Gate 4 knows the flavour (data-driven, not a fixed list).** Two same-brand, same-size products are different if **each name carries a distinctive word the other lacks** — a product's "distinctive" words are the *rare* ones in that category (its flavour/variant), while common format words (nachos, chips, coffee) are ignored. This is learned from the data itself, so the gate catches flavours we never pre-listed (peri-peri, tikka, hazelnut, vietnamese…) without a hand-maintained vocabulary. Spelling/word-order variants ("krackjack" ≈ "krack jack") are treated as the *same* word, and a **percentage spec** ("55% cocoa", "70:30 coffee:chicory") is a distinguishing variant — 55% ≠ 70% are different products, while a constant "100%" is ignored as non-distinguishing.
 
 ---
 

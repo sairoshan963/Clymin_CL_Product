@@ -60,6 +60,23 @@ def _ze_tc(n): return os.path.join(DATA_ROOT, "zepto_56001", "tea-coffee-more", 
 def _tc(bl, ins, ze):
     return {"category": "tea-coffee", "blinkit_dir": _bl_tc(bl), "instamart_dir": _in_tc(ins), "zepto_file": _ze_tc(ze)}
 
+# --- OIL & GHEE category (2026-07-16) — the SIMPLE staples pilot. Apps split oil/ghee by TYPE across many
+#     folders, so dirs here are LISTS (extractors accept a list of folders/files; the downstream distinct-
+#     listing dedup removes any within-app overlap). Blinkit oil-ghee-masala/*, Instamart grocery-kitchen/
+#     oils-and-ghee/*, Zepto atta-rice-oil-dals_*.html. Marketing groups (premium-brands, top-deals, healthy-*)
+#     EXCLUDED — they double-count products already in the type folders. ---
+def _bl_og(fs):
+    base = os.path.join(DATA_ROOT, "Blinkit_raw_responses_560001", "raw_responsessssssss", "oil-ghee-masala")
+    return [os.path.join(base, f) for f in fs] if fs else None
+def _in_og(fs):
+    base = os.path.join(DATA_ROOT, "Instamart_raw_responses_560001", "raw_responses", "grocery-kitchen", "oils-and-ghee")
+    return [os.path.join(base, f) for f in fs] if fs else None
+def _ze_og(ns):
+    base = os.path.join(DATA_ROOT, "zepto_56001", "atta-rice-oil-dals")
+    return [os.path.join(base, f"atta-rice-oil-dals_{n}.html") for n in ns] if ns else None
+def _og(bl, ins, ze):
+    return {"category": "oil-ghee", "blinkit_dir": _bl_og(bl), "instamart_dir": _in_og(ins), "zepto_file": _ze_og(ze)}
+
 # Subcategories of Cold Drinks & Juices (folder names aligned across platforms;
 # None = that platform doesn't have this subcategory → extractor yields empty, pipeline uses fewer platforms).
 # The 14 REAL product buckets. Merchandising/overlap shelves are deliberately EXCLUDED (they'd double-count
@@ -112,6 +129,12 @@ CONFIG = {
     "hot-chocolate":        _tc("hot-chocolate",       None,                      None),
     "cold-coffee-iced-tea-rtd": _tc("cold-coffee-ice-tea", "cold-coffee",         "cold-coffee-iced-tea"),
     "milk-drinks":          _tc("milk-drinks",         "milkshake-smoothie",      None),
+    # --- OIL & GHEE (2026-07-16) — simple staples pilot; dirs are LISTS (apps split by type) ---
+    "cooking-oil": _og(["oil"],
+                       ["blended-oils", "cold-pressed", "cold-pressed-oils", "mustard-oils", "olive-oils",
+                        "rice-bran-oils", "soyabean-oils", "sunflower-oils", "sunflower-other-oils"],
+                       ["oil", "olive-cold-press-oil"]),
+    "ghee":        _og(["cow-ghee", "desi-ghee"], ["ghee"], ["ghee"]),
 }
 
 def cfg():

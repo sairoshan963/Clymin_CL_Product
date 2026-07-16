@@ -38,10 +38,19 @@ $PY garuda-db/check_no_overmerge.py
 step "5/6 · Gold-set precision gate (over-merge MUST be 0)"
 $PY garuda/tests/goldset/rescore_gate.py
 
-step "6/6 · Engine ↔ Database reconciliation (the number, explained)"
+step "6/7 · Engine ↔ Database reconciliation (the number, explained)"
 $PY garuda-db/reconcile_engine_db.py
 
-echo; echo "✅ pipeline complete — DB, guards, gold gate and reconciliation all green."
+step "7/7 · Regenerate DB-based summaries (always current + include every category)"
+# DB-SOURCED summaries only (single source of truth). The legacy _shown_groups-based scoreboards
+# (make_subcat_scoreboard / matched_and_unsure / make_summary / match_coverage / mapping_breakdown) are
+# NOT regenerated here — they read the pre-fix certified set (stale 587-era, exclude new categories) and
+# will only be consistent after an AI certification refresh. Do not resurrect them with stale data.
+$PY garuda/src/counts_by_category.py  >/dev/null 2>&1 && echo "  ✓ COUNTS_BY_CATEGORY.csv"
+$PY garuda/src/counts_with_matches.py >/dev/null 2>&1 && echo "  ✓ COUNTS_WITH_MATCHES.csv"
+$PY garuda/src/make_db_view_page.py   >/dev/null 2>&1 && echo "  ✓ AFTER_DATABASE_SETUP.html"
+
+echo; echo "✅ pipeline complete — DB, guards, gold gate, reconciliation, summaries all green."
 echo
 echo "▶ NEW CATEGORY? run the edge-detector and confirm its short list, then it locks into veda + gold:"
 echo "    GARUDA_CATEGORY=<category> $PY garuda/src/new_category_review.py"

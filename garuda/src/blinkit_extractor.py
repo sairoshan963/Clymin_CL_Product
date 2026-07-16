@@ -17,7 +17,8 @@ CATEGORY = C["category"]
 
 import sys
 _COLS_HDR = "platform,category,subcategory,source_id,name,brand,pack_text,price,mrp,in_stock,image_url,raw_ref,pincode\n"
-if not RAW_DIR or not os.path.isdir(RAW_DIR):   # Blinkit doesn't carry this subcategory
+RAW_DIRS = [d for d in (RAW_DIR if isinstance(RAW_DIR, list) else [RAW_DIR]) if d and os.path.isdir(d)]
+if not RAW_DIRS:   # Blinkit doesn't carry this subcategory
     json.dump([], open(os.path.join(OUT_DIR, "blinkit_clean.json"), "w"))
     open(os.path.join(OUT_DIR, "blinkit_clean.csv"), "w").write(_COLS_HDR)
     print(f"GARUDA · Blinkit {TARGET}: not carried on this platform → 0 products")
@@ -48,7 +49,7 @@ def iter_products(obj):
 records = {}          # source_id -> record (dedupe)
 raw_seen = 0
 
-for path in sorted(glob.glob(os.path.join(RAW_DIR, "page_*.json"))):
+for path in sorted(p for d in RAW_DIRS for p in glob.glob(os.path.join(d, "page_*.json"))):
     fname = os.path.basename(path)
     try:
         data = json.load(open(path))

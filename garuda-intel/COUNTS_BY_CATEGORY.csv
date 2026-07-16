@@ -32,6 +32,9 @@ cold-drinks-juices,soda-mixers,199,76,28,303,453
 cold-drinks-juices,soft-drinks,320,39,37,396,397
 cold-drinks-juices,water-ice-cubes,43,51,18,112,155
 cold-drinks-juices,— category TOTAL —,1515,728,252,2495,2902
+oil-ghee,cooking-oil,223,199,60,482,482
+oil-ghee,ghee,162,40,32,234,234
+oil-ghee,— category TOTAL —,385,239,92,716,716
 tea-coffee,adult-nutrition,0,31,32,63,63
 tea-coffee,coffee,234,35,32,301,303
 tea-coffee,cold-coffee-iced-tea-rtd,10,9,16,35,296
@@ -44,4 +47,4 @@ tea-coffee,milk-drinks,116,60,0,176,204
 tea-coffee,premixes,10,26,0,36,105
 tea-coffee,tea,154,33,36,223,226
 tea-coffee,— category TOTAL —,649,267,146,1062,1474
-ALL CATEGORIES,═ GRAND TOTAL ═,4673,1368,837,6878,8103
+ALL CATEGORIES,═ GRAND TOTAL ═,5058,1607,929,7594,8819
