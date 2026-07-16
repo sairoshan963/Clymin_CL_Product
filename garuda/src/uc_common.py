@@ -36,12 +36,13 @@ def load(category=None):
                     if (r.get("name") or "").strip().lower() in EXCL: continue   # scope filter
                     idx[(p, str(r["source_id"]))] = r
         # flavour + sugar live in normalized.json (needed for same-flavour + same-sugar rival matching in UC1)
-        flav = {}; sug = {}
+        flav = {}; sug = {}; umeas = {}
         nj = os.path.join(D, "normalized.json")
         if os.path.exists(nj):
             for r in json.load(open(nj)):
                 flav[(r["platform"], str(r["source_id"]))] = r.get("flavour")
                 sug[(r["platform"], str(r["source_id"]))] = r.get("sugar")
+                umeas[(r["platform"], str(r["source_id"]))] = measure_from_unit(r.get("qty_unit"))
         qty = {}; brand_of = {}; mid_of = {}; pack_of = {}; unit_of = {}
         for m in json.load(open(os.path.join(D, "mapped.json"))):
             # MULTIPACK FIX: master carries single-unit size (qty_ml_or_g) + pack_count separately.
@@ -85,6 +86,7 @@ def load(category=None):
             products.append({
                 "cly_id": cly_id, "pincode": PINCODE, "city": CITY, "snapshot_date": SNAPSHOT_DATE,
                 "subcategory": sub, "brand": brand, "product": name[:60], "flavour": flavour, "sugar": sugar,
+                "measure": next((umeas.get((p, sid)) for p, sid, _ in recs if umeas.get((p, sid))), None),
                 "pack_size": q,                      # TOTAL volume (unit × count) — correct for ₹/unit
                 "unit_size": us, "pack_count": pc, "is_multipack": pc > 1,
                 "pack_mismatch": pack_mismatch(detail),   # per-app pack counts differ → cross-app gap is a pack artifact
@@ -95,6 +97,7 @@ def load(category=None):
         "measure": measure_of(_UCFG[CATEGORY]["benchmark_unit"]),
         "unit_mult": _UCFG[CATEGORY]["unit_mult"], "size_bands": _UCFG[CATEGORY].get("size_bands", []),
         "subcat_units": _UCFG[CATEGORY].get("subcat_units", {}),   # per-subcat unit overrides (mixed-unit categories, e.g. tea-coffee)
+        "per_product_unit_subcats": _UCFG[CATEGORY].get("per_product_unit_subcats", []),   # subcats priced per-product by qty_unit (cold-drinks powders)
         "catdir": CATDIR,
         "pincode": PINCODE, "city": CITY, "snapshot_date": SNAPSHOT_DATE, "products": products,
     }
@@ -115,6 +118,7 @@ def load_all(category=None):
         raise SystemExit(f"[usecase-config] '{CATEGORY}' is NOT configured.")
     CATDIR = os.path.join(SC.ROOT, "garuda-intel", CATEGORY); os.makedirs(CATDIR, exist_ok=True)
     EXCL = scope_excludes(CATDIR)   # products AI-confirmed out-of-category (non-beverage etc.) — skip everywhere
+    PPU_SUBS = set(_UCFG[CATEGORY].get("per_product_unit_subcats", []))   # split rival groups by form (g vs ml) here
 
     groups = {}   # identity key -> product dict
     seen_src = set()   # (app, source_id) already consumed — guards the cloned-catalog data bug where a
@@ -153,12 +157,14 @@ def load_all(category=None):
                 if any(k in _nm for k in ("no added sugar", "no sugar", "unsweetened", "without sugar", "sugar free", "sugar-free", "zero sugar")):
                     sugar = "sugar-free"
                 key = (sub, brand.lower(), flavour, sugar, total, pc)
+                if sub in PPU_SUBS: key = key + (measure_from_unit(nr.get("qty_unit")),)   # form-split only where flagged
                 g = groups.get(key)
                 if g is None:
                     g = groups[key] = {
                         "cly_id": f"ALL-{len(groups)+1:05d}", "pincode": PINCODE, "city": CITY,
                         "snapshot_date": SNAPSHOT_DATE, "subcategory": sub, "brand": brand,
                         "product": (r.get("name") or "")[:60], "flavour": flavour, "sugar": sugar,
+                        "measure": measure_from_unit(nr.get("qty_unit")),
                         "pack_size": total, "unit_size": us, "pack_count": pc, "is_multipack": pc > 1,
                         "apps": {}, "detail": [],
                     }
@@ -174,6 +180,7 @@ def load_all(category=None):
         "measure": measure_of(_UCFG[CATEGORY]["benchmark_unit"]),
         "unit_mult": _UCFG[CATEGORY]["unit_mult"], "size_bands": _UCFG[CATEGORY].get("size_bands", []),
         "subcat_units": _UCFG[CATEGORY].get("subcat_units", {}),   # per-subcat unit overrides (mixed-unit categories, e.g. tea-coffee)
+        "per_product_unit_subcats": _UCFG[CATEGORY].get("per_product_unit_subcats", []),
         "catdir": CATDIR, "pincode": PINCODE, "city": CITY, "snapshot_date": SNAPSHOT_DATE, "products": products,
     }
 
@@ -256,6 +263,25 @@ def unit_for(ctx, subcat):
     if o:
         return o["benchmark_unit"], o["unit_mult"], measure_of(o["benchmark_unit"]), o.get("size_bands", ctx["size_bands"])
     return ctx["unit_label"], ctx["unit_mult"], ctx["measure"], ctx["size_bands"]
+
+def measure_from_unit(u):
+    """A product's physical measure from its own qty_unit: grams→'g' (weight), millilitres→'ml' (volume)."""
+    u = (u or "").strip().lower()
+    if u in ("g", "gm", "gram", "grams", "kg"): return "g"
+    if u in ("ml", "l", "ltr", "litre", "liter"): return "ml"
+    return None
+
+def unit_for_product(ctx, subcat, measure):
+    """Per-PRODUCT unit — for categories flagged `per_product_unit` (mixed powder/liquid in one subcategory,
+    e.g. cold-drinks instant-drink-mixes), price each product by its OWN form: grams→₹/100g, ml→₹/litre.
+    Other categories keep curated per-subcat units (unit_for) untouched — they were verified correct and their
+    qty_unit can be noisy, so we don't let a stray unit flip them. Returns (label, mult, measure, size_bands)."""
+    label, mult, meas, bands = unit_for(ctx, subcat)
+    if subcat not in ctx.get("per_product_unit_subcats", []):
+        return label, mult, meas, bands
+    if measure == "g" and meas != "g":   return "100g", 100, "g", bands
+    if measure == "ml" and meas != "ml": return "litre", 1000, "ml", bands
+    return label, mult, meas, bands
 
 def size_band(size, cuts):
     """Bucket a total pack size into a like-for-like band label from tunable cutpoints."""

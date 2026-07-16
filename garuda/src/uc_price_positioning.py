@@ -16,7 +16,7 @@ Run: GARUDA_CATEGORY=<cat> python3 uc_price_positioning.py  → PRICE_POSITIONIN
 """
 import os, json, csv, glob, hashlib
 from collections import defaultdict
-from uc_common import load_all, size_band, ai_status2, unit_for
+from uc_common import load_all, size_band, ai_status2, unit_for, unit_for_product
 from uc_guards import rules as _rules, spread, standards_for
 
 R = _rules()
@@ -53,7 +53,7 @@ def nf(p):                                                 # "regular"/blank fla
 def build_sub(sub, seg):
     global STDS
     STDS = standards_for(R, CAT, sub)                      # this subcategory's OWN standard sizes
-    _ulabel, _mult, _meas, _bands = unit_for(ctx, sub)     # per-subcat unit (tea-coffee: powders ₹/100g, RTD ₹/litre)
+    _ubands = unit_for(ctx, sub)[3]                        # subcat size bands (for size_band labels)
     prods = []
     for pr in ctx["products"]:
         if pr["subcategory"] != sub: continue
@@ -62,10 +62,14 @@ def build_sub(sub, seg):
         pr["brand"] = canon_brand(pr["brand"])
         if c.get("brand"): pr["brand"] = c["brand"]
         q = pr["pack_size"]
-        rs = {a: round(d["price"] * _mult / q, 1) for a, d in pr["apps"].items() if d["price"] and d["price"] > 0}
+        # PER-PRODUCT unit: a powder (grams) inside a ₹/litre drinks subcat is priced ₹/100g, not ₹/litre.
+        pl, pm, pmeas, _ = unit_for_product(ctx, sub, pr.get("measure"))
+        pr["_ulabel"] = pl; pr["_measure"] = pmeas
+        rs = {a: round(d["price"] * pm / q, 1) for a, d in pr["apps"].items() if d["price"] and d["price"] > 0}
         if not rs: continue
         pr["_rs"] = rs; pr["_seg"] = c["type"]
-        pr["_key"] = (c["type"], pr["sugar"], "multi" if pr["is_multipack"] else "single")   # NO tier
+        # measure in the key → grams-priced and ml-priced products never share a rival bucket
+        pr["_key"] = (c["type"], pr["sugar"], "multi" if pr["is_multipack"] else "single", pmeas)   # NO tier
         prods.append(pr)
     buckets = defaultdict(list)
     for pr in prods: buckets[pr["_key"]].append(pr)
@@ -86,9 +90,9 @@ def build_sub(sub, seg):
         row = {"cly_id": pr["cly_id"], "pincode": pr["pincode"], "city": pr["city"], "snapshot_date": pr["snapshot_date"],
                "subcategory": sub, "brand": pr["brand"], "product": pr["product"], "segment": pr["_seg"],
                "flavour": pr.get("flavour"), "sugar": pr["sugar"], "format": "multipack" if pr["is_multipack"] else "single",
-               "measure": _meas, "benchmark_unit": _ulabel,
+               "measure": pr["_measure"], "benchmark_unit": pr["_ulabel"],
                "match_level": "", "unit_size": pr["unit_size"], "pack_count": pr["pack_count"],
-               "size_band": size_band(pr["pack_size"], _bands)}
+               "size_band": size_band(pr["pack_size"], _ubands)}
         ncmp = 0; above = []; below = []; verdict = ""
         if isp > INTRA:
             verdict = f"held: per-app price inconsistent — ₹/unit varies {isp:.1f}× (>{INTRA}) across apps — likely a bad match"

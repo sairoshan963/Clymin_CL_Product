@@ -17,6 +17,11 @@
         "Private-label threat",
         "Seasonal assortment & price",
         "Price-point integrity (Rs5/10/20)"
+      ],
+      "_per_product_unit_note": "powder/liquid mixed in instant-drink-mixes & concentrates-syrups → price each product by its own qty_unit (g→100g, ml→litre). Other categories use per-subcat units (curated).",
+      "per_product_unit_subcats": [
+        "instant-drink-mixes",
+        "concentrates-syrups"
       ]
     },
     "biscuits": {
@@ -50,13 +55,37 @@
       "yash_sheet": "Tea, Coffee & Milk Drinks",
       "benchmark_unit": "100g",
       "unit_mult": 100,
-      "size_bands": [100, 250, 500],
+      "size_bands": [
+        100,
+        250,
+        500
+      ],
       "_source": "Yash sheet 'Tea, Coffee & Milk Drinks' — 'Price benchmarking (per 100g / per unit)'. MIXED UNITS: powders per 100g; ready-to-drink per litre → see subcat_units.",
       "subcat_units": {
-        "cold-coffee-iced-tea-rtd": {"benchmark_unit": "litre", "unit_mult": 1000, "size_bands": [250, 600, 1200]},
-        "milk-drinks": {"benchmark_unit": "litre", "unit_mult": 1000, "size_bands": [250, 600, 1200]}
+        "cold-coffee-iced-tea-rtd": {
+          "benchmark_unit": "litre",
+          "unit_mult": 1000,
+          "size_bands": [
+            250,
+            600,
+            1200
+          ]
+        },
+        "milk-drinks": {
+          "benchmark_unit": "litre",
+          "unit_mult": 1000,
+          "size_bands": [
+            250,
+            600,
+            1200
+          ]
+        }
       },
-      "category_specific_use_cases": ["Ratings & reviews", "Premiumisation & price-ladder", "Listing-position"]
+      "category_specific_use_cases": [
+        "Ratings & reviews",
+        "Premiumisation & price-ladder",
+        "Listing-position"
+      ]
     }
   }
 }
