@@ -11,6 +11,9 @@ import subcategories as SC
 
 def load(category=None):
     CATEGORY = category or os.environ.get("GARUDA_CATEGORY", "cold-drinks-juices")
+    if os.environ.get("GARUDA_USE_DB") == "1":       # migration: read the corrected master DB (single source of truth)
+        import uc_db_source
+        return uc_db_source.load_db(CATEGORY, mode="matched")
     SUBS = [k for k, v in SC.CONFIG.items() if v.get("category") == CATEGORY]
     PINCODE = SC.PINCODE; CITY = SC.CITY
     SNAPSHOT_DATE = SC.SNAPSHOT.split("@")[-1] if "@" in SC.SNAPSHOT else SC.SNAPSHOT
@@ -116,6 +119,9 @@ def load_all(category=None):
     a per-platform rival comparison — and dedupe within each app to its cheapest in-stock offer. UC2/UC4/UC5
     (which compare the SAME product across apps) still use load()'s certified matches; only UC1 uses this."""
     CATEGORY = category or os.environ.get("GARUDA_CATEGORY", "cold-drinks-juices")
+    if os.environ.get("GARUDA_USE_DB") == "1":       # migration: per-platform set from the corrected master DB
+        import uc_db_source
+        return uc_db_source.load_db(CATEGORY, mode="all")
     SUBS = [k for k, v in SC.CONFIG.items() if v.get("category") == CATEGORY]
     PINCODE = SC.PINCODE; CITY = SC.CITY
     SNAPSHOT_DATE = SC.SNAPSHOT.split("@")[-1] if "@" in SC.SNAPSHOT else SC.SNAPSHOT
