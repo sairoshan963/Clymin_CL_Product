@@ -72,4 +72,29 @@ All of Part A was **found → fixed → independently re-verified + regression-c
 - Time-series is **built but lightly exercised** (1 real snapshot).
 
 ---
+
+## Migration review findings (2 adversarial agents, 2026-07-16) — VERDICT: NOT default-ready yet
+Reviewed the flagged-on migration. Verdict: **do not make `GARUDA_USE_DB=1` default until the fixes below land.** No shipped impact yet (flag off). Two classes of issue:
+
+### 🔴 Class 1 — a REGRESSION in the shipped master-DB build (not just the migration)
+- **The name-aware ownership resolver over-corrected: it SPLIT ~57 certified cross-app matches into per-app singles** (cold-drinks; proportional in chips 46→16 preserved, tea 122→~29). Root cause: when one listing was contested by two masters, the resolver moved it to the best *name* match even if that broke a certified `_shown_groups` match. Trivial name noise ("cold coffee" vs "cold coffee can", "sparkling drink" vs "water", brand "real" vs "real activ") caused splits at scores 0.84–0.92. Worklist ready in `garuda-db/data/build_conflicts.csv` (113 rows ≥0.80).
+- Evidence it's real: 0/5,521 "single" products span 2 platforms (internally consistent) — so these are genuinely un-merged same-product listings mislabelled "single" (falsely implies platform-exclusive).
+- **The held/unsure half of the matched-reduction IS correct** (Coke zero+cherry+float, Red Bull yellow/red/pink → correctly held). Only the split-to-single half is the regression.
+- **FIX:** resolver must PRESERVE certified `_shown_groups` matches — only apply the name tiebreak to genuinely uncontested/uncertified conflicts; unify high-score (≥0.8) same-product cross-app listings instead of splitting. Then re-run + re-trace (split count → ~0). ⏳
+
+### 🔴 Class 2 — DB-loader fidelity gaps (in `uc_db_source.py`, fixable in the loader)
+1. **`seg_key` mismatch → 28% of products silently dropped** from UC10/positioning (loader's seg_key ≠ `_segments` ids). FIX: regenerate `_segments` from the DB path, or consume `segment_db` (after giving it brand-override/fine_type/exclude). ⏳
+2. **`pack_mismatch` not computed** + **`detail[].size` (pack_text) = None** → a real 8-pack-vs-single match shows as a false price gap in UC2/UC5; pack columns blank. FIX: add `pack_text` to the DB export, join by lst_id, compute `pack_mismatch`. ⏳
+3. **sugar name-override missing** → "unsweetened/no-added-sugar" SKUs mis-bucketed. FIX: port the keyword list into load_db. ⏳
+4. **AI-verdict cly_id re-key** → UC2/UC5 double-verified rows silently downgrade to "unverified". FIX: re-key `_smalluc_verdicts*.json` to DB cly_ids. ⏳
+5. Minor: float formatting (`60.0`→`60`). ⏳
+
+### ✅ What the review PASSED
+- UC math (gap%, discount%, ₹/unit) numerically correct under the DB source; per-product units honoured; no crashes across categories; `load_all` has no held/unsure leakage; the granularity rise is largely a real improvement (old coarse flavour key had collapsed distinct variants).
+
+### Fix order before cutover
+1. Class-1 resolver fix (biggest — it's a shipped-DB recall regression). → rebuild DB, re-verify no-over-merge AND no-split-of-certified.
+2. Class-2 loader fidelity (1–5). → re-run migration review. Only then flip the default.
+
+---
 *Keep this log updated as decisions are made — it is the project's memory. Related: `garuda-db/MASTER_DB_README.md`, `garuda-veda/UC_AUDIT_LOG.md`.*
