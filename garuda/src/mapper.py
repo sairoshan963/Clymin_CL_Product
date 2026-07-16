@@ -167,14 +167,20 @@ _STOPW = {"of", "the", "with", "and", "a", "for", "pack", "combo", "x", "ml", "l
           "tetra", "tetrapack", "tetrapak", "box", "pouch", "jar", "refill", "carton", "ready", "eat",
           "buy", "get", "offer", "crunchy", "crispy", "snack", "snacks", "bottle", "pet", "tpk",
           "carbonated", "aerated", "flavoured", "flavored", "multipack", "refreshing", "value"}
+# canonicalise percentages ("55%", "55 %", "55 percent" → "pct55") so a real spec like cocoa-% or a
+# coffee:chicory ratio is a DISTINCTIVE variant word regardless of formatting. df still lets a CONSTANT
+# percentage (e.g. "100%" juice/arabica, seen everywhere) fall out as generic — only VARYING %s discriminate.
+_PCT = re.compile(r'(\d{1,3})\s*(?:%|percent\b)')
+def _canon_toks(name):
+    return _PCT.sub(r'pct\1', (name or "").lower()).split()
 _tokdf = Counter()
 _ntot = len(items) or 1
 for it in items:
-    _tokdf.update(set((it.get("norm_name") or "").split()))
+    _tokdf.update(set(_canon_toks(it.get("norm_name"))))
 def _distinctive(it):
     brand_toks = set((it.get("norm_brand") or "").split())
     out = set()
-    for t in set((it.get("norm_name") or "").split()):
+    for t in set(_canon_toks(it.get("norm_name"))):
         if t in brand_toks or t in _STOPW or len(t) < 3 or t.isdigit():
             continue
         if _tokdf[t] / _ntot >= 0.6:                    # too common in this subcat → generic/format word
