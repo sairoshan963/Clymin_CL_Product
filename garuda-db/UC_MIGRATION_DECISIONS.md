@@ -1,0 +1,75 @@
+# UC → Master-DB Migration — Decision Log
+
+> **Purpose:** a transparent record of *every* decision (and the reasoning, alternatives, and status)
+> in the use-case correctness pass and the migration to a single source of truth. If you're new to
+> the project, read this to understand *why* things are the way they are — not just *what* changed.
+>
+> Status legend: ✅ done · 🚧 built-behind-flag · ⏳ pending · ❓ open (needs a call)
+
+---
+
+## 0. Why this migration exists (the root cause)
+Adversarial review found the use cases (UCs) were **each reading/deriving data their own way** — from
+`_shown_groups.json` / `mapped.json` / clean files via `uc_common`, *separately* from the master DB.
+So correctness fixes made in the **DB build never reached the UCs**, and the same bug classes recurred
+(over-grouping, held/uncertified leakage, cross-shelf double-count, positional-id rot).
+
+**The cure:** one corrected source of truth (the master DB) that everything reads from. This log tracks
+the fixes done in place first, then the migration itself.
+
+---
+
+## Part A — UC correctness fixes (done in place, MERGED to master)
+
+| # | Decision | Why / alternative | Status |
+|---|---|---|---|
+| A1 | **UC7: dedup cloned catalog + flag it** (seen_src guard; cloned platform → "not attributable" caveat) | Instamart catalog was cloned into every subcat → counted 62×4. Alt: attribute a split — rejected (can't know the true split; precision-first). Real fix is upstream (Akash). | ✅ |
+| A2 | **Powder units: price per-product by form** (g→₹/100g, ml→₹/litre), scoped via `per_product_unit_subcats` config to cold-drinks' 2 mixed subcats | Those subcats mix powders(g) & liquid syrups(ml); a per-subcat unit is wrong. Alt: per-subcat override — rejected (subcat is mixed). Scoped so verified categories (tea-coffee has qty_unit noise) stay byte-identical. | ✅ |
+| A3 | **Segments: content `seg_key` join + regenerate** (replace positional `ALL-N`) | `ALL-N` is position-based → rots when data shifts → biscuits/chips dropped ~305 products. Content key can't rot. | ✅ |
+| A3a | Aligned cats (cold-drinks/tea/choc, 100% ALL-N match) **keep fine hand-classified types** (re-keyed 1:1); biscuits/chips **rule-derive broad types** | Their fine types are unrecoverable (old position→name link lost, garuda-intel not in git). Broad segment is adequate for rivals (a nacho rivals nachos). Fine granularity for those 2 = later re-classification. | ✅ (broad) / ⏳ (fine) |
+| A4 | **load(): add cross-shelf dedup** (seen_src) | load() lacked the guard load_all() had → double-counted listings in 2 shelves. | ✅ |
+| A5 | **Honesty: reword "verified by 2 independent AI judges" → "2-pass AI judgment (Claude · prototype)"** everywhere (demo + MATCHED_PRODUCTS pages) | Old wording implies an always-on automated pipeline; it's a manual/prototype Claude pass. Honesty over polish. | ✅ |
+| A6 | **A flagged (VERIFY) row with no verdict shows "unverified", never blank** + freshness guard | Blank read as trusted. Guard (`check_verdict_freshness.py`) fails if a VERIFY row has blank ai_check → can't regress. | ✅ |
+
+All of Part A was **found → fixed → independently re-verified + regression-checked** (tea-coffee/chocolates byte-identical) before merge.
+
+---
+
+## Part B — The migration (built behind flag `GARUDA_USE_DB=1`, NOT yet default)
+
+| # | Decision | Why / alternative | Status |
+|---|---|---|---|
+| B1 | **UCs read the corrected master-DB export** (`garuda-db/data/*.csv`) via `uc_db_source.load_db()` | Single source of truth → UCs inherit every DB correction (name-aware ownership, over-grouping quarantine, cross-subcat merge, dedup) instead of re-deriving. | 🚧 |
+| B2 | **Read the CSV export, not a live Postgres connection** | No runtime DB dependency for the UC pipeline; matches the existing file-based pattern; the CSVs are the committed reproducible artifact. | 🚧 |
+| B3 | **mode="matched" ~ load(); mode="all" (matched+single) ~ load_all()**; held/unsure excluded from both | `status` on the DB product is the corrected verdict. Precision-first: held/unsure never feed a UC. | 🚧 |
+| B4 | **Add `measure` (g/ml) to DB products** | UCs need per-product form for units; the DB didn't carry it. Derived from the representative normalized qty_unit at build. | ✅ |
+| B5 | **Behind an env flag, OFF by default, until its own review** | Big behavioral change (matched set shrinks to the trustworthy subset). Parallel-run + A/B before cutover — same discipline as the DB and Part A. | 🚧 |
+
+### A/B result (cold-drinks, sanity)
+- `matched`: 294 (old) → **206 (DB)** — the drop is leakage removed (over-grouped/uncertified pairs now held). *Fewer but trustworthy.*
+- `load_all`: 1524 → **1924** — the full corrected catalog incl. recovered products.
+
+---
+
+## Open decisions for the migration review (❓ need a call before cutover)
+1. **`pack_text` gap:** the DB export doesn't store per-listing pack text/size, so UC2's per-app pack
+   display and part of `pack_mismatch` detection lean only on the listing name. → **Add `pack_text` to
+   the DB export, or accept weaker pack-mismatch?** (Recommend: add it — cheap, closes the fidelity gap.)
+2. **Matched-set reduction:** is every dropped pair genuinely held/uncertified (not a real match lost)?
+   The review must confirm the reduction is correctness, not coverage loss.
+3. **Segment source after cutover:** the DB now carries `segment_db` per product; should UC1/UC10 use it
+   directly (drop the `_segments` file join entirely)? Cleaner, one source. (Recommend: yes, post-review.)
+4. **Cutover trigger:** flip `GARUDA_USE_DB=1` to default only after the review passes + the cleanups below.
+
+## Deferred cleanups (fold into the migration, not silently skipped)
+- **UC10 powder unit** — needs a form-split so g and ml don't mix in one percentile band (else distorts UC10). ⏳
+- **Scope filters** for the 4 non-cold-drinks categories — need AI-confirmed exclusion lists (manual pass). ⏳
+- **biscuits/chips fine segments** — re-classification to restore granularity (broad is live now). ⏳
+
+## Known honest limitations (true today)
+- AI-verify / judges / vision are **prototype (Claude-in-chat)**, not automated (needs API keys).
+- Matching is **judged, not provable** — no barcode/GTIN yet (asked Akash). Provable matching is the biggest future accuracy unlock.
+- Time-series is **built but lightly exercised** (1 real snapshot).
+
+---
+*Keep this log updated as decisions are made — it is the project's memory. Related: `garuda-db/MASTER_DB_README.md`, `garuda-veda/UC_AUDIT_LOG.md`.*
