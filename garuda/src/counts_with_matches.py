@@ -1,54 +1,84 @@
 #!/usr/bin/env python3
 """
-Garuda · COUNTS + MATCHES — extends counts_by_category per category → subcategory → per-platform listing counts:
-  matched → products MATCHED across apps (certified, double-verified = len of _shown_groups.json)
-  unsure  → cross-app pairs HELD because the price gap across apps was too large to trust (flag "prices disagree")
-  single  → products found on only ONE app (no counterpart to match to → explains a low `matched`)
-Category-total + grand-total rows included.
+Garuda · COUNTS + MATCHES — per category → subcategory: per-platform REAL listings + product buckets.
+  matched → products certified across 2+ apps      single → products on one app only
+  held    → over-grouped / doubtful (quarantined)   unsure → held on a big cross-app price gap
+
+Sourced from the MASTER DB export (garuda-db/data/*.csv) — the single source of truth — so it matches the
+DB exactly (deduped listings; matched/single/held/unsure = distinct products by status). Replaces the old
+per-subcat JSON tally, which double-counted the cloned catalog and predated the over-grouping/certified fixes.
 
 Writes garuda-intel/COUNTS_WITH_MATCHES.csv.  Run: python3 counts_with_matches.py
 """
-import json, os, csv
+import os, csv
 import subcategories as SC
 
 ROOT = SC.ROOT
+DATA = os.path.join(ROOT, "garuda-db", "data")
 APPS = ("blinkit", "instamart", "zepto")
-cats = sorted({v.get("category") for v in SC.CONFIG.values() if v.get("category")})
 
-def n(p): return len(json.load(open(p))) if os.path.exists(p) else 0
-def load(p): return json.load(open(p)) if os.path.exists(p) else []
 
-rows = []; gbl = gin = gze = gm = gu = gs = 0
+def rows(name):
+    p = os.path.join(DATA, name)
+    return list(csv.DictReader(open(p))) if os.path.exists(p) else []
+
+
+cat_of = {r["id"]: (r["category"], r["subcategory"]) for r in rows("categories.csv")}
+plat_of = {r["id"]: r["platform"] for r in rows("platforms.csv")}
+prod_cat = {r["cly_id"]: r["category_id"] for r in rows("products.csv")}
+
+# real listings per (cat, sub, platform) + status per product (uniform across its listings)
+real, status = {}, {}
+for l in rows("listings.csv"):
+    cs = cat_of.get(prod_cat.get(l["cly_id"], ""))
+    if cs:
+        k = (cs[0], cs[1], plat_of.get(l["platform_id"], l["platform_id"]))
+        real[k] = real.get(k, 0) + 1
+    status[l["cly_id"]] = l["status"]
+
+# product buckets per (cat, sub)
+buckets = {}   # (cat, sub) -> {matched, single, held, unsure}
+for cly, cid in prod_cat.items():
+    cs = cat_of.get(cid)
+    if not cs:
+        continue
+    b = buckets.setdefault(cs, {"matched": 0, "single": 0, "held": 0, "unsure": 0})
+    st = status.get(cly)
+    if st in b:
+        b[st] += 1
+
+cats = sorted({c for c, _ in cat_of.values()})
+out_rows = []
+G = {"bl": 0, "in": 0, "ze": 0, "matched": 0, "single": 0, "held": 0, "unsure": 0}
 for cat in cats:
-    subs = sorted(s for s, v in SC.CONFIG.items() if v.get("category") == cat)
-    cbl = cin = cze = cm = cu = cs = 0
+    subs = sorted({s for (c, s) in cat_of.values() if c == cat})
+    C = {"bl": 0, "in": 0, "ze": 0, "matched": 0, "single": 0, "held": 0, "unsure": 0}
     for sub in subs:
-        d = SC.out_dir(sub)
-        bl = n(os.path.join(d, "blinkit_clean.json")); ins = n(os.path.join(d, "instamart_clean.json")); ze = n(os.path.join(d, "zepto_clean.json"))
-        matched = n(os.path.join(d, "_shown_groups.json"))
-        mapped = load(os.path.join(d, "mapped.json"))
-        unsure = sum(1 for m in mapped if m.get("n_platforms", 0) >= 2 and "prices disagree" in (m.get("flag_reason") or ""))
-        single = sum(1 for m in mapped if m.get("n_platforms", 0) == 1)
-        rows.append(dict(category=cat, subcategory=sub, blinkit=bl, instamart=ins, zepto=ze,
-                         total_listings=bl + ins + ze, matched=matched, unsure=unsure, single=single))
-        cbl += bl; cin += ins; cze += ze; cm += matched; cu += unsure; cs += single
-    rows.append(dict(category=cat, subcategory="— category TOTAL —", blinkit=cbl, instamart=cin, zepto=cze,
-                     total_listings=cbl + cin + cze, matched=cm, unsure=cu, single=cs))
-    gbl += cbl; gin += cin; gze += cze; gm += cm; gu += cu; gs += cs
-rows.append(dict(category="ALL CATEGORIES", subcategory="═ GRAND TOTAL ═", blinkit=gbl, instamart=gin, zepto=gze,
-                 total_listings=gbl + gin + gze, matched=gm, unsure=gu, single=gs))
+        bl, ins, ze = (real.get((cat, sub, a), 0) for a in APPS)
+        b = buckets.get((cat, sub), {"matched": 0, "single": 0, "held": 0, "unsure": 0})
+        out_rows.append(dict(category=cat, subcategory=sub, blinkit=bl, instamart=ins, zepto=ze,
+                             real_listings=bl + ins + ze, **b))
+        C["bl"] += bl; C["in"] += ins; C["ze"] += ze
+        for k in ("matched", "single", "held", "unsure"): C[k] += b[k]
+    out_rows.append(dict(category=cat, subcategory="— category TOTAL —", blinkit=C["bl"], instamart=C["in"],
+                         zepto=C["ze"], real_listings=C["bl"] + C["in"] + C["ze"],
+                         matched=C["matched"], single=C["single"], held=C["held"], unsure=C["unsure"]))
+    for k in G: G[k] += C[k]
+out_rows.append(dict(category="ALL CATEGORIES", subcategory="═ GRAND TOTAL ═", blinkit=G["bl"], instamart=G["in"],
+                     zepto=G["ze"], real_listings=G["bl"] + G["in"] + G["ze"],
+                     matched=G["matched"], single=G["single"], held=G["held"], unsure=G["unsure"]))
 
 out = os.path.join(ROOT, "garuda-intel", "COUNTS_WITH_MATCHES.csv")
 with open(out, "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=["category", "subcategory", "blinkit", "instamart", "zepto",
-                                      "total_listings", "matched", "unsure", "single"])
-    w.writeheader(); w.writerows(rows)
+                                      "real_listings", "matched", "single", "held", "unsure"])
+    w.writeheader(); w.writerows(out_rows)
 
 cur = None
-for r in rows:
+for r in out_rows:
     if r["category"] != cur:
         cur = r["category"]; print(f"\n═══ {cur} ═══")
     star = "▶ " if "TOTAL" in r["subcategory"] else "  "
-    print(f"{star}{r['subcategory'][:26]:26} BL={r['blinkit']:>5} IN={r['instamart']:>5} ZE={r['zepto']:>5} "
-          f"total={r['total_listings']:>6} matched={r['matched']:>4} unsure={r['unsure']:>3} single={r['single']:>5}")
-print(f"\n→ wrote {os.path.relpath(out, ROOT)}")
+    print(f"{star}{r['subcategory'][:24]:24} real={r['real_listings']:>6} "
+          f"matched={r['matched']:>4} single={r['single']:>5} held={r['held']:>4} unsure={r['unsure']:>3}")
+print(f"\n→ wrote {os.path.relpath(out, ROOT)}  (from master DB — buckets are DISTINCT products by status)")
