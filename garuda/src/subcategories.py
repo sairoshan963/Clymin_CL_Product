@@ -77,6 +77,22 @@ def _ze_og(ns):
 def _og(bl, ins, ze):
     return {"category": "oil-ghee", "blinkit_dir": _bl_og(bl), "instamart_dir": _in_og(ins), "zepto_file": _ze_og(ze)}
 
+# --- DAIRY category (2026-07-16) — the most familiar everyday shelf (Amul/Nandini). Dirs are LISTS.
+#     Blinkit COMBINES cheese+butter in one folder; Zepto/Instamart split them → one `cheese-butter` subcat.
+#     Scoped to the branded, matchable core (milk, paneer, curd-yogurt, cheese-butter); bread/eggs excluded
+#     (loose/unbranded, low cross-app matchability) + marketing groups (gourmet/gut-friendly/high-protein). ---
+def _bl_dy(fs):
+    base = os.path.join(DATA_ROOT, "Blinkit_raw_responses_560001", "raw_responsessssssss", "dairy-bread-eggs")
+    return [os.path.join(base, f) for f in fs] if fs else None
+def _in_dy(fs):
+    base = os.path.join(DATA_ROOT, "Instamart_raw_responses_560001", "raw_responses", "fresh-items", "dairy-bread-and-eggs")
+    return [os.path.join(base, f) for f in fs] if fs else None
+def _ze_dy(ns):
+    base = os.path.join(DATA_ROOT, "zepto_56001", "dairy-bread-eggs")
+    return [os.path.join(base, f"dairy-bread-eggs_{n}.html") for n in ns] if ns else None
+def _dy(bl, ins, ze):
+    return {"category": "dairy", "blinkit_dir": _bl_dy(bl), "instamart_dir": _in_dy(ins), "zepto_file": _ze_dy(ze)}
+
 # Subcategories of Cold Drinks & Juices (folder names aligned across platforms;
 # None = that platform doesn't have this subcategory → extractor yields empty, pipeline uses fewer platforms).
 # The 14 REAL product buckets. Merchandising/overlap shelves are deliberately EXCLUDED (they'd double-count
@@ -135,6 +151,11 @@ CONFIG = {
                         "rice-bran-oils", "soyabean-oils", "sunflower-oils", "sunflower-other-oils"],
                        ["oil", "olive-cold-press-oil"]),
     "ghee":        _og(["cow-ghee", "desi-ghee"], ["ghee"], ["ghee"]),
+    # --- DAIRY (2026-07-16) — familiar everyday core; dirs are LISTS ---
+    "milk":          _dy(["milk"], ["milk"], ["milk"]),
+    "paneer":        _dy(["paneer-tofu"], ["paneer-and-tofu"], ["paneer-cream"]),
+    "curd-yogurt":   _dy(["curd-yogurt"], ["curd-and-yogurts"], ["curd-probiotic-drink", "yogurts-dahi"]),
+    "cheese-butter": _dy(["cheese-butter"], ["butter", "cheese"], ["butter", "cheese"]),
 }
 
 def cfg():
