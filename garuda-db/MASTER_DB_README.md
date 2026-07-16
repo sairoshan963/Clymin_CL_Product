@@ -103,6 +103,16 @@ GROUP BY 1 ORDER BY 2 DESC LIMIT 10;
 - integrity: 0 orphans · 1 product per physical listing · 0 shown products bundle multiple SKUs · matching accuracy 100% / 96.7% (cold-drinks gold set)
 - segment set on **5,196 / 5,943** products; the rest are out-of-stock/unmatched brands with no in-stock group to inherit a segment from.
 
+## Use-case result tables (the insight layer)
+`load_usecases.py` loads the UC outputs (`garuda-intel/<cat>/UC*.csv`) into the DB as tables, unioning
+all categories — so insights are queryable/joinable with the catalog: `uc1_price_benchmark`,
+`uc1_price_benchmark_client`, `uc2_price_parity`, `uc4_discount_depth`, `uc5_fake_discount`,
+`uc7_share_of_shelf`, `uc10_whitespace`, `uc11_availability`, `uc_platform_coverage`, `product_rivals`.
+They join to `products` on `cly_id`. Column types are inferred; each table is dropped & rebuilt from the CSVs.
+
+**Full refresh order:** `refresh_db.sh` (core DB) → regenerate the UC CSVs (the UC scripts, which read the DB)
+→ `python3 load_usecases.py`. Run the UC regen BEFORE load_usecases so the insight tables aren't stale.
+
 ## Refresh behaviour (add / edit / delete)
 Run `bash garuda-db/refresh_db.sh`. **Two lifecycles:**
 - **Rebuild tables** (dims, veda, clean, normalized, products, listings) are a **full mirror** of the current `garuda-intel/` + veda — add/edit/delete on disk is reflected exactly after refresh (deleted data disappears, nothing stale lingers).
