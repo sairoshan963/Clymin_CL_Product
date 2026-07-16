@@ -9,6 +9,42 @@ Fix the plumbing here once instead of copy-pasting it into every uc_*.py.
 import json, os, csv
 import subcategories as SC
 
+
+# ─────────────────────────────────────────────────────────────────────────────────────────────
+# SEGMENT JOIN — ONE place, so a key-convention change (e.g. the seg_key re-key) is fixed here for
+# EVERY use case at once, never copy-pasted into each uc_*.py (that's how uc_packsize silently broke:
+# it joined by cly_id after _segments were re-keyed to seg_key → 0 rows). All segment-using UCs MUST
+# use load_segments()/segment_of() + call assert_segment_coverage() so a broken join FAILS LOUD.
+def load_segments(catdir, subs):
+    """Load _segments_<sub>.json for a category → {key: seg}. Keys are seg_key (content-based) in current
+    files; older files used cly_id. segment_of() handles both, so callers don't care which."""
+    seg = {}
+    for sub in subs:
+        f = os.path.join(catdir, f"_segments_{sub}.json")
+        if os.path.exists(f):
+            for c in json.load(open(f)):
+                seg[c["id"]] = c
+    return seg
+
+def segment_of(pr, seg):
+    """THE canonical product→segment lookup: seg_key first (current), cly_id fallback (older files)."""
+    return seg.get(pr.get("seg_key")) or seg.get(pr.get("cly_id"))
+
+def assert_segment_coverage(products, seg, where, min_frac=0.2):
+    """Silent-0 guard: if segments EXIST but almost none join, the key convention broke — FAIL LOUD
+    instead of shipping 0 rows. (min_frac low on purpose: many products legitimately have no segment;
+    but ~0% when segments exist = a join bug, e.g. seg_key vs cly_id.)"""
+    if not seg or not products:
+        return
+    hit = sum(1 for pr in products if segment_of(pr, seg))
+    frac = hit / len(products)
+    if frac < min_frac:
+        raise SystemExit(
+            f"[{where}] SEGMENT JOIN BROKEN — only {hit}/{len(products)} products ({frac:.0%}) matched a "
+            f"segment though {len(seg)} segments exist. The _segments files are keyed differently than the "
+            f"lookup (seg_key vs cly_id). Fix uc_common.segment_of — do NOT ship 0 rows silently.")
+
+
 def load(category=None):
     CATEGORY = category or os.environ.get("GARUDA_CATEGORY", "cold-drinks-juices")
     # SINGLE SOURCE OF TRUTH: the corrected master DB is now the DEFAULT source (migration cut over

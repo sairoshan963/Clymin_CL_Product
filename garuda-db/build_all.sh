@@ -56,7 +56,10 @@ $PY garuda/src/make_db_view_page.py   >/dev/null 2>&1 && echo "  ✓ AFTER_DATAB
 $PY garuda/src/match_coverage.py      >/dev/null 2>&1 && echo "  ✓ MATCH_COVERAGE.csv (per category)"
 $PY garuda/src/make_subcat_scoreboard.py >/dev/null 2>&1 && echo "  ✓ SUBCATEGORY_SCOREBOARD.csv (DB-sourced)"
 
-echo; echo "✅ pipeline complete — DB, guards, gold gate, reconciliation, summaries all green."
+step "8/8 · Output health check (smoke alarm — fails loud on empty/inconsistent output)"
+$PY garuda/src/healthcheck.py
+
+echo; echo "✅ pipeline complete — DB, guards, gold gate, reconciliation, summaries, health check all green."
 echo
 echo "▶ NEW CATEGORY? run the edge-detector and confirm its short list, then it locks into veda + gold:"
 echo "    GARUDA_CATEGORY=<category> $PY garuda/src/new_category_review.py"

@@ -9,7 +9,7 @@ Run: GARUDA_CATEGORY=<cat> python3 uc_packsize.py  → UC_PACKSIZE_FORMAT.csv
 """
 import os, json, glob, hashlib
 from collections import defaultdict
-from uc_common import load_all, write_csv, unit_for
+from uc_common import load_all, write_csv, unit_for, load_segments, segment_of, assert_segment_coverage
 from uc_guards import rules as _rules, standards_for, thresholds_for
 
 R = _rules()
@@ -38,11 +38,8 @@ def snap(s, sub):
     if not s or not stds: return s
     b = min(stds, key=lambda t: abs(t - s)); return b if abs(b - s) / b <= SNAP_TOL else s
 
-seg = {}
-for sub in ctx["subs"]:
-    f = os.path.join(ctx["catdir"], f"_segments_{sub}.json")
-    if os.path.exists(f):
-        for c in json.load(open(f)): seg[c["id"]] = c
+seg = load_segments(ctx["catdir"], ctx["subs"])            # centralized loader (uc_common)
+assert_segment_coverage(ctx["products"], seg, "uc_packsize")   # FAIL LOUD if the join silently breaks
 
 # per (sub,seg,brand): sizes & formats offered · per (sub,seg): size/format -> brands · brand price levels
 sb_sizes = defaultdict(set); sb_formats = defaultdict(set)
@@ -52,7 +49,7 @@ brand_lv = defaultdict(list)                                        # (sub,seg,b
 brand_skus = defaultdict(int)                                       # (sub,brand) SKU count (coverage)
 
 for pr in ctx["products"]:
-    c = seg.get(pr["cly_id"])
+    c = segment_of(pr, seg)                                   # canonical join (uc_common) — seg_key/cly_id
     if not c or c.get("type") == "exclude": continue
     if not pr.get("unit_size"): continue
     prices = [d["price"] for d in pr["apps"].values() if d.get("price") and d["price"] > 0]

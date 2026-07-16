@@ -19,4 +19,5 @@ for c in $CATS; do
   done
 done
 echo
-echo "▶ next: reconcile each UC's certified-match input to the DB (Phase 3)"
+echo "━━━ SMOKE ALARM: output health check (fails loud if anything is empty/inconsistent) ━━━"
+$PY garuda/src/healthcheck.py
