@@ -42,3 +42,6 @@ step "6/6 · Engine ↔ Database reconciliation (the number, explained)"
 $PY garuda-db/reconcile_engine_db.py
 
 echo; echo "✅ pipeline complete — DB, guards, gold gate and reconciliation all green."
+echo
+echo "▶ NEW CATEGORY? run the edge-detector and confirm its short list, then it locks into veda + gold:"
+echo "    GARUDA_CATEGORY=<category> $PY garuda/src/new_category_review.py"
