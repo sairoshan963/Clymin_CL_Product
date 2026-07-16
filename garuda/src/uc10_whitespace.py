@@ -87,7 +87,8 @@ def claims_of(name, sugar):
     return cl
 
 for pr in ctx["products"]:
-    c = seg.get(pr.get("seg_key")) or seg.get(pr["cly_id"])   # content key (stable), fallback legacy ALL-N
+    c = ({"type": pr["segment_db"]} if pr.get("segment_db")   # DB source: segment on the product
+         else seg.get(pr.get("seg_key")) or seg.get(pr["cly_id"]))   # else _segments by content key / ALL-N
     if not c or c.get("type") == "exclude": continue
     apps = {a for a, d in pr["apps"].items() if d.get("price") and d["price"] > 0}
     if not apps: continue

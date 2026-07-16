@@ -24,7 +24,10 @@ def _rows(name):
 
 
 def _num(x):
-    try: return float(x) if x not in (None, "") else None
+    try:
+        if x in (None, ""): return None
+        v = float(x)
+        return int(v) if v == int(v) else v      # whole numbers as int (₹60 not ₹60.0)
     except (TypeError, ValueError): return None
 
 
@@ -34,6 +37,7 @@ def available():
 
 def load_db(category, mode="matched"):
     import json
+    from uc_common import pack_mismatch    # lazy (uc_common calls us) — used for the pack-artifact guard
     _UCFG = json.load(open(os.path.join(SC.ROOT, "garuda-veda", "usecase-config.json")))["categories"]
     if category not in _UCFG:
         raise SystemExit(f"[usecase-config] '{category}' not configured.")
@@ -50,6 +54,9 @@ def load_db(category, mode="matched"):
     obs_rows = _rows("observations.csv")
     latest = max((r["snapshot_date"] for r in obs_rows), default=SNAPSHOT_DATE)
     obs = {r["lst_id"]: r for r in obs_rows if r["snapshot_date"] == latest}
+
+    # pack_text per listing (from normalized) — needed for pack_mismatch + per-app pack columns
+    packtext = {r["lst_id"]: r.get("pack_text") for r in _rows("normalized.csv") if r.get("lst_id")}
 
     # listings by product
     lst_by_cly = {}
@@ -78,9 +85,13 @@ def load_db(category, mode="matched"):
             if plat not in apps or (price and apps[plat]["price"] is None):
                 apps[plat] = {"price": price, "mrp": mrp, "in_stock": instock}
             detail.append({"app": plat, "name": (l.get("listing_name") or "")[:55],
-                           "size": None, "mrp": mrp, "price": price})
+                           "size": packtext.get(l["lst_id"]), "mrp": mrp, "price": price})   # pack_text (was None)
+        # sugar: field check + the NAME override (unsweetened/no-added-sugar) — matches uc_common.load()
         _sr = (p.get("sugar") or "").lower()
         sugar = "sugar-free" if _sr in ("zero", "diet", "light") else "regular"
+        _dn = (p.get("display_name") or "").lower()
+        if any(k in _dn for k in ("no added sugar", "no sugar", "unsweetened", "without sugar", "sugar free", "sugar-free", "zero sugar")):
+            sugar = "sugar-free"
         products.append({
             "cly_id": p["cly_id"], "pincode": PINCODE, "city": CITY, "snapshot_date": latest,
             "subcategory": sub, "brand": brand_of.get(p["brand_id"], ""), "product": p["display_name"][:60],
@@ -88,6 +99,7 @@ def load_db(category, mode="matched"):
             "seg_key": f'{sub}|{(brand_of.get(p["brand_id"],"") or "").lower()}|{total}|{pc}|{p.get("flavour") or "regular"}|{sugar}',
             "segment_db": seg_of.get(p["segment_id"], ""),   # segment straight from the corrected DB
             "pack_size": total, "unit_size": us, "pack_count": pc, "is_multipack": pc > 1,
+            "pack_mismatch": pack_mismatch(detail),   # apps list different pack sizes → cross-app gap is a pack artifact
             "apps": apps, "detail": detail, "status": status,
         })
 

@@ -57,11 +57,14 @@ def build_sub(sub, seg):
     prods = []
     for pr in ctx["products"]:
         if pr["subcategory"] != sub: continue
-        c = seg.get(pr.get("seg_key")) or seg.get(pr["cly_id"])   # content key (stable), fallback legacy ALL-N
-        if not c or c.get("type") == "exclude": continue
+        # DB source carries the resolved segment on the product; else join _segments by content key (fallback ALL-N)
+        c = ({"type": pr["segment_db"]} if pr.get("segment_db")
+             else seg.get(pr.get("seg_key")) or seg.get(pr["cly_id"]))
+        if not c or c.get("type") in ("", "exclude"): continue
         pr["brand"] = canon_brand(pr["brand"])
         if c.get("brand"): pr["brand"] = c["brand"]
         q = pr["pack_size"]
+        if not q: continue                        # no size → can't compute ₹/unit (old loader filtered these at load)
         # PER-PRODUCT unit: a powder (grams) inside a ₹/litre drinks subcat is priced ₹/100g, not ₹/litre.
         pl, pm, pmeas, _ = unit_for_product(ctx, sub, pr.get("measure"))
         pr["_ulabel"] = pl; pr["_measure"] = pmeas
