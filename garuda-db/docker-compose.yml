@@ -2,6 +2,7 @@ services:
   garuda-db:
     image: postgres:16
     container_name: garuda-db
+    restart: unless-stopped          # auto-start on boot / after a crash; survives reboots
     environment:
       POSTGRES_USER: garuda
       POSTGRES_PASSWORD: garuda
