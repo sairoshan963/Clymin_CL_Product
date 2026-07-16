@@ -177,6 +177,8 @@ def main():
     prod_src = defaultdict(list)          # cly -> [{status, flag_reason}] (may be >1 across subcats)
     claims = defaultdict(list)            # (platform, sid, pincode) -> [{cly, price, mrp, in_stock, image, lname}]
     dropped_extras = []                   # over-grouped 'extra' listings removed (name ≠ product)
+    mem2cly = {}                          # certified match member (platform, sid) -> its master cly
+    cert_groups = []                      # certified _shown_groups (member-key lists) — link masters that are one product
 
     for mf in sorted(glob.glob(os.path.join(INTEL, "*", "*", "mapped.json"))):
         subdir = os.path.dirname(mf)
@@ -189,8 +191,11 @@ def main():
                 for r in (load(os.path.join(subdir, "normalized.json")) or [])}
         shown = set()
         for g in (load(os.path.join(subdir, "_shown_groups.json")) or []):
-            for p, sid in g:
-                shown.add((p, str(sid)))
+            gk = [(p, str(sid)) for p, sid in g]
+            for k in gk:
+                shown.add(k)
+            if len(gk) > 1:
+                cert_groups.append(gk)      # a certified cross-app match — its masters are ONE product
         d_cat.get((category, subcategory), {"category": category, "subcategory": subcategory})  # seed all subcats
 
         for m in masters:
@@ -222,6 +227,9 @@ def main():
                     confidence=m.get("confidence", ""), review_status=m.get("review_status", ""),
                     flag_reason=m.get("flag_reason", ""))
             entries = [(p, e, True) for p, e in m["matches"].items()]         # primary matches: always
+            for p, e in m["matches"].items():
+                if (p, str(e["source_id"])) in shown:
+                    mem2cly[(p, str(e["source_id"]))] = cly    # certified member → this master
             for ex in m.get("extras", []):
                 if ex.get("platform") and ex.get("source_id"):
                     entries.append((ex["platform"], ex, False))                # extras: name-gated below
@@ -241,18 +249,42 @@ def main():
                 pincode = rec.get("pincode") or "560001"
                 claims[(platform, sid, pincode)].append(dict(
                     cly=cly, price=e.get("price", ""), mrp=e.get("mrp", ""),
-                    in_stock=e.get("in_stock", ""), image=rec.get("image_url", ""), lname=lname))
+                    in_stock=e.get("in_stock", ""), image=rec.get("image_url", ""), lname=lname,
+                    # is this listing part of a CERTIFIED cross-app match in this master? (must win over name tiebreak)
+                    certified=(is_match and (platform, sid) in shown)))
 
     # ---- Phase B: merge same-identity + same-name products across subcategories (Blocker 2) ----
     def ident(c):
         p = prod_meta[c]
         return (p["brand"].lower(), core_name(p["display_name"]), p["qty_ml_or_g"],
                 p["pack_count"], p["flavour"])
-    groups = defaultdict(list)
+    # union-find over clys: union by (a) identity key and (b) certified _shown_groups membership
+    parent = {c: c for c in prod_meta}
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]; x = parent[x]
+        return x
+    def union(a, b):
+        ra, rb = find(a), find(b)
+        if ra != rb: parent[max(ra, rb)] = min(ra, rb)   # keep the smaller cly as root
+    groups_by_ident = defaultdict(list)
     for c in prod_meta:
-        groups[ident(c)].append(c)
-    remap = {c: min(cl) for cl in groups.values() for c in cl}   # every cly -> canonical (min) cly
-    merged = sum(len(cl) - 1 for cl in groups.values())
+        groups_by_ident[ident(c)].append(c)
+    for cl in groups_by_ident.values():                  # (a) same brand+name+size+pack+flavour
+        for c in cl[1:]:
+            union(cl[0], c)
+    cert_merges = 0
+    for g in cert_groups:                                # (b) certified cross-app match → same product
+        clys = [mem2cly[k] for k in g if k in mem2cly and mem2cly[k] in parent]
+        for c in clys[1:]:
+            if find(clys[0]) != find(c):
+                cert_merges += 1
+            union(clys[0], c)
+    remap = {c: find(c) for c in prod_meta}
+    merged = sum(1 for c in prod_meta if remap[c] != c)
+    members = defaultdict(list)                          # canonical cly -> all clys merged into it
+    for c in prod_meta:
+        members[remap[c]].append(c)
 
     # ---- Phase C: resolve each physical listing to ONE product by NAME match (Blocker 1) ----
     resolved, conflicts = {}, []
@@ -262,8 +294,15 @@ def main():
         canons = {c["canon"] for c in cand}
         if len(canons) == 1:
             win = cand[0]
-        else:                       # different products claim the same physical listing → name match + LOG
-            win = max(cand, key=lambda c: name_sim(c["lname"], prod_meta[c["canon"]]["display_name"]))
+        else:
+            # CERTIFIED matches win over the name tiebreak — never pull a listing OUT of a certified
+            # cross-app match to satisfy a name similarity (that split ~57 real matches into singles).
+            certified = [c for c in cand if c.get("certified")]
+            pool = certified if len({c["canon"] for c in certified}) == 1 and certified else cand
+            if len({c["canon"] for c in pool}) == 1:
+                win = pool[0]
+            else:                   # genuinely different products claim the listing → name match + LOG
+                win = max(pool, key=lambda c: name_sim(c["lname"], prod_meta[c["canon"]]["display_name"]))
             conflicts.append(dict(platform=key[0], source_id=key[1], pincode=key[2],
                                   listing_name=win["lname"], winner=win["canon"],
                                   winner_name=prod_meta[win["canon"]]["display_name"],
@@ -288,7 +327,7 @@ def main():
             return "held"
         if len({*owned.get(canon, [])}) <= 1:
             return "single"
-        srcs = [s for c in groups[ident(canon)] for s in prod_src.get(c, [])]
+        srcs = [s for c in members[canon] for s in prod_src.get(c, [])]
         if any("prices disagree" in (s["flag_reason"] or "") for s in srcs):
             return "unsure"
         if any(s["status"] == "held" for s in srcs):
@@ -302,7 +341,7 @@ def main():
         pm = prod_meta[canon]
         # a merged product inherits a segment from any sibling if the canonical lacks one
         seg_t = pm["segment_type"] or next(
-            (prod_meta[c]["segment_type"] for c in groups[ident(canon)] if prod_meta[c]["segment_type"]), "")
+            (prod_meta[c]["segment_type"] for c in members[canon] if prod_meta[c]["segment_type"]), "")
         if seg_t:
             seg_id = d_seg.get(seg_t, {"segment_type": seg_t}); seg_hit += 1
         else:
