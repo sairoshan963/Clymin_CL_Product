@@ -39,6 +39,23 @@ def _n(p):
 COLS = ["category", "subcategory", "blinkit", "instamart", "zepto", "total_listings",
         "matched_across_apps", "unsure_price_gap", "apps_with_stock", "read_this"]
 
+# per-(category, subcategory) counts from the MASTER DB (deduped PRODUCTS) — single source of truth, so
+# coverage agrees with the DB/COUNTS (was counting _shown_groups GROUPS → cross-shelf double-count).
+_DATA = os.path.join(ROOT, "garuda-db", "data")
+def _dbrows(nm):
+    p = os.path.join(_DATA, nm); return list(csv.DictReader(open(p))) if os.path.exists(p) else []
+_catof = {r["id"]: (r["category"], r["subcategory"]) for r in _dbrows("categories.csv")}
+_prodcat = {r["cly_id"]: r["category_id"] for r in _dbrows("products.csv")}
+_pstatus = {l["cly_id"]: l["status"] for l in _dbrows("listings.csv")}
+_dbcount = {}
+for _cly, _cid in _prodcat.items():
+    _cs = _catof.get(_cid)
+    if not _cs:
+        continue
+    _d = _dbcount.setdefault(_cs, {"matched": 0, "unsure": 0})
+    if _pstatus.get(_cly) in _d:
+        _d[_pstatus[_cly]] += 1
+
 for cat in CATS:
     catdir = os.path.join(ROOT, "garuda-intel", cat)
     subdirs = sorted(d for d in glob.glob(os.path.join(catdir, "*")) if os.path.isdir(d))
@@ -50,10 +67,8 @@ for cat in CATS:
         mapped = _load(os.path.join(sd, "mapped.json")) or []
         if not mapped and total == 0:
             continue
-        matched = _n(os.path.join(sd, "_shown_groups.json"))          # FINAL certified cross-app matches
-        # UNSURE = rule paired it across apps but the price gap is too large to trust → held to verify
-        unsure = sum(1 for m in mapped
-                     if m.get("n_platforms", 0) >= 2 and "prices disagree" in (m.get("flag_reason") or ""))
+        matched = _dbcount.get((cat, sub), {}).get("matched", 0)   # deduped PRODUCTS from the DB (source of truth)
+        unsure = _dbcount.get((cat, sub), {}).get("unsure", 0)
         apps_with = sum(1 for a in APPS if listings[a] > 0)
         if apps_with < 2:
             note = "single-platform shelf — no counterpart to match to (matches need a product on 2+ apps)"
@@ -69,9 +84,16 @@ for cat in CATS:
                      "apps_with_stock": apps_with, "read_this": note})
     if not rows:
         continue
+    # category TOTAL row (was only printed to console — now written into the file)
+    tot = {"category": cat, "subcategory": "═ TOTAL ═",
+           "blinkit": sum(r["blinkit"] for r in rows), "instamart": sum(r["instamart"] for r in rows),
+           "zepto": sum(r["zepto"] for r in rows), "total_listings": sum(r["total_listings"] for r in rows),
+           "matched_across_apps": sum(r["matched_across_apps"] for r in rows),
+           "unsure_price_gap": sum(r["unsure_price_gap"] for r in rows), "apps_with_stock": "",
+           "read_this": f"{sum(r['matched_across_apps'] for r in rows)} certified cross-app matches in this category"}
     out = os.path.join(catdir, "MATCH_COVERAGE.csv")
     with open(out, "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=COLS); w.writeheader(); w.writerows(rows)
+        w = csv.DictWriter(f, fieldnames=COLS); w.writeheader(); w.writerows(rows + [tot])
     tl = sum(r["total_listings"] for r in rows); mc = sum(r["matched_across_apps"] for r in rows)
     un = sum(r["unsure_price_gap"] for r in rows)
     print(f"\n═══ {cat} ═══   listings={tl}   matched(certified)={mc}   unsure(price-gap)={un}")
