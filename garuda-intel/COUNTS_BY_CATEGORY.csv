@@ -1,9 +1,9 @@
 category,subcategory,blinkit,instamart,zepto,real_total,raw_total
 biscuits,cookies,267,34,34,335,337
-biscuits,crackers-salted,72,48,27,147,167
-biscuits,cream-biscuits,116,38,32,186,201
-biscuits,digestive-biscuits,63,6,23,92,183
-biscuits,glucose-marie,35,44,21,100,102
+biscuits,crackers-salted,72,47,27,146,167
+biscuits,cream-biscuits,116,39,32,187,201
+biscuits,digestive-biscuits,64,6,24,94,183
+biscuits,glucose-marie,34,44,20,98,102
 biscuits,rusks-wafers,118,39,33,190,204
 biscuits,— category TOTAL —,671,209,170,1050,1194
 chips-namkeen,chips-wafers,393,56,42,491,516
@@ -18,26 +18,26 @@ chocolates,energy-bars,222,0,0,222,227
 chocolates,indian-sweets,240,31,32,303,305
 chocolates,— category TOTAL —,999,102,131,1232,1257
 cold-drinks-juices,coconut-water,44,39,0,83,88
-cold-drinks-juices,cold-coffee-iced-tea,171,84,23,278,267
+cold-drinks-juices,cold-coffee-iced-tea,169,83,23,275,267
 cold-drinks-juices,concentrates-syrups,95,0,0,95,106
-cold-drinks-juices,energy-drinks,235,89,32,356,350
+cold-drinks-juices,energy-drinks,235,87,30,352,350
 cold-drinks-juices,fruit-juices,292,66,32,390,387
-cold-drinks-juices,hydration-drinks,15,40,23,78,228
+cold-drinks-juices,hydration-drinks,15,42,25,82,228
 cold-drinks-juices,instant-drink-mixes,3,42,32,77,68
 cold-drinks-juices,kombucha-iced-tea,0,110,0,110,112
 cold-drinks-juices,mango-drinks,14,34,0,48,103
-cold-drinks-juices,milk-based-drinks,0,58,0,58,77
+cold-drinks-juices,milk-based-drinks,0,59,0,59,77
 cold-drinks-juices,plant-milk,84,0,27,111,111
 cold-drinks-juices,soda-mixers,199,76,28,303,453
-cold-drinks-juices,soft-drinks,320,39,37,396,397
-cold-drinks-juices,water-ice-cubes,43,51,18,112,155
-cold-drinks-juices,— category TOTAL —,1515,728,252,2495,2902
+cold-drinks-juices,soft-drinks,320,38,37,395,397
+cold-drinks-juices,water-ice-cubes,43,52,18,113,155
+cold-drinks-juices,— category TOTAL —,1513,728,252,2493,2902
 oil-ghee,cooking-oil,223,199,60,482,482
 oil-ghee,ghee,162,40,32,234,234
 oil-ghee,— category TOTAL —,385,239,92,716,716
 tea-coffee,adult-nutrition,0,31,32,63,63
 tea-coffee,coffee,234,35,32,301,303
-tea-coffee,cold-coffee-iced-tea-rtd,10,9,16,35,296
+tea-coffee,cold-coffee-iced-tea-rtd,12,9,16,37,296
 tea-coffee,drink-mixes,0,19,0,19,35
 tea-coffee,filter-ground-coffee,0,35,0,35,35
 tea-coffee,green-herbal-tea,71,19,30,120,147
@@ -46,5 +46,5 @@ tea-coffee,hot-chocolate,12,0,0,12,13
 tea-coffee,milk-drinks,116,60,0,176,204
 tea-coffee,premixes,10,26,0,36,105
 tea-coffee,tea,154,33,36,223,226
-tea-coffee,— category TOTAL —,649,267,146,1062,1474
+tea-coffee,— category TOTAL —,651,267,146,1064,1474
 ALL CATEGORIES,═ GRAND TOTAL ═,5058,1607,929,7594,8819

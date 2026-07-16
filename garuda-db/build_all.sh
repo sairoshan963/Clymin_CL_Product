@@ -54,6 +54,7 @@ $PY garuda/src/make_db_view_page.py   >/dev/null 2>&1 && echo "  ✓ AFTER_DATAB
 # category's actual certified set. (Global _shown_groups scoreboards stay excluded — they aggregate to the
 # pre-fix 587 until the 5 original categories are re-certified.)
 $PY garuda/src/match_coverage.py      >/dev/null 2>&1 && echo "  ✓ MATCH_COVERAGE.csv (per category)"
+$PY garuda/src/make_subcat_scoreboard.py >/dev/null 2>&1 && echo "  ✓ SUBCATEGORY_SCOREBOARD.csv (DB-sourced)"
 
 echo; echo "✅ pipeline complete — DB, guards, gold gate, reconciliation, summaries all green."
 echo

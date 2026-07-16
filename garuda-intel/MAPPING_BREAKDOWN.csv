@@ -7,9 +7,10 @@ matched_groups,count of certified cross-app products (each = 2-3 listings)
 note,single + matched + unsure + other_held = total
 
 category,total,single,matched,unsure,other_held,matched_groups
-biscuits,1194,1016,144,14,20,70
-chips-namkeen,1276,1114,92,4,66,46
-chocolates,1257,1135,85,14,23,42
-cold-drinks-juices,2902,2148,640,20,94,306
-tea-coffee,1474,1130,273,19,52,123
-ALL CATEGORIES,8103,6543,1234,71,255,587
+biscuits,1194,1061,132,0,1,64
+chips-namkeen,1276,1206,66,1,3,33
+chocolates,1257,1172,77,0,8,38
+cold-drinks-juices,2902,2327,530,0,45,256
+oil-ghee,716,504,188,2,22,87
+tea-coffee,1474,1218,229,8,19,103
+ALL CATEGORIES,8819,7488,1222,11,98,581

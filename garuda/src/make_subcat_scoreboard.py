@@ -38,28 +38,39 @@ def accuracy(sub, d):
     rec = f"{TP/(TP+FN)*100:.0f}%" if (TP + FN) else ""
     return (prec, rec)
 
+# COUNTS sourced from the MASTER DB (deduped PRODUCTS) — the single source of truth — so this scoreboard
+# matches the DB exactly. (Was counting _shown_groups GROUPS, which double-counts cross-shelf listings →
+# the stale 581 vs the DB's real product count. Precision/recall below stays gold-based, a separate metric.)
+_DATA = os.path.join(SC.ROOT, "garuda-db", "data")
+def _db(nm):
+    p = os.path.join(_DATA, nm); return list(csv.DictReader(open(p))) if os.path.exists(p) else []
+_catof = {r["id"]: (r["category"], r["subcategory"]) for r in _db("categories.csv")}
+_platof = {r["id"]: r["platform"] for r in _db("platforms.csv")}
+_prodcat = {r["cly_id"]: r["category_id"] for r in _db("products.csv")}
+_real, _status = {}, {}
+for _l in _db("listings.csv"):
+    _cs = _catof.get(_prodcat.get(_l["cly_id"], ""))
+    if _cs:
+        _real[(_cs[0], _cs[1], _platof.get(_l["platform_id"], ""))] = _real.get((_cs[0], _cs[1], _platof.get(_l["platform_id"], "")), 0) + 1
+    _status[_l["cly_id"]] = _l["status"]
+_buckets = {}
+for _cly, _cid in _prodcat.items():
+    _cs = _catof.get(_cid)
+    if not _cs: continue
+    _b = _buckets.setdefault(_cs, {"matched": 0, "single": 0, "held": 0, "unsure": 0})
+    if _status.get(_cly) in _b: _b[_status[_cly]] += 1
+
 rows = []
 for cat in cats:
     for sub in sorted(s for s, v in SC.CONFIG.items() if v.get("category") == cat):
         d = SC.out_dir(sub)
-        bl, ins, ze = (n(os.path.join(d, f"{a}_clean.json")) for a in APPS)
+        bl, ins, ze = (_real.get((cat, sub, a), 0) for a in APPS)
         total = bl + ins + ze
         if total == 0: continue
-        masters = load(os.path.join(d, "mapped.json"))
-        shown = set()
-        for g in load(os.path.join(d, "_shown_groups.json")):
-            for p, sid in g: shown.add((p, str(sid)))
-        matched = n(os.path.join(d, "_shown_groups.json"))
-        unsure = other = single = 0
-        for m in masters:
-            items = [(p, str(e["source_id"])) for p, e in m["matches"].items()]
-            if m.get("n_platforms", 0) == 1: single += 1
-            elif all(it in shown for it in items): continue
-            elif "prices disagree" in (m.get("flag_reason") or ""): unsure += 1
-            else: other += 1
+        b = _buckets.get((cat, sub), {"matched": 0, "single": 0, "held": 0, "unsure": 0})
         prec, rec = accuracy(sub, d)
         rows.append(dict(category=cat, subcategory=sub, blinkit=bl, instamart=ins, zepto=ze, total=total,
-                         matched=matched, unsure=unsure, other_held=other, single=single,
+                         matched=b["matched"], unsure=b["unsure"], other_held=b["held"], single=b["single"],
                          precision=prec, recall=rec, gold_set=("yes" if prec or rec else "no")))
 
 out = os.path.join(SC.ROOT, "garuda-intel", "SUBCATEGORY_SCOREBOARD.csv")

@@ -113,7 +113,7 @@ LST-BL-000099,CLY0002610,1,622384,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-000100,CLY0002406~1,1,500521,560001,https://cdn.grofers.com/da/cms-assets/cms/product/eeff87fd-3fd5-433f-b5f0-a2b3a793353e.png,let s try oats seeds cookies,single
 LST-IN-000010,CLY0002316,2,Z0ZC6DOMC8,560001,NI_CATALOG/IMAGES/CIW/2026/5/8/a8d9b500-aedb-4ee2-b4b0-0023ed3f9af1_105781_1.png,aroma almond biscotti,single
 LST-IN-000011,CLY0002386,2,9S8FLLLZPZ,560001,NI_CATALOG/IMAGES/CIW/2025/9/23/db69a257-b287-4f9c-81e7-fc0b57ac40a6_828_1.png,hide seek parle chocolate chip cookies,single
-LST-ZE-000004,CLY0002385,3,0adf6a33-9a95-5805-afb0-e0ddff6e7a4a,560001,cms/product_variant/43069615-bcc3-4421-8e1a-3e99f169a52e.jpeg,parle hide seek choco chip cookies,matched
+LST-ZE-000004,CLY0002493,3,0adf6a33-9a95-5805-afb0-e0ddff6e7a4a,560001,cms/product_variant/43069615-bcc3-4421-8e1a-3e99f169a52e.jpeg,parle hide seek choco chip cookies,single
 LST-BL-000101,CLY0002548,1,701918,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771693768680-126.png,sunfeast baked creations crunchy fruit nut cookies,single
 LST-IN-000012,CLY0002562,2,H14JCRCU1X,560001,NI_CATALOG/IMAGES/CIW/2024/8/15/8583a53a-c51c-4d11-8531-1e6ff95f2937_446_1.png,sunfeast mom s magic cashew almond biscuits,single
 LST-BL-000102,CLY0002557,1,11173,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781858663943-68.png,sunfeast mom s magic cashew almond cookies,single
@@ -336,16 +336,16 @@ LST-ZE-000032,CLY0002447,3,76e15c2e-fcc0-520f-93cf-0698f1984b15,560001,cms/produ
 LST-ZE-000033,CLY0002448,3,012482ea-eff1-598d-a4d6-953b72f563b3,560001,cms/product_variant/3d13c52e-6b41-4550-8064-9aa42dbeb5e5.jpeg,open secret zero maida white chocolate protein cookies,single
 LST-ZE-000034,CLY0002449,3,77ec6efa-f081-54ce-8fe1-ca032a0b2eee,560001,cms/product_variant/f274a842-bcac-45ea-bd66-383091229754.jpeg,open secret zero maida chocolate almond cookies,single
 LST-BL-000270,CLY0002529,1,653538,560001,https://cdn.grofers.com/da/cms-assets/cms/product/e730afb2-3aa7-434f-bd56-1a765084b4e5.png,satvikveda millet jaggery assorted cookies biscuits,single
-LST-IN-000034,CLY0003296,2,FUDNR43TP3,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/403e1e43-b798-4063-85da-aa44a3325956_7GCL9CKYG8_MN_17122025.png,parle krackjack,matched
-LST-ZE-000035,CLY0003296,3,0e6b914c-74da-5eb9-992d-6b621e00a2a4,560001,cms/product_variant/dd66dc50-b81e-4d9c-9cb3-4c91937f4ad3.jpg,parle krackjack sweet and salty biscuits,matched
-LST-IN-000035,CLY0003307,2,FV44J7DH5O,560001,NI_CATALOG/IMAGES/CIW/2026/6/1/0df57637-10dc-4899-b66e-5c6f46276215_98284_1.png,parle monaco classic,matched
-LST-ZE-000036,CLY0003307,3,b5637384-615f-5a85-a70c-4c5b768e0b82,560001,cms/product_variant/34a64a80-0218-460d-a138-52b6a6640d6f.jpg,parle monaco classic salty biscuits,matched
-LST-IN-000036,CLY0003305,2,Y82OUL7RPM,560001,NI_CATALOG/IMAGES/CIW/2026/6/1/ca7a5e68-605c-4a73-bc55-f75bd17f2a1b_2780_1.png,parle monaco classic salty biscuits,matched
-LST-ZE-000037,CLY0003305,3,7147eb0f-ef61-53a0-ac4b-03c5648efc37,560001,cms/product_variant/638a3ab7-4f0c-415b-a51d-68e70c3ea9c0.jpg,parle monaco classic salty biscuits,matched
+LST-IN-000034,CLY0003326,2,FUDNR43TP3,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/403e1e43-b798-4063-85da-aa44a3325956_7GCL9CKYG8_MN_17122025.png,parle krackjack,matched
+LST-ZE-000035,CLY0003326,3,0e6b914c-74da-5eb9-992d-6b621e00a2a4,560001,cms/product_variant/dd66dc50-b81e-4d9c-9cb3-4c91937f4ad3.jpg,parle krackjack sweet and salty biscuits,matched
+LST-IN-000035,CLY0003325,2,FV44J7DH5O,560001,NI_CATALOG/IMAGES/CIW/2026/6/1/0df57637-10dc-4899-b66e-5c6f46276215_98284_1.png,parle monaco classic,matched
+LST-ZE-000036,CLY0003325,3,b5637384-615f-5a85-a70c-4c5b768e0b82,560001,cms/product_variant/34a64a80-0218-460d-a138-52b6a6640d6f.jpg,parle monaco classic salty biscuits,matched
+LST-IN-000036,CLY0003322,2,Y82OUL7RPM,560001,NI_CATALOG/IMAGES/CIW/2026/6/1/ca7a5e68-605c-4a73-bc55-f75bd17f2a1b_2780_1.png,parle monaco classic salty biscuits,matched
+LST-ZE-000037,CLY0003322,3,7147eb0f-ef61-53a0-ac4b-03c5648efc37,560001,cms/product_variant/638a3ab7-4f0c-415b-a51d-68e70c3ea9c0.jpg,parle monaco classic salty biscuits,matched
 LST-BL-000271,CLY0003319,1,531481,560001,https://cdn.grofers.com/da/cms-assets/cms/product/6ee84693-0caa-42d5-a73a-aa30f3541f8d.png,parle monaco piri piri biscuit,single
 LST-ZE-000040,CLY0003319~1,3,4246ff87-a33d-571e-9126-cbff4d5ad1b2,560001,cms/product_variant/dc24c599-dcc1-4576-a929-18790c3c1ff4.jpg,monaco parle piri piri,single
-LST-IN-000038,CLY0003248,2,B7835198TQ,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/cd449a5f-cffd-42b0-acca-ec87881ef76a_IV48FFMPYP_MN_17122025.png,britannia 5050 maska chaska biscuits,matched
-LST-ZE-000041,CLY0003248,3,af659243-3d8c-55b9-90c4-438fac0bcee2,560001,cms/product_variant/37f0b762-9d62-4d29-81e5-4e3294bb0271.jpeg,britannia 5050 maska chaska biscuit,matched
+LST-IN-000038,CLY0003263,2,B7835198TQ,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/cd449a5f-cffd-42b0-acca-ec87881ef76a_IV48FFMPYP_MN_17122025.png,britannia 5050 maska chaska biscuits,matched
+LST-ZE-000041,CLY0003263,3,af659243-3d8c-55b9-90c4-438fac0bcee2,560001,cms/product_variant/37f0b762-9d62-4d29-81e5-4e3294bb0271.jpeg,britannia 5050 maska chaska biscuit,matched
 LST-IN-000039,CLY0003260,2,Q1K8BUAK7A,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/eed7686e-5a22-4f91-b00b-93efbe0908a2_2J18HB6TAJ_MN_17122025.png,britannia nutrichoice sugar free cracker,matched
 LST-ZE-000042,CLY0003260,3,ada6b7a8-7da1-5830-b36f-9d85d5a48fb4,560001,cms/product_variant/6f3fb8c4-954d-4584-9c76-72ab9dfd6b0e.jpeg,britannia nutrichoice sugar free plain crackers,matched
 LST-BL-000273,CLY0003225,1,100496,560001,https://cdn.grofers.com/da/cms-assets/cms/product/72c221af-4b1a-4434-8d46-7f26aed8581b.png,bisk farm chatpata spicy biscuit,unsure
@@ -362,23 +362,23 @@ LST-BL-000279,CLY0003218,1,373966,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-IN-000045,CLY0003218,2,H7DPOF9XRB,560001,NI_CATALOG/IMAGES/CIW/2025/7/30/641f8c86-74ed-4290-8c94-63828e1c4fa3_7746_1.png,bisk farm biscuits googly,matched
 LST-BL-000280,CLY0007192,1,700196,560001,https://cdn.grofers.com/da/cms-assets/cms/product/ae3fd049-8cc7-4dbd-9eee-5152ad099c78.png,dukes ticktime spanish tomato crackers biscuits,matched
 LST-ZE-000044,CLY0007192,3,147b9e01-c374-5d14-9223-7986b0d0a61c,560001,cms/product_variant/bec03c06-b95f-4bd1-8166-bacf954e5e20.jpeg,dukes ticktime spanish tomato chips flavoured cracker biscuits,matched
-LST-BL-000281,CLY0003296,1,427131,560001,https://cdn.grofers.com/da/cms-assets/cms/product/5ba8ebe2-334e-4256-b44a-daa7feb2fa11.png,parle krackjack original sweet salty biscuits 700 g,matched
+LST-BL-000281,CLY0003296,1,427131,560001,https://cdn.grofers.com/da/cms-assets/cms/product/5ba8ebe2-334e-4256-b44a-daa7feb2fa11.png,parle krackjack original sweet salty biscuits 700 g,single
 LST-BL-000282,CLY0003297,1,488648,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778220050094-2785.png,parle krackjack original sweet salty biscuits 700 g pack of 2,single
-LST-BL-000283,CLY0003307,1,427133,560001,https://cdn.grofers.com/da/cms-assets/cms/product/f7d3396c-4e85-403b-b543-ded4191030e6.png,parle monaco classic regular biscuit,matched
+LST-BL-000283,CLY0003307,1,427133,560001,https://cdn.grofers.com/da/cms-assets/cms/product/f7d3396c-4e85-403b-b543-ded4191030e6.png,parle monaco classic regular biscuit,single
 LST-BL-000284,CLY0003308,1,488647,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778220050094-2778.png,parle monaco classic regular biscuit pack of 2,single
 LST-BL-000285,CLY0003324,1,499917,560001,https://cdn.grofers.com/da/cms-assets/cms/product/3ad86f59-b3b1-4211-a0d8-8b58b98c9e68.png,parle 20 20 nice sugar sprinkled coconut biscuit,single
-LST-BL-000286,CLY0003305,1,396110,560001,https://cdn.grofers.com/da/cms-assets/cms/product/076a68ed-2079-4c81-b8cb-5ab814e98af1.png,parle monaco classic regular biscuit,matched
+LST-BL-000286,CLY0003305,1,396110,560001,https://cdn.grofers.com/da/cms-assets/cms/product/076a68ed-2079-4c81-b8cb-5ab814e98af1.png,parle monaco classic regular biscuit,single
 LST-BL-000287,CLY0003306,1,405895,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778220054761-1469.png,parle monaco classic regular biscuit pack of 2,single
 LST-IN-000047,CLY0003323,2,J52ZSY7GR7,560001,NI_CATALOG/IMAGES/CIW/2025/2/19/f7784820-11cd-497e-847c-7bebdcb24586_2780_1.png,parle monaco classic salty biscuits,single
-LST-BL-000288,CLY0003294,1,396109,560001,https://cdn.grofers.com/da/cms-assets/cms/product/8312f3c2-fc98-4b34-9cd2-2f1e98ede361.png,parle krackjack original sweet salty biscuits,matched
+LST-BL-000288,CLY0003294,1,396109,560001,https://cdn.grofers.com/da/cms-assets/cms/product/8312f3c2-fc98-4b34-9cd2-2f1e98ede361.png,parle krackjack original sweet salty biscuits,single
 LST-BL-000289,CLY0003295,1,405897,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778220054761-1485.png,parle krackjack original sweet salty biscuits pack of 2,single
 LST-IN-000048,CLY0003321,2,SCLISSMGGQ,560001,NI_CATALOG/IMAGES/CIW/2025/9/20/cf3f5f37-2052-444c-a754-4459bb2c90e9_2774_1.png,parle krack jack sweet salty crackers,single
-LST-IN-000037,CLY0003294,2,TLI6Q8OKU0,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/217025a6-4f95-4c4d-886c-073cdc9bb8ac_89LKZ7QJF7_MN_17122025.png,parle krack jack sweet salty crackers,matched
-LST-ZE-000038,CLY0003294,3,b5aebf8d-5b48-54fe-a68c-02230bdab51e,560001,cms/product_variant/8c4d0858-c28e-40bd-9f33-e9ccd9fc3fea.jpg,parle krackjack sweet and salty biscuits,matched
+LST-IN-000037,CLY0003320,2,TLI6Q8OKU0,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/217025a6-4f95-4c4d-886c-073cdc9bb8ac_89LKZ7QJF7_MN_17122025.png,parle krack jack sweet salty crackers,matched
+LST-ZE-000038,CLY0003320,3,b5aebf8d-5b48-54fe-a68c-02230bdab51e,560001,cms/product_variant/8c4d0858-c28e-40bd-9f33-e9ccd9fc3fea.jpg,parle krackjack sweet and salty biscuits,matched
 LST-BL-000290,CLY0003304,1,447613,560001,https://cdn.grofers.com/da/cms-assets/cms/product/a9d1334c-dcda-423f-b652-e7ac48e386a5.png,parle monaco pizza flavour biscuit,single
 LST-ZE-000039,CLY0003319~2,3,5fb528c7-5be8-5868-8c97-33b02e264db0,560001,cms/product_variant/94d4b227-b3f2-47f2-86fe-5e981a2b3142.jpg,parle monaco pizza,single
 LST-BL-000291,CLY0003293,1,447615,560001,https://cdn.grofers.com/da/cms-assets/cms/product/c1621eb2-484f-40d4-b49f-d72163af958f.png,parle krackjack butter masala biscuit,single
-LST-BL-000292,CLY0003248,1,427122,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775226565260-57.png,britannia 50 50 maska chaska biscuits,matched
+LST-BL-000292,CLY0003248,1,427122,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775226565260-57.png,britannia 50 50 maska chaska biscuits,single
 LST-BL-000293,CLY0003302,1,11048,560001,https://cdn.grofers.com/da/cms-assets/cms/product/03966fb6-ef05-47af-8ee1-a3e8fe863b1e.png,parle monaco cheeslings classic biscuit,single
 LST-BL-000294,CLY0003303,1,405894,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778220054761-1462.png,parle monaco cheeslings classic biscuit pack of 2,single
 LST-BL-000295,CLY0003236,1,388676,560001,https://cdn.grofers.com/da/cms-assets/cms/product/a692b24f-affe-40c0-981e-4050faeaee17.png,bisk farm sugar free marie biscuits,single
@@ -419,10 +419,10 @@ LST-IN-000065,CLY0003223,2,ZDIDGCWJFX,560001,NI_CATALOG/IMAGES/CIW/2025/6/24/d61
 LST-IN-000066,CLY0003219,2,9ULX1MU1KX,560001,NI_CATALOG/IMAGES/CIW/2025/7/30/641f8c86-74ed-4290-8c94-63828e1c4fa3_7746_1.png,bisk farm biscuits googly,single
 LST-IN-000067,CLY0003220,2,Z3ZPVR3HXH,560001,NI_CATALOG/IMAGES/CIW/2025/7/30/641f8c86-74ed-4290-8c94-63828e1c4fa3_7746_1.png,bisk farm biscuits googly,single
 LST-ZE-000049,CLY0003241,3,74735a4f-e636-5574-a01a-5f2899afb628,560001,cms/product_variant/3ee34f98-5988-4ebd-bdfb-bc1b67262d75.jpeg,biskfarm googly,single
-LST-BL-000307,CLY0003292,1,11107,560001,https://cdn.grofers.com/da/cms-assets/cms/product/f081fcc4-f03a-46a0-b3ff-99a5dbaba029.png,parle krackjack crackers sweet salty biscuits,matched
-LST-IN-000046,CLY0003292,2,WFOY42KC5F,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/23dd359d-f715-4b8e-b04e-005c920ce118_5B2P55K9EZ_MN_17122025.png,parle krack jack sweet salty crackers,matched
+LST-BL-000307,CLY0003292,1,11107,560001,https://cdn.grofers.com/da/cms-assets/cms/product/f081fcc4-f03a-46a0-b3ff-99a5dbaba029.png,parle krackjack crackers sweet salty biscuits,single
+LST-IN-000046,CLY0003311,2,WFOY42KC5F,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/23dd359d-f715-4b8e-b04e-005c920ce118_5B2P55K9EZ_MN_17122025.png,parle krack jack sweet salty crackers,matched
 LST-IN-000068,CLY0003312,2,09F7K2KY7O,560001,NI_CATALOG/IMAGES/CIW/2025/6/24/1841085b-4632-4764-8f3c-4f84730fdf47_194_1.png,parle krack jack sweet salty crackers,single
-LST-ZE-000043,CLY0003292,3,527b554f-1dda-5b67-acbb-c7c5ef3243f4,560001,cms/product_variant/58338549-e3b4-4c7b-b1a9-c31fb3ca384b.jpg,parle krackjack sweet and salty biscuits,matched
+LST-ZE-000043,CLY0003311,3,527b554f-1dda-5b67-acbb-c7c5ef3243f4,560001,cms/product_variant/58338549-e3b4-4c7b-b1a9-c31fb3ca384b.jpg,parle krackjack sweet and salty biscuits,matched
 LST-BL-000308,CLY0003254,1,19469,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780033780141-17.png,britannia nice time coconut biscuit,single
 LST-BL-000309,CLY0003287,1,488605,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777436686892-13869.png,orion light tasty o rice crackers pack of 2,single
 LST-BL-000310,CLY0003288,1,578854,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778652879489-5204.png,orion light tasty o rice crackers pack of 3,single
@@ -438,7 +438,7 @@ LST-BL-000318,CLY0003299,1,407747,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-000319,CLY0003268,1,110018,560001,https://cdn.grofers.com/da/cms-assets/cms/product/1b8c936d-d8ca-4be7-b83a-b952f95401e2.jpg,dukes masala nibbles biscuit,single
 LST-IN-000070,CLY0007177,2,ZDOFIX46JM,560001,hxietczadxfcbhlyc06m,malkist cheese flavoured cracker biscuits,single
 LST-IN-000071,CLY0007176,2,VNYSCAJ8XV,560001,NI_CATALOG/IMAGES/CIW/2026/4/14/22763869-716e-40cc-9eaa-92101adda7cd_15809_1.png,malkist cheese flavoured cracker biscuits,matched
-LST-IN-000072,CLY0003280,2,GUIKKSAX7S,560001,NI_CATALOG/IMAGES/CIW/2026/4/14/c8be422f-d72c-4084-b330-614e301d18b7_15810_1.png,malkist chocolate flavoured cracker biscuits,single
+LST-IN-000072,CLY0002695,2,GUIKKSAX7S,560001,NI_CATALOG/IMAGES/CIW/2026/4/14/c8be422f-d72c-4084-b330-614e301d18b7_15810_1.png,malkist chocolate flavoured cracker biscuits,matched
 LST-IN-000073,CLY0003310,2,F8JNON5YJI,560001,NI_CATALOG/IMAGES/CIW/2025/9/23/d6477e2a-dd70-40d6-a842-6488c6cdee39_312_1.png,parle monaco classic cheeslings,single
 LST-IN-000074,CLY0003309,2,8Y5TDZVDW9,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/9bf826a9-03b4-4f25-a98d-27662ab20f55_3DF6X11W6F_MN_17122025.png,parle monaco classic cheeslings,single
 LST-ZE-000050,CLY0003259,3,ef897048-4619-5c0d-8db1-21fdb4b8dcda,560001,cms/product_variant/1689efb5-9461-4760-90dc-234c3688c888.jpeg,britannia 5050 caramel dipped sandwich biscuit,single
@@ -497,16 +497,16 @@ LST-ZE-000061,CLY0007205,3,9d9049a5-f14b-577a-ac18-6787e0031c3f,560001,cms/produ
 LST-BL-000352,CLY0002650,1,537985,560001,https://cdn.grofers.com/da/cms-assets/cms/product/69b5250a-1214-4065-be7b-a899fe82d96b.png,britannia treat orange creme biscuits,matched
 LST-IN-000085,CLY0002650,2,PAMBBD0N7X,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/5db5d790-0dad-4ec1-9029-d972e9f51d60_ZAHN624ZZL_MN_17122025.png,britannia treat orange creme sandwich biscuits,matched
 LST-IN-000086,CLY0002550,2,WOJ6SNH3NW,560001,NI_CATALOG/IMAGES/ciw/2026/4/22/70cccc77-67cf-432a-9c3f-2d183355e6b0_9H543QHMSY_1_3ba32a17-225f-40d8-b372-88a6a2660497.png,sunfeast dark fantasy choco fills,matched
-LST-IN-000087,CLY0002625,2,4SIVQK5IY4,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/7d5c602a-36ee-4480-a75c-870945e64676_7Z66YMCLXN_MN_17122025.png,britannia milk bikis sandwich biscuits,matched
-LST-ZE-000064,CLY0002625,3,feb1b18e-b37b-52d9-aac3-a53fdcf40007,560001,cms/product_variant/af7e9857-610b-47fb-bbca-defc45ddba49.jpeg,britannia milk bikis biscuits,matched
+LST-IN-000087,CLY0002647,2,4SIVQK5IY4,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/7d5c602a-36ee-4480-a75c-870945e64676_7Z66YMCLXN_MN_17122025.png,britannia milk bikis sandwich biscuits,matched
+LST-ZE-000064,CLY0002647,3,feb1b18e-b37b-52d9-aac3-a53fdcf40007,560001,cms/product_variant/af7e9857-610b-47fb-bbca-defc45ddba49.jpeg,britannia milk bikis biscuits,matched
 LST-BL-000355,CLY0007176,1,482112,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776059695367-23.png,malkist cheese flavoured cracker biscuit family pack,matched
-LST-BL-000354,CLY0002695,1,481758,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776059695367-13.png,malkist double chocolatey cracker biscuit,single
+LST-BL-000354,CLY0002695,1,481758,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776059695367-13.png,malkist double chocolatey cracker biscuit,matched
 LST-BL-000359,CLY0002787,1,512,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776224489956-598.png,sunfeast dark fantasy vanilla sandwich cr me biscuits,matched
 LST-IN-000088,CLY0002787,2,XIIZV708DI,560001,NI_CATALOG/IMAGES/ciw/2026/4/17/160279c1-54ba-4835-b1ef-857db6250f3d_82828_1_MN_c5106492-0c40-4e1b-9c3d-e204156df59f.jpg,sandwich vanilla creme biscuit by sunfeast dark fantasy,matched
 LST-BL-000360,CLY0002786,1,247227,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776224489956-620.png,sunfeast dark fantasy chocolate sandwich cream biscuits,matched
 LST-IN-000089,CLY0002786,2,J0CI1B3BHG,560001,NI_CATALOG/IMAGES/ciw/2026/4/17/fb13e1c2-0ab3-4275-953e-42c562bf93c3_970_1_MN_d7757033-c412-4a52-8e86-56e33a0c109c.jpg,sunfeast dark fantasy chocolate sandwich cream biscuits,matched
-LST-IN-000090,CLY0002632,2,N956HSWJKA,560001,NI_CATALOG/IMAGES/CIW/2025/12/20/c6076421-99a3-4b3e-a63f-049c4e0b2b2b_62200_1.png,britannia pure magic choco stars,unsure
-LST-ZE-000068,CLY0002632,3,acf7861b-c75c-56b7-a436-9e8afdd33ab7,560001,cms/product_variant/48282492-b2fb-4225-bd6c-fb0a1c36e9e6.jpeg,britannia pure magic choco stars,unsure
+LST-IN-000090,CLY0002653,2,N956HSWJKA,560001,NI_CATALOG/IMAGES/CIW/2025/12/20/c6076421-99a3-4b3e-a63f-049c4e0b2b2b_62200_1.png,britannia pure magic choco stars,unsure
+LST-ZE-000068,CLY0002653,3,acf7861b-c75c-56b7-a436-9e8afdd33ab7,560001,cms/product_variant/48282492-b2fb-4225-bd6c-fb0a1c36e9e6.jpeg,britannia pure magic choco stars,unsure
 LST-IN-000091,CLY0002780~1,2,IBD9ORFLTB,560001,NI_CATALOG/IMAGES/CIW/2026/4/10/fa6189e8-97cd-4329-8483-c67fdea3f1aa_737_1.png,sunfeast dark fantasy choco fills,single
 LST-BL-000361,CLY0002780~2,1,449054,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776224489956-681.png,sunfeast dark fantasy choco nut fills cookies,single
 LST-BL-000363,CLY0002704,1,753425,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770791076988-189.png,meiji yan yan hazelnut cocoa biscuit sticks,matched
@@ -532,13 +532,13 @@ LST-BL-000378,CLY0002765,1,545640,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-000379,CLY0002757,1,627623,560001,https://cdn.grofers.com/da/cms-assets/cms/product/bd2f0a5b-a4b7-489f-b935-785b7ac3212a.png,parle fab jam in assorted biscuit,single
 LST-BL-000380,CLY0002736,1,791501,560001,https://cdn.grofers.com/da/cms-assets/cms/product/42e2ed362dca46969fe3ec775888f5fc.png,oreo bts korean sweet pancake flavour cream biscuits,single
 LST-BL-000381,CLY0002629,1,606108,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775457726381-323.png,britannia pure magic choco stars biscuit,single
-LST-BL-000353,CLY0002662,1,382396,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781753420362-653.png,oreo vanilla sandwich cream biscuits family pack,matched
+LST-BL-000353,CLY0002734,1,382396,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781753420362-653.png,oreo vanilla sandwich cream biscuits family pack,matched
 LST-BL-000382,CLY0002733,1,402488,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781753420362-656.png,oreo chocolate flavour cr me sandwich cream biscuits family pack,single
 LST-BL-000383,CLY0002735,1,429703,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-14773.png,oreo chocolate flavour cr me sandwich cream biscuits family pack pack of 2,single
 LST-IN-000093,CLY0002664,2,YPOH4OS1MY,560001,NI_CATALOG/IMAGES/CIW/2025/9/21/3cf32753-8a9f-45e9-a103-f8bf1559c34d_16439_1.png,cadbury oreo vanilla creme family pack biscuit,single
-LST-IN-000094,CLY0002662,2,LMWKFA917I,560001,NI_CATALOG/IMAGES/ciw/2026/6/19/22e15146-541e-4949-98ce-cf3bc4253263_mn_bg_removed_AL7_6b0a418d-8fff-4e80-a7df-dbbe6b5be2b1.png,cadbury oreo vanilla flavour cr me sandwich biscuit family pack,matched
+LST-IN-000094,CLY0002662,2,LMWKFA917I,560001,NI_CATALOG/IMAGES/ciw/2026/6/19/22e15146-541e-4949-98ce-cf3bc4253263_mn_bg_removed_AL7_6b0a418d-8fff-4e80-a7df-dbbe6b5be2b1.png,cadbury oreo vanilla flavour cr me sandwich biscuit family pack,single
 LST-IN-000095,CLY0002663,2,T3HWBCSIIW,560001,NI_CATALOG/IMAGES/CIW/2025/9/21/3cf32753-8a9f-45e9-a103-f8bf1559c34d_16439_1.png,cadbury oreo vanilla flavour cr me sandwich biscuit family pack,single
-LST-ZE-000063,CLY0002662,3,1ff7d3bd-8293-5c75-971e-480b548d67d0,560001,cms/product_variant/e47228f1-bf58-482e-9d1c-29d33af8afab.jpg,cadbury oreo vanilla flavour creme sandwich biscuit family pack,matched
+LST-ZE-000063,CLY0002734,3,1ff7d3bd-8293-5c75-971e-480b548d67d0,560001,cms/product_variant/e47228f1-bf58-482e-9d1c-29d33af8afab.jpg,cadbury oreo vanilla flavour creme sandwich biscuit family pack,matched
 LST-BL-000384,CLY0002680,1,409536,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776829632782-10.png,hide seek black bourbon biscuits choco creme sandwich,single
 LST-BL-000385,CLY0002682,1,482445,560001,https://cdn.grofers.com/da/cms-assets/cms/product/889d9d1e-0c24-4225-9c7e-a901421d4e21.png,hide seek black bourbon biscuits choco creme sandwich pack of 2,single
 LST-BL-000386,CLY0002681,1,409537,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776829632782-12.png,hide seek black bourbon biscuits vanilla creme sandwich,single
@@ -551,7 +551,7 @@ LST-BL-000391,CLY0002774,1,482455,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-000392,CLY0002771,1,440083,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776224489956-657.png,sunfeast dark fantasy chocolate sandwich cream biscuits,single
 LST-BL-000393,CLY0002773,1,482456,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-6613.png,sunfeast dark fantasy chocolate sandwich cream biscuits pack of 2,single
 LST-BL-000394,CLY0002679,1,409538,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776829632782-14.png,hide seek choco rolls cream biscuits,single
-LST-BL-000395,CLY0002625,1,11170,560001,https://cdn.grofers.com/da/cms-assets/cms/product/c86d970d-068d-4949-a1de-df3f379d973e.png,britannia milk bikis milky sandwich creme biscuits,matched
+LST-BL-000395,CLY0002625,1,11170,560001,https://cdn.grofers.com/da/cms-assets/cms/product/c86d970d-068d-4949-a1de-df3f379d973e.png,britannia milk bikis milky sandwich creme biscuits,single
 LST-IN-000097,CLY0002649,2,YP0UWB0D0W,560001,NI_CATALOG/IMAGES/CIW/2025/7/8/9f60dbec-6eba-4215-b3ea-d30db5247c89_2874_1.png,britannia milk bikis milk cream biscuits,single
 LST-IN-000098,CLY0002648,2,7KAVTPBCBI,560001,NI_CATALOG/IMAGES/CIW/2025/7/8/9f60dbec-6eba-4215-b3ea-d30db5247c89_2874_1.png,britannia milk bikis milk cream biscuits,single
 LST-ZE-000071,CLY0002687,3,84061143-5367-5a95-a467-2447f804524d,560001,cms/product_variant/ea3d060c-b017-4c74-83a3-90f89baa0024.jpeg,lotte choco pie,single
@@ -572,14 +572,14 @@ LST-BL-000406,CLY0002668,1,409619,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-000407,CLY0002669,1,415939,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778220054937-1717.png,cadbury chocobakes choc filled cookies pack of 2,single
 LST-BL-000408,CLY0002727,1,331906,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781753420362-650.png,oreo vanilla flavour sandwich cream biscuits,single
 LST-BL-000409,CLY0002729,1,389066,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-13868.png,oreo vanilla flavour sandwich cream biscuits pack of 2,single
-LST-BL-000357,CLY0002658,1,26059,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781853890453-141.png,oreo chocolate flavour sandwich cream biscuits,matched
+LST-BL-000357,CLY0002726,1,26059,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781853890453-141.png,oreo chocolate flavour sandwich cream biscuits,matched
 LST-BL-000410,CLY0002728,1,389078,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-13877.png,oreo chocolate flavour sandwich cream biscuits pack of 2,single
 LST-BL-000411,CLY0002674,1,424202,560001,https://cdn.grofers.com/da/cms-assets/cms/product/cf20da6c-a2ec-4f58-bd58-4280b1252f83.png,dukes bourbon premium chocolate flavoured sandwich cream biscuits,single
-LST-IN-000100,CLY0002658,2,J377DUA4R6,560001,NI_CATALOG/IMAGES/ciw/2026/6/19/f4efff66-c1cb-4db3-bc9e-b2808da498ba_mn_bg_removed_AL7_6a87e8cd-5598-43a4-9996-406711ad3b8d.png,cadbury oreo chocolate flavour cr me sandwich biscuit,matched
+LST-IN-000100,CLY0002658,2,J377DUA4R6,560001,NI_CATALOG/IMAGES/ciw/2026/6/19/f4efff66-c1cb-4db3-bc9e-b2808da498ba_mn_bg_removed_AL7_6a87e8cd-5598-43a4-9996-406711ad3b8d.png,cadbury oreo chocolate flavour cr me sandwich biscuit,single
 LST-IN-000101,CLY0002660,2,6V5UZYO56X,560001,NI_CATALOG/IMAGES/CIW/2025/9/21/d54bbf6e-ad09-4f7e-9b64-cd48616436e5_117_1.png,cadbury oreo chocolate flavour cr me sandwich biscuit,single
 LST-IN-000102,CLY0002659,2,6HOOUIPKY8,560001,NI_CATALOG/IMAGES/ciw/2026/6/19/453ea061-f1e1-4833-a9d0-72162f905f37_mn_bg_removed_AL7_0171db25-28bc-4a82-835c-5b13923e877d.png,cadbury oreo vanilla flavour cr me sandwich biscuit,single
 LST-IN-000103,CLY0002661,2,L4QPN7MZPW,560001,NI_CATALOG/IMAGES/CIW/2025/10/21/6a124703-da75-4775-95f1-d64c8aba7842_116_1.png,cadbury oreo vanilla flavour cr me sandwich biscuit,single
-LST-ZE-000066,CLY0002658,3,8836543c-7113-575d-a073-8815290b2402,560001,cms/product_variant/c8e223e9-c2e8-4789-bb3c-25352bf17310.jpg,cadbury oreo chocolate flavour creme sandwich biscuit,matched
+LST-ZE-000066,CLY0002726,3,8836543c-7113-575d-a073-8815290b2402,560001,cms/product_variant/c8e223e9-c2e8-4789-bb3c-25352bf17310.jpg,cadbury oreo chocolate flavour creme sandwich biscuit,matched
 LST-ZE-000072,CLY0002730,3,ac0cea08-fba0-5db2-8a0f-164e135b82de,560001,cms/product_variant/1597d652-8455-480a-b2fa-5a7cd3a47a83.jpeg,cadbury oreo chocolate flavour creme sandwich biscuit combo,single
 LST-ZE-000073,CLY0002754,3,878eebd4-af41-554b-ba14-5cbf825d63a8,560001,cms/product_variant/928d4917-d3cc-4de6-b5d6-dc7431a372e3.jpeg,parle hide seek strawberry creme sandwiches,single
 LST-IN-000104,CLY0002644,2,HBNDRQINW6,560001,NI_CATALOG/IMAGES/CIW/2026/3/6/6fce8d9a-52fb-421d-be4a-bacb18fccbc2_1583_1.png,britannia the original bourbon creme biscuit with chocolate,single
@@ -618,9 +618,9 @@ LST-ZE-000077,CLY0002752,3,33197afa-83e1-50dd-a249-68bbe880e3de,560001,cms/produ
 LST-BL-000431,CLY0002747,1,753973,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1782039571658-307.png,oreo golden vanilla sandwich cream biscuits family pack,single
 LST-BL-000432,CLY0002748,1,776339,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778500997468-2216.png,oreo golden vanilla sandwich cream biscuits family pack pack of 6,single
 LST-ZE-000078,CLY0002684,3,c79e542a-a194-55af-bc41-cee45b32bf12,560001,cms/product_variant/c2c266f6-a99d-44e0-85a6-382cace87d81.jpeg,jam o jam strawberry flavoured sandwich biscuits,single
-LST-ZE-000079,CLY0002786,3,0f9202fd-658b-5d41-bf71-d157478c95b2,560001,cms/product_variant/0688cbaf-eafc-4ab0-9d51-f6ea9f6b2117.jpeg,sunfeast dark fantasy chocolate sandwich cream biscuits,matched
+LST-ZE-000079,CLY0002795,3,0f9202fd-658b-5d41-bf71-d157478c95b2,560001,cms/product_variant/0688cbaf-eafc-4ab0-9d51-f6ea9f6b2117.jpeg,sunfeast dark fantasy chocolate sandwich cream biscuits,single
 LST-ZE-000080,CLY0002796,3,3d2ee4db-1a54-5b7e-804b-3fa659d46d71,560001,cms/product_variant/a4403b3a-ce91-414c-84a6-97d89398f781.jpeg,vanilla creme biscuit by sunfeast dark fantasy,single
-LST-BL-000433,CLY0002632,1,559360,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775457726381-866.png,britannia pure magic choco stars chunky chocolate topped cookies,unsure
+LST-BL-000433,CLY0002632,1,559360,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775457726381-866.png,britannia pure magic choco stars chunky chocolate topped cookies,single
 LST-BL-000434,CLY0002633,1,600661,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778220050094-5134.png,britannia pure magic choco stars chunky chocolate topped cookies pack of 2,single
 LST-BL-000435,CLY0002634,1,600666,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778243110777-3100.png,britannia pure magic choco stars chunky chocolate topped cookies pack of 3,single
 LST-IN-000112,CLY0002654,2,O8VB5JFWYZ,560001,NI_CATALOG/IMAGES/CIW/2025/6/13/5ca52623-c72d-47f2-84de-99e26c8a20b7_62200_1.png,britannia pure magic choco stars,single
@@ -677,8 +677,8 @@ LST-IN-000122,CLY0002991,2,R704FCK3XQ,560001,NI_CATALOG/IMAGES/CIW/2026/5/3/df2c
 LST-ZE-000094,CLY0002991,3,c47baea0-2fff-57de-9e99-642386035451,560001,cms/product_variant/b82dd0f3-fed8-4730-b4a0-f641658b5bc1.jpeg,parle nutricrunch classic digestive cookies,matched
 LST-IN-000123,CLY0003050,2,UAO73D9SY2,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/e63e819e-983f-4e99-b3ab-c793ae5c573c_9YZNGCGQP6_MN_17122025.png,unibic oatmeal digestive cookies,matched
 LST-ZE-000095,CLY0003050,3,b729b65d-b583-518a-803f-785853e35677,560001,cms/product_variant/78f7c20c-9f9d-42ab-b92b-9fbde206400a.jpg,unibic oats digestive cookies,matched
-LST-IN-000124,CLY0002911,2,BIIB10HB06,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/de8d199d-200b-40e3-bf7f-a51ca8cbcee8_QJO9COCRG9_MN_17122025.png,britannia nutrichoice digestive high fibre biscuits,matched
-LST-ZE-000096,CLY0002911,3,6b6ae90e-4653-5031-b52f-f3d4b4ba07a9,560001,cms/product_variant/9b924982-efbc-4d27-a9ef-091f08e0799d.jpeg,britannia nutrichoice high fibre digestive biscuits,matched
+LST-IN-000124,CLY0002934,2,BIIB10HB06,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/de8d199d-200b-40e3-bf7f-a51ca8cbcee8_QJO9COCRG9_MN_17122025.png,britannia nutrichoice digestive high fibre biscuits,matched
+LST-ZE-000096,CLY0002934,3,6b6ae90e-4653-5031-b52f-f3d4b4ba07a9,560001,cms/product_variant/9b924982-efbc-4d27-a9ef-091f08e0799d.jpeg,britannia nutrichoice high fibre digestive biscuits,matched
 LST-IN-000126,CLY0002928,2,0YDWNJBHUR,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/b9390a4f-422a-4ed7-8b80-55be1a46dddf_XGTO9C20BI_MN_17122025.png,britannia nutri choice hi fibre digestive biscuits,matched
 LST-ZE-000098,CLY0002928,3,e47932b0-4673-5182-bb5e-e2e639288adc,560001,cms/product_variant/77dc009d-d3e5-4563-9e3e-8115a5e6f246.jpeg,britannia nutrichoice high fibre digestive biscuits,matched
 LST-BL-000462,CLY0002873,1,34676,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771667792511-339.png,sunfeast farmlite oats almonds cookies,matched
@@ -695,8 +695,8 @@ LST-BL-000469,CLY0002846,1,745820,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-IN-000131,CLY0002846,2,0I85WOPBLR,560001,NI_CATALOG/IMAGES/CIW/2026/5/7/138c23cc-cd45-4d18-8179-588d25bd50b0_540879_1.png,open secret healthy digestive biscuit 0 maida 0 palm oil high fibre goodness of atta,matched
 LST-BL-000470,CLY0002990,1,427128,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776829632782-20.png,parle platina nutricrunch classic digestive cookies,single
 LST-IN-000132,CLY0002813,2,WYIYYY0WFY,560001,jskdqju8uukyjlzepkcy,britannia marie gold,single
-LST-IN-000133,CLY0002805,2,80P8WQ9HAR,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/1b2a4420-a22c-4494-aca3-617715393b85_DJA0PRHIUP_MN_17122025.png,britannia marie gold,matched
-LST-BL-000471,CLY0002911,1,392931,560001,https://cdn.grofers.com/da/cms-assets/cms/product/e1cd47a9-9bb8-439e-90e3-a690739e594c.png,britannia nutrichoice digestive high fibre biscuit 960 g,matched
+LST-IN-000133,CLY0002812,2,80P8WQ9HAR,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/1b2a4420-a22c-4494-aca3-617715393b85_DJA0PRHIUP_MN_17122025.png,britannia marie gold,matched
+LST-BL-000471,CLY0002911,1,392931,560001,https://cdn.grofers.com/da/cms-assets/cms/product/e1cd47a9-9bb8-439e-90e3-a690739e594c.png,britannia nutrichoice digestive high fibre biscuit 960 g,single
 LST-IN-000134,CLY0002837,2,VWWPCTK0P1,560001,NI_CATALOG/IMAGES/CIW/2025/6/27/fa8d00f9-3be0-4c2c-9cfc-6a074ef7745e_6676_1.png,britannia nutrichoice digestive biscuits,single
 LST-BL-000472,CLY0002964,1,94055,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781771069191-61.png,mcvitie s digestive high fibre biscuit,single
 LST-BL-000473,CLY0002965,1,488533,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-17230.png,mcvitie s digestive high fibre biscuit pack of 2,single
@@ -722,8 +722,8 @@ LST-BL-000482,CLY0002941~1,1,648867,560001,https://cdn.grofers.com/da/cms-assets
 LST-BL-000483,CLY0003024,1,543984,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771667792511-524.png,sunfeast farmlite oats almonds cookies,single
 LST-BL-000484,CLY0002904,1,19165,560001,https://cdn.grofers.com/da/cms-assets/cms/product/caa3a8ef-6427-4adb-9fee-a31865a85c24.png,britannia nutrichoice sugar free cracker,single
 LST-BL-000485,CLY0002905,1,409331,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-14437.png,britannia nutrichoice sugar free healthy digestive crackers cracker pack of 2,single
-LST-BL-000461,CLY0003048,1,497175,560001,https://cdn.grofers.com/da/cms-assets/cms/product/ac5a212c-6ec2-43e0-8cb2-0f4e8ca90832.png,threptin diskettes whey protein chocolate,matched
-LST-ZE-000097,CLY0003048,3,90829773-1811-5669-8dcf-5f15893114de,560001,cms/product_variant/0049deea-f751-45a4-b923-53f49a39568a.jpeg,threptin protein diskettes protein biscuit high calorie supplement,matched
+LST-BL-000461,CLY0003048,1,497175,560001,https://cdn.grofers.com/da/cms-assets/cms/product/ac5a212c-6ec2-43e0-8cb2-0f4e8ca90832.png,threptin diskettes whey protein chocolate,single
+LST-ZE-000097,CLY0007184,3,90829773-1811-5669-8dcf-5f15893114de,560001,cms/product_variant/0049deea-f751-45a4-b923-53f49a39568a.jpeg,threptin protein diskettes protein biscuit high calorie supplement,single
 LST-BL-000486,CLY0002903,1,11131,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780033780141-4.png,britannia nutrichoice digestive high fibre biscuit 250 g family pack,single
 LST-IN-000142,CLY0002832,2,NOHX1LHDZS,560001,z3see8xzinshnzursg0q,britannia marie gold biscuits,single
 LST-IN-000125,CLY0002830,2,NTZCI0HVO5,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/c2e6ec0d-75bf-4985-af79-7a6ce190fd18_OVGDUAIX92_MN_17122025.png,britannia marie gold biscuits,single
@@ -736,7 +736,7 @@ LST-IN-000148,CLY0002860,2,RV27FQMCJN,560001,NI_CATALOG/IMAGES/CIW/2025/3/6/d4d1
 LST-IN-000149,CLY0002859,2,5ICY7KHOQF,560001,NI_CATALOG/IMAGES/CIW/2026/6/1/e5c1bb9f-cc9f-4299-9eeb-c94369333df0_2729_1.png,parle marie biscuits,single
 LST-BL-000487,CLY0003000,1,363831,560001,https://cdn.grofers.com/da/cms-assets/cms/product/c818064c-2c73-4c82-8af4-435896fdd085.png,patanjali digestive whole wheat marie biscuits,single
 LST-ZE-000105,CLY0003054,3,f5259336-7cbf-50da-a31f-150375ded671,560001,cms/product_variant/78dd7a01-17ea-4c6b-bd5c-62c6050e4ecd.jpeg,unibic sugar free oats,single
-LST-BL-000488,CLY0002825,1,18371,560001,https://cdn.grofers.com/da/cms-assets/cms/product/c9f8577d-efb4-42d5-add0-35af6ad89fd3.png,britannia nutrichoice 5 grain digestive biscuit,matched
+LST-BL-000488,CLY0002902,1,18371,560001,https://cdn.grofers.com/da/cms-assets/cms/product/c9f8577d-efb4-42d5-add0-35af6ad89fd3.png,britannia nutrichoice 5 grain digestive biscuit,single
 LST-BL-000489,CLY0002999,1,529114,560001,https://cdn.grofers.com/da/cms-assets/cms/product/88326dec-6d4f-44b9-8795-330f1c97cdeb.png,patanjali 7 grain digestive biscuit,single
 LST-BL-000490,CLY0002940,1,648322,560001,https://cdn.grofers.com/da/cms-assets/cms/product/8219253b-0860-4d60-a2fa-2b9a273830f1.png,jaggic gud millet biscuit,single
 LST-BL-000491,CLY0002955,1,503422,560001,https://cdn.grofers.com/da/cms-assets/cms/product/d023fbe3-d2c1-4b87-b861-8296a2b27d69.png,mcvitie s dark chocolate digestive biscuit,single
@@ -788,7 +788,7 @@ LST-BL-000511,CLY0003005,1,661901,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-000512,CLY0003007,1,670990,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777436686892-1027.png,right shift jaggery ragi cookies no maida no palm oil pack of 3,single
 LST-BL-000513,CLY0002973,1,757129,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-7830.png,open secret healthy digestive biscuit high fibre pack of 2,single
 LST-IN-000164,CLY0002816,2,JF9LGILU26,560001,NI_CATALOG/IMAGES/CIW/2025/12/20/8d7bc5f3-dd6a-4dcc-9265-993a7a718206_13994_1.png,britannia nutrichoice digestive zero high fibre biscuits,single
-LST-ZE-000113,CLY0002846,3,3b37980e-eb55-51c5-acec-262c4ed16be5,560001,cms/product_variant/7797565b-ba79-4e19-a05d-a0ab51fbb44a.jpeg,open secret digestive biscuit,matched
+LST-ZE-000113,CLY0002970,3,3b37980e-eb55-51c5-acec-262c4ed16be5,560001,cms/product_variant/7797565b-ba79-4e19-a05d-a0ab51fbb44a.jpeg,open secret digestive biscuit,single
 LST-ZE-000114,CLY0002915,3,b42d0f3d-f409-5b36-af84-0dcb54671364,560001,cms/product_variant/aa77b7ef-34c7-480a-944b-b2da5c26e62e.png,britannia nutrichoice high fibre digestive biscuits combo,single
 LST-ZE-000115,CLY0002971,3,f0d08097-9ee0-5409-a945-d98a91920b2e,560001,cms/product_variant/73ed4f5c-15ae-40ed-8d5a-89ed50708c34.jpeg,open secret digestive biscuits,single
 LST-ZE-000116,CLY0002933,3,0e258d98-8ad6-53ca-9085-5530906942b6,560001,cms/product_variant/79c80941-4dd4-4ad5-a86e-1ff7157f9e71.jpeg,britannia nutrichoice high fibre digestive biscuits,single
@@ -816,14 +816,14 @@ LST-IN-000170,CLY0002834,2,1MBANALY1Q,560001,NI_CATALOG/IMAGES/CIW/2025/12/20/c6
 LST-IN-000171,CLY0002835,2,JG885LS08G,560001,NI_CATALOG/IMAGES/CIW/2025/9/21/a8c13f6f-57a6-41ac-9225-579414a9bbf5_6677_1.png,britannia nutrichoice oats orange almond biscuits,single
 LST-BL-000527,CLY0002956,1,499910,560001,https://cdn.grofers.com/da/cms-assets/cms/product/87f0dcc2-7766-462d-9053-0a4ab63ba6b3.png,mcvitie s hobnob oats chocochip cookies,single
 LST-BL-000528,CLY0002957,1,499909,560001,https://cdn.grofers.com/da/cms-assets/cms/product/c38b2fd2-3d50-45c4-b5ff-cbe8fa81b663.png,mcvitie s hobnobs oats cookies,single
-LST-ZE-000120,CLY0002805,3,44ca1be9-15b8-5bd3-bac4-7f69ee491996,560001,cms/product_variant/57f6ca4b-b232-4913-b13b-d630edae9da0.jpeg,britannia vita plain marie gold biscuits,matched
+LST-ZE-000120,CLY0002812,3,44ca1be9-15b8-5bd3-bac4-7f69ee491996,560001,cms/product_variant/57f6ca4b-b232-4913-b13b-d630edae9da0.jpeg,britannia vita plain marie gold biscuits,matched
 LST-ZE-000123,CLY0007179~1,3,cf460ca5-7777-5bed-a445-cd4b06fd7123,560001,cms/product_variant/5ad8cced-20d5-4967-b463-55a6cf58054a.jpg,parle marie biscuit,single
 LST-ZE-000125,CLY0002828,3,8b776843-e2af-555b-bcc2-76d42910f4ce,560001,cms/product_variant/e8f25631-ff68-4315-a35b-43756a639727.jpeg,britannia vita marie gold biscuits,matched
 LST-BL-000529,CLY0002841,1,26970,560001,https://cdn.grofers.com/da/cms-assets/cms/product/e5c310a0-b65a-4a12-9e8b-5f4f6e612fc3.png,mcvitie s whole wheat marie biscuits,matched
 LST-ZE-000126,CLY0002841,3,f61d3d0e-3fd5-53f3-a09d-003d293a7ad1,560001,cms/product_variant/8a964eb4-ce1b-431b-b2c1-77ca46a14920.jpeg,mcvitie s wholewheat marie biscuit,matched
 LST-BL-000530,CLY0002814,1,436923,560001,https://cdn.grofers.com/da/cms-assets/cms/product/b6654800-cf89-481c-86a6-7a16974774ea.png,britannia vita gold marie biscuits,single
 LST-BL-000531,CLY0002815,1,488619,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778220050094-2749.png,britannia vita gold marie biscuits pack of 2,single
-LST-BL-000532,CLY0002805,1,403219,560001,https://cdn.grofers.com/da/cms-assets/cms/product/8ca28ca6-6d43-4a16-a1ed-898c133a9fa3.png,britannia marie gold marie biscuits family pack,matched
+LST-BL-000532,CLY0002805,1,403219,560001,https://cdn.grofers.com/da/cms-assets/cms/product/8ca28ca6-6d43-4a16-a1ed-898c133a9fa3.png,britannia marie gold marie biscuits family pack,single
 LST-BL-000533,CLY0002849,1,387474,560001,https://cdn.grofers.com/da/cms-assets/cms/product/a54720d4-a6a1-4b61-90d4-d37920be1980.png,parle g gold glucose biscuit 1 kg,single
 LST-BL-000534,CLY0002800,1,561441,560001,https://cdn.grofers.com/da/cms-assets/cms/product/09cf545b-ae9c-41cf-a8d6-9e8c92c60409.png,bisk farm rich marie biscuits saver pack,single
 LST-BL-000535,CLY0002879,1,488033,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771667792511-467.png,sunfeast glucose plus biscuit,single
@@ -888,8 +888,8 @@ LST-BL-000568,CLY0003161,1,405896,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-IN-000178,CLY0003161,2,PGU65DN7YS,560001,NI_CATALOG/IMAGES/CIW/2025/3/26/437609f4-652d-40c1-bacd-4fad0ae7a7c8_2785_1.png,parle premium real elaichi rusk,matched
 LST-BL-000569,CLY0003099,1,685293,560001,https://cdn.grofers.com/da/cms-assets/cms/product/c606fde8-4a42-4976-93f2-3ac79924d92c.png,elite milk rusk,matched
 LST-ZE-000144,CLY0003099,3,d0fb617d-2bcb-5b26-845a-e4d35b7135a4,560001,cms/product_variant/e1c967f0-799c-4008-b855-eb11e4485ba8.jpeg,elite milk rusk,matched
-LST-BL-000571,CLY0003109,1,614898,560001,https://cdn.grofers.com/da/cms-assets/cms/product/2d39d90c-11bc-4a4c-8a8f-6e6243c161f5.png,karachi bakery zeera khari,held
-LST-ZE-000160,CLY0003109,3,e86ae825-a6bc-5d52-b79c-e6be37350bd2,560001,cms/product_variant/719a5347-04ec-426e-bcf7-0b6f48064a97.jpg,karachi bakery jeera khari,held
+LST-BL-000571,CLY0003109,1,614898,560001,https://cdn.grofers.com/da/cms-assets/cms/product/2d39d90c-11bc-4a4c-8a8f-6e6243c161f5.png,karachi bakery zeera khari,matched
+LST-ZE-000160,CLY0003109,3,e86ae825-a6bc-5d52-b79c-e6be37350bd2,560001,cms/product_variant/719a5347-04ec-426e-bcf7-0b6f48064a97.jpg,karachi bakery jeera khari,matched
 LST-BL-000573,CLY0003116,1,524695,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781346144270-89.png,let s try fruit cake rusk with goodness of wheat,single
 LST-IN-000179,CLY0003116~1,2,2DZ186CMSW,560001,NI_CATALOG/IMAGES/CIW/2025/12/19/45be8c45-2838-49a1-8e62-22fa36a0dbc4_86237_1.png,let s try fruit cake rusk,single
 LST-IN-000180,CLY0003113,2,4RV89IXDGQ,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/363fa3f2-8fa3-4cfe-9f72-4d5b29706a92_CW8NFL9IBL_MN_17122025.png,let s try almond kaju cake rusk,matched
@@ -1050,8 +1050,8 @@ LST-BL-000669,CLY0003124,1,742599,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-000670,CLY0003118,1,711766,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781250417959-601.png,loacker minis assorted wafer chocolate pack,single
 LST-BL-000671,CLY0003136,1,659602,560001,https://cdn.grofers.com/da/cms-assets/cms/product/70e7fa22-7fd7-407a-9933-9c44d83b3a52.png,maddox happyfills crunchy snacky strawberyy wafer roll,single
 LST-BL-000672,CLY0003136~1,1,659598,560001,https://cdn.grofers.com/da/cms-assets/cms/product/69d0cdec-6f17-48e7-85e3-1ae32ea8bcae.png,maddox happyfills crunchy snacky wafer roll,single
-LST-BL-000677,CLY0007224,1,481202,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770963085463-155.png,bingo original style chilli sprinkled potato chips,matched
-LST-IN-000213,CLY0007224,2,NMK7ZDSGAC,560001,NI_CATALOG/IMAGES/CIW/2026/6/3/dbce42fe-3fc5-4758-b01f-b8aaf36a8811_15290_1.png,bingo original style chilli sprinkled potato chips,matched
+LST-BL-000677,CLY0007230,1,481202,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770963085463-155.png,bingo original style chilli sprinkled potato chips,matched
+LST-IN-000213,CLY0007230,2,NMK7ZDSGAC,560001,NI_CATALOG/IMAGES/CIW/2026/6/3/dbce42fe-3fc5-4758-b01f-b8aaf36a8811_15290_1.png,bingo original style chilli sprinkled potato chips,matched
 LST-BL-000679,CLY0007231,1,482158,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-6607.png,bingo original style chilli sprinkled potato chips pack of 2,matched
 LST-IN-000214,CLY0007231,2,P9FI18RNJ6,560001,NI_CATALOG/IMAGES/CIW/2026/2/18/638a94be-069d-40c8-9683-0c0dc05bb3ff_15290_1.png,bingo original style chilli sprinkled potato chips,matched
 LST-BL-000681,CLY0007232,1,525222,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777436686892-254.png,bingo original style chilli sprinkled potato chips pack of 3,matched
@@ -1164,14 +1164,14 @@ LST-BL-000778,CLY0003636,1,751379,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-000779,CLY0003631,1,725801,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780908147622-195.png,sweet karam coffee garlic murukku chakli crisp,single
 LST-BL-000780,CLY0003634,1,738759,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778058709917-3356.png,sweet karam coffee garlic murukku chakli crisp pack of 2,single
 LST-BL-000781,CLY0003637,1,738781,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778250493653-3916.png,sweet karam coffee garlic murukku chakli crisp pack of 3,single
-LST-BL-000676,CLY0003509,1,482828,560001,https://cdn.grofers.com/da/cms-assets/cms/product/02a26f91-4c2d-400c-84c3-1d33b222acb4.png,haldiram s takatak chatpata masala stick crisps,matched
+LST-BL-000676,CLY0003509,1,482828,560001,https://cdn.grofers.com/da/cms-assets/cms/product/02a26f91-4c2d-400c-84c3-1d33b222acb4.png,haldiram s takatak chatpata masala stick crisps,single
 LST-BL-000782,CLY0003891,1,626574,560001,https://cdn.grofers.com/da/cms-assets/cms/product/e325a708-710e-46d8-9164-2356e06358bc.png,sweet karam coffee andhra spicy murukku chakli,single
 LST-BL-000783,CLY0003897,1,634407,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778249493182-1605.png,sweet karam coffee andhra spicy murukku chakli pack of 3,single
 LST-BL-000784,CLY0003894,1,634411,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778222900885-3473.png,sweet karam coffee andhra spicy murukku chakli pack of 2,single
 LST-BL-000785,CLY0003629,1,563588,560001,https://cdn.grofers.com/da/cms-assets/cms/product/47d1ab3d-ed3e-474d-9f83-c9f5c52806e5.png,sweet karam coffee butter murukku namkeen,single
 LST-BL-000786,CLY0003632,1,572163,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778056825358-7957.png,sweet karam coffee butter murukku namkeen pack of 2,single
 LST-BL-000787,CLY0003635,1,572164,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778220054761-152.png,sweet karam coffee butter murukku namkeen pack of 3,single
-LST-ZE-000171,CLY0003509,3,952fa7d4-0e3d-5538-a75c-3770bc6a0539,560001,cms/product_variant/42295696-07e4-427c-ae3e-53587d7a7983.jpeg,haldiram s takatak,matched
+LST-ZE-000171,CLY0007245,3,952fa7d4-0e3d-5538-a75c-3770bc6a0539,560001,cms/product_variant/42295696-07e4-427c-ae3e-53587d7a7983.jpeg,haldiram s takatak,single
 LST-BL-000788,CLY0007263,1,207930,560001,https://cdn.grofers.com/da/cms-assets/cms/product/a842f515-bbda-4258-9e4e-b557d81b56d6.png,kurkure naughty tomato crisps,single
 LST-BL-000789,CLY0003617,1,735111,560001,https://cdn.grofers.com/da/cms-assets/cms/product/df1fe2ea-eb48-4fdb-a19e-20a07786be1a.png,snack it up vacuum roasted mix vegetable 8 in 1 healthy chips,single
 LST-BL-000790,CLY0007234,1,729751,560001,https://cdn.grofers.com/da/cms-assets/cms/product/697f615a-52ef-4360-a2cc-e5181b839cc9.png,chheda s cheese jalapeno banana chips,single
@@ -1208,7 +1208,7 @@ LST-BL-000817,CLY0003527,1,656830,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-000818,CLY0003529,1,741216,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-7761.png,kettle studio air fried sweet smoky bbq potato chips pack of 2,single
 LST-BL-000819,CLY0007255,1,656796,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1773048060308-1129.png,kettle studio air fried lime chilli potato chips,single
 LST-BL-000820,CLY0007256,1,741215,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-7759.png,kettle studio air fried lime chilli potato chips pack of 2,single
-LST-ZE-000185,CLY0007224,3,5648a882-4ebc-5ff1-a93d-2bea560eeafb,560001,cms/product_variant/eb2e7f94-8357-4507-b1ea-f664cce86fcc.jpeg,bingo original style chilli sprinkled,matched
+LST-ZE-000185,CLY0007224,3,5648a882-4ebc-5ff1-a93d-2bea560eeafb,560001,cms/product_variant/eb2e7f94-8357-4507-b1ea-f664cce86fcc.jpeg,bingo original style chilli sprinkled,single
 LST-BL-000821,CLY0003475,1,524860,560001,https://cdn.grofers.com/da/cms-assets/cms/product/e6536bc6-b8fa-4e6f-bf08-b6c93af4ef2b.png,crax fritts cream onion corn potato stick,single
 LST-BL-000822,CLY0003476,1,529420,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778041150974-5930.png,crax fritts cream onion corn potato stick pack of 2,single
 LST-BL-000823,CLY0003477,1,559316,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778473839715-1511.png,crax fritts cream onion corn potato stick pack of 4,single
@@ -3025,8 +3025,8 @@ LST-IN-000345,CLY0004906,2,6DGRBYSKGU,560001,NI_CATALOG/IMAGES/ciw/2026/4/9/245b
 LST-ZE-000411,CLY0004906,3,d9f9e0e0-baf2-557e-9d69-29232c243939,560001,cms/product_variant/510cfff9-4166-4184-b4bb-6c5b05459800.jpeg,go desi kaju katli classic,matched
 LST-BL-002273,CLY0007450,1,349695,560001,https://cdn.grofers.com/da/cms-assets/cms/product/1909b77d-a970-4e53-8df4-3627464fa997.png,ras malai frozen by amul,matched
 LST-ZE-000408,CLY0007450,3,ea65dee0-9cb5-5c80-9212-bb6272a63184,560001,cms/product_variant/de5d886c-5933-4f5d-b510-2c64acb30018.jpeg,amul frozen rasmalai,matched
-LST-BL-002279,CLY0004822,1,375822,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775800174762-35.png,kaju katli by amul,held
-LST-IN-000344,CLY0004822,2,ZD28TQRRW1,560001,NI_CATALOG/IMAGES/ciw/2026/2/11/9ca8ace7-d079-4632-a875-9e6aecb74128_OB99O312HN_MN_11022026.png,amul kaju katli,held
+LST-BL-002279,CLY0004822,1,375822,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775800174762-35.png,kaju katli by amul,matched
+LST-IN-000344,CLY0004822,2,ZD28TQRRW1,560001,NI_CATALOG/IMAGES/ciw/2026/2/11/9ca8ace7-d079-4632-a875-9e6aecb74128_OB99O312HN_MN_11022026.png,amul kaju katli,matched
 LST-BL-002276,CLY0007449,1,427611,560001,https://cdn.grofers.com/da/cms-assets/cms/product/41004af4-5151-4fb4-a453-6e0b50784471.png,malai peda by amul,single
 LST-ZE-000409,CLY0007449~1,3,ea969a5f-91b1-5006-99a1-f764bcaeec0e,560001,cms/product_variant/fcad5346-e6c4-408c-b6c1-2792b943e214.jpeg,amul malai peda,single
 LST-BL-002292,CLY0004889,1,606852,560001,https://cdn.grofers.com/da/cms-assets/cms/product/7c4f2765-a480-4ac8-aa81-e3668c14a015.png,farmley dark choco orange date bites dessert no added sugar,matched
@@ -3043,7 +3043,7 @@ LST-ZE-000414,CLY0004855~1,3,803044a5-4c72-5748-8277-5cc272e5c99e,560001,cms/pro
 LST-ZE-000415,CLY0004855~2,3,98dddf6f-6560-51d9-a127-db0f0421cb6f,560001,cms/product_variant/bf4a381d-9890-4305-9a95-72e8260a3d2f.jpeg,charliee black til laddu,single
 LST-BL-002298,CLY0004982,1,721634,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781337986147-4.png,crushed peanut chikki by sweet karam coffee,single
 LST-ZE-000416,CLY0004982~1,3,25a8c7c2-30f7-5911-a42f-0f3e3b5bec89,560001,cms/product_variant/6421d3c7-3229-470e-80ab-856582af4d2e.jpeg,sweet karam coffee crushed peanut chikki bites,single
-LST-ZE-000417,X|zepto|df158a67-59ad-5f7d-89e0-fbcc36f6a8a4,3,df158a67-59ad-5f7d-89e0-fbcc36f6a8a4,560001,cms/product_variant/7e5695c0-e5d3-4052-97af-f9ac80246320.jpeg,sweet karam coffee peanut chikki bites no white sugar no liquid glucose,single
+LST-ZE-000417,CLY0004982~2,3,df158a67-59ad-5f7d-89e0-fbcc36f6a8a4,560001,cms/product_variant/7e5695c0-e5d3-4052-97af-f9ac80246320.jpeg,sweet karam coffee peanut chikki bites no white sugar no liquid glucose,single
 LST-BL-002301,CLY0004980,1,563202,560001,https://cdn.grofers.com/da/cms-assets/cms/product/8a621086-e1bf-40d1-b2cf-2146731f8d4d.png,jaggery coconut burfi by sweet karam coffee,unsure
 LST-IN-000351,CLY0004980,2,R2QGRC98W2,560001,NI_CATALOG/IMAGES/CIW/2026/2/2/2ff42990-c407-4880-8514-43e352eabafd_689397_1.png,jaggery coconut burfi by sweet karam coffee no preservatives mithai sweets,unsure
 LST-BL-002304,CLY0004977,1,563274,560001,https://cdn.grofers.com/da/cms-assets/cms/product/022af2a3-74b2-46ac-ada2-9ec3fe934c18.png,filter coffee burfi by sweet karam coffee,matched
@@ -3209,7 +3209,7 @@ LST-ZE-000422,CLY0004929,3,99e4f11f-a057-5906-9909-b99e0d96a01e,560001,cms/produ
 LST-ZE-000423,CLY0004936,3,6fa3b9d3-c9a9-5f4c-9626-d90d81482963,560001,cms/product_variant/da2f2978-dcd0-4f6d-9cf6-e1e1af1a1b9f.jpeg,lal sweets motichoor laddu,single
 LST-ZE-000424,CLY0004936~1,3,a2ad75e4-7a8e-5624-987e-56556ed1f6f7,560001,cms/product_variant/8cdf8fe4-01cf-468c-a341-44b67f7efdfc.jpeg,lal mysore pak,single
 LST-ZE-000425,CLY0004916,3,ba3e4172-69ba-5bb6-8591-9eb58038ccad,560001,cms/product_variant/7b8628cb-38bf-4bf9-bad6-d6b81317acb4.jpeg,grb elaichi soan papdi,single
-LST-ZE-000410,CLY0004822,3,cac49d5d-b813-5aa9-8748-61f15583d905,560001,cms/product_variant/349775c2-af95-44e8-ad32-3785d05e4a48.jpeg,amul kaju katri,held
+LST-ZE-000410,CLY0004822,3,cac49d5d-b813-5aa9-8748-61f15583d905,560001,cms/product_variant/349775c2-af95-44e8-ad32-3785d05e4a48.jpeg,amul kaju katri,matched
 LST-ZE-000426,CLY0004936~2,3,127de707-6230-5940-9722-922604947655,560001,cms/product_variant/6d084619-852f-448c-a45b-a9433a0a6ca2.jpeg,lal sweets dharwad peda,single
 LST-ZE-000427,CLY0004936~3,3,74e44d3d-c746-5cdc-9eae-9c6783dd86ba,560001,cms/product_variant/2e38ca59-ff89-4daa-a6a5-5c17334453b0.jpeg,lal sweets besan laddoo classic,single
 LST-ZE-000428,CLY0004916~1,3,9bd1ecff-d971-5a91-9e59-b79b2b1f61ee,560001,cms/product_variant/b8cb71cc-1cc6-4391-9db9-3f5259188fd4.jpeg,grb mysorepak,single
@@ -3251,11 +3251,11 @@ LST-BL-002462,CLY0004986,1,567343,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-002463,CLY0004981,1,570848,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776238823132-496.png,ragi laddu by sweet karam coffee,single
 LST-BL-002464,CLY0004984,1,578445,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778222900885-2825.png,ragi laddu by sweet karam coffee pack of 2,single
 LST-BL-002465,CLY0004987,1,612176,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778243110777-3291.png,ragi laddu by sweet karam coffee pack of 3,single
-LST-BL-002300,CLY0004982~2,1,682414,560001,https://cdn.grofers.com/da/cms-assets/cms/product/7621c9e4-1113-4bde-a8f6-70a25d9c855f.png,athirasam ariselu by sweet karam coffee,single
+LST-BL-002300,CLY0004982~3,1,682414,560001,https://cdn.grofers.com/da/cms-assets/cms/product/7621c9e4-1113-4bde-a8f6-70a25d9c855f.png,athirasam ariselu by sweet karam coffee,single
 LST-BL-002466,CLY0004985~2,1,694038,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778056825358-3417.png,athirasam ariselu by sweet karam coffee,single
 LST-BL-002467,CLY0004988~2,1,694039,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778250493653-633.png,athirasam ariselu by sweet karam coffee,single
 LST-BL-002303,CLY0004905,1,613744,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1774519548008-1042.png,pure cow ghee mysore pak by go desi,single
-LST-BL-002299,CLY0004982~3,1,751419,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776238823132-2479.png,classic boondi laddu by sweet karam coffee,single
+LST-BL-002299,CLY0004982~4,1,751419,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776238823132-2479.png,classic boondi laddu by sweet karam coffee,single
 LST-BL-002468,CLY0004985~3,1,758235,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778056825358-6653.png,classic boondi laddu by sweet karam coffee pack of 2,single
 LST-BL-002302,CLY0004905~1,1,613702,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776238823132-979.png,pure cow ghee besan laddu by go desi,single
 LST-BL-002469,CLY0004938,1,787148,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1782198535399-390.png,kaju roll by lal,single
@@ -3631,9 +3631,9 @@ LST-IN-000482,CLY0001166,2,GILYQK02G7,560001,NI_CATALOG/IMAGES/CIW/2024/4/1/55f3
 LST-IN-000483,CLY0001127,2,WI3IVX0UHI,560001,NI_CATALOG/IMAGES/CIW/2024/6/6/a3a0e343-c202-4b3a-9321-639cf4057130_milkbaseddrinks_4MP8MFPI3S_MN.png,sleepy owl hazelnut iced coffee made with cold brew,single
 LST-IN-000484,CLY0001126,2,7KJ4SRHBJ8,560001,NI_CATALOG/IMAGES/CIW/2024/6/6/a81d253e-2ddb-4a17-9eaa-e43dc2302a72_milkbaseddrinks_U6D0JPXV0V_MN.png,sleepy owl classic cold brew iced coffee,single
 LST-IN-000485,CLY0001125,2,W1FG39JF0Q,560001,NI_CATALOG/IMAGES/CIW/2024/6/6/a3a0e343-c202-4b3a-9321-639cf4057130_milkbaseddrinks_4MP8MFPI3S_MN.png,sleepy owl hazelnut iced coffee made with cold brew,single
-LST-BL-002591,CLY0001086,1,309628,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1774603976366-40.png,nescafe ready to drink cold coffee iced latte,single
-LST-BL-002592,CLY0001089,1,382234,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-13825.png,nescafe ready to drink cold coffee iced latte pack of 2,single
-LST-BL-002593,CLY0001092,1,520335,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778243110777-1153.png,nescafe ready to drink cold coffee iced latte pack of 3,matched
+LST-BL-002591,CLY0005859,1,309628,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1774603976366-40.png,nescafe ready to drink cold coffee iced latte,matched
+LST-BL-002592,CLY0005862,1,382234,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-13825.png,nescafe ready to drink cold coffee iced latte pack of 2,matched
+LST-BL-002593,CLY0001092,1,520335,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778243110777-1153.png,nescafe ready to drink cold coffee iced latte pack of 3,single
 LST-BL-002717,CLY0001027,1,634251,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781468396266-140.png,bru classic cold coffee 180 ml,matched
 LST-BL-002718,CLY0005860,1,309629,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1774603976366-50.png,nescafe ready to drink cold coffee intense cafe cappucino,matched
 LST-BL-002719,CLY0005863,1,483815,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777436686892-12720.png,nescafe ready to drink cold coffee intense cafe cappucino pack of 2,matched
@@ -3646,7 +3646,7 @@ LST-BL-002725,CLY0001152~1,1,787995,560001,https://cdn.grofers.com/da/cms-assets
 LST-IN-000486,CLY0001163,2,GQ9RJQ390Z,560001,NI_CATALOG/IMAGES/CIW/2025/5/13/668a38c9-141c-41e7-9af2-4c485b46d2a9_746939_1.png,tata coffee grand french vanilla cold coffee,single
 LST-IN-000487,CLY0001161,2,OS5317DML5,560001,NI_CATALOG/IMAGES/CIW/2025/5/13/668a38c9-141c-41e7-9af2-4c485b46d2a9_746939_1.png,tata coffee grand french vanilla cold coffee,single
 LST-IN-000488,CLY0001160,2,9T4ZH0UTCA,560001,NI_CATALOG/IMAGES/CIW/2025/5/13/5a4579f6-ac8e-407a-8915-8988eb062fc5_362135_1.png,tata coffee grand belgian chocolate cold coffee,single
-LST-IN-000446,CLY0001092,2,NS2S2L94F8,560001,NI_CATALOG/IMAGES/CIW/2024/4/22/a7292105-75dc-44ba-b013-d73a8e0df113_milkbaseddrinks_5NWV06Y9C2_MN.png,nescafe ready to drink coffee flavoured milk chilled latte tetra pack,matched
+LST-IN-000446,CLY0002028,2,NS2S2L94F8,560001,NI_CATALOG/IMAGES/CIW/2024/4/22/a7292105-75dc-44ba-b013-d73a8e0df113_milkbaseddrinks_5NWV06Y9C2_MN.png,nescafe chilled latte tetrapack,single
 LST-IN-000445,CLY0002027,2,WRHOP5WVJY,560001,NI_CATALOG/IMAGES/CIW/2024/4/22/a7292105-75dc-44ba-b013-d73a8e0df113_milkbaseddrinks_5NWV06Y9C2_MN.png,nescafe chilled latte tetrapack,single
 LST-IN-000444,CLY0002026,2,J69PAOF4JF,560001,NI_CATALOG/IMAGES/CIW/2026/3/24/5415153c-ddf6-43e5-b2b7-e1ba271043a9_1940_1.png,nescafe ready to drink coffee flavoured milk chilled latte tetra pack,single
 LST-IN-000489,CLY0001052,2,SQ48OHTAJF,560001,NI_CATALOG/IMAGES/ciw/2025/12/17/6eb25ed0-6acf-40ee-9190-7fb066a3ec49_KFJY5SKY38_MN_16122025.png,cavin s cold coffee,single
@@ -3915,13 +3915,13 @@ LST-BL-002935,CLY0001618,1,502677,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-002936,CLY0001626,1,758226,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777350808106-1590.png,o cean crispy apple flavoured water pack of 4,matched
 LST-BL-002937,CLY0001611,1,564013,560001,https://cdn.grofers.com/da/cms-assets/cms/product/447cbdef-bc14-4f28-951a-77f48a1aa835.png,o cean strawberry lime flavoured water,matched
 LST-BL-002938,CLY0001620,1,656466,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-7093.png,o cean strawberry lime flavoured water pack of 2,matched
-LST-BL-002939,CLY0000884,1,758193,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777350808106-1588.png,o cean strawberry lime flavoured water pack of 4,matched
+LST-BL-002939,CLY0000884,1,758193,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777350808106-1588.png,o cean strawberry lime flavoured water pack of 4,single
 LST-BL-002940,CLY0000872,1,698380,560001,https://cdn.grofers.com/da/cms-assets/cms/product/65447df1-ae2f-4c1e-bd0f-7429d025ca87.png,o cean zero edition peach passion fruit flavoured water,matched
 LST-BL-002941,CLY0000881,1,702988,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778056825358-4040.png,o cean zero edition peach passion fruit flavoured water pack of 2,single
 LST-BL-002942,CLY0000758,1,669099,560001,https://cdn.grofers.com/da/cms-assets/cms/product/663e0392-f94f-40df-8599-81fb490d7bf6.png,fast up vitamin dryp zero sugar apple water energy drink,single
 LST-BL-002943,CLY0000842,1,516698,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776257268034-112.png,monster mango mucho loco energy drink,single
 LST-BL-002872,CLY0000850~2,1,745946,560001,https://cdn.grofers.com/da/cms-assets/cms/product/69bc630e-0054-4ef3-946c-8ea199518454.png,monster ultra zero sugar lando norris energy drink,single
-LST-BL-002944,CLY0000762,1,668294,560001,https://cdn.grofers.com/da/cms-assets/cms/product/8cc749b3-330a-420e-b9e6-d8127e132622.png,fast up dryp vitamin zero sugar peach water energy drink,matched
+LST-BL-002944,CLY0000762,1,668294,560001,https://cdn.grofers.com/da/cms-assets/cms/product/8cc749b3-330a-420e-b9e6-d8127e132622.png,fast up dryp vitamin zero sugar peach water energy drink,single
 LST-BL-002873,CLY0000850~3,1,710409,560001,https://cdn.grofers.com/da/cms-assets/cms/product/dcd640d2-32e1-4807-bfca-ab9104bd7a77.png,monster energy zero sugar ultra energy drink,single
 LST-BL-002945,CLY0000870,1,698103,560001,https://cdn.grofers.com/da/cms-assets/cms/product/d70b4572-5bbe-4f0d-8717-c40be501c5c6.png,o cean zero edition mango passion fruit flavoured water,matched
 LST-BL-002946,CLY0000879,1,702987,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778056825358-4034.png,o cean zero edition mango passion fruit flavoured water pack of 2,single
@@ -4141,10 +4141,10 @@ LST-ZE-000470,CLY0000452,3,4632a82f-9c74-57ac-9b65-3693a5844ba6,560001,cms/produ
 LST-BL-003099,CLY0000695,1,350,560001,https://cdn.grofers.com/da/cms-assets/cms/product/662554b3-0fc8-4a8a-97e8-548bbc765cea.png,real fruit power apple juice 1 l,held
 LST-IN-000579,CLY0000695,2,C7S0M9MSC5,560001,NI_CATALOG/IMAGES/CIW/2026/1/20/29f873fa-bba5-4cd1-aa28-334d1ea054a6_343_1.png,real fruit power activ 100 apple juice,held
 LST-ZE-000471,CLY0000695,3,0369ee0d-e4e5-5ac2-ad27-3336f96c0a65,560001,cms/product_variant/a53ff97f-7ace-41fb-9982-8c9d7f0b471f.jpeg,real activ apple juice,held
-LST-BL-003100,CLY0000451,1,783227,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1782704175232-434.png,b natural orange juice,matched
-LST-IN-000580,CLY0000451,2,3OLOPOAHWF,560001,NI_CATALOG/IMAGES/CIW/2026/5/20/dc7ec1b1-4c2c-441c-af36-6cea24873654_563705_1.png,b natural juice orange,matched
-LST-ZE-000472,CLY0000451,3,28bb8208-b38b-5bb7-939d-85962abc32c8,560001,cms/product_variant/141446de-0dfd-493b-95a8-4368876b76eb.jpeg,b natural orange juice enriched with vitamin c e,matched
-LST-BL-003101,CLY0000451,1,33218,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1774324367853-52.png,b natural orange juice,matched
+LST-BL-003100,CLY0000451,1,783227,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1782704175232-434.png,b natural orange juice,held
+LST-IN-000580,CLY0000451,2,3OLOPOAHWF,560001,NI_CATALOG/IMAGES/CIW/2026/5/20/dc7ec1b1-4c2c-441c-af36-6cea24873654_563705_1.png,b natural juice orange,held
+LST-ZE-000472,CLY0000451,3,28bb8208-b38b-5bb7-939d-85962abc32c8,560001,cms/product_variant/141446de-0dfd-493b-95a8-4368876b76eb.jpeg,b natural orange juice enriched with vitamin c e,held
+LST-BL-003101,CLY0000451,1,33218,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1774324367853-52.png,b natural orange juice,held
 LST-BL-003103,CLY0000480,1,19578,560001,https://cdn.grofers.com/da/cms-assets/cms/product/12d428d4-724f-49b0-84d9-4c139bf08ef7.png,maaza mango drink 1 5 l,held
 LST-IN-000582,CLY0000480,2,MRPWKHY5NX,560001,NI_CATALOG/IMAGES/ciw/2025/12/8/4c60c834-3851-42cb-a5ce-432716ee9cd5_NPI-069511_1_20251208_061828.png,maaza mango drink tpk pack of 10,held
 LST-BL-003095,CLY0000703,1,354,560001,https://cdn.grofers.com/da/cms-assets/cms/product/0fae80cd-5658-4ff9-9582-79766b7c2f7b.png,real fruit power orange juice,matched
@@ -4191,8 +4191,8 @@ LST-IN-000575,CLY0000703~1,2,FRSYJHM5FH,560001,NI_CATALOG/IMAGES/ciw/2026/5/6/0c
 LST-ZE-000467,CLY0000703~2,3,9b08bbff-aecd-5343-843c-6313af7dc237,560001,cms/product_variant/0bad4a14-7ce6-46ca-8fa3-ab728ef206ec.jpeg,real activ orange juice,single
 LST-BL-003126,CLY0000681,1,546529,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1774519548008-596.png,raw pressery refreshers pineapple juice,matched
 LST-IN-000586,CLY0000681,2,3VWJUC0C7U,560001,NI_CATALOG/IMAGES/CIW/2026/4/13/14acfaa7-7e9e-4c93-8506-4fe05574d953_7RINZIYWM0_tagged.png,raw pressery refreshers pineapple juice,matched
-LST-BL-003102,CLY0000487,1,298,560001,https://cdn.grofers.com/da/cms-assets/cms/product/bd4d64b7-7c43-449a-ac11-4a3ddfad644d.png,maaza mango drink 600 ml,matched
-LST-IN-000581,CLY0000487,2,NJ95703VIG,560001,NI_CATALOG/IMAGES/CIW/2026/4/13/1b91c02a-23fa-41bb-835d-fd9a2a9c5af4_ROMH71MXAV_tagged.png,maaza mango drink,matched
+LST-BL-003102,CLY0000487,1,298,560001,https://cdn.grofers.com/da/cms-assets/cms/product/bd4d64b7-7c43-449a-ac11-4a3ddfad644d.png,maaza mango drink 600 ml,held
+LST-IN-000581,CLY0000487,2,NJ95703VIG,560001,NI_CATALOG/IMAGES/CIW/2026/4/13/1b91c02a-23fa-41bb-835d-fd9a2a9c5af4_ROMH71MXAV_tagged.png,maaza mango drink,held
 LST-BL-003127,CLY0000513,1,104653,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1779584801709-20.png,mogu mogu lychee fruit drink with nata de coco,matched
 LST-IN-000587,CLY0000513,2,GZXAI4NM9V,560001,NI_CATALOG/IMAGES/CIW/2026/5/25/e6f0f77c-4383-44e8-9715-85be184b68b4_7971_1.png,mogu mogu lychee fruit drink with nata de coco,matched
 LST-BL-003128,X|blinkit|781067,1,781067,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777798008073-107.png,mogu mogu lychee fruit drink with nata de coco blackcurrant fruit drink with nata de coco combo,single
@@ -4309,7 +4309,7 @@ LST-BL-003212,CLY0000604,1,480577,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-003213,CLY0000609,1,554694,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778220054937-4274.png,paper boat swing yummy guava juice pack of 2,single
 LST-IN-000604,CLY0000489,2,KCJ1M3VVTA,560001,674aa1388055894bc116278e1c9f279b,maaza mango drink bottle,single
 LST-IN-000605,CLY0000488,2,QYWGB57SMA,560001,b20ac78f824cfd809f2b2af4cb07c81c,maaza mango drink bottle,single
-LST-ZE-000473,CLY0000487,3,e16c6c6d-2cdf-5335-8600-a37cee31f722,560001,cms/product_variant/d5072a7f-924a-46e0-83ed-684612504e2b.jpeg,maaza mango fruit juice,matched
+LST-ZE-000473,CLY0000487,3,e16c6c6d-2cdf-5335-8600-a37cee31f722,560001,cms/product_variant/d5072a7f-924a-46e0-83ed-684612504e2b.jpeg,maaza mango fruit juice,held
 LST-BL-003214,CLY0000721,1,742722,560001,https://cdn.grofers.com/da/cms-assets/cms/product/09fa2d9f-11be-4586-828c-a1d53d84a9ad.png,superfuels sea buckthorn berry fruit juice,single
 LST-BL-003215,CLY0000564,1,608919,560001,https://cdn.grofers.com/da/cms-assets/cms/product/b6fbc836-b59e-4af0-9e08-1278d49c3d78.png,no filter 100 cranberry juice,single
 LST-BL-003216,CLY0000565,1,608893,560001,https://cdn.grofers.com/da/cms-assets/cms/product/9a96a82b-6147-4211-a0fd-468db94561e9.png,no filter vietnamese pomegranate juice,single
@@ -4521,8 +4521,8 @@ LST-IN-000638,CLY0001620,2,5UZFK2BMZ6,560001,NI_CATALOG/IMAGES/CIW/2025/7/31/b98
 LST-ZE-000504,CLY0001645,3,a2863810-310d-5a64-8cd5-47b9d270cfc2,560001,cms/product_variant/f9a4b17c-3938-4915-a89e-db551da2258c.jpeg,powerade mountain berry blast hydration energy drink,single
 LST-ZE-000506,CLY0000806,3,21bd57ec-0452-5e1d-a925-b8ac4ac400f6,560001,cms/product_variant/b31c5626-2a8e-46da-a821-2fa59ef3cf20.jpeg,glucon d recharge green apple hydration drink,matched
 LST-ZE-000507,CLY0000807,3,84f5e892-bc67-5d5d-a65b-396ac6f72ca4,560001,cms/product_variant/7a01a854-d83a-4d61-be44-8b4146d071aa.jpeg,glucon d recharge orange hydration drink,matched
-LST-IN-000640,CLY0000762,2,III8TKUNUY,560001,NI_CATALOG/IMAGES/CIW/2025/4/11/fbce4dd9-79b7-4eb8-a154-aaf12cc43d61_614358_1.png,fast up dryp vitamin water,matched
-LST-ZE-000508,CLY0000762,3,216b4bec-7485-5778-b26d-f440428c1e5f,560001,cms/product_variant/1403c206-498b-4a04-971a-ac54ab8d19b8.jpeg,fast up dryp vitamin water,matched
+LST-IN-000640,CLY0001533,2,III8TKUNUY,560001,NI_CATALOG/IMAGES/CIW/2025/4/11/fbce4dd9-79b7-4eb8-a154-aaf12cc43d61_614358_1.png,fast up dryp vitamin water,matched
+LST-ZE-000508,CLY0001533,3,216b4bec-7485-5778-b26d-f440428c1e5f,560001,cms/product_variant/1403c206-498b-4a04-971a-ac54ab8d19b8.jpeg,fast up dryp vitamin water,matched
 LST-ZE-000509,X|zepto|cde67240-ad3f-55a4-bc1a-bf33953489d7,3,cde67240-ad3f-55a4-bc1a-bf33953489d7,560001,cms/product_variant/66e775ba-156c-441b-8181-e49b46fde1dc.jpeg,fast up dryp vitamin water,single
 LST-IN-000641,CLY0001540,2,S2CNBGH4X3,560001,NI_CATALOG/IMAGES/ciw/2026/2/11/ea036ae0-0581-4f8d-8f7c-c97c8556ec6f_YCGGJGJ37I_MN_11022026.png,gatorade lemon zero sugar,matched
 LST-ZE-000510,CLY0001540,3,a79b496b-82f9-58dc-afe6-da6566878137,560001,cms/product_variant/993432b9-411e-4d08-bc9e-a16aebb37733.jpeg,gatorade lemon zero sugar energy drink,matched
@@ -4535,7 +4535,7 @@ LST-IN-000646,CLY0001657,2,LKTY0QHL06,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/9a
 LST-IN-000647,CLY0000266,2,ST8AX4CR9O,560001,NI_CATALOG/IMAGES/CIW/2026/4/13/297b5944-d9ef-450d-b9c4-4ecf7a8ed878_BYDVSW74SY_tagged.png,schweppes zero calories flavoured sparkling water cranberry,matched
 LST-IN-000648,CLY0001441,2,TOVBPC1WCX,560001,NI_CATALOG/IMAGES/ciw/2026/1/2/bc4d9b71-8f7f-4d8a-a665-0a0aae5c1eb8_NPI-078702_1_20260102_055517.png,schweppes zero calories flavoured sparkling water cranberry,single
 LST-IN-000649,CLY0000269,2,PB0SD8WHMQ,560001,NI_CATALOG/IMAGES/ciw/2026/1/2/f53a10e0-d727-490f-b278-da890b40ee52_NPI-078701_1_20260102_054952.png,schweppes zero calories flavoured sparkling water peach,single
-LST-IN-000650,CLY0000268,2,GLTHI30OTC,560001,NI_CATALOG/IMAGES/CIW/2026/4/13/53e028d2-bba9-406e-bb2e-1988ca48b862_3D34XGZ8ES_tagged.png,schweppes zero calories flavoured sparkling water peach,matched
+LST-IN-000650,CLY0001673,2,GLTHI30OTC,560001,NI_CATALOG/IMAGES/CIW/2026/4/13/53e028d2-bba9-406e-bb2e-1988ca48b862_3D34XGZ8ES_tagged.png,schweppes zero calories flavoured sparkling water peach,single
 LST-IN-000651,CLY0001642,2,MRF2CRCD0B,560001,NI_CATALOG/IMAGES/CIW/2026/2/18/30f1839f-bd16-42f5-8b94-4d54ccb6a822_834674_1.png,paper boat zero sugar mint mojito sparkling water sugar free cocktail mixer,single
 LST-IN-000652,CLY0001637,2,ZW03AHGD9G,560001,NI_CATALOG/IMAGES/CIW/2026/2/18/30f1839f-bd16-42f5-8b94-4d54ccb6a822_834674_1.png,paper boat zero sugar mint mojito sparkling water sugar free cocktail mixer,single
 LST-IN-000653,CLY0001399,2,WOG7SJ4YIM,560001,NI_CATALOG/IMAGES/CIW/2026/2/18/2394c19f-f705-4284-8ef7-2baba501b253_996088_1.png,paper boat zero sugar yuzu orange sparkling water sugar free cold drink,matched
@@ -4566,9 +4566,9 @@ LST-IN-000677,CLY0001579,2,YURUAGHZUZ,560001,NI_CATALOG/IMAGES/CIW/2026/4/13/7ce
 LST-IN-000678,CLY0001444,2,K4K1BV8R2H,560001,NI_CATALOG/IMAGES/ciw/2026/1/2/bc4d9b71-8f7f-4d8a-a665-0a0aae5c1eb8_NPI-078702_1_20260102_055517.png,schweppes zero calories flavoured sparkling water cranberry 600ml,single
 LST-IN-000634,CLY0000571,2,V45O354SR2,560001,NI_CATALOG/IMAGES/CIW/2025/7/31/c58ba0a7-def4-4d38-8b8c-9504d0813f96_86054_1.png,o cean fruit drink lively lychee,matched
 LST-IN-000631,CLY0000761,2,J00ZJ2IJZD,560001,NI_CATALOG/IMAGES/ciw/2025/12/18/e886fb72-e503-42c1-af0f-48a404971334_R9OLXWH6VE_MN_18122025.png,fast up reload zero sugar instant energy drink refreshing orange flavour,matched
-LST-IN-000639,CLY0000884,2,YRKVTAIBBW,560001,NI_CATALOG/IMAGES/CIW/2026/1/17/0ded089b-32ef-4d12-99b9-89ac635348b9_909355_1.png,ocean fd strawberry lime 500ml,matched
+LST-IN-000639,CLY0001769,2,YRKVTAIBBW,560001,NI_CATALOG/IMAGES/CIW/2026/1/17/0ded089b-32ef-4d12-99b9-89ac635348b9_909355_1.png,o cean fruit water strawberry lime vitamin electrolyte hydration,single
 LST-IN-000630,CLY0000875,2,MW44KS0I7K,560001,NI_CATALOG/IMAGES/CIW/2025/7/31/af75e0e4-9a3b-4b3b-aae8-8044ffb8e80c_3347_1.png,o cean pink guava fruit drink bottle,matched
-LST-ZE-000512,CLY0000761,3,01bbba3d-de66-52a3-8644-1eea32b8e225,560001,cms/product_variant/9b601ab6-9d59-4155-acd5-788c9efcfa68.jpg,fast up reload zero sugar energy drink,matched
+LST-ZE-000512,CLY0001534,3,01bbba3d-de66-52a3-8644-1eea32b8e225,560001,cms/product_variant/9b601ab6-9d59-4155-acd5-788c9efcfa68.jpg,fast up reload zero sugar energy drink,single
 LST-ZE-000503,CLY0000872,3,9c42b888-3ea8-5328-aa67-f4546bcb6c86,560001,cms/product_variant/c2770f28-ddac-4e03-91aa-642e4d90567e.jpg,o cean fruit water zero peach passion vitamin electrolyte hydration,matched
 LST-ZE-000505,CLY0000870,3,214389eb-2f74-5ada-b716-5580e701b337,560001,cms/product_variant/f5405eaf-0f62-4a57-8a7a-b99264556a3d.jpg,o cean fruit water zero mango passion vitamin electrolyte hydration,matched
 LST-IN-000679,CLY0001602,2,0WZVMRZ0RI,560001,NI_CATALOG/IMAGES/ciw/2026/2/11/48035de5-0780-49bd-b307-a08838a93eba_E2AQXJI9RX_MN_11022026.png,ngl hydration electrolytes,single
@@ -5108,7 +5108,7 @@ LST-BL-003512,CLY0000158,1,712435,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-003513,CLY0000165,1,722218,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778473839715-3638.png,jimmy s zero sugar cocktail mix mango passion pack of 4,matched
 LST-BL-003482,CLY0001390~2,1,587325,560001,https://cdn.grofers.com/da/cms-assets/cms/product/544a50e5-0edc-4b15-ae11-9aa9a6df10f4.png,paper boat zero sugar indian tonic water zero calorie,single
 LST-BL-003503,CLY0001401~2,1,612518,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778056825358-2137.png,paper boat zero sugar indian tonic water zero calorie pack of 2,single
-LST-BL-003517,CLY0000268,1,721246,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780390390991-274.png,schweppes zero calories flavoured sparkling drink peach,matched
+LST-BL-003517,CLY0000268,1,721246,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780390390991-274.png,schweppes zero calories flavoured sparkling drink peach,single
 LST-BL-003555,CLY0000156,1,712932,560001,https://cdn.grofers.com/da/cms-assets/cms/product/e1addc84-0715-4327-91cd-235a623a8cf6.png,jimmy s zero sugar cranberry lime sparkling drink,single
 LST-BL-003556,CLY0000160,1,722210,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778056825358-4876.png,jimmy s zero sugar cranberry lime sparkling drink pack of 2,single
 LST-BL-003557,CLY0000163,1,722209,560001,https://cdn.grofers.com/da/cms-assets/cms/product/6fcb1f8e-cba5-47cc-8b96-724cceb9fd79.png,jimmy s zero sugar cranberry lime sparkling drink pack of 4,single
@@ -5593,7 +5593,7 @@ LST-BL-003935,CLY0000295,1,389622,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-003936,CLY0000297,1,421359,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778500997468-469.png,sprite lime soft drink pack of 6,single
 LST-BL-003937,CLY0000227,1,562364,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778222900885-2494.png,pepsi zero sugar soft drink pack of 2,single
 LST-BL-003938,CLY0000229,1,562371,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778473839715-1547.png,pepsi zero sugar soft drink pack of 4,single
-LST-BL-003834,CLY0000314,1,641467,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770356946958-552.png,thums up x force zero sugar cola soft drink,matched
+LST-BL-003834,CLY0000429,1,641467,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770356946958-552.png,thums up x force zero sugar cola soft drink,single
 LST-BL-003939,CLY0000432,1,708948,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778473839715-3462.png,thums up x force zero sugar cola soft drink pack of 4,single
 LST-BL-003940,CLY0000434,1,708949,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778500997468-1398.png,thums up x force zero sugar cola soft drink pack of 6,single
 LST-BL-003941,CLY0000430,1,708947,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778056825358-4461.png,thums up x force zero sugar cola soft drink pack of 2,single
@@ -5623,7 +5623,7 @@ LST-BL-003963,CLY0000007,1,677239,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-IN-001004,CLY0000359,2,T8IYBCXHAK,560001,NI_CATALOG/IMAGES/CIW/2025/11/28/7f55d1a5-824e-423f-8fb7-bf3c6180e8c0_214.png,coca cola zero soft drink can,matched
 LST-IN-001023,CLY0000315,2,5FLD7SUY6I,560001,NI_CATALOG/IMAGES/ciw/2026/2/11/53b111e4-01fb-411e-98fc-e281f0407442_3RWJV95BU7_MN_11022026.png,thums up x force,single
 LST-ZE-000647,CLY0000291,3,a9fe0205-e33e-55c5-bae2-6462c98b074b,560001,cms/product_variant/3e543260-ed4f-4517-b08a-32ccd214e020.jpeg,sprite zero lemon diet soft drink can,single
-LST-ZE-000631,CLY0000314,3,805285c1-7309-5b7a-aab5-874b13163881,560001,cms/product_variant/5229e867-7f87-4593-8d8d-6d096fe3a336.jpeg,thums up x force zero sugar soft drink can,matched
+LST-ZE-000631,CLY0000314,3,805285c1-7309-5b7a-aab5-874b13163881,560001,cms/product_variant/5229e867-7f87-4593-8d8d-6d096fe3a336.jpeg,thums up x force zero sugar soft drink can,single
 LST-BL-003964,CLY0000290,1,560089,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770356946958-511.png,sprite lime soft drink,single
 LST-BL-003965,CLY0000289,1,757908,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1772095801028-40.png,sprite lime soft drink,single
 LST-BL-003966,CLY0000427,1,549895,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770356946958-488.png,thums up cola soft drink,single
@@ -5667,14 +5667,14 @@ LST-BL-003990,CLY0000348,1,723667,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-003991,CLY0000347,1,647403,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770356946958-572.png,coca cola diet coke diets lights,single
 LST-BL-003992,CLY0000025,1,793501,560001,https://cdn.grofers.com/da/cms-assets/cms/product/319b4e158d2b448bb0647aa4072b9548.png,bindu jeera masala soda,single
 LST-BL-003993,CLY0000030,1,534859,560001,https://cdn.grofers.com/da/cms-assets/cms/product/295b26e6-f7b8-4445-97dd-1ec97f47b8d9.png,bisleri limonata limey minty cooler soft drink,single
-LST-BL-003994,CLY0001709,1,605795,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781516301532-35.png,bisleri packaged water,matched
-LST-ZE-000651,CLY0001709,3,7cf280b5-1789-55e9-8ffa-f1cbd00d9bd5,560001,cms/product_variant/47d205bd-542b-4fe3-9ac4-663662756e3a.jpeg,bisleri packaged drinking water,matched
-LST-BL-003995,CLY0001723,1,34353,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781509789125-347.png,bisleri packaged water,matched
-LST-ZE-000652,CLY0001723,3,22a421a1-5975-5f2c-a117-eded6947ac5c,560001,cms/product_variant/c6844aed-07b0-4545-ab18-9d00abe2b518.jpeg,bisleri packaged drinking water,matched
+LST-BL-003994,CLY0001709,1,605795,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781516301532-35.png,bisleri packaged water,held
+LST-ZE-000651,CLY0001709,3,7cf280b5-1789-55e9-8ffa-f1cbd00d9bd5,560001,cms/product_variant/47d205bd-542b-4fe3-9ac4-663662756e3a.jpeg,bisleri packaged drinking water,held
+LST-BL-003995,CLY0001723,1,34353,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781509789125-347.png,bisleri packaged water,held
+LST-ZE-000652,CLY0001723,3,22a421a1-5975-5f2c-a117-eded6947ac5c,560001,cms/product_variant/c6844aed-07b0-4545-ab18-9d00abe2b518.jpeg,bisleri packaged drinking water,held
 LST-BL-003999,CLY0001713,1,318,560001,https://cdn.grofers.com/da/cms-assets/cms/product/2faf253a-7e5b-4d53-9774-350add8d50b5.png,bisleri packaged water 1 l,matched
 LST-ZE-000658,CLY0001713,3,8a8c6823-b297-52e4-ba36-9368df68fad4,560001,cms/product_variant/ca4f40c3-3d1c-4d1e-95a4-dd57d15bb7ce.jpg,bisleri packaged drinking water bottle,matched
-LST-BL-003997,CLY0001760,1,320,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778241832861-4.png,kinley packaged water,matched
-LST-ZE-000654,CLY0001760,3,bdc61053-50c0-5bcc-804a-518364074618,560001,cms/product_variant/ee9d15f1-eef6-460a-aaa5-db5532b3ed44.png,kinley packaged drinking water bottle,matched
+LST-BL-003997,CLY0001760,1,320,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778241832861-4.png,kinley packaged water,held
+LST-ZE-000654,CLY0001760,3,bdc61053-50c0-5bcc-804a-518364074618,560001,cms/product_variant/ee9d15f1-eef6-460a-aaa5-db5532b3ed44.png,kinley packaged drinking water bottle,held
 LST-BL-004001,CLY0001749,1,319,560001,https://cdn.grofers.com/da/cms-assets/cms/product/a7ddbd22-d31a-4470-85f8-5e57b0a52448.png,himalayan natural mineral water mildly alkaline,matched
 LST-IN-001036,CLY0001749,2,C1SYSTRYFC,560001,NI_CATALOG/IMAGES/CIW/2026/2/18/b84ca3f5-fd6d-47ed-841a-98333e1e513e_2304_1.png,himalayan natural mineral water with ph 7 8,matched
 LST-BL-004002,CLY0001750,1,483964,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777953701494-6646.png,himalayan natural mineral water mildly alkaline pack of 2,matched
@@ -5683,8 +5683,8 @@ LST-BL-004003,CLY0001748,1,363392,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-IN-001038,CLY0001748,2,KTKLMZMY72,560001,NI_CATALOG/IMAGES/CIW/2025/8/28/dca4ba55-b027-48ff-ad24-047c4ed74783_2304_01.png,himalayan natural mineral water,matched
 LST-BL-004004,CLY0001737,1,472059,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775121099346-72.png,evian natural mineral water 1 ltr,matched
 LST-ZE-000659,CLY0001737,3,20df79f9-4b11-57a3-9428-e4ed29fe70e0,560001,cms/product_variant/453150a1-d55f-4ef3-9736-59164034da78.jpeg,evian natural mineral water,matched
-LST-BL-003998,CLY0001712,1,21699,560001,https://cdn.grofers.com/da/cms-assets/cms/product/0f7f23af-2b97-4b45-821c-21c98ee2ba30.png,bisleri vedica mineral water,matched
-LST-IN-001030,CLY0001712,2,LD43D5WBTQ,560001,NI_CATALOG/IMAGES/CIW/2025/9/20/66626116-68db-4515-8eab-3965ed9e89f1_1748_1.png,bisleri vedica natual himalayan mineral water bottle,matched
+LST-BL-003998,CLY0001712,1,21699,560001,https://cdn.grofers.com/da/cms-assets/cms/product/0f7f23af-2b97-4b45-821c-21c98ee2ba30.png,bisleri vedica mineral water,held
+LST-IN-001030,CLY0001712,2,LD43D5WBTQ,560001,NI_CATALOG/IMAGES/CIW/2025/9/20/66626116-68db-4515-8eab-3965ed9e89f1_1748_1.png,bisleri vedica natual himalayan mineral water bottle,held
 LST-BL-004007,CLY0001745,1,485450,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1774852204533-63.png,evian natural mineral water,matched
 LST-ZE-000660,CLY0001745,3,1ce0a8aa-aeb1-50f4-8259-3c04cb92cee8,560001,cms/product_variant/ff51adfa-bc3e-4ac9-aa63-a2fd57ef292a.jpeg,evian natural mineral water,matched
 LST-BL-004011,CLY0001292,1,726317,560001,https://cdn.grofers.com/da/cms-assets/cms/product/3039e58f-08e1-470f-94ec-bc5ad5c114ca.png,himalayan sparkling water,matched
@@ -5695,12 +5695,12 @@ LST-BL-004013,CLY0001699,1,655777,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-ZE-000665,CLY0001699,3,b41258c4-bb85-525a-b3fc-896f7a47aba0,560001,cms/product_variant/44afafbb-93b5-4671-afeb-c946427d0623.jpeg,aava organic natural alkaline mineral water,unsure
 LST-IN-001041,CLY0001728,2,3WA5GQW4XN,560001,NI_CATALOG/IMAGES/ciw/2026/6/20/8d6a8ab0-8404-45c3-9b4e-92c7d9a6c2a3_1_AL1_d92af3ca-9c7c-45c0-bdfd-86ed4457641c.jpg,clear premium drinking water,single
 LST-IN-001042,CLY0001728,2,G7PJLSC09Q,560001,NI_CATALOG/IMAGES/ciw/2026/6/20/8d6a8ab0-8404-45c3-9b4e-92c7d9a6c2a3_1_AL1_d92af3ca-9c7c-45c0-bdfd-86ed4457641c.jpg,clear premium drinking water,single
-LST-IN-001026,CLY0001709,2,X30G73PIVG,560001,NI_CATALOG/IMAGES/ciw/2026/2/11/653f9524-f4c6-4a31-88af-af806ef45ed4_NDW7PFYWLQ_MN_11022026.png,bisleri water can,matched
+LST-IN-001026,CLY0001709,2,X30G73PIVG,560001,NI_CATALOG/IMAGES/ciw/2026/2/11/653f9524-f4c6-4a31-88af-af806ef45ed4_NDW7PFYWLQ_MN_11022026.png,bisleri water can,held
 LST-BL-004014,CLY0001730,1,560444,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781696808777-26.png,clear premium drinking packaged water with added minerals,single
 LST-IN-001043,CLY0001731,2,XA1WBG7R7Z,560001,NI_CATALOG/IMAGES/CIW/2025/2/11/ebaf9bbf-baa5-491a-97d4-e026f8ff6f37_937469_1.png,clear premium drinking water with added minerals,single
 LST-IN-001044,CLY0001724,2,9WM9NWJO7M,560001,NI_CATALOG/IMAGES/CIW/2025/4/17/524c0ef7-0ee6-4939-8dd7-324b417526fb_1865_1.png,bisleri mineral water,single
 LST-IN-001045,CLY0001725,2,YKOFKC7LG1,560001,NI_CATALOG/IMAGES/CIW/2025/4/17/524c0ef7-0ee6-4939-8dd7-324b417526fb_1865_1.png,bisleri mineral water,single
-LST-IN-001027,CLY0001723,2,V5D7KH7JY3,560001,NI_CATALOG/IMAGES/ciw/2026/2/11/fe07fe83-b714-49b1-a366-5110cf2b7f3a_TSVJ2T0658_MN_11022026.png,bisleri mineral water,matched
+LST-IN-001027,CLY0001723,2,V5D7KH7JY3,560001,NI_CATALOG/IMAGES/ciw/2026/2/11/fe07fe83-b714-49b1-a366-5110cf2b7f3a_TSVJ2T0658_MN_11022026.png,bisleri mineral water,held
 LST-IN-001046,CLY0001718,2,QNAZRZTMTF,560001,NI_CATALOG/IMAGES/CIW/2025/9/23/4fe57e2c-256b-4499-a7b6-2f5b8169d560_2730_1.png,bisleri mineral water,single
 LST-IN-001047,CLY0001717,2,G0WH6AYUQU,560001,NI_CATALOG/IMAGES/CIW/2025/9/23/4fe57e2c-256b-4499-a7b6-2f5b8169d560_2730_1.png,bisleri mineral water,single
 LST-IN-001031,CLY0001716,2,VOT87H2K0V,560001,NI_CATALOG/IMAGES/ciw/2026/2/11/9dc54a3e-5bfa-406b-bcc8-92da8872cf1d_HTCG9E39E6_MN_11022026.png,bisleri mineral water,matched
@@ -5724,7 +5724,7 @@ LST-BL-004021,CLY0001698,1,655768,560001,https://cdn.grofers.com/da/cms-assets/c
 LST-BL-004022,CLY0001710,1,796180,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780904311125-32.png,bisleri vedica mineral water pack of 12,single
 LST-BL-004005,CLY0001714,1,468125,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778220054761-1903.png,bisleri vedica mineral water pack of 2,matched
 LST-IN-001051,CLY0001797,2,CZUG7ZI7YO,560001,NI_CATALOG/IMAGES/ciw/2026/2/11/f864a132-0d03-4dd3-a1df-985b92b2cb57_RFOJ3733DV_MN_11022026.png,tata copper plus water,single
-LST-IN-001029,CLY0001760,2,IUAA5KVW1N,560001,NI_CATALOG/IMAGES/CIW/2025/11/28/da85828b-c131-4e5e-8c65-c4bdf9c496cd_561.png,kinley mineral water bottle,matched
+LST-IN-001029,CLY0001760,2,IUAA5KVW1N,560001,NI_CATALOG/IMAGES/CIW/2025/11/28/da85828b-c131-4e5e-8c65-c4bdf9c496cd_561.png,kinley mineral water bottle,held
 LST-IN-001052,CLY0001733,2,R84OJM6D90,560001,NI_CATALOG/IMAGES/ciw/2026/2/11/eed912c7-5470-4e0b-ac1a-5a5dc70ea9fa_N90H18P8RN_MN_11022026.png,dr cubes ice cubes,single
 LST-IN-001053,CLY0001762,2,AVGZHMXL83,560001,NI_CATALOG/IMAGES/ciw/2026/5/21/1461abaa-c60f-45c6-b263-636e69c0671b_1L SL-02_AL1_41c8698c-9ff1-4aa4-8071-33e857fd79f1.jpg,o cean fruit water strawberry lime vitamin electrolyte hydration,single
 LST-IN-001054,CLY0001704,2,L0WFWSQ5P9,560001,wnushvamuaheo4v0ertj,aquafina mineral water bottle,single
@@ -5747,7 +5747,7 @@ LST-IN-001066,CLY0001763,2,HXLTNU67NF,560001,NI_CATALOG/IMAGES/ciw/2026/5/21/fe5
 LST-IN-001067,CLY0001746,2,S4L0UY7RHF,560001,NI_CATALOG/IMAGES/CIW/2026/1/12/407655eb-5ec1-45a2-b76d-7b296dd98a80_2045_1.png,fresh ice icelings cubes,single
 LST-ZE-000653,CLY0001703,3,103a2e54-bcd8-5a86-80e1-27c1423e52ae,560001,cms/product_variant/2fdd169f-b509-4769-b01b-795746526e1a.jpeg,aquafina drinking water bottle,matched
 LST-ZE-000667,CLY0001747,3,b54c2ad5-93bb-5257-8ddf-35d8c90986dc,560001,cms/product_variant/39c007ee-1c11-48b2-9f2d-3626d9909cdf.jpeg,himalayan natural mineral water,single
-LST-ZE-000655,CLY0001712,3,c0867c17-8e02-5f2e-8d72-856ee2f3fa10,560001,cms/product_variant/35f163b0-766d-4d5e-b20c-59b8a05b12fc.jpeg,bisleri vedica himalayan spring water bottle,matched
+LST-ZE-000655,CLY0001712,3,c0867c17-8e02-5f2e-8d72-856ee2f3fa10,560001,cms/product_variant/35f163b0-766d-4d5e-b20c-59b8a05b12fc.jpeg,bisleri vedica himalayan spring water bottle,held
 LST-BL-004006,CLY0001745~1,1,641286,560001,https://cdn.grofers.com/da/cms-assets/cms/product/346b0fe1-eebb-4d25-a5d4-31f626ba7eb1.png,evian sports cap mineral water,single
 LST-BL-004008,CLY0001726,1,481592,560001,https://cdn.grofers.com/da/cms-assets/cms/product/9430a5ce-ab22-41cc-8da2-c6835140db6e.png,bisleri vedica mineral water glass bottle,matched
 LST-BL-004023,CLY0001756,1,729887,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771403964237-209.png,himalayan still natural mineral water,single
@@ -6578,9 +6578,9 @@ LST-ZE-000703,CLY0005431~2,3,1913dccd-2ea5-5484-9ddd-33bdbda20492,560001,cms/pro
 LST-BL-004040,CLY0005505,1,479522,560001,https://cdn.grofers.com/da/cms-assets/cms/product/8d072e92-e287-4768-8670-b1fd3aaa6605.png,sleepy owl french vanilla 100 arabica instant flavoured coffee,matched
 LST-IN-001127,CLY0005505,2,XPF7ZDCRBH,560001,NI_CATALOG/IMAGES/ciw/2026/2/18/2163f743-bb01-46c2-9b2f-55a39cc1dcf7_T4FIJBIS8T_MN_18022026.png,sleepy owl french vanilla 100 arabica instant coffee,matched
 LST-ZE-000706,CLY0005505,3,2a66b8b0-9626-5606-aab8-26c963f446a9,560001,cms/product_variant/4a97923b-7420-467b-a872-948abff3c50e.jpeg,sleepy owl french vanilla pure arabica organic instant coffee,matched
-LST-BL-004044,CLY0005399,1,13965,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778348720635-374.png,bru instant coffee 50 g,matched
-LST-IN-001129,CLY0005399,2,36CTHHWN3D,560001,NI_CATALOG/IMAGES/CIW/2025/5/9/5c0c23ac-d932-4a5a-bb3e-b329dd4fbc50_MN.png,bru instant coffee pouch,matched
-LST-ZE-000709,CLY0005399,3,e6f6605c-5787-545f-9786-47e9bf8dd9b4,560001,cms/product_variant/c09cacbe-e812-4887-8e33-271022229659.jpeg,bru instant coffee,matched
+LST-BL-004044,CLY0005399,1,13965,560001,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778348720635-374.png,bru instant coffee 50 g,held
+LST-IN-001129,CLY0005399,2,36CTHHWN3D,560001,NI_CATALOG/IMAGES/CIW/2025/5/9/5c0c23ac-d932-4a5a-bb3e-b329dd4fbc50_MN.png,bru instant coffee pouch,held
+LST-ZE-000709,CLY0005399,3,e6f6605c-5787-545f-9786-47e9bf8dd9b4,560001,cms/product_variant/c09cacbe-e812-4887-8e33-271022229659.jpeg,bru instant coffee,held
 LST-BL-004045,CLY0007464,1,436729,560001,https://cdn.grofers.com/da/cms-assets/cms/product/f2130391-40e4-42cf-b9f7-a04df984a607.png,continental strong instant coffee,single
 LST-IN-001130,CLY0007464~1,2,C2GXL2T8SW,560001,NI_CATALOG/IMAGES/ciw/2026/2/18/883639a4-ba78-4abf-a325-f006e5bbb22a_7360L7YIVI_MN_18022026.png,continental xtra instant coffee pouch,single
 LST-ZE-000710,CLY0007464~2,3,cf1b59ef-487f-53d5-8878-402569c385e4,560001,cms/product_variant/06de84ac-894e-4b41-9b63-ee150a58a923.jpeg,continental xtra instant strong coffee,single
@@ -6902,8 +6902,8 @@ LST-ZE-000761,CLY0001076,3,f68bd6bd-2f2c-5d4c-90da-4032453f46ba,560001,cms/produ
 LST-IN-001159,CLY0001096~1,2,0UNCHQWA15,560001,NI_CATALOG/IMAGES/ciw/2026/1/17/91acb619-ea37-40f6-abce-73530084cb2b_NPI-087112_1_20260117_071835.png,nescafe cafe style cold coffee vietnamese latte,matched
 LST-IN-001160,CLY0001099~3,2,4M5TJPBKTG,560001,NI_CATALOG/IMAGES/ciw/2026/1/17/91acb619-ea37-40f6-abce-73530084cb2b_NPI-087112_1_20260117_071835.png,nescafe cafe style cold coffee vietnamese latte,single
 LST-IN-001161,CLY0001102~3,2,4Z2FPO9VIK,560001,NI_CATALOG/IMAGES/ciw/2026/1/17/91acb619-ea37-40f6-abce-73530084cb2b_NPI-087112_1_20260117_071835.png,nescafe cafe style cold coffee vietnamese latte,single
-LST-ZE-000742,CLY0005859,3,192393cb-1cdc-542b-9444-e9051fd48fab,560001,cms/product_variant/183a17a6-0058-4e96-b57e-e35dece5e982.jpeg,nescafe ready to drink coffee flavoured milk iced latte cold coffee,single
-LST-ZE-000743,CLY0005862,3,ed22443b-91a1-5dd2-88f5-597a69e29f92,560001,cms/product_variant/8e822e33-d974-4a6f-95ad-f3c112a8a84d.jpeg,nescafe ready to drink coffee flavoured milk iced latte cold coffee combo,single
+LST-ZE-000742,CLY0005859,3,192393cb-1cdc-542b-9444-e9051fd48fab,560001,cms/product_variant/183a17a6-0058-4e96-b57e-e35dece5e982.jpeg,nescafe ready to drink coffee flavoured milk iced latte cold coffee,matched
+LST-ZE-000743,CLY0005862,3,ed22443b-91a1-5dd2-88f5-597a69e29f92,560001,cms/product_variant/8e822e33-d974-4a6f-95ad-f3c112a8a84d.jpeg,nescafe ready to drink coffee flavoured milk iced latte cold coffee combo,matched
 LST-IN-001165,CLY0001027,2,WHD5XGIQJ3,560001,NI_CATALOG/IMAGES/CIW/2026/5/25/ef2794bb-0986-43b2-a117-6d4ac3f6161d_285900_1.png,bru classic cold coffee tetra pack,matched
 LST-ZE-000762,CLY0005860,3,79e59d38-d1ee-567d-9e11-fd5ac15a2707,560001,cms/product_variant/21fdca5f-269d-4d44-b672-2efd1f2358fa.jpeg,nescafe ready to drink coffee flavoured milk intense cafe cappucino cold coffee,matched
 LST-ZE-000763,CLY0005863,3,6e55bcb4-0edd-5c03-8674-85c9ff815c8e,560001,cms/product_variant/0a490b5a-310c-459e-a7c0-4911a360fb2a.jpg,nescafe ready to drink coffee flavoured milk intense cafe cappucino cold coffee combo,matched
