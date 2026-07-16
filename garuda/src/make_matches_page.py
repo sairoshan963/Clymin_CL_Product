@@ -32,9 +32,19 @@ cards, n_total = [], 0
 counts = {}
 for sub in SC.CONFIG:
     OUT = SC.out_dir(sub)
-    vp = os.path.join(OUT, "verified.csv"); mp = os.path.join(OUT, "mapped.json")
-    if not (os.path.exists(vp) and os.path.exists(mp)): continue
-    cert = {r["master_id"] for r in csv.DictReader(open(vp))}
+    # certified masters from _shown_groups (the CURRENT certification) — was verified.csv, a dead pre-split
+    # artifact that excluded newly-onboarded categories (e.g. oil-ghee) and left this page stale.
+    sg = os.path.join(OUT, "_shown_groups.json"); mp = os.path.join(OUT, "mapped.json")
+    if not (os.path.exists(sg) and os.path.exists(mp)): continue
+    _mtmp = json.load(open(mp)); _l2m = {}
+    for _m in _mtmp:
+        for _p, _e in _m["matches"].items(): _l2m[(_p, str(_e["source_id"]))] = _m["master_id"]
+        for _x in _m.get("extras", []): _l2m[(_x["platform"], str(_x["source_id"]))] = _m["master_id"]
+    cert = set()
+    for _g in json.load(open(sg)):
+        for _p, _sid in _g:
+            _mid = _l2m.get((_p, str(_sid)))
+            if _mid: cert.add(_mid)
     if not cert: continue
     CLEAN = {}
     for p in PLATS:
