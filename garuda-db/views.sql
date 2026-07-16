@@ -57,15 +57,22 @@ ORDER BY t.sub;
 
 -- Coverage dashboard — per-app listings by match status + raw-vs-real (queryable rollup).
 CREATE OR REPLACE VIEW v_app_coverage AS
-SELECT pl.platform,
-       count(*)                                   AS real_listings,
-       count(*) FILTER (WHERE l.status='matched') AS matched,
-       count(*) FILTER (WHERE l.status='single')  AS single,
-       count(*) FILTER (WHERE l.status='held')    AS held,
-       count(*) FILTER (WHERE l.status='unsure')  AS unsure,
-       (SELECT count(*) FROM clean c WHERE c.platform=pl.platform) AS raw_scraped
-FROM listings l JOIN platforms pl ON pl.platform_id=l.platform_id
-GROUP BY pl.platform ORDER BY real_listings DESC;
+WITH base AS (
+  SELECT coalesce(pl.platform, 'ALL APPS') AS platform,
+         (pl.platform IS NULL)             AS is_total,
+         count(*)                                   AS real_listings,
+         count(*) FILTER (WHERE l.status='matched') AS matched,
+         count(*) FILTER (WHERE l.status='single')  AS single,
+         count(*) FILTER (WHERE l.status='held')    AS held,
+         count(*) FILTER (WHERE l.status='unsure')  AS unsure
+  FROM listings l JOIN platforms pl ON pl.platform_id=l.platform_id
+  GROUP BY ROLLUP (pl.platform)
+)
+SELECT b.platform, b.real_listings, b.matched, b.single, b.held, b.unsure,
+       CASE WHEN b.is_total THEN (SELECT count(*) FROM clean)
+            ELSE (SELECT count(*) FROM clean c WHERE c.platform=b.platform) END AS raw_scraped
+FROM base b
+ORDER BY b.is_total, b.real_listings DESC;
 
 -- Product buckets — distinct products by status (the headline tiles).
 CREATE OR REPLACE VIEW v_product_buckets AS
