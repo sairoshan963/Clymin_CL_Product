@@ -33,7 +33,19 @@ def canon(raw):
     if not key or key == "(unknown)": key = "(unbranded/unknown)"
     return ALIAS.get(key, (raw or "").strip() or "(unbranded/unknown)")
 
+# Cloned-catalog detection: some platforms' whole catalog was copied into every subcategory folder
+# (Instamart chips/biscuits). We dedupe (count once) below, but that means the cloned app's PER-SUBCATEGORY
+# split isn't real — flag it so nobody over-reads it. Fix is upstream (Akash scrape).
+import uc_guards
+_cloned_apps = sorted({w.split("/")[1].split(":")[0] for w in uc_guards.audit_duplicate_platform_catalog(CATEGORY)})
+_clone_note = (f"; ⚠ {'/'.join(_cloned_apps)} catalog cloned across subcategories in this scrape → that app's "
+               f"per-subcategory share is NOT attributable (counted once, first-subcategory) — read it category-level only"
+               if _cloned_apps else "")
+
 rows = []
+seen_src = set()   # (platform, source_id) already counted — guards the cloned-catalog bug where a platform's
+                   # whole catalog was copied into every subcategory folder (Instamart chips/biscuits). First
+                   # subcategory wins; later clones skipped → no double-count. Matches uc_common.load_all's guard.
 for sub in SUBS:
     D = SC.out_dir(sub)
     # WORKER: count listings per (platform, CANONICAL brand); total per platform
@@ -42,6 +54,9 @@ for sub in SUBS:
         f = os.path.join(D, f"{p}_clean.json")
         if not os.path.exists(f): continue
         for r in json.load(open(f)):
+            sid = (p, str(r.get("source_id")))
+            if sid in seen_src: continue          # cloned-catalog dup → count once
+            seen_src.add(sid)
             b = canon(r.get("brand"))
             cnt[p][b] += 1; ptot[p] += 1
     grand = sum(ptot.values())
@@ -65,7 +80,8 @@ for sub in SUBS:
             # on only one app is sensitive to scrape depth. State both so nobody over-reads the share.
             "data_caveat": ("count-based share (SKU count, not sales)"
                             + ("; based on 1 app only — sensitive to scrape depth"
-                               if sum(1 for p in PLATS if cnt[p][b]) == 1 else "")),
+                               if sum(1 for p in PLATS if cnt[p][b]) == 1 else "")
+                            + _clone_note),
         })
 
 rows.sort(key=lambda r: (r["subcategory"], -r["total_share_pct"]))
