@@ -64,7 +64,7 @@ def match_card(grp, idx, flagged=False):
     apps = "".join(app_col(p, sid, r) for p, sid, r in recs)
     return f'''<div class="match"><div class="apps">{apps}</div>
       <div class="reason"><b>✅ Same product</b> — {" · ".join(bits)}<br>
-      <span class="how">🧠 verified by 2 independent AI judges · double-checked, precision-first</span></div></div>'''
+      <span class="how">🧠 2-pass AI judgment (Claude · prototype) · precision-first (uncertain held back)</span></div></div>'''
 
 def unsure_card(m, idx):
     """A cross-app pair the RULE matched but HELD because prices disagree a lot — shown WITH THE REASON for verification."""
