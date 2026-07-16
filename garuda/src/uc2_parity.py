@@ -27,6 +27,7 @@ for pr in ctx["products"]:
     # AI double-verify runs on the FINAL flag state (incl. pack-mismatch rows) — else a shown VERIFY row has no verdict.
     ai = ai_status2(ai_verdict("UC2", ctx["category"], pr.get("cly_id")),
                     ai_verdict2("UC2", ctx["category"], pr.get("cly_id"))) if flag == "VERIFY" else ""
+    if flag == "VERIFY" and not ai: ai = "unverified"   # flagged but no verdict yet → show 'unverified', never blank (would read as trusted)
     if ai == "verify-1judge": note = ("(1 of 2 AI judges confirmed — treat as tentative) " + note).strip()
     if ai == "artifact": note = ("⚠ AI: likely bad match / pack mixup — do not trust this gap. " + note).strip()
     # per-app PACK TEXT (from each app's own listing) — makes a "pack mismatch" VERIFIABLE, not just asserted

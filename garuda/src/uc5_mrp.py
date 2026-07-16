@@ -61,6 +61,7 @@ for pr in ctx["products"]:
     _risky = row["flag"] == "VERIFY" or "inflated" in verdict.lower() or "unresolved" in verdict.lower() or "disagree" in verdict.lower()
     row["ai_check"] = ai_status2(ai_verdict("UC5", ctx["category"], pr.get("cly_id")),
                                  ai_verdict2("UC5", ctx["category"], pr.get("cly_id"))) if _risky else ""
+    if row["flag"] == "VERIFY" and not row["ai_check"]: row["ai_check"] = "unverified"   # never blank on a flagged row
     if not pr.get("pack_mismatch") and row["ai_check"] == "artifact":
         row["verdict"] = "⚠ AI: likely bad match/pack mixup, not a real fake discount — " + verdict
     rows.append(row)

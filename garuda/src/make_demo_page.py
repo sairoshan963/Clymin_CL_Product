@@ -8,6 +8,7 @@ Output: garuda-intel/GARUDA_DEMO.html   ·   Run: python3 make_demo_page.py
 """
 import json, os, html
 import subcategories as SC
+SNAPSHOT_DATE = SC.SNAPSHOT.split("@")[-1] if "@" in SC.SNAPSHOT else SC.SNAPSHOT
 
 APPS = ("blinkit", "instamart", "zepto")
 cats = sorted({v.get("category") for v in SC.CONFIG.values() if v.get("category")})
@@ -85,7 +86,7 @@ for cat in cats:
             brands = {(r.get("brand") or "").strip().lower() for _, r in recs if r.get("brand")}
             reason = (f'<div class="rz rz-ok">✅ <b>Same product</b> — matched across '
                       f'{len(recs)} apps{(" · brand " + esc(list(brands)[0])) if len(brands)==1 else ""} · '
-                      f'verified by 2 independent AI judges</div>')
+                      f'2-pass AI judgment (Claude · prototype) · snapshot {esc(SNAPSHOT_DATE)}</div>')
             cards.append(card(cat, sub, "matched", cols, reason, names, top_html=top, apps=[p for p,_ in recs])); counts["matched"] += 1
 
         # 2) UNSURE (price-gap) & 3) OTHER-HELD — from cross-app masters not shown

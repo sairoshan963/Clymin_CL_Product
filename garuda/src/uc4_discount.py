@@ -68,6 +68,7 @@ for r in rows:                                   # AI-verify: statistically anom
         continue
     r["ai_check"] = ai_status2(ai_verdict("UC4", ctx["category"], r.get("cly_id")),
                                ai_verdict2("UC4", ctx["category"], r.get("cly_id")))
+    if not r["ai_check"]: r["ai_check"] = "unverified"   # selected for AI but no verdict yet → never blank
     if r["ai_check"] == "artifact":
         r["verdict"] = "⚠ AI: discount likely fake/pack-mixup — verify (" + r["verdict"] + ")"
 
