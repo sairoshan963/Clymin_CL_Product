@@ -28,6 +28,14 @@ def link_for(platform, sid):
     if platform == "zepto":     return f"https://www.zeptonow.com/pn/x/pvid/{sid}"
     return ""
 
+def _db_matched():   # authoritative deduped-product count from the master DB (single source of truth)
+    p = os.path.join(ROOT, "garuda-db", "data", "listings.csv")
+    if not os.path.exists(p):
+        return None
+    m = {r["cly_id"] for r in csv.DictReader(open(p)) if r["status"] == "matched"}
+    return len(m)
+DB_MATCHED = _db_matched()
+
 cards, n_total = [], 0
 counts = {}
 for sub in SC.CONFIG:
@@ -112,8 +120,8 @@ page = f'''<!doctype html><html><head><meta charset="utf-8">
  #lb{{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:100;justify-content:center;align-items:center}}
  #lb img{{max-height:90vh;max-width:92vw}} #lbc{{position:fixed;top:16px;right:24px;color:#fff;font-size:34px;cursor:pointer}}
 </style></head><body>
-<header><h1>🔗 Garuda · Matched Products — cool drinks & juices</h1>
- <p>{n_total} agent-certified matches · same product across Blinkit / Instamart / Zepto · click any image to zoom</p></header>
+<header><h1>🔗 Garuda · Matched Products — all categories</h1>
+ <p><b>{DB_MATCHED} matched products</b> (deduped · master DB — the authoritative number) &nbsp;·&nbsp; {n_total} match cards below (incl. the same product on multiple shelves) · Blinkit / Instamart / Zepto · click any image to zoom</p></header>
 <div class="bar">Show subcategory:
  <select onchange="filt(this.value)"><option value="all">all ({n_total})</option>{opts}</select></div>
 <div class="wrap">{"".join(cards)}</div>

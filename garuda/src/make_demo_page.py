@@ -12,6 +12,13 @@ SNAPSHOT_DATE = SC.SNAPSHOT.split("@")[-1] if "@" in SC.SNAPSHOT else SC.SNAPSHO
 
 APPS = ("blinkit", "instamart", "zepto")
 cats = sorted({v.get("category") for v in SC.CONFIG.values() if v.get("category")})
+import csv as _csv
+def _db_matched():   # authoritative deduped-product count from the master DB
+    p = os.path.join(SC.ROOT, "garuda-db", "data", "listings.csv")
+    if not os.path.exists(p):
+        return None
+    return len({r["cly_id"] for r in _csv.DictReader(open(p)) if r["status"] == "matched"})
+DB_MATCHED = _db_matched()
 
 def esc(x): return html.escape(str(x if x is not None else "—"))
 def load(p): return json.load(open(p)) if os.path.exists(p) else []
@@ -165,7 +172,7 @@ page = f'''<!doctype html><html><head><meta charset="utf-8">
  <h1>🦅 Garuda — Product Explorer</h1>
  <div class="sub">Same product resolved across Blinkit · Instamart · Zepto · Bangalore 560001 · snapshot 2026-06-29</div>
  <div class="stats">
-   <span class="stat">🟢 Matched <b>{counts['matched']}</b></span>
+   <span class="stat">🟢 Matched <b>{DB_MATCHED}</b> <small style="opacity:.7">products · {counts['matched']} cards</small></span>
    <span class="stat">🟡 Unsure <b>{counts['unsure']}</b></span>
    <span class="stat">🟠 Other-held <b>{counts['other']}</b></span>
    <span class="stat">⚪ Single <b>{counts['single']}</b></span>
