@@ -80,7 +80,7 @@ def build_segment_lookup():
             print(f"  [segment] skipped {cat}: {e}")
             continue
         for p in res["products"]:
-            stype = seg.get(p["cly_id"])
+            stype = seg.get(p.get("seg_key")) or seg.get(p["cly_id"])   # content seg_key (new) or legacy ALL-N
             if not stype or stype == "exclude":
                 continue
             b = (p["brand"] or "").lower()
@@ -216,6 +216,8 @@ def main():
                     segment_type=(stype if stype and stype != "exclude" else ""),
                     variant=m.get("variant", ""), flavour=rep.get("flavour", ""),
                     sugar=rep.get("sugar", ""), add_in=rep.get("add_in", ""), form=rep.get("form", ""),
+                    measure=("g" if (rep.get("qty_unit") or "").lower() in ("g","gm","gram","grams","kg")
+                             else "ml" if (rep.get("qty_unit") or "").lower() in ("ml","l","ltr","litre","liter") else ""),
                     qty_ml_or_g=m.get("qty_ml_or_g", ""), pack_count=m.get("pack_count", ""),
                     confidence=m.get("confidence", ""), review_status=m.get("review_status", ""),
                     flag_reason=m.get("flag_reason", ""))
@@ -311,7 +313,7 @@ def main():
                                   {"category": pm["category"], "subcategory": pm["subcategory"]}),
             brand_id=d_brand.get(pm["brand"] or "(unknown)", {"brand": pm["brand"] or "(unknown)"}),
             segment_id=seg_id, variant=pm["variant"], flavour=pm["flavour"], sugar=pm["sugar"],
-            add_in=pm["add_in"], form=pm["form"], qty_ml_or_g=pm["qty_ml_or_g"],
+            add_in=pm["add_in"], form=pm["form"], measure=pm.get("measure", ""), qty_ml_or_g=pm["qty_ml_or_g"],
             pack_count=pm["pack_count"], confidence=pm["confidence"], review_status=pm["review_status"],
             flag_reason=("over-grouped: multiple SKUs on one platform" if canon in overgrouped
                          else pm["flag_reason"]),
@@ -347,7 +349,7 @@ def main():
     w("snapshots.csv", d_snap.rows, ["id", "snapshot_date", "pincode", "city"])
     w("products.csv", list(products.values()),
       ["cly_id", "display_name", "category_id", "brand_id", "segment_id", "variant",
-       "flavour", "sugar", "add_in", "form", "qty_ml_or_g", "pack_count",
+       "flavour", "sugar", "add_in", "form", "measure", "qty_ml_or_g", "pack_count",
        "confidence", "review_status", "flag_reason"])
     w("listings.csv", ul, ["lst_id", "cly_id", "platform_id", "source_id", "pincode", "image_url", "listing_name", "status"])
     w("observations.csv", uo, ["lst_id", "snapshot_date", "pincode", "price", "mrp", "in_stock"])

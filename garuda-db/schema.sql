@@ -110,6 +110,7 @@ CREATE TABLE products (
     sugar         TEXT,
     add_in        TEXT,
     form          TEXT,
+    measure       TEXT,
     qty_ml_or_g   INTEGER,
     pack_count    INTEGER,
     confidence    NUMERIC CHECK (confidence IS NULL OR confidence BETWEEN 0 AND 1),
