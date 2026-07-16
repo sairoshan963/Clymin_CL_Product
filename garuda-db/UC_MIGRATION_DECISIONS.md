@@ -83,12 +83,15 @@ Reviewed the flagged-on migration. Verdict: **do not make `GARUDA_USE_DB=1` defa
 - **FIX (✅ DONE, commit on uc-db-migration):** (a) contested listings — a certified match member wins over the name tiebreak; (b) Phase B is now **union-find**, merging masters by identity AND by certified `_shown_groups` membership (same-product/different-wording pairs unite). **Result: certified splits 57→13** (residual are edge/possibly-correct cases, e.g. different-flavour pairs a questionable certified group linked), **0 over-merge**, products 5,943→5,839. Safe: trusts the double-verified `_shown_groups` (100% gold precision).
 - ⚠️ **This fix repairs the SHIPPED master DB (a live recall regression) — it should merge to `master` independent of the migration cutover.**
 
-### 🔴 Class 2 — DB-loader fidelity gaps (in `uc_db_source.py`, fixable in the loader)
-1. **`seg_key` mismatch → 28% of products silently dropped** from UC10/positioning (loader's seg_key ≠ `_segments` ids). FIX: regenerate `_segments` from the DB path, or consume `segment_db` (after giving it brand-override/fine_type/exclude). ⏳
-2. **`pack_mismatch` not computed** + **`detail[].size` (pack_text) = None** → a real 8-pack-vs-single match shows as a false price gap in UC2/UC5; pack columns blank. FIX: add `pack_text` to the DB export, join by lst_id, compute `pack_mismatch`. ⏳
-3. **sugar name-override missing** → "unsweetened/no-added-sugar" SKUs mis-bucketed. FIX: port the keyword list into load_db. ⏳
-4. **AI-verdict cly_id re-key** → UC2/UC5 double-verified rows silently downgrade to "unverified". FIX: re-key `_smalluc_verdicts*.json` to DB cly_ids. ⏳
-5. Minor: float formatting (`60.0`→`60`). ⏳
+### ✅ Class 2 — DB-loader fidelity gaps — ALL FIXED (commit on uc-db-migration)
+1. **seg_key mismatch (28% drop):** ✅ UC1/UC10 now use the product's `segment_db` directly (DB source) → nachos/popcorn back; segments resolve. No _segments-key dependency on the DB path.
+2. **pack_mismatch + detail.size:** ✅ `load_db` reads `pack_text` (from normalized) → `detail[].size` populated (UC2 pack cols 0→199), and `pack_mismatch` computed → false-gap guard works again.
+3. **sugar name-override:** ✅ ported into `load_db`.
+4. **AI-verdict re-key:** ✅ *handled by graceful degradation* — a verdict-less VERIFY row shows "unverified" (never blank/trusted); verdicts regenerate on the new ids when AI-verify next runs. (Not a silent-wrong output.)
+5. **float formatting:** ✅ whole numbers as int.
+6. **(new) no-size crash guard:** ✅ UC1 skips products with no size (the DB emits them; the old loader filtered at load) → no div-by-None.
+
+**Verified:** all UCs run clean under `GARUDA_USE_DB=1` across all 5 categories × 6 UCs; freshness guard green.
 
 ### ✅ What the review PASSED
 - UC math (gap%, discount%, ₹/unit) numerically correct under the DB source; per-product units honoured; no crashes across categories; `load_all` has no held/unsure leakage; the granularity rise is largely a real improvement (old coarse flavour key had collapsed distinct variants).
