@@ -24,6 +24,8 @@ def load(category=None):
 
     products = []
     mid_seen = {}   # CLY master_id -> count (suffix -2,-3… so each shown product gets a UNIQUE cly_id)
+    seen_src = set()   # (platform, source_id) already emitted — a listing scraped under 2 shelves must be
+                       # counted ONCE (load_all has this guard; load() was missing it → cross-shelf double-count)
     for sub in SUBS:
         D = SC.out_dir(sub)
         sg = os.path.join(D, "_shown_groups.json")
@@ -57,6 +59,10 @@ def load(category=None):
                 k = (e["platform"], str(e["source_id"])); qty[k] = total; unit_of[k] = us; pack_of[k] = pc; brand_of[k] = b; mid_of[k] = mid
 
         for g in json.load(open(sg)):
+            gk = [(p, str(sid)) for p, sid in g]
+            if any(k in seen_src for k in gk):   # this listing already emitted under another shelf → skip the dup
+                continue
+            seen_src.update(gk)
             recs = [(p, str(sid), idx.get((p, str(sid)), {})) for p, sid in g]
             name = next((r.get("name") for _, _, r in recs if r.get("name")), "")
             q = next((qty.get((p, sid)) for p, sid, _ in recs if qty.get((p, sid))), None)     # TOTAL volume
