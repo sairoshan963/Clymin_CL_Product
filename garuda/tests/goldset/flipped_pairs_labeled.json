@@ -1,0 +1,994 @@
+[
+ {
+  "i": 0,
+  "sub": "cream-biscuits",
+  "a": "blinkit:Malkist Double Chocolatey Cracker Biscuit",
+  "b": "instamart:Malkist Cheese Flavoured Cracker Biscuits",
+  "gold": "DIFF",
+  "reason": "Same brand Malkist, but different flavours: A is Double Chocolatey, B is Cheese Flavoured — different variants of the cracker biscuit."
+ },
+ {
+  "i": 1,
+  "sub": "cream-biscuits",
+  "a": "blinkit:Malkist Cheese Flavoured Cracker Biscuit - Family Pack",
+  "b": "instamart:Malkist Chocolate Flavoured Cracker Biscuits",
+  "gold": "DIFF",
+  "reason": "Same brand (Malkist Cracker Biscuits) but different flavours: Cheese vs Chocolate — a flavour difference makes these DIFFERENT products."
+ },
+ {
+  "i": 2,
+  "sub": "digestive-biscuits",
+  "a": "instamart:Unibic Oatmeal Digestive Cookies",
+  "b": "zepto:UNIBIC Oats Digestive Cookies",
+  "gold": "SAME",
+  "reason": "Same brand (Unibic), same variant (Oats/Oatmeal Digestive Cookies - wording difference only, per stated rule), no size/pack difference indicated in either listing name."
+ },
+ {
+  "i": 3,
+  "sub": "digestive-biscuits",
+  "a": "blinkit:Threptin Diskettes Whey Protein (Chocolate)",
+  "b": "zepto:Threptin Protein Diskettes Protein Biscuit High-Calorie Supplement",
+  "gold": "DIFF",
+  "reason": "Web search found that Zepto's exact listing titled \"Threptin Protein Diskettes Protein Biscuit High-Calorie Supplement\" (pvid 17e8cf5d...) is the same product page also titled \"Threptin Protein Diskettes Vanilla Biscuits High-Calorie Supplement | BPA Free\" — i.e., listing B is the Vanilla flavour va"
+ },
+ {
+  "i": 4,
+  "sub": "glucose-marie",
+  "a": "instamart:Parle Marie",
+  "b": "zepto:Parle-G Oats & Berries Biscuits",
+  "gold": "DIFF",
+  "reason": "A is \"Parle Marie\" (plain Marie biscuit). B is \"Parle-G Oats & Berries\" — a different Parle-G sub-line with oats & berries flavour/variant. Different product lines and different flavour/variant, not just naming differences."
+ },
+ {
+  "i": 5,
+  "sub": "rusks-wafers",
+  "a": "instamart:NUTRISUM Whole Wheat Rusk - No Added Sugar- Elaichi",
+  "b": "zepto:Nutrisum Whole Wheat Rusk - No Added Sugar- Cinnamon",
+  "gold": "DIFF",
+  "reason": "Same brand (Nutrisum) and same product line (Whole Wheat Rusk, No Added Sugar), but different flavours: Elaichi (cardamom) vs Cinnamon. Different flavour = DIFFERENT product."
+ },
+ {
+  "i": 6,
+  "sub": "rusks-wafers",
+  "a": "zepto:Nutrisum Whole Wheat Rusk - No Added Sugar- Elaichi",
+  "b": "instamart:NUTRISUM Cinnamon Whole Wheat Rusk",
+  "gold": "DIFF",
+  "reason": "Same brand (Nutrisum) and same base product (Whole Wheat Rusk), but flavours differ: A is Elaichi (cardamom), B is Cinnamon. Different flavour/variant = DIFFERENT per rule."
+ },
+ {
+  "i": 7,
+  "sub": "rusks-wafers",
+  "a": "blinkit:The Baker's Dozen Grissini Baked Chilli Garlic Bread Sticks",
+  "b": "instamart:The Baker's Dozen Fruit Cake Rusk, High Protein",
+  "gold": "DIFF",
+  "reason": "A is Grissini Baked Chilli Garlic Bread Sticks; B is Fruit Cake Rusk, High Protein. Different product sub-type (bread sticks vs rusk) and different flavour (chilli garlic vs fruit cake). Same brand only."
+ },
+ {
+  "i": 8,
+  "sub": "rusks-wafers",
+  "a": "zepto:The Health Factory Zero Maida Rusk - Classic Milk Rusk Combo",
+  "b": "instamart:The Health Factory Zero Maida Rusk - Cinnamon Bliss",
+  "gold": "DIFF",
+  "reason": "Same brand (The Health Factory Zero Maida Rusk) but different flavour/variant: A is Classic Milk Rusk Combo, B is Cinnamon Bliss. Different flavour = DIFFERENT per rules."
+ },
+ {
+  "i": 9,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's India's Magic Masala Potato Chips (143 g)",
+  "b": "instamart:Lay's (American Style Cream & Onion Flavour) Potato Chips",
+  "gold": "DIFF",
+  "reason": "Same brand (Lay's) but different flavours - Magic Masala vs American Style Cream & Onion - clearly different variants."
+ },
+ {
+  "i": 10,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's India's Magic Masala Potato Chips (143 g) - Pack of 2",
+  "b": "instamart:Lay's American Style Cream & Onion Chips",
+  "gold": "DIFF",
+  "reason": "Different flavour/variant: Magic Masala vs American Style Cream & Onion, and different pack config (single 143g vs Pack of 2)."
+ },
+ {
+  "i": 11,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's India's Magic Masala Potato Chips (143 g) - Pack of 3",
+  "b": "instamart:Lay's American Style Cream & Onion Chips",
+  "gold": "DIFF",
+  "reason": "Different flavour/variant: A is Magic Masala (Pack of 3, 143g), B is American Style Cream & Onion. Different flavours regardless of pack size."
+ },
+ {
+  "i": 12,
+  "sub": "chips-wafers",
+  "a": "blinkit:Haldiram's Takatak Chatpata Masala Stick Crisps",
+  "b": "zepto:Haldiram's Takatak | Crunchy Snack",
+  "gold": "SAME",
+  "reason": "Web verification (direct fetch of the Zepto product page) confirms listing B, \"Haldiram's Takatak | Crunchy Snack,\" is specifically the Chatpata Masala flavour variant at 95g pack size — matching listing A's \"Haldiram's Takatak Chatpata Masala Stick Crisps\" (95g on Blinkit per search results). Same "
+ },
+ {
+  "i": 13,
+  "sub": "chips-wafers",
+  "a": "instamart:Bingo Original Style Chilli Sprinkled Potato Chips",
+  "b": "blinkit:Bingo Original Hot & Spicy Korean Style Potato Chips",
+  "gold": "DIFF",
+  "reason": "Same brand (Bingo Original) but different flavour/variant: A is 'Chilli Sprinkled' potato chips, B is 'Hot & Spicy Korean Style' potato chips — distinct SKUs, not a naming variation of the same flavour."
+ },
+ {
+  "i": 14,
+  "sub": "chips-wafers",
+  "a": "instamart:Bingo Original Style Chilli Sprinkled Potato Chips",
+  "b": "blinkit:Bingo Original Hot & Spicy Korean Style Potato Chips - Pack of 2",
+  "gold": "DIFF",
+  "reason": "Different flavour/variant (Chilli Sprinkled vs Hot & Spicy Korean Style) and different pack size (single vs Pack of 2)."
+ },
+ {
+  "i": 15,
+  "sub": "chips-wafers",
+  "a": "instamart:Bingo Original Style Chilli Sprinkled Potato Chips",
+  "b": "blinkit:Bingo Original Hot & Spicy Korean Style Potato Chips - Pack of 3",
+  "gold": "DIFF",
+  "reason": "A is 'Original Style Chilli Sprinkled' flavour single pack; B is 'Hot & Spicy Korean Style' flavour and explicitly a Pack of 3 — different flavour and different pack size, so DIFFERENT."
+ },
+ {
+  "i": 16,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's India's Magic Masala Potato Chips",
+  "b": "instamart:Lay's (American Style Cream & Onion Flavour) Potato Chips",
+  "gold": "DIFF",
+  "reason": "A is Magic Masala flavour; B is American Style Cream & Onion flavour — different variants of Lay's chips, not the same product."
+ },
+ {
+  "i": 17,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's India's Magic Masala Potato Chips",
+  "b": "instamart:Lay's Hot 'N' Sweet Chilli Potato Chips 80g & Lay's American Style Cream & Onion Chips 80 g & Lays Potato Chips - India's Magic Masala 80g",
+  "gold": "DIFF",
+  "reason": "A is a single SKU: Lay's India's Magic Masala Potato Chips. B is a multi-pack bundle listing containing three different flavours (Hot 'N' Sweet Chilli, American Style Cream & Onion, and India's Magic Masala) at 80g each. Even though Magic Masala 80g is one component of B, B as a listing is a combo/b"
+ },
+ {
+  "i": 18,
+  "sub": "chips-wafers",
+  "a": "instamart:Lay's (American Style Cream & Onion Flavour) Potato Chips",
+  "b": "blinkit:Lay's West Indies Hot 'n' Sweet Chilli Potato Chips",
+  "gold": "DIFF",
+  "reason": "Both are Lay's potato chips but different named flavours: A is 'American Style Cream & Onion Flavour' and B is 'West Indies Hot 'n' Sweet Chilli' — clearly different variants."
+ },
+ {
+  "i": 19,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's West Indies Hot 'n' Sweet Chilli Potato Chips",
+  "b": "instamart:Lay's (India's Magic Masala) Crunchy Potato Chips",
+  "gold": "DIFF",
+  "reason": "Same brand (Lay's Potato Chips) but different flavours: West Indies Hot 'n' Sweet Chilli vs India's Magic Masala — distinct variants, not a naming/word-order difference."
+ },
+ {
+  "i": 20,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's West Indies Hot 'n' Sweet Chilli Potato Chips",
+  "b": "instamart:Lay's Hot 'N' Sweet Chilli Potato Chips 80g & Lay's American Style Cream & Onion Chips 80 g & Lays Potato Chips - India's Magic Masala 80g",
+  "gold": "DIFF",
+  "reason": "A is a single-flavour listing (Lay's West Indies Hot 'n' Sweet Chilli Potato Chips). B is a bundled/combo listing containing three distinct flavours (Hot 'N' Sweet Chilli, American Style Cream & Onion, Magic Masala) concatenated together — a multi-SKU bundle, not the same single product as A."
+ },
+ {
+  "i": 21,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's American Style Cream & Onion Flavour Potato Chips",
+  "b": "instamart:Lay's (India's Magic Masala) Crunchy Potato Chips",
+  "gold": "DIFF",
+  "reason": "Same brand (Lay's) but different flavour variants: A is American Style Cream & Onion, B is India's Magic Masala. Different flavour = DIFFERENT product per rules."
+ },
+ {
+  "i": 22,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's American Style Cream & Onion Flavour Potato Chips",
+  "b": "instamart:Lay's Hot 'N' Sweet Chilli Potato Chips 80g & Lay's American Style Cream & Onion Chips 80 g & Lays Potato Chips - India's Magic Masala 80g",
+  "gold": "DIFF",
+  "reason": "A is a single-flavour listing (Cream & Onion, single pack). B is a bundled listing of 3 different flavours (Hot 'N' Sweet Chilli 80g + American Style Cream & Onion 80g + Magic Masala 80g). Even though one component of B matches A's flavour, B represents a different product (a 3-flavour combo pack), "
+ },
+ {
+  "i": 23,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's Classic Salted Flavor Potato Chips",
+  "b": "instamart:Lay's (India's Magic Masala) Crunchy Potato Chips",
+  "gold": "DIFF",
+  "reason": "A is Classic Salted flavor, B is Magic Masala flavor - different flavour/variant."
+ },
+ {
+  "i": 24,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's Classic Salted Flavor Potato Chips",
+  "b": "instamart:Lay's Hot 'N' Sweet Chilli Potato Chips 80g & Lay's American Style Cream & Onion Chips 80 g & Lays Potato Chips - India's Magic Masala 80g",
+  "gold": "DIFF",
+  "reason": "A is Lay's Classic Salted (single product). B is a bundle listing of three different flavours (Hot'N'Sweet Chilli, American Cream & Onion, Magic Masala), none matching Classic Salted, and it's a multi-pack bundle vs a single item — different flavour and pack composition."
+ },
+ {
+  "i": 25,
+  "sub": "chips-wafers",
+  "a": "instamart:Lay's (American Style Cream & Onion Flavour) Potato Chips",
+  "b": "blinkit:Lay's West Indies Hot 'n' Sweet Chilli Potato Chips - Pack of 2",
+  "gold": "DIFF",
+  "reason": "Different flavours (American Style Cream & Onion vs West Indies Hot 'n' Sweet Chilli) and different pack size (single vs Pack of 2)."
+ },
+ {
+  "i": 26,
+  "sub": "chips-wafers",
+  "a": "instamart:Lay's (American Style Cream & Onion Flavour) Potato Chips",
+  "b": "blinkit:Lay's India's Magic Masala Potato Chips - Buy 2 Get 1 Free",
+  "gold": "DIFF",
+  "reason": "A is Lay's American Style Cream & Onion flavour; B is Lay's India's Magic Masala flavour. Different flavours/variants of the same brand, so DIFFERENT."
+ },
+ {
+  "i": 27,
+  "sub": "chips-wafers",
+  "a": "instamart:Lay's (American Style Cream & Onion Flavour) Potato Chips",
+  "b": "blinkit:Lay's West Indies Hot 'n' Sweet Chilli Potato Chips - Buy 2 Get 1 Free",
+  "gold": "DIFF",
+  "reason": "Both are Lay's potato chips but different flavour variants: A is Cream & Onion, B is West Indies Hot 'n' Sweet Chilli."
+ },
+ {
+  "i": 28,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's West Indies Hot 'n' Sweet Chilli Potato Chips - Pack of 2",
+  "b": "instamart:Lay's India's Magic Masala Chips",
+  "gold": "DIFF",
+  "reason": "Different flavours: A is West Indies Hot 'n' Sweet Chilli, B is India's Magic Masala. Distinct variants regardless of brand match."
+ },
+ {
+  "i": 29,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's American Style Cream & Onion Flavour Potato Chips - Pack of 2",
+  "b": "instamart:Lay's India's Magic Masala Chips",
+  "gold": "DIFF",
+  "reason": "A is Lay's American Style Cream & Onion (Pack of 2); B is Lay's India's Magic Masala (single pack). Different flavour and different pack count."
+ },
+ {
+  "i": 30,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's Classic Salted Flavor Potato Chips - Pack of 2",
+  "b": "instamart:Lay's India's Magic Masala Chips",
+  "gold": "DIFF",
+  "reason": "A is Classic Salted flavor, B is Magic Masala flavor - different flavour/variant, so DIFFERENT products."
+ },
+ {
+  "i": 31,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's West Indies Hot 'n' Sweet Chilli Potato Chips - Buy 2 Get 1 Free",
+  "b": "instamart:Lay's India's Magic Masala Chips",
+  "gold": "DIFF",
+  "reason": "Both are Lay's chips but different flavours: A is 'West Indies Hot 'n' Sweet Chilli', B is 'India's Magic Masala' — distinct variants, not the same product."
+ },
+ {
+  "i": 32,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's American Style Cream & Onion Flavour Potato Chips - Buy 2 Get 1 Free",
+  "b": "instamart:Lay's India's Magic Masala Chips",
+  "gold": "DIFF",
+  "reason": "Different flavours: American Style Cream & Onion vs India's Magic Masala."
+ },
+ {
+  "i": 33,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's Classic Salted Flavor Potato Chips - Buy 2 Get 1 Free",
+  "b": "instamart:Lay's India's Magic Masala Chips",
+  "gold": "DIFF",
+  "reason": "Different flavours: A is Classic Salted, B is India's Magic Masala."
+ },
+ {
+  "i": 34,
+  "sub": "chips-wafers",
+  "a": "blinkit:Crax Biggies Chilli Cheese Puff Snacks",
+  "b": "zepto:Crax Cheese Balls Puff Snacks | Crispy & Cheesy",
+  "gold": "DIFF",
+  "reason": "A is Crax \"Biggies\" line in Chilli Cheese flavour; B is Crax \"Cheese Balls\" line in plain Cheese flavour — different sub-product line and different flavour, not just wording differences."
+ },
+ {
+  "i": 35,
+  "sub": "chips-wafers",
+  "a": "zepto:Crax Cheese Balls Puff Snacks | Crispy & Cheesy",
+  "b": "blinkit:Crax Fryumms Classic Salted Puffs -  Ready to Eat",
+  "gold": "DIFF",
+  "reason": "Both are Crax brand but different sub-products: A is \"Cheese Balls\" (Crispy & Cheesy flavour), B is \"Fryumms Classic Salted\" — different product line and flavour."
+ },
+ {
+  "i": 36,
+  "sub": "chips-wafers",
+  "a": "blinkit:Lay's Sizzling Hot Potato Chips",
+  "b": "zepto:Lay's India's Magic Masala | Crunchy Potato Chips",
+  "gold": "DIFF",
+  "reason": "A is Lay's Sizzling Hot flavour; B is Lay's India's Magic Masala flavour — different flavour/variant, so different products."
+ },
+ {
+  "i": 37,
+  "sub": "chips-wafers",
+  "a": "zepto:Lay's India's Magic Masala | Crunchy Potato Chips",
+  "b": "blinkit:Lay's Wafer Style - Red Chilli Potato Chips",
+  "gold": "DIFF",
+  "reason": "A is Lay's Magic Masala flavour; B is Lay's Red Chilli (Wafer Style) flavour. Different flavour/variant, so DIFFERENT products despite same brand."
+ },
+ {
+  "i": 38,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Nachos Chips & Dip Combo",
+  "b": "zepto:Cornitos Nachos Sweet Chilli | Flavoured Nachos",
+  "gold": "DIFF",
+  "reason": "A is a 'Chips & Dip Combo' pack (nachos + dip, no flavour specified), while B is plain 'Sweet Chilli' flavoured nachos with no dip. Different sub-type/pack composition (combo vs single flavoured bag) and different flavour designation, so they are DIFFERENT products."
+ },
+ {
+  "i": 39,
+  "sub": "nachos",
+  "a": "zepto:Cornitos Nachos Peri Peri Snack",
+  "b": "blinkit:Cornitos Cheese & Herbs Nachos Chips",
+  "gold": "DIFF",
+  "reason": "Same brand Cornitos, but different flavours: Peri Peri vs Cheese & Herbs."
+ },
+ {
+  "i": 40,
+  "sub": "nachos",
+  "a": "zepto:Cornitos Nachos Peri Peri Snack",
+  "b": "blinkit:Cornitos Tikka Masala Nachos Chips",
+  "gold": "DIFF",
+  "reason": "Same brand Cornitos, but different flavours: Peri Peri vs Tikka Masala."
+ },
+ {
+  "i": 41,
+  "sub": "nachos",
+  "a": "zepto:Cornitos Nachos Peri Peri Snack",
+  "b": "blinkit:Cornitos Sweet Chilli Nachos Chips",
+  "gold": "DIFF",
+  "reason": "A is Peri Peri flavour, B is Sweet Chilli flavour — different flavours of Cornitos Nachos, so DIFFERENT products."
+ },
+ {
+  "i": 42,
+  "sub": "nachos",
+  "a": "zepto:Cornitos Nachos Peri Peri Snack",
+  "b": "blinkit:Cornitos Tomato Mexicana Nachos Chips",
+  "gold": "DIFF",
+  "reason": "A is Cornitos Nachos Peri Peri flavour; B is Cornitos Tomato Mexicana flavour. Different flavour variants of the same brand's nachos line, so they are DIFFERENT products."
+ },
+ {
+  "i": 43,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Cheese & Herbs Nachos Chips",
+  "b": "zepto:Cornitos Nacho Chips | Cheese And Herbs | Crunchy & Enjoyable",
+  "gold": "SAME",
+  "reason": "Same brand (Cornitos), same variant (Cheese and Herbs nacho/nachos chips); no size/pack difference indicated, only naming order differs."
+ },
+ {
+  "i": 44,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Cheese & Herbs Nachos Chips",
+  "b": "zepto:Cornitos Nachos Sweet Chilli | Flavoured Nachos",
+  "gold": "DIFF",
+  "reason": "Same brand (Cornitos) but different flavours: Cheese & Herbs vs Sweet Chilli."
+ },
+ {
+  "i": 45,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Cheese & Herbs Nachos Chips",
+  "b": "zepto:Cornitos Nachos Sea Salt | Nachos Snack",
+  "gold": "DIFF",
+  "reason": "A is Cheese & Herbs flavour, B is Sea Salt flavour — different flavour/variant."
+ },
+ {
+  "i": 46,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Cheese & Herbs Nachos Chips",
+  "b": "zepto:Cornitos Nacho Chips | Sizzlin Jalapeno | Crunchy & Enjoyable",
+  "gold": "DIFF",
+  "reason": "Both are Cornitos nacho chips but different flavours: A is Cheese & Herbs, B is Sizzlin Jalapeno."
+ },
+ {
+  "i": 47,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Peri Peri Nachos Chips",
+  "b": "zepto:Cornitos Nachos Sweet Chilli | Flavoured Nachos",
+  "gold": "DIFF",
+  "reason": "Both are Cornitos nachos but different flavours: Peri Peri vs Sweet Chilli — different variant, so DIFFERENT."
+ },
+ {
+  "i": 48,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Sea Salt Nachos Chips",
+  "b": "zepto:Cornitos Nachos Sweet Chilli | Flavoured Nachos",
+  "gold": "DIFF",
+  "reason": "Same brand Cornitos, but different flavours: Sea Salt vs Sweet Chilli."
+ },
+ {
+  "i": 49,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Sizzlin Jalapeno Nachos Chips",
+  "b": "zepto:Cornitos Nachos Sweet Chilli | Flavoured Nachos",
+  "gold": "DIFF",
+  "reason": "Same brand Cornitos, but different flavours: A is Jalapeno, B is Sweet Chilli."
+ },
+ {
+  "i": 50,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Tikka Masala Nachos Chips",
+  "b": "zepto:Cornitos Nacho Chips | Cheese And Herbs | Crunchy & Enjoyable",
+  "gold": "DIFF",
+  "reason": "Both are Cornitos nacho chips but different flavours: A is Tikka Masala, B is Cheese and Herbs."
+ },
+ {
+  "i": 51,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Tikka Masala Nachos Chips",
+  "b": "zepto:Cornitos Nachos Sweet Chilli | Flavoured Nachos",
+  "gold": "DIFF",
+  "reason": "Same brand (Cornitos) but different flavours: Tikka Masala vs Sweet Chilli — different variant, hence DIFFERENT."
+ },
+ {
+  "i": 52,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Tikka Masala Nachos Chips",
+  "b": "zepto:Cornitos Nachos Sea Salt | Nachos Snack",
+  "gold": "DIFF",
+  "reason": "Same brand Cornitos, but different flavours: Tikka Masala vs Sea Salt."
+ },
+ {
+  "i": 53,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Tikka Masala Nachos Chips",
+  "b": "zepto:Cornitos Nacho Chips | Sizzlin Jalapeno | Crunchy & Enjoyable",
+  "gold": "DIFF",
+  "reason": "A is Tikka Masala flavour, B is Sizzlin Jalapeno flavour — different flavour/variant of Cornitos Nachos, hence different products."
+ },
+ {
+  "i": 54,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Sweet Chilli Nachos Chips",
+  "b": "zepto:Cornitos Nacho Chips | Cheese And Herbs | Crunchy & Enjoyable",
+  "gold": "DIFF",
+  "reason": "Both are Cornitos Nacho/Nachos Chips, but flavours differ: A is Sweet Chilli, B is Cheese and Herbs. Different flavour/variant = DIFFERENT."
+ },
+ {
+  "i": 55,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Sweet Chilli Nachos Chips",
+  "b": "zepto:Cornitos Nachos Sea Salt | Nachos Snack",
+  "gold": "DIFF",
+  "reason": "Same brand Cornitos, but different flavours: Sweet Chilli vs Sea Salt."
+ },
+ {
+  "i": 56,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Sweet Chilli Nachos Chips",
+  "b": "zepto:Cornitos Nacho Chips | Sizzlin Jalapeno | Crunchy & Enjoyable",
+  "gold": "DIFF",
+  "reason": "Same brand (Cornitos) and same product type (nacho/chips) but different flavours: Sweet Chilli vs Sizzlin Jalapeno."
+ },
+ {
+  "i": 57,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Tomato Mexicana Nachos Chips",
+  "b": "zepto:Cornitos Nacho Chips | Cheese And Herbs | Crunchy & Enjoyable",
+  "gold": "DIFF",
+  "reason": "A is Tomato Mexicana flavour; B is Cheese and Herbs flavour. Both Cornitos nacho chips but different flavour variants, so DIFFERENT."
+ },
+ {
+  "i": 58,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Tomato Mexicana Nachos Chips",
+  "b": "zepto:Cornitos Nachos Sweet Chilli | Flavoured Nachos",
+  "gold": "DIFF",
+  "reason": "A is Cornitos Tomato Mexicana Nachos, B is Cornitos Sweet Chilli Nachos — different flavours of the same brand, so DIFFERENT."
+ },
+ {
+  "i": 59,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Tomato Mexicana Nachos Chips",
+  "b": "zepto:Cornitos Nachos Sea Salt | Nachos Snack",
+  "gold": "DIFF",
+  "reason": "Same brand (Cornitos) and same product type (Nachos), but different flavours: A is Tomato Mexicana, B is Sea Salt."
+ },
+ {
+  "i": 60,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Tomato Mexicana Nachos Chips",
+  "b": "zepto:Cornitos Nacho Chips | Sizzlin Jalapeno | Crunchy & Enjoyable",
+  "gold": "DIFF",
+  "reason": "Same brand (Cornitos) and product type (nacho chips), but different flavours: A is \"Tomato Mexicana\" while B is \"Sizzlin Jalapeno\" — a clear variant/flavour difference."
+ },
+ {
+  "i": 61,
+  "sub": "nachos",
+  "a": "blinkit:Doritos Sweet Chilli Flavour Nachos",
+  "b": "zepto:Doritos Nachos Cheese Flavour | Tortilla Corn Chips",
+  "gold": "DIFF",
+  "reason": "Different flavours: Sweet Chilli vs Cheese."
+ },
+ {
+  "i": 62,
+  "sub": "nachos",
+  "a": "zepto:Doritos Nachos Sweet Chilli Flavour | Corn Chips",
+  "b": "blinkit:Doritos Cheese Nachos",
+  "gold": "DIFF",
+  "reason": "A is Sweet Chilli flavour, B is Cheese flavour - different flavour variants of Doritos Nachos, so DIFFERENT products."
+ },
+ {
+  "i": 63,
+  "sub": "nachos",
+  "a": "blinkit:Act II Crispy \"n\" Crunchy Nachos (Jalapeno)",
+  "b": "zepto:Act II Cheese Nachos - Tortilla Chips | Ready to Eat Snacks | Big Pack",
+  "gold": "DIFF",
+  "reason": "A is Jalapeno flavour, B is Cheese flavour — different flavour/variant, same brand Act II."
+ },
+ {
+  "i": 64,
+  "sub": "nachos",
+  "a": "blinkit:Bingo Cheese Nachos with Free Dip",
+  "b": "instamart:Bingo Original Style Chilli Sprinkled Potato Chips",
+  "gold": "DIFF",
+  "reason": "A is Bingo Cheese Nachos (corn-based nacho chips with dip); B is Bingo Original Style Chilli Sprinkled Potato Chips — different sub-type (nachos vs potato chips) and different flavour (cheese vs chilli sprinkled)."
+ },
+ {
+  "i": 65,
+  "sub": "nachos",
+  "a": "blinkit:Bingo Cheese Nachos with Free Dip - Pack of 2",
+  "b": "instamart:Bingo Original Style Chilli Sprinkled Potato Chips",
+  "gold": "DIFF",
+  "reason": "A is Bingo Cheese Nachos (with dip); B is Bingo potato chips in Chilli Sprinkled flavour — different sub-type (nachos vs chips) and different flavour, so DIFFERENT products."
+ },
+ {
+  "i": 66,
+  "sub": "nachos",
+  "a": "blinkit:Bingo Cheese Nachos with Free Dip - Pack of 3",
+  "b": "instamart:Bingo Original Style Chilli Sprinkled Potato Chips",
+  "gold": "DIFF",
+  "reason": "A is Bingo Cheese Nachos (nacho chips, pack of 3 with dip); B is Bingo Original Style Chilli Sprinkled Potato Chips — different sub-type (nachos vs potato chips) and different flavour."
+ },
+ {
+  "i": 67,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Korean Chilli Nachos Chips",
+  "b": "zepto:Cornitos Nacho Crisps | Cheese And Herbs",
+  "gold": "DIFF",
+  "reason": "A is Korean Chilli flavour nachos, B is Cheese and Herbs flavour — different variants of Cornitos nachos, hence different products."
+ },
+ {
+  "i": 68,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Korean Chilli Nachos Chips",
+  "b": "zepto:Cornitos Nacho Crisps | Sizzlin Jalapeno",
+  "gold": "DIFF",
+  "reason": "A is Korean Chilli flavour, B is Sizzlin Jalapeno flavour — different flavour variants of Cornitos nachos."
+ },
+ {
+  "i": 69,
+  "sub": "nachos",
+  "a": "zepto:Cornitos Nacho Crisps | Cheese And Herbs",
+  "b": "blinkit:Cornitos Cheese & Herbs Nachos Chips",
+  "gold": "SAME",
+  "reason": "Both are Cornitos brand, Cheese & Herbs flavour nacho chips; only difference is word order/naming (\"Nacho Crisps\" vs \"Nachos Chips\"), no size/variant difference indicated."
+ },
+ {
+  "i": 70,
+  "sub": "nachos",
+  "a": "blinkit:Cornitos Cheese & Herbs Nachos Chips",
+  "b": "zepto:Cornitos Nacho Crisps | Sizzlin Jalapeno",
+  "gold": "DIFF",
+  "reason": "Different flavours: A is Cheese & Herbs, B is Sizzlin Jalapeno."
+ },
+ {
+  "i": 71,
+  "sub": "nachos",
+  "a": "blinkit:4700BC Cheese & Jalapeno Nachos",
+  "b": "zepto:4700BC Pineapple Salsa Nachos | made in Avocado Oil",
+  "gold": "DIFF",
+  "reason": "Same brand 4700BC nachos but different flavours: Cheese & Jalapeno vs Pineapple Salsa (Avocado Oil)."
+ },
+ {
+  "i": 72,
+  "sub": "nachos",
+  "a": "blinkit:4700BC Cheese & Jalapeno Nachos",
+  "b": "zepto:4700BC Tangy Guacamole Nachos | made in Avocado Oil",
+  "gold": "DIFF",
+  "reason": "Different flavours: Cheese & Jalapeno vs Tangy Guacamole (also different oil base noted for B)."
+ },
+ {
+  "i": 73,
+  "sub": "nachos",
+  "a": "zepto:4700BC Pineapple Salsa Nachos | made in Avocado Oil",
+  "b": "blinkit:4700BC Tangy Guacamole Nachos",
+  "gold": "DIFF",
+  "reason": "Same brand (4700BC) and product type (Nachos), but different flavours: A is Pineapple Salsa, B is Tangy Guacamole — distinct variants."
+ },
+ {
+  "i": 74,
+  "sub": "nachos",
+  "a": "zepto:4700BC Pineapple Salsa Nachos | made in Avocado Oil",
+  "b": "blinkit:4700BC Korean Kimchi Nachos",
+  "gold": "DIFF",
+  "reason": "Different flavours: Pineapple Salsa Nachos vs Korean Kimchi Nachos, both from 4700BC."
+ },
+ {
+  "i": 75,
+  "sub": "nachos",
+  "a": "blinkit:4700BC Pineapple Salsa Nachos",
+  "b": "zepto:4700BC Tangy Guacamole Nachos | made in Avocado Oil",
+  "gold": "DIFF",
+  "reason": "Different flavours: Pineapple Salsa vs Tangy Guacamole."
+ },
+ {
+  "i": 76,
+  "sub": "nachos",
+  "a": "blinkit:4700BC Pineapple Salsa Nachos",
+  "b": "zepto:4700BC Cheese & Jalapeno Nachos | made in Avocado Oil",
+  "gold": "DIFF",
+  "reason": "Different flavours: Pineapple Salsa vs Cheese & Jalapeno nachos."
+ },
+ {
+  "i": 77,
+  "sub": "nachos",
+  "a": "blinkit:4700BC Tangy Guacamole Nachos",
+  "b": "zepto:4700BC Cheese & Jalapeno Nachos | made in Avocado Oil",
+  "gold": "DIFF",
+  "reason": "Both are 4700BC nachos but different flavour variants: A is Tangy Guacamole, B is Cheese & Jalapeno (made in avocado oil). Different flavour = DIFFERENT product."
+ },
+ {
+  "i": 78,
+  "sub": "nachos",
+  "a": "blinkit:4700BC Korean Kimchi Nachos",
+  "b": "zepto:4700BC Cheese & Jalapeno Nachos | made in Avocado Oil",
+  "gold": "DIFF",
+  "reason": "Same brand 4700BC nachos but different flavours: A is Korean Kimchi, B is Cheese & Jalapeno."
+ },
+ {
+  "i": 79,
+  "sub": "popcorn",
+  "a": "blinkit:Act II Microwave Cheese Delite Popcorn",
+  "b": "zepto:Act II Microwave Popcorn | Butter Lover's, Big Pack, Hot & Fresh in 3 mins",
+  "gold": "DIFF",
+  "reason": "A is Act II Cheese Delite flavour; B is Act II Butter Lover's flavour. Different flavour/variant, so DIFFERENT products regardless of same brand."
+ },
+ {
+  "i": 80,
+  "sub": "popcorn",
+  "a": "zepto:4700BC Instant Popcorn | Cheese | Crunchy",
+  "b": "blinkit:4700BC Instant Cheese Popcorn Jumbo Size",
+  "gold": "SAME",
+  "reason": "Both are 4700BC Instant Cheese Popcorn, standard ~60g single pack. Web search shows the blinkit product page (prid 442646) is titled interchangeably \"4700BC Instant Cheese Popcorn Jumbo Size\" and \"4700BC Instant Cheese Popcorn\" at the same price point (~₹24-29) — \"Jumbo Size\" refers to 4700BC's jumb"
+ },
+ {
+  "i": 81,
+  "sub": "popcorn",
+  "a": "blinkit:4700BC Instant Cheese Popcorn Jumbo Size",
+  "b": "zepto:4700BC Instant Popcorn Barbeque | Ready in 3 Minutes",
+  "gold": "DIFF",
+  "reason": "A is Cheese flavour, B is Barbeque flavour — different flavour/variant, so DIFFERENT."
+ },
+ {
+  "i": 82,
+  "sub": "popcorn",
+  "a": "blinkit:Act II Sour Cream & Cheese Popcorn - Ready to Eat",
+  "b": "zepto:ACT II Ready To Eat Popcorn | Hot & Spicy Flavour| On-the-go Snacks",
+  "gold": "DIFF",
+  "reason": "A is Sour Cream & Cheese flavour; B is Hot & Spicy flavour — different flavour variants of Act II popcorn, hence different products."
+ },
+ {
+  "i": 83,
+  "sub": "popcorn",
+  "a": "blinkit:Act II Sour Cream & Cheese Popcorn - Ready to Eat",
+  "b": "zepto:ACT II Ready To Eat Popcorn | Sour Cream & Cheese Flavour | On-the-go Snacks",
+  "gold": "SAME",
+  "reason": "Both are Act II Sour Cream & Cheese Ready-to-Eat Popcorn; only wording differs, same brand/flavour/format."
+ },
+ {
+  "i": 84,
+  "sub": "popcorn",
+  "a": "zepto:4700BC Cheese popcorn | Jumbo size | zero palm oil",
+  "b": "blinkit:4700BC Jumbo Salted Popcorn (Made in Ghee)",
+  "gold": "DIFF",
+  "reason": "A is Cheese flavour popcorn, B is Salted (Ghee) flavour popcorn — different flavour/variant despite same brand and Jumbo size."
+ },
+ {
+  "i": 85,
+  "sub": "candies-gum-mints",
+  "a": "blinkit:Happydent Wave Sugarfree Mint Chewing Gum 18 Pcs",
+  "b": "zepto:Happydent Wave Fruits Flavour Sugarfree Chewing Gum Pocket Bottle",
+  "gold": "DIFF",
+  "reason": "A is Happydent Wave Mint flavour (18 pcs pack); B is Happydent Wave Fruits flavour (pocket bottle format). Different flavour/variant and pack type, same brand/sub-line only."
+ },
+ {
+  "i": 86,
+  "sub": "candies-gum-mints",
+  "a": "blinkit:Happydent Wave Sugarfree Mint Chewing Gum 18 Pcs",
+  "b": "zepto:Happydent White Sugarfree Spearmint Chewing Gum Pocket Bottle",
+  "gold": "DIFF",
+  "reason": "Different variant lines: \"Happydent Wave\" (mint) 18 Pcs pack vs \"Happydent White\" Spearmint in a Pocket Bottle format. Both variant name and pack format/size differ, so these are different products, not the same SKU."
+ },
+ {
+  "i": 87,
+  "sub": "candies-gum-mints",
+  "a": "zepto:Happydent Wave Sugarfree Mint Flavour Chewing Gum Pocket Bottle",
+  "b": "blinkit:Happydent Sugar Free Wave Fruit Flavour Chewing Gum",
+  "gold": "DIFF",
+  "reason": "Same brand (Happydent Wave Sugar Free) but different flavour: A is Mint flavour, B is Fruit flavour. Different variant = DIFFERENT."
+ },
+ {
+  "i": 88,
+  "sub": "indian-sweets",
+  "a": "blinkit:Ras Malai (Frozen) by Amul",
+  "b": "instamart:Amul Kaju Katri",
+  "gold": "DIFF",
+  "reason": "A is Ras Malai (a milk/cheese-based sweet in syrup), B is Kaju Katri (a cashew fudge barfi) — different product types/flavours entirely, both from Amul."
+ },
+ {
+  "i": 89,
+  "sub": "indian-sweets",
+  "a": "instamart:Amul Kaju Katri",
+  "b": "zepto:Amul Frozen Rasmalai",
+  "gold": "DIFF",
+  "reason": "Kaju Katri is a cashew-based fudge sweet; Rasmalai is a distinct dairy dessert (paneer discs in sweetened milk). Different sub-types/products entirely, not just naming variance."
+ },
+ {
+  "i": 90,
+  "sub": "indian-sweets",
+  "a": "zepto:Amul Frozen Rasmalai",
+  "b": "blinkit:Kaju Katli by Amul",
+  "gold": "DIFF",
+  "reason": "A is Amul Frozen Rasmalai, B is Amul Kaju Katli — different sweet sub-types/flavours, not the same product."
+ },
+ {
+  "i": 91,
+  "sub": "indian-sweets",
+  "a": "blinkit:Motichoor Laddu by Amul",
+  "b": "instamart:Amul Kaju Katli",
+  "gold": "DIFF",
+  "reason": "Motichoor Laddu and Kaju Katli are entirely different types of Indian sweets (different variant/product), not just naming differences."
+ },
+ {
+  "i": 92,
+  "sub": "indian-sweets",
+  "a": "blinkit:Motichoor Laddu by Amul",
+  "b": "zepto:Amul Kaju Katri | Rich & Delicious",
+  "gold": "DIFF",
+  "reason": "A is Motichoor Laddu, a besan-ball sweet; B is Kaju Katli, a cashew-fudge diamond sweet. Different sub-types of Indian sweets entirely, not the same product."
+ },
+ {
+  "i": 93,
+  "sub": "indian-sweets",
+  "a": "instamart:Amul Kaju Katli",
+  "b": "zepto:Amul Malai Peda",
+  "gold": "DIFF",
+  "reason": "Kaju Katli (cashew fudge) and Malai Peda (cream-based peda) are distinct Indian sweet variants under the same brand Amul, not the same product."
+ },
+ {
+  "i": 94,
+  "sub": "indian-sweets",
+  "a": "instamart:Amul Kaju Katli",
+  "b": "blinkit:Malai Peda by Amul",
+  "gold": "DIFF",
+  "reason": "Kaju Katli (cashew fudge) and Malai Peda (milk-based sweet) are different product variants despite same brand (Amul)."
+ },
+ {
+  "i": 95,
+  "sub": "indian-sweets",
+  "a": "instamart:Amul Kaju Katli",
+  "b": "blinkit:Kesar Peda by Amul",
+  "gold": "DIFF",
+  "reason": "Kaju Katli (cashew barfi) vs Kesar Peda (saffron milk-solid sweet) are distinct Indian sweet variants, not the same product."
+ },
+ {
+  "i": 96,
+  "sub": "indian-sweets",
+  "a": "instamart:Amul Kaju Katli",
+  "b": "blinkit:Milk Cake Amul",
+  "gold": "DIFF",
+  "reason": "Amul Kaju Katli (cashew fudge) vs Amul Milk Cake — different sweet variants/sub-types, not the same product."
+ },
+ {
+  "i": 97,
+  "sub": "indian-sweets",
+  "a": "zepto:Amul Malai Peda",
+  "b": "blinkit:Kaju Katli by Amul",
+  "gold": "DIFF",
+  "reason": "A is Malai Peda, B is Kaju Katli — different sweet variants/flavours entirely, not the same product."
+ },
+ {
+  "i": 98,
+  "sub": "indian-sweets",
+  "a": "blinkit:Malai Peda by Amul",
+  "b": "zepto:Amul Kaju Katri | Rich & Delicious",
+  "gold": "DIFF",
+  "reason": "A is Malai Peda (milk-based fudge), B is Kaju Katri (cashew barfi) — different sweet variants/sub-types entirely, not just naming differences."
+ },
+ {
+  "i": 99,
+  "sub": "indian-sweets",
+  "a": "blinkit:Kesar Peda by Amul",
+  "b": "zepto:Amul Kaju Katri | Rich & Delicious",
+  "gold": "DIFF",
+  "reason": "A is Amul Kesar Peda (saffron-flavoured milk peda) and B is Amul Kaju Katli (cashew barfi) — different sweet variants/flavours despite same brand."
+ },
+ {
+  "i": 100,
+  "sub": "indian-sweets",
+  "a": "blinkit:Milk Cake Amul",
+  "b": "zepto:Amul Kaju Katri | Rich & Delicious",
+  "gold": "DIFF",
+  "reason": "A is Amul Milk Cake, B is Amul Kaju Katli (cashew barfi) — different sweet types/variants entirely, not just naming differences."
+ },
+ {
+  "i": 101,
+  "sub": "indian-sweets",
+  "a": "blinkit:Agra Taj Petha by Haldiram's",
+  "b": "instamart:Haldiram's Kaju Katli",
+  "gold": "DIFF",
+  "reason": "Agra Taj Petha (pumpkin/ash-gourd candy) and Kaju Katli (cashew fudge) are entirely different Indian sweet products, not the same item under different names."
+ },
+ {
+  "i": 102,
+  "sub": "coconut-water",
+  "a": "blinkit:B Natural Tender Concentrate Coconut Water",
+  "b": "instamart:B Natural Coconut Water with Litchi",
+  "gold": "DIFF",
+  "reason": "A is plain/tender concentrate coconut water; B is litchi-flavoured coconut water — different flavour/variant."
+ },
+ {
+  "i": 103,
+  "sub": "coconut-water",
+  "a": "blinkit:Raw Pressery Coconut Water - Pack of 6",
+  "b": "instamart:RAW Pressery Coconut Water - Aloe Vera, Lemon | No Added Sugar | Not From Concentrate",
+  "gold": "DIFF",
+  "reason": "A is plain Raw Pressery Coconut Water (pack of 6), B is the Aloe Vera + Lemon variant with no added sugar — different flavour/variant of the same brand line."
+ },
+ {
+  "i": 104,
+  "sub": "coconut-water",
+  "a": "blinkit:Raw Pressery Coconut Water",
+  "b": "instamart:RAW Pressery Coconut Water - Aloe Vera, Lemon | No Added Sugar | Not From Concentrate",
+  "gold": "DIFF",
+  "reason": "A is Raw Pressery's plain/original Coconut Water, while B is explicitly the 'Aloe Vera, Lemon' flavoured variant — different variant/flavour despite same brand."
+ },
+ {
+  "i": 105,
+  "sub": "cold-coffee-iced-tea",
+  "a": "instamart:Cothas Cold Coffee- Classic",
+  "b": "blinkit:Cothas Mocha Cold Coffee",
+  "gold": "DIFF",
+  "reason": "A is Cothas Cold Coffee 'Classic' flavour, B is Cothas 'Mocha' Cold Coffee — different flavour/variant, hence different products."
+ },
+ {
+  "i": 106,
+  "sub": "cold-coffee-iced-tea",
+  "a": "instamart:Cothas Cold Coffee- Classic",
+  "b": "blinkit:Cothas Mocha Cold Coffee - Pack of 2",
+  "gold": "DIFF",
+  "reason": "A is Classic flavour single pack; B is Mocha flavour, Pack of 2. Both flavour and pack size differ."
+ },
+ {
+  "i": 107,
+  "sub": "hydration-drinks",
+  "a": "blinkit:Powerade Fruit Punch Energy Drink",
+  "b": "zepto:Powerade Mountain Berry Blast Hydration Energy Drink ",
+  "gold": "DIFF",
+  "reason": "A is Powerade Fruit Punch; B is Powerade Mountain Berry Blast — different flavours of the same brand, so DIFFERENT."
+ },
+ {
+  "i": 108,
+  "sub": "mango-drinks",
+  "a": "blinkit:Raw Pressery Aam Panna",
+  "b": "instamart:RAW Pressery Refreshers Aam Mango Juice | Mango Drink | Not From Concentrate | Fruit Juice",
+  "gold": "DIFF",
+  "reason": "A is \"Aam Panna\" (Raw Pressery's tangy raw-mango drink variant), while B is \"Refreshers Aam Mango Juice\" — a distinct product line/flavour (mango juice, not aam panna). Different variant within the brand, so DIFFERENT."
+ },
+ {
+  "i": 109,
+  "sub": "mango-drinks",
+  "a": "blinkit:Frooti Mango Drink - Pack of 10",
+  "b": "instamart:Frooti Tetra Pack",
+  "gold": "DIFF",
+  "reason": "Web search shows \"Frooti Tetra Pack\" (as listed standalone on Instamart, e.g. swiggy.com/instamart/p/frooti-tetra-pack) is a single-unit tetra pack (~150ml, ~Rs.10), whereas \"Frooti Mango Drink - Pack of 10\" on Blinkit is an explicit 10-unit multipack. Different pack sizes/counts, so DIFFERENT despi"
+ },
+ {
+  "i": 110,
+  "sub": "mango-drinks",
+  "a": "instamart:Frooti Tetra Pack",
+  "b": "blinkit:Frooti Refreshing Mango Drink",
+  "gold": "SAME",
+  "reason": "Both are Frooti (mango drink) with no conflicting size/variant/flavour info — \"Tetra Pack\" and \"Refreshing Mango Drink\" are just generic descriptors, not distinct variants or sizes. No evidence of different pack size or flavour, so treated as same product."
+ },
+ {
+  "i": 111,
+  "sub": "soft-drinks",
+  "a": "blinkit:Thums Up Cola Soft Drink (2.25 l) - Pack of 2",
+  "b": "instamart:Thums Up Soft Drink Bottle",
+  "gold": "UNSURE",
+  "reason": "A specifies \"2.25 l - Pack of 2\" (4.5L total) but B's name is just \"Thums Up Soft Drink Bottle\" with no size/pack info. Web search confirms Instamart lists many Thums Up bottle variants (250ml, 750ml, 1.25L, 2.25L, and multi-packs) all sharing this exact generic title text, so the size cannot be dis"
+ },
+ {
+  "i": 112,
+  "sub": "soft-drinks",
+  "a": "blinkit:Thums Up X Force Zero Sugar Cola Soft Drink",
+  "b": "zepto:Thums Up X Force Zero Sugar Soft Drink Can | Zero Calories | Carbonated Beverage",
+  "gold": "SAME",
+  "reason": "Both are Thums Up X Force Zero Sugar cola/soft drink - same brand and variant; B just adds descriptors (Can, Zero Calories, Carbonated Beverage) with no conflicting flavour/size info."
+ },
+ {
+  "i": 113,
+  "sub": "coffee",
+  "a": "instamart:Continental Xtra Instant Coffee Pouch",
+  "b": "blinkit:Continental Speciale Hazelnut Flavoured Instant Coffee",
+  "gold": "DIFF",
+  "reason": "A is Continental \"Xtra\" Instant Coffee, B is Continental \"Speciale Hazelnut Flavoured\" Instant Coffee - different variant/flavour lines under the Continental brand."
+ },
+ {
+  "i": 114,
+  "sub": "coffee",
+  "a": "zepto:Continental Xtra Instant Strong Coffee | Pouch",
+  "b": "blinkit:Continental Speciale Hazelnut Flavoured Instant Coffee",
+  "gold": "DIFF",
+  "reason": "Different sub-brand/variant (Xtra Strong vs Speciale) and different flavour (plain/strong vs Hazelnut Flavoured)."
+ },
+ {
+  "i": 115,
+  "sub": "coffee",
+  "a": "blinkit:Continental Speciale Hazelnut Flavoured Instant Coffee",
+  "b": "instamart:Continental Strong Super Strong Blend",
+  "gold": "DIFF",
+  "reason": "Same brand (Continental) but different variants: A is Speciale Hazelnut Flavoured Instant Coffee, B is Strong/Super Strong Blend — different flavour/variant lines."
+ },
+ {
+  "i": 116,
+  "sub": "coffee",
+  "a": "blinkit:Continental Speciale Hazelnut Flavoured Instant Coffee",
+  "b": "instamart:Continental Xtra Instant Coffee Jar",
+  "gold": "DIFF",
+  "reason": "A is \"Continental Speciale Hazelnut Flavoured Instant Coffee\" and B is \"Continental Xtra Instant Coffee\" — different product lines/variants (Speciale Hazelnut vs Xtra) under the same Continental brand, not the same flavour/variant."
+ },
+ {
+  "i": 117,
+  "sub": "coffee",
+  "a": "zepto:Bevzilla Classic Instant Coffee Powder Sachet",
+  "b": "blinkit:Bevzilla Hazelnut Flavoured Instant Coffee Sachets",
+  "gold": "DIFF",
+  "reason": "Same brand (Bevzilla) but different flavours: Classic vs Hazelnut flavoured instant coffee sachets."
+ },
+ {
+  "i": 118,
+  "sub": "green-herbal-tea",
+  "a": "zepto:Wagh Bakri Honey and Lemon Green Tea Bags",
+  "b": "blinkit:Wagh Bakri Sudh Kahwa Green Tea",
+  "gold": "DIFF",
+  "reason": "Both are Wagh Bakri green teas but different variants: A is Honey and Lemon Green Tea, B is Sudh Kahwa Green Tea — distinct flavour profiles."
+ },
+ {
+  "i": 119,
+  "sub": "green-herbal-tea",
+  "a": "blinkit:Flurys Lemon And Honey Green Tea Bags",
+  "b": "instamart:Flurys Peppermint 20s Tea Bags",
+  "gold": "DIFF",
+  "reason": "Same brand Flurys, but flavour differs: Lemon And Honey Green Tea vs Peppermint Tea — different variant/flavour."
+ },
+ {
+  "i": 120,
+  "sub": "green-herbal-tea",
+  "a": "zepto:A TATA Product - Organic India Tulsi Detox Kahwa - 25 Tea Bags, Rich in Antioxidants",
+  "b": "instamart:A TATA Product - Organic India Tulsi Honey Chamomile Tea (25 Tea Bags)",
+  "gold": "DIFF",
+  "reason": "Same brand (Organic India, TATA product) and same size (25 tea bags), but different variants: 'Tulsi Detox Kahwa' vs 'Tulsi Honey Chamomile Tea' — these are distinct flavour/variant SKUs in Organic India's tulsi tea line, not the same product."
+ },
+ {
+  "i": 121,
+  "sub": "green-herbal-tea",
+  "a": "instamart:A TATA Product - Organic India Tulsi Honey Chamomile Tea (25 Tea Bags)",
+  "b": "zepto:A TATA Product - Organic India Simply Chamomile 25 Tea bags",
+  "gold": "DIFF",
+  "reason": "A is \"Tulsi Honey Chamomile\" (a blend of tulsi, honey, and chamomile) while B is \"Simply Chamomile\" (plain chamomile only, no tulsi/honey). Different flavour/variant despite same brand and pack size (25 tea bags)."
+ },
+ {
+  "i": 122,
+  "sub": "tea",
+  "a": "blinkit:Tata Tea Gold Care Tea",
+  "b": "zepto:Tata Tea Gold Care Cardamom and Ginger Black Tea",
+  "gold": "SAME",
+  "reason": "Tata Tea Gold Care is a single product line/blend (not multiple flavour variants) made with cardamom, ginger, tulsi, brahmi & mulethi. \"Tata Tea Gold Care Tea\" and \"Tata Tea Gold Care Cardamom and Ginger Black Tea\" both describe this same one blend, just with different naming verbosity — confirmed v"
+ },
+ {
+  "i": 123,
+  "sub": "tea",
+  "a": "blinkit:Tata Tea Gold Care",
+  "b": "zepto:Tata Tea Gold Care Cardamom and Ginger Tea",
+  "gold": "SAME",
+  "reason": "Tata Tea Gold Care is a single core product whose blend is inherently Cardamom, Ginger, Tulsi, Brahmi & Mulethi — there's no separate plain 'Gold Care' variant without these. B's name is just the fuller/complete descriptive name of the same product A lists more tersely (size/pack not specified as di"
+ }
+]

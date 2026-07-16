@@ -239,16 +239,44 @@ def main():
                 sid = str(e["source_id"])
                 rec = norm.get((platform, sid), {})
                 lname = rec.get("norm_name") or rec.get("name") or m.get("display_name", "")
-                # An 'extra' is a secondary card the matcher lumped under this master. Keep it ONLY if
-                # its name matches the product — otherwise it's a DIFFERENT SKU bundled in (over-grouping).
-                if not is_match and name_sim(lname, m.get("display_name", "")) < EXTRA_MIN_SIM:
-                    dropped_extras.append(dict(platform=platform, source_id=sid,
-                                               listing_name=lname, from_product=m.get("display_name", ""),
-                                               score=round(name_sim(lname, m.get("display_name", "")), 2)))
-                    continue
+                # An 'extra' is a secondary card the matcher lumped under this master. If it's a DIFFERENT
+                # core product-name (a different SKU — e.g. 11 other Cornitos flavours appended to the
+                # Tikka-Masala master), DON'T bundle it under this master (that over-grouping was what put
+                # ~138 products into `held`) and DON'T drop it (264 of them have no other master → real
+                # data loss). Instead give it its OWN product; Phase B's identity-merge then re-unites
+                # cross-app same-flavour extras into a proper matched product. No loss, no over-grouping.
+                # NEVER split a listing that is a CERTIFIED match member — it belongs to a real cross-app
+                # match; orphaning it into its own product breaks that match (regression found on cherry
+                # coke, real activ, monster, b natural…). Only genuinely non-certified extras get split.
+                claim_cly = cly
+                if not is_match and (platform, sid) not in shown and core_name(lname) != core_name(m.get("display_name", "")):
+                    claim_cly = f"X|{platform}|{sid}"
+                    if claim_cly not in prod_meta:
+                        xflav = rec.get("flavour") or "regular"
+                        xsb = sugar_bucket(rec.get("sugar"), rec.get("name"))
+                        xbl = (rec.get("norm_brand") or rec.get("brand") or "").lower()
+                        xps = (rec.get("qty_ml_or_g") or 0) * (rec.get("pack_count") or 1)
+                        xst = (seg_exact.get((subcategory, xbl, xflav, xsb, xps, rec.get("pack_count") or 1))
+                               or seg_mid.get((subcategory, xbl, xflav, xsb))
+                               or seg_loose.get((subcategory, xbl, xflav)))
+                        xu = (rec.get("qty_unit") or "").lower()
+                        prod_meta[claim_cly] = dict(
+                            cly_id=claim_cly, display_name=rec.get("name") or lname,
+                            category=category, subcategory=subcategory,
+                            brand=rec.get("norm_brand") or rec.get("brand") or "",
+                            segment_type=(xst if xst and xst != "exclude" else ""), variant="",
+                            flavour=rec.get("flavour", ""), sugar=rec.get("sugar", ""),
+                            add_in=rec.get("add_in", ""), form=rec.get("form", ""),
+                            measure=("g" if xu in ("g","gm","gram","grams","kg")
+                                     else "ml" if xu in ("ml","l","ltr","litre","liter") else ""),
+                            qty_ml_or_g=rec.get("qty_ml_or_g", ""), pack_count=rec.get("pack_count") or 1,
+                            confidence="", review_status="split-from-extra", flag_reason="")
+                        prod_src[claim_cly].append({"status": "single", "flag_reason": ""})
+                    dropped_extras.append(dict(platform=platform, source_id=sid, listing_name=lname,
+                                               from_product=m.get("display_name", ""), score=0.0))
                 pincode = rec.get("pincode") or "560001"
                 claims[(platform, sid, pincode)].append(dict(
-                    cly=cly, price=e.get("price", ""), mrp=e.get("mrp", ""),
+                    cly=claim_cly, price=e.get("price", ""), mrp=e.get("mrp", ""),
                     in_stock=e.get("in_stock", ""), image=rec.get("image_url", ""), lname=lname,
                     # is this listing part of a CERTIFIED cross-app match in this master? (must win over name tiebreak)
                     certified=(is_match and (platform, sid) in shown)))
@@ -258,28 +286,48 @@ def main():
         p = prod_meta[c]
         return (p["brand"].lower(), core_name(p["display_name"]), p["qty_ml_or_g"],
                 p["pack_count"], p["flavour"])
-    # union-find over clys: union by (a) identity key and (b) certified _shown_groups membership
+    # union-find over clys: (a) identity key, (b) certified _shown_groups membership — BUT a merge is
+    # REFUSED if it would put two different-named SKUs on the SAME platform (that over-grouping is what
+    # bundled 12 nacho flavours into one held blob via a generic listing). Guard keeps merges clean.
+    mnames = defaultdict(lambda: defaultdict(set))       # cly -> platform -> {core listing-names}
+    for (pf, sid, pin), cand in claims.items():
+        for c in cand:
+            mnames[c["cly"]][pf].add(core_name(c["lname"]))
     parent = {c: c for c in prod_meta}
+    rootnames = {c: {p: set(s) for p, s in mnames.get(c, {}).items()} for c in prod_meta}
     def find(x):
         while parent[x] != x:
             parent[x] = parent[parent[x]]; x = parent[x]
         return x
-    def union(a, b):
+    def union(a, b, guard):
         ra, rb = find(a), find(b)
-        if ra != rb: parent[max(ra, rb)] = min(ra, rb)   # keep the smaller cly as root
+        if ra == rb:
+            return True
+        if guard:   # refuse if the merged product would own 2+ different names on any one platform
+            for p in set(rootnames[ra]) | set(rootnames[rb]):
+                if len(rootnames[ra].get(p, set()) | rootnames[rb].get(p, set())) > 1:
+                    return False
+        keep, drop = min(ra, rb), max(ra, rb)
+        parent[drop] = keep
+        for p, s in rootnames[drop].items():
+            rootnames[keep].setdefault(p, set()).update(s)
+        return True
     groups_by_ident = defaultdict(list)
     for c in prod_meta:
         groups_by_ident[ident(c)].append(c)
-    for cl in groups_by_ident.values():                  # (a) same brand+name+size+pack+flavour
+    for cl in groups_by_ident.values():                  # (a) same brand+name+size+pack+flavour → same product
         for c in cl[1:]:
-            union(cl[0], c)
-    cert_merges = 0
-    for g in cert_groups:                                # (b) certified cross-app match → same product
+            union(cl[0], c, guard=False)
+    cert_merges = cert_blocked = 0
+    for g in cert_groups:                                # (b) certified cross-app match → merge ONLY if clean
         clys = [mem2cly[k] for k in g if k in mem2cly and mem2cly[k] in parent]
         for c in clys[1:]:
-            if find(clys[0]) != find(c):
+            if find(clys[0]) == find(c):
+                continue
+            if union(clys[0], c, guard=True):
                 cert_merges += 1
-            union(clys[0], c)
+            else:
+                cert_blocked += 1
     remap = {c: find(c) for c in prod_meta}
     merged = sum(1 for c in prod_meta if remap[c] != c)
     members = defaultdict(list)                          # canonical cly -> all clys merged into it
@@ -309,17 +357,64 @@ def main():
                                   losers="|".join(sorted({prod_meta[cc]["display_name"]
                                                           for cc in canons if cc != win["canon"]})),
                                   score=round(name_sim(win["lname"], prod_meta[win["canon"]]["display_name"]), 2)))
-        resolved[key] = dict(cly=win["canon"], price=win["price"], mrp=win["mrp"],
+        resolved[key] = dict(cly=win["canon"], orig=win["cly"], price=win["price"], mrp=win["mrp"],
                              in_stock=win["in_stock"], image=win["image"], lname=win["lname"])
+
+    # ---- Phase C2: RE-CLUSTER over-grouped products by flavour (recover buried matches) ----
+    # A product owning 2+ different core-names on ONE platform is an over-grouped BLOB (e.g. one "Cornitos"
+    # holding 12 flavours). Instead of quarantining the whole blob to `held`, split its listings by core
+    # product-name so each flavour becomes its own product — one that spans 2+ apps is a real MATCH. This
+    # is the algorithmic recovery verified by the 318-agent adversarial review (recovers ~105 real matches).
+    # Certified cross-wording matches (e.g. "Vietnamese Latte" ≡ "Vietnamese Cold Coffee") are kept together.
+    # word-SET of the core name: order-independent (so "biscuit chatpata spicy" == "chatpata spicy biscuit")
+    # but SIZE/PACK-sensitive (digits, ml/g, "pack" kept) so different sizes/multipacks stay DISTINCT products
+    # (precision-first — the review's skeptic rejected size-ambiguous multipack merges like 7UP/Schweppes).
+    STOP = {"of", "combo", "the", "with", "and", "&", "a"}
+    def wset(lname):
+        return frozenset(t for t in core_name(lname).split() if t and t not in STOP)
+    def nkey(k):
+        return wset(resolved[k]["lname"])
+    tmp_core = defaultdict(lambda: defaultdict(set))
+    for key, r in resolved.items():
+        tmp_core[r["cly"]][key[0]].add(nkey(key))
+    blobs = [c for c, pc in tmp_core.items() if any(len(n) > 1 for n in pc.values())]
+    reclustered = 0
+    for canon in blobs:
+        ks = [key for key, r in resolved.items() if r["cly"] == canon]
+        comps = defaultdict(list)                       # split by name word-set → each distinct product
+        for k in ks:
+            comps[nkey(k)].append(k)
+        if len(comps) <= 1:
+            continue                                    # one product but same-name dup on a platform → leave (held)
+        for n, cks in enumerate(sorted(comps.values(), key=len, reverse=True)):
+            if n == 0:
+                newc = canon                            # largest cluster keeps the canonical id
+            else:                                       # others get a FRESH id (min-orig collides when the
+                newc = f"{canon}~{n}"                   # matcher wrongly certified a stray listing into the blob)
+                rep = min(resolved[k]["orig"] for k in cks)
+                base = dict(prod_meta.get(rep) or prod_meta[canon])
+                base["cly_id"] = newc
+                base["display_name"] = resolved[cks[0]]["lname"].title()
+                base["review_status"] = "recluster-split"
+                prod_meta[newc] = base
+            for k in cks:
+                resolved[k]["cly"] = newc
+        reclustered += 1
+    # rebuild the merge membership from the FINAL listing ownership (drives status + segment inheritance)
+    members = defaultdict(set)
+    for key, r in resolved.items():
+        members[r["cly"]].add(r["orig"])
+    members = {c: list(s) for c, s in members.items()}
 
     # product status from its FINAL owned listings (single / matched / unsure / held)
     owned = defaultdict(list)
-    plat_core = defaultdict(lambda: defaultdict(set))     # cly -> platform -> {core names}
+    plat_core = defaultdict(lambda: defaultdict(set))     # cly -> platform -> {name word-sets}
     for key, r in resolved.items():
         owned[r["cly"]].append(key[0])
-        plat_core[r["cly"]][key[0]].add(core_name(r["lname"]))
-    # SAFETY NET: a product owning 2+ different-named listings on ONE platform is over-grouped
-    # (different SKUs bundled) → quarantine to 'held' so it's never shown as matched/single.
+        plat_core[r["cly"]][key[0]].add(nkey(key))
+    # SAFETY NET: a product owning 2+ genuinely-different listings (distinct word-sets) on ONE platform is
+    # over-grouped (different SKUs bundled) → quarantine to 'held'. Word-ORDER variants of the same product
+    # share a word-set and are NOT flagged (they are the same product, correctly matched).
     overgrouped = {c for c, pc in plat_core.items() if any(len(n) > 1 for n in pc.values())}
 
     def prod_status(canon):
@@ -370,9 +465,10 @@ def main():
     for p in products.values():
         p.pop("_status", None)
 
-    # LOG (never silently drop): canonical products that ended up owning no listing
+    # LOG (never silently drop): masters whose EVERY listing was lost (not merely re-clustered elsewhere)
+    used_orig = {r["orig"] for r in resolved.values()}
     dropped = [dict(cly_id=c, display_name=prod_meta[c]["display_name"])
-               for c in prod_meta if remap[c] == c and c not in products]
+               for c in prod_meta if c not in products and c not in used_orig]
     ul, uo = listings, observations       # already 1 row per physical listing key
 
     def w(name, rows, fields):

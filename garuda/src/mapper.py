@@ -8,7 +8,7 @@ Accuracy-first: ambiguous matches are flagged, never force-guessed. Provided dat
 """
 import json, os, csv, re
 from difflib import SequenceMatcher
-from collections import defaultdict
+from collections import defaultdict, Counter
 
 import subcategories as SC
 ROOT = SC.ROOT
@@ -119,6 +119,22 @@ def same_product(a, b):
     if bool(fa) != bool(fb):
         if a.get("norm_brand") and len(brand_flavours.get(a["norm_brand"], ())) > 1:
             return (False, 0)
+    # DATA-DRIVEN distinctive-token gate — generalizes the flavour axis BEYOND the fixed veda vocab, which
+    # is drink-centric and misses chips/coffee/tea flavours (peri-peri, tikka, hazelnut, vietnamese…). A
+    # product's "distinctive" tokens are the RARE ones in this subcat (its flavour/variant); generic format
+    # words (nachos, chips, coffee) are common and excluded. Two same-brand/size products where EACH carries
+    # a distinctive token the other lacks are different SKUs → split. This is what stops the over-grouped
+    # blobs at the SOURCE. Conservative by design (D-036): needs a token UNIQUE to each side, so subset/
+    # reworded names ("peri peri nachos" vs "peri peri") still merge.
+    da, db = _distinctive(a), _distinctive(b)
+    ua, ub = _uniq_tokens(da, db), _uniq_tokens(db, da)  # tokens with NO fuzzy match on the other side
+    if ua and ub:
+        return (False, 0)                               # each side has a genuinely different variant word → split
+    #   (fuzzy so spelling/morphology variants — "krackjack"≈"krack jack", "salty"≈"salt" — are NOT a conflict)
+    if bool(da) != bool(db):                            # one specific, one blank
+        br = a.get("norm_brand") or b.get("norm_brand")
+        if br and _brand_multivariant.get(br):           # brand has CONTRASTING variants → blank is ambiguous
+            return (False, 0)
     if _formulation_split(a, b): return (False, 0)      # add-in tier (with malai / +masala) — D-039
     ba, bb = a.get("norm_brand"), b.get("norm_brand")
     sim = _name_sim(a["norm_name"], b["norm_name"])
@@ -141,6 +157,58 @@ brand_flavours = defaultdict(set)
 for it in items:
     if it.get("norm_brand"):
         brand_flavours[it["norm_brand"]] |= flavour_flags(it["norm_name"])
+
+# --- data-driven DISTINCTIVE tokens (general flavour/variant discriminator; see same_product) ---
+_STOPW = {"of", "the", "with", "and", "a", "for", "pack", "combo", "x", "ml", "l", "g", "kg", "gm",
+          "ltr", "litre", "liter", "gram", "grams", "pcs", "pc", "free", "new", "value",
+          # packaging / format / marketing NOISE (not a product difference) — aligned with the engine's own
+          # golden-title clutter list (_FILLER): a word here must NEVER distinguish two products. NB: "can" is
+          # intentionally NOT here (can vs bottle can be a real SKU difference; but "bottle" alone is clutter).
+          "tetra", "tetrapack", "tetrapak", "box", "pouch", "jar", "refill", "carton", "ready", "eat",
+          "buy", "get", "offer", "crunchy", "crispy", "snack", "snacks", "bottle", "pet", "tpk",
+          "carbonated", "aerated", "flavoured", "flavored", "multipack", "refreshing", "value"}
+_tokdf = Counter()
+_ntot = len(items) or 1
+for it in items:
+    _tokdf.update(set((it.get("norm_name") or "").split()))
+def _distinctive(it):
+    brand_toks = set((it.get("norm_brand") or "").split())
+    out = set()
+    for t in set((it.get("norm_name") or "").split()):
+        if t in brand_toks or t in _STOPW or len(t) < 3 or t.isdigit():
+            continue
+        if _tokdf[t] / _ntot >= 0.6:                    # too common in this subcat → generic/format word
+            continue
+        out.add(_FLAV_SYN.get(t, t))                    # canonicalize synonyms (oats/oatmeal→oat) — veda-sourced
+    return frozenset(out)
+def _uniq_tokens(da, db):
+    """Tokens in da that have NO fuzzy counterpart in db (substring or ≥0.82 char-similarity) — so
+    spelling/morphology variants (krackjack≈krack jack, salty≈salt, biscuit≈biscuits) do NOT count as a
+    real difference, but genuinely different variant words (peri vs tikka, yellow vs pink) do."""
+    out = set()
+    for t in da:
+        if not any(t in u or u in t or SequenceMatcher(None, t, u).ratio() >= 0.82 for u in db):
+            out.add(t)
+    return out
+_brand_distinct = defaultdict(set)                      # brand → {distinctive-sets seen}
+for it in items:
+    d = _distinctive(it)
+    if d and it.get("norm_brand"):
+        _brand_distinct[it["norm_brand"]].add(d)
+# A brand is truly MULTI-VARIANT only if it has two products that CONTRAST (each carries a distinctive
+# token the other lacks — e.g. Red Bull yellow vs pink). Noise words alone (Frooti "refreshing") do NOT
+# make it multi-variant, so a blank/short name on a single-real-variant brand still merges. (gold-tuned)
+_brand_multivariant = {}
+for br, sets in _brand_distinct.items():
+    ss = [s for s in sets if s]
+    mv = False
+    for i in range(len(ss)):
+        for j in range(i + 1, len(ss)):
+            if _uniq_tokens(ss[i], ss[j]) and _uniq_tokens(ss[j], ss[i]):
+                mv = True; break
+        if mv:
+            break
+    _brand_multivariant[br] = mv
 
 # --- union-find over cross-platform matches ---
 parent = list(range(len(items)))

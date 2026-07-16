@@ -54,17 +54,20 @@ noown = prod_set - owned
 if noown:
     fail.append(f"{len(noown)} products own no listing")
 
-# 5. over-grouping: a SHOWN product must not own 2+ different-named listings on the same platform
+# 5. over-grouping: a SHOWN product must not own 2+ genuinely-different listings on the same platform.
+# Basis = word-SET of the core name (MUST match build_master_db's `wset`): word-order variants of the same
+# product share a word-set and are NOT over-grouping; genuinely different SKUs have different word-sets.
+import re
+STOP = {"of", "combo", "the", "with", "and", "&", "a"}   # MUST match build_master_db's wset()
 def core(nm):
-    import re
-    return re.sub(r"\s+", " ", re.sub(r"\s*·.*$", "", (nm or "").lower())).strip()
+    txt = re.sub(r"\s+", " ", re.sub(r"\s*·.*$", "", (nm or "").lower())).strip()
+    return frozenset(t for t in txt.split() if t and t not in STOP)
 status_of = {}
 for l in listings:
     status_of[l["cly_id"]] = l["status"]
-plat_names = defaultdict(lambda: defaultdict(set))     # cly -> platform -> {core names}
+plat_names = defaultdict(lambda: defaultdict(set))     # cly -> platform -> {name word-sets}
 for l in listings:
-    nm = core(l["listing_name"])                        # same name basis the build quarantined on
-    plat_names[l["cly_id"]][l["platform_id"]].add(nm)
+    plat_names[l["cly_id"]][l["platform_id"]].add(core(l["listing_name"]))
 overgrouped = [c for c, pn in plat_names.items()
                if status_of.get(c) in ("matched", "single")
                and any(len({n for n in names if n}) > 1 for names in pn.values())]

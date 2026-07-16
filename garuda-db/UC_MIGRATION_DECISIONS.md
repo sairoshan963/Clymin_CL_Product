@@ -109,3 +109,71 @@ The Class-1 union-find certified-merge can **over-hold** in noisy segments (nach
 
 ---
 *Keep this log updated as decisions are made — it is the project's memory. Related: `garuda-db/MASTER_DB_README.md`, `garuda-veda/UC_AUDIT_LOG.md`.*
+
+---
+
+## Follow-up (2026-07-16): the "why 161 held" investigation — over-held root cause fixed
+
+**Question raised (Roshan):** excluding `unsure` (cross-app price gaps, a legit hold), why did ~138 products go to `held`? "I think we make a mistake right." — Correct, there was a mistake.
+
+**Root cause (measured, not assumed):** NOT the certified union-find. It was the matcher's `extras`
+array bundling DIFFERENT-flavour SKUs under one master (e.g. the *Cornitos Tikka-Masala* master carried
+11 other-flavour Cornitos as extras). The build's extras filter (`name_sim >= 0.5` to display_name) was
+too loose because brand+format boilerplate ("Cornitos Nachos Chips") inflated the similarity, so the
+different flavours were kept → product owned 7 different names on one platform → over-grouping safety
+net → `held`.
+
+**Three iterations (each measured before the next):**
+1. Guarded the cert union-find to refuse merges that create a same-platform multi-name bundle. Held
+   barely moved → proved the over-grouping was NOT coming from the merge.
+2. Tightened the extras filter to `core_name` equality and DROPPED mismatched extras. Held dropped, but
+   this silently LOST 264 real products (only 32 of 296 dropped extras had another master). Rejected —
+   silent data loss violates the no-silent-drop rule.
+3. **CORRECT FIX:** a mismatched extra becomes its OWN product (`X|platform|source_id`, full
+   attributes + segment), and Phase B's identity-merge re-unites cross-app same-flavour extras into a
+   proper match. No loss, no over-grouping.
+
+**Result:** held 159 → 104 · matched 372 → 414 · listings 6811 → 6878 (every distinct listing present,
+zero loss) · 254 would-be-lost extras preserved as their own singles + 1 legit new match · 0 false
+matches created. The guarded union-find from step 1 was kept (cheap, correct belt-and-suspenders).
+
+**Remaining 70 over-grouped held are GENUINE** matcher flavour-confusion in the *matches themselves*
+(Red Bull pink↔yellow, Powerade fruit-punch↔mountain-blast, Raw Pressery mixed-fruit↔sugarcane) —
+correctly quarantined; this is precisely what `held` is for. Verify in garuda-intel/MATCH_RECONCILE.html
+(587 old certified matches → matched 425 · split 106 · held 42 · unsure 14).
+
+**Lesson encoded:** when precision-fixing over-grouping, never DROP the offending listing (check first
+whether it has another home — most don't); RE-HOME it as its own product. And measure WHERE the
+over-grouping originates before fixing.
+
+---
+
+## Follow-up 2 (2026-07-16): 318-agent review + algorithmic un-bundling of over-grouped blobs
+
+**Trigger:** Roshan asked to review EVERY held/split/unsure product ("I need my matched data back"). Ran an
+adversarial workflow — 181 items, each JUDGED then a skeptic tried to REFUTE any proposed match (318 agents,
+7.4M tokens). Result: 105 real matches wrongly demoted · 37 correctly held · 19 skeptic-refuted (precision
+saves: 7UP multipack, Schweppes ₹27 data-error, Bru filter≠instant) · 13 same-app dups · 7 price-mismatch.
+Full record: garuda-intel/REVIEW_VERDICTS.html.
+
+**Root cause of the over-holding:** the safety-net "over-grouped → hold the whole blob" was burying real
+matches. A blob like "Cornitos" held 12 flavours; each flavour actually matches across apps. The fix is to
+UN-BUNDLE, not hold.
+
+**Fix (Phase C2 re-cluster, algorithmic — NOT AI-supplied):** any product owning 2+ genuinely-different
+listings on one platform is split by the **word-SET of its core name** (`wset`): order-independent (so
+"biscuit chatpata spicy" == "chatpata spicy biscuit" → same product across apps) but SIZE/PACK-sensitive
+(digits, ml/g, "pack" kept → different sizes/multipacks stay DISTINCT — precision-first, matching the
+skeptic's multipack rejections). Each cluster spanning 2+ apps = matched, else single. Clusters get a FRESH
+id (`{canon}~{n}`) because the matcher sometimes certifies a stray listing into a blob, so min-orig collides.
+The over-group guard was re-aligned to the SAME `wset` basis (guard-consistency-by-construction).
+
+**Result:** matched 372→**420** · held 159→**26** · over-grouped 138→**0** · listings 6878 (zero loss) ·
+guard green. From the old 587 certified matches: 434 matched · 132 correctly split · 16 unsure · **5** held.
+PRECISION verified against the review (7UP=unsure, Real Activ≠Real Fruit Power, Bru filter≠instant — none
+wrongly matched); RECALL recovered (Red Bull Yellow matched across 3 apps, etc.).
+
+**Recall boundary (honest):** the algorithmic split recovers identical + word-order-variant cross-app matches.
+Products the same across apps but named too differently (semantic/flavour-synonym level) stay as singles — that
+is a MATCHER (narada) recall gap to fix in the engine with regression tests, NOT a DB-build hack. The review's
+verdicts are the seed for those engine test cases.
