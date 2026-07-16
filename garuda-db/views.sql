@@ -54,3 +54,20 @@ SELECT t.sub AS subcategory,
           JOIN categories c ON c.category_id=p.category_id WHERE c.subcategory = t.sub) AS stage3_products
 FROM (SELECT DISTINCT subcategory AS sub FROM clean) t
 ORDER BY t.sub;
+
+-- Coverage dashboard — per-app listings by match status + raw-vs-real (queryable rollup).
+CREATE OR REPLACE VIEW v_app_coverage AS
+SELECT pl.platform,
+       count(*)                                   AS real_listings,
+       count(*) FILTER (WHERE l.status='matched') AS matched,
+       count(*) FILTER (WHERE l.status='single')  AS single,
+       count(*) FILTER (WHERE l.status='held')    AS held,
+       count(*) FILTER (WHERE l.status='unsure')  AS unsure,
+       (SELECT count(*) FROM clean c WHERE c.platform=pl.platform) AS raw_scraped
+FROM listings l JOIN platforms pl ON pl.platform_id=l.platform_id
+GROUP BY pl.platform ORDER BY real_listings DESC;
+
+-- Product buckets — distinct products by status (the headline tiles).
+CREATE OR REPLACE VIEW v_product_buckets AS
+SELECT status, count(DISTINCT cly_id) AS products
+FROM listings GROUP BY status ORDER BY products DESC;
