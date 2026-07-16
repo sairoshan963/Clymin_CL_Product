@@ -49,6 +49,11 @@ step "7/7 · Regenerate DB-based summaries (always current + include every categ
 $PY garuda/src/counts_by_category.py  >/dev/null 2>&1 && echo "  ✓ COUNTS_BY_CATEGORY.csv"
 $PY garuda/src/counts_with_matches.py >/dev/null 2>&1 && echo "  ✓ COUNTS_WITH_MATCHES.csv"
 $PY garuda/src/make_db_view_page.py   >/dev/null 2>&1 && echo "  ✓ AFTER_DATABASE_SETUP.html"
+# per-category MATCH_COVERAGE reads _shown_groups → regenerate so a freshly-certified category is never
+# left showing 0 (the oil-ghee bug: coverage was generated before certification). Safe: it reflects each
+# category's actual certified set. (Global _shown_groups scoreboards stay excluded — they aggregate to the
+# pre-fix 587 until the 5 original categories are re-certified.)
+$PY garuda/src/match_coverage.py      >/dev/null 2>&1 && echo "  ✓ MATCH_COVERAGE.csv (per category)"
 
 echo; echo "✅ pipeline complete — DB, guards, gold gate, reconciliation, summaries all green."
 echo
