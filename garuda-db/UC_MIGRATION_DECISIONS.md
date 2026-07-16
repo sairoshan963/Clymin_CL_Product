@@ -97,8 +97,15 @@ Reviewed the flagged-on migration. Verdict: **do not make `GARUDA_USE_DB=1` defa
 - UC math (gap%, discount%, ₹/unit) numerically correct under the DB source; per-product units honoured; no crashes across categories; `load_all` has no held/unsure leakage; the granularity rise is largely a real improvement (old coarse flavour key had collapsed distinct variants).
 
 ### Fix order before cutover
-1. Class-1 resolver fix (biggest — it's a shipped-DB recall regression). → rebuild DB, re-verify no-over-merge AND no-split-of-certified.
-2. Class-2 loader fidelity (1–5). → re-run migration review. Only then flip the default.
+1. Class-1 resolver fix (biggest — it's a shipped-DB recall regression). → rebuild DB, re-verify no-over-merge AND no-split-of-certified. ✅
+2. Class-2 loader fidelity (1–5). → re-run migration review. Only then flip the default. ✅
+
+## CUTOVER — done (2026-07-16), final re-review = GO
+Final adversarial re-review passed: certified splits 57→13 (residual genuinely-different or held), 0 over-merge, **0 false "single-but-multiplatform"**, loader fidelity intact (segments/packs/pack_mismatch/sugar/int-prices/no verdict leaks), UC math + per-app attribution exact across 5 cats. The matched-set reduction is precision-first quarantine, not silent coverage loss.
+- **`uc_common` now defaults to the master DB** (`GARUDA_USE_DB` default on; `=0` forces legacy JSON; auto-fallback if DB unbuilt). All UCs regenerate DB-sourced with no crashes.
+
+### ⚠️ Open item → RECALL BACKLOG (not a blocker; precision-safe)
+The Class-1 union-find certified-merge can **over-hold** in noisy segments (nachos, RTD-tea): a generic listing (e.g. zepto "cornitos nacho chips") links several flavour groups via a shared certified member → the whole bundle is quarantined `held`, so legit same-flavour pairs vanish from UCs. **No wrong data shown** (held → excluded), but a real recall cost concentrated there. Root cause = noisy `_shown_groups`/matcher, not the loader. Fix later: make the union-find not chain-merge via generic/multi-flavour listings.
 
 ---
 *Keep this log updated as decisions are made — it is the project's memory. Related: `garuda-db/MASTER_DB_README.md`, `garuda-veda/UC_AUDIT_LOG.md`.*

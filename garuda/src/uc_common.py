@@ -11,9 +11,12 @@ import subcategories as SC
 
 def load(category=None):
     CATEGORY = category or os.environ.get("GARUDA_CATEGORY", "cold-drinks-juices")
-    if os.environ.get("GARUDA_USE_DB") == "1":       # migration: read the corrected master DB (single source of truth)
+    # SINGLE SOURCE OF TRUTH: the corrected master DB is now the DEFAULT source (migration cut over
+    # after review). Set GARUDA_USE_DB=0 to force the legacy JSON path; auto-falls-back if the DB isn't built.
+    if os.environ.get("GARUDA_USE_DB", "1") != "0":
         import uc_db_source
-        return uc_db_source.load_db(CATEGORY, mode="matched")
+        if uc_db_source.available():
+            return uc_db_source.load_db(CATEGORY, mode="matched")
     SUBS = [k for k, v in SC.CONFIG.items() if v.get("category") == CATEGORY]
     PINCODE = SC.PINCODE; CITY = SC.CITY
     SNAPSHOT_DATE = SC.SNAPSHOT.split("@")[-1] if "@" in SC.SNAPSHOT else SC.SNAPSHOT
@@ -119,9 +122,10 @@ def load_all(category=None):
     a per-platform rival comparison — and dedupe within each app to its cheapest in-stock offer. UC2/UC4/UC5
     (which compare the SAME product across apps) still use load()'s certified matches; only UC1 uses this."""
     CATEGORY = category or os.environ.get("GARUDA_CATEGORY", "cold-drinks-juices")
-    if os.environ.get("GARUDA_USE_DB") == "1":       # migration: per-platform set from the corrected master DB
+    if os.environ.get("GARUDA_USE_DB", "1") != "0":   # DB is the default source now (see load()); GARUDA_USE_DB=0 = legacy JSON
         import uc_db_source
-        return uc_db_source.load_db(CATEGORY, mode="all")
+        if uc_db_source.available():
+            return uc_db_source.load_db(CATEGORY, mode="all")
     SUBS = [k for k, v in SC.CONFIG.items() if v.get("category") == CATEGORY]
     PINCODE = SC.PINCODE; CITY = SC.CITY
     SNAPSHOT_DATE = SC.SNAPSHOT.split("@")[-1] if "@" in SC.SNAPSHOT else SC.SNAPSHOT
