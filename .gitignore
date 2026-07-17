@@ -29,3 +29,4 @@ garuda-intel/HELD_RESOLUTION.html
 # python venv + master-db derived data
 .venv/
 garuda-intel/.pre_cly_fix_backup/
+scratchpad/

@@ -44,6 +44,48 @@ def broad_seg(sub, name):
         if "khakhra" in n:                      return "khakhra"
         if "makhana" in n:                      return "makhana"
         return "namkeen-mixture"
+    # ---- oil-ghee (rivals = same oil type / same ghee type) ----
+    if sub == "cooking-oil":
+        if "sunflower" in n:                                 return "sunflower-oil"
+        if "mustard" in n or "sarson" in n:                  return "mustard-oil"
+        if "groundnut" in n or "peanut" in n:                return "groundnut-oil"
+        if "sesame" in n or "gingelly" in n or "til " in n or " ellu" in n: return "sesame-oil"
+        if "coconut" in n:                                   return "coconut-oil"
+        if "olive" in n:                                     return "olive-oil"
+        if "rice bran" in n or "ricebran" in n:              return "rice-bran-oil"
+        if "soya" in n or "soybean" in n:                    return "soybean-oil"
+        if "safflower" in n or "kardi" in n:                 return "safflower-oil"
+        return "other-oil"
+    if sub == "ghee":
+        if "buffalo" in n:                                   return "buffalo-ghee"
+        if "cow" in n or "a2" in n or "gir " in n or "desi" in n or "bilona" in n: return "cow-ghee"
+        return "ghee"
+    # ---- dairy (rivals = same milk fat-tier / same product form) ----
+    if sub == "milk":
+        if "full cream" in n:                                return "full-cream-milk"
+        if "double toned" in n or "skimmed" in n or "slim" in n: return "skimmed-milk"
+        if "toned" in n:                                     return "toned-milk"
+        if "a2" in n:                                        return "a2-milk"
+        if "buffalo" in n:                                   return "buffalo-milk"
+        return "cow-milk"
+    if sub == "paneer":
+        if "tofu" in n or "soya" in n or "soy " in n:        return "tofu"
+        if "khoa" in n or "khoya" in n:                      return "khoa"
+        return "paneer"
+    if sub == "curd-yogurt":
+        if "greek" in n:                                     return "greek-yogurt"
+        if "shrikhand" in n or "amrakhand" in n:             return "shrikhand"
+        if "lassi" in n or "buttermilk" in n or "chaas" in n: return "lassi-buttermilk"
+        if "probiotic" in n and ("drink" in n or "shot" in n): return "probiotic-drink"
+        if "yogurt" in n or "yoghurt" in n:                  return "yogurt"
+        return "curd"
+    if sub == "cheese-butter":
+        if "butter" in n:                                    return "butter"
+        if "spread" in n:                                    return "cheese-spread"
+        if "slice" in n:                                     return "cheese-slices"
+        if "block" in n or "cheddar" in n or "parmesan" in n or "mozzarella" in n: return "cheese-block"
+        if "cream" in n:                                     return "cream"
+        return "cheese"
     return sub
 
 

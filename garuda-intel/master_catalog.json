@@ -1,5 +1,5 @@
 {
-  "next": 8298,
+  "next": 8300,
   "map": {
     "soft-drinks|3 sisters|250|1|regular": "CLY0000001",
     "soft-drinks|7up|2250|1|lime+zerosugar": "CLY0000002",
@@ -7398,6 +7398,8 @@
     "cheese-butter|old hill|200|1|cheese": "CLY0008294",
     "cheese-butter|pintola|200|1|almond+butter": "CLY0008295",
     "cheese-butter|pintola|200|2|almond+butter": "CLY0008296",
-    "cheese-butter|sid's farm|100|1|butter": "CLY0008297"
+    "cheese-butter|sid's farm|100|1|butter": "CLY0008297",
+    "cold-coffee-iced-tea-rtd|borecha|250|1|+probiotic+mango": "CLY0008298",
+    "cold-coffee-iced-tea-rtd|raw pressery|250|1|+turmeric+peach": "CLY0008299"
   }
 }

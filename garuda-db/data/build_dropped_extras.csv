@@ -1,7 +1,6 @@
 platform,source_id,listing_name,from_product,score
 blinkit,441588,lay s india s magic masala potato chips buy 2 get 1 free,Lay's India's Magic Masala Potato Chips Buy 2 Get 1 Free · 80 ml (Pack of 2),0.0
 blinkit,441581,lay s american style cream onion flavour potato chips buy 2 get 1 free,Lay's American Style Cream & Onion Flavour Potato Chips Buy 2 Get 1 Free · 80 ml (Pack of 2),0.0
-blinkit,486099,pluffs marshmallow pink white,Pluffs Marshmallow (Pink & White) · 140 ml,0.0
 zepto,e5a9c2f5-ce23-54f1-9742-4c5ce12006f0,pluffs marshmallows original,Pluffs Marshmallow (Pink & White) · 140 ml,0.0
 blinkit,27023,amul fruit nut dark chocolate bar,Amul I Love You Fruit 'n' Nut Dark Chocolate Bar · 150 ml,0.0
 blinkit,45524,amul bitter dark chocolate bar,Amul I Love You Fruit 'n' Nut Dark Chocolate Bar · 150 ml,0.0
@@ -21,6 +20,7 @@ blinkit,32416,amul salted butter chiplets,Amul Salted Butter (Chiplets) · 100 m
 blinkit,478016,d lecta 100 cheddar cheese slices,D'lecta 100% Cheddar Cheese Slices · 200 ml,0.0
 blinkit,538001,amul cream cheese,Amul Creami Cheese Spread · 180 ml,0.0
 blinkit,479673,milky mist probiotic cup curd,Milky Mist Farm Fresh Pouch Curd · 400 ml,0.0
+instamart,7JIVR2GWTU,milky mist farm fresh curd,Milky Mist Farm Fresh Pouch Curd · 400 ml,0.0
 blinkit,484951,milky mist probiotic cup curd pack of 2,Milky Mist Probiotic Cup Curd · 400 ml (Pack of 2),0.0
 instamart,YCKAU54SDK,nandini goodlife toned milk,Nandini Pasteurised Toned Milk + Nandini Curd 500 gm · 500 ml,0.0
 instamart,3R2VOA1LIX,nandini pasteurised toned milk 500 ml nandini curd 500 gm,Nandini Pasteurised Toned Milk + Nandini Curd 500 gm · 500 ml,0.0
@@ -29,16 +29,15 @@ zepto,6065fca2-e507-58aa-a47d-afe01f3e1376,freedom refined sunflower oil bottle,
 blinkit,39411,sunpure refined sunflower oil suryakanthi enne,Sunpure Refined Sunflower Oil (Suryakanthi Enne) · 5 L,0.0
 blinkit,729714,karikku pure coconut oil,Karikku Natural Coconut Oil · 1 L,0.0
 zepto,65fb1f0c-d5b7-5449-8a1e-c90b8e18f9c3,borges extra light olive oil,Borges Extra Light Olive Oil for Indian Cooking (Olive Enne) · 1 L,0.0
-blinkit,36,amul pure ghee tuppa,Amul Pure Ghee (Tuppa) · 1 L,0.0
 zepto,2f68604c-0141-5a85-b7a6-80bfb2a95c86,amul pure ghee pouch,Amul Pure Ghee (Tuppa) · 1 L,0.0
+instamart,R5LJJBLFL9,nandini pure cow ghee jar,Nandini Pure Cow Ghee (Pouch) (Hasuvina Tuppa) · 500 ml,0.0
 blinkit,206768,nandini pure cow ghee jar hasuvina tuppa,Nandini Pure Cow Ghee (Pouch) (Hasuvina Tuppa) · 200 ml,0.0
-zepto,423463f3-0e57-5b8c-8698-22eeccd82f24,amul high aroma ghee,Amul High Aroma Cow Ghee · 1 L,0.0
+blinkit,487110,milky mist cow ghee hasuvina tuppa,Milky Mist Cow Ghee (Hasuvina Tuppa) · 1 L,0.0
+zepto,f981b7dc-e94e-54ea-a28d-5a34c31cae74,milky mist cow ghee,Milky Mist Cow Ghee (Hasuvina Tuppa) · 1 L,0.0
 instamart,XB2WGUTVNW,continental xtra instant coffee jar,Continental Xtra Instant Strong Coffee · 50 ml,0.0
 blinkit,569190,nescafe sunrise instant coffee powder rich aroma coffee chicory mix,"Nescafe Sunrise Instant Coffee Powder, Rich Aroma, Coffee-Chicory Mix, Pouch · 45 ml",0.0
 blinkit,313356,lipton honey lemon green tea bags,Lipton Honey Lemon Green Tea (Tea Bags),0.0
-blinkit,692509,tetley slim care green tea bags with l carnitine lemon honey,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Lemon & Honey)",0.0
 blinkit,600873,tetley lemon honey flavoured green tea bags,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Lemon & Honey)",0.0
-blinkit,692370,tetley slim care green tea bags with l carnitine ginger mint lemon,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Ginger, Mint & Lemon)",0.0
 blinkit,600871,tetley ginger mint lemon flavoured green tea bags,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Ginger, Mint & Lemon)",0.0
 blinkit,692723,tetley classic green tea bags with added vitamin c,Tetley Classic Green Tea Bags (Immune with added Vitamin C),0.0
 blinkit,119827,wagh bakri premium leaf tea,"Wagh Bakri Premium Assam Leaf Tea Bold, Aromatic Kadak Chai · 250 ml",0.0

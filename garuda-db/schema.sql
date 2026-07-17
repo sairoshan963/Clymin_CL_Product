@@ -126,6 +126,7 @@ CREATE TABLE listings (
     image_url    TEXT,
     listing_name TEXT,
     status       TEXT CHECK (status IN ('matched','single','unsure','held')),
+    seen_in_categories TEXT,   -- '|'-joined subcategory folders this listing was cross-shelved under (signal kept, not dropped)
     UNIQUE (platform_id, source_id, pincode)
 );
 

@@ -176,6 +176,8 @@ def main():
     prod_meta = {}                        # cly -> product attrs
     prod_src = defaultdict(list)          # cly -> [{status, flag_reason}] (may be >1 across subcats)
     claims = defaultdict(list)            # (platform, sid, pincode) -> [{cly, price, mrp, in_stock, image, lname}]
+    seen_subcats = defaultdict(set)       # (platform, sid, pincode) -> {subcategories it was listed under}
+                                          # (a listing cross-shelved in many folders keeps that tag; we don't drop the signal)
     dropped_extras = []                   # over-grouped 'extra' listings removed (name ≠ product)
     mem2cly = {}                          # certified match member (platform, sid) -> its master cly
     cert_groups = []                      # certified _shown_groups (member-key lists) — link masters that are one product
@@ -275,6 +277,7 @@ def main():
                     dropped_extras.append(dict(platform=platform, source_id=sid, listing_name=lname,
                                                from_product=m.get("display_name", ""), score=0.0))
                 pincode = rec.get("pincode") or "560001"
+                seen_subcats[(platform, sid, pincode)].add(subcategory)   # tag every folder this listing appeared in
                 claims[(platform, sid, pincode)].append(dict(
                     cly=claim_cly, price=e.get("price", ""), mrp=e.get("mrp", ""),
                     in_stock=e.get("in_stock", ""), image=rec.get("image_url", ""), lname=lname,
@@ -459,7 +462,8 @@ def main():
                    {"snapshot_date": SNAPSHOT_DATE, "pincode": pincode, "city": CITY})
         listings.append(dict(lst_id=lst, cly_id=r["cly"], platform_id=d_plat.ids[platform],
                              source_id=sid, pincode=pincode, image_url=r["image"],
-                             listing_name=r["lname"], status=products[r["cly"]]["_status"]))
+                             listing_name=r["lname"], status=products[r["cly"]]["_status"],
+                             seen_in_categories=" | ".join(sorted(seen_subcats.get(key, ())))))
         observations.append(dict(lst_id=lst, snapshot_date=SNAPSHOT_DATE, pincode=pincode,
                                  price=r["price"], mrp=r["mrp"], in_stock=r["in_stock"]))
     for p in products.values():
@@ -486,7 +490,7 @@ def main():
       ["cly_id", "display_name", "category_id", "brand_id", "segment_id", "variant",
        "flavour", "sugar", "add_in", "form", "measure", "qty_ml_or_g", "pack_count",
        "confidence", "review_status", "flag_reason"])
-    w("listings.csv", ul, ["lst_id", "cly_id", "platform_id", "source_id", "pincode", "image_url", "listing_name", "status"])
+    w("listings.csv", ul, ["lst_id", "cly_id", "platform_id", "source_id", "pincode", "image_url", "listing_name", "status", "seen_in_categories"])
     w("observations.csv", uo, ["lst_id", "snapshot_date", "pincode", "price", "mrp", "in_stock"])
 
     # ---- Stage 1 (clean) + Stage 2 (normalized): every listing, lst_id resolved from the catalog ----
