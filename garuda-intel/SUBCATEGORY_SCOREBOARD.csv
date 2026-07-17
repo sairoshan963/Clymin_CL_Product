@@ -28,7 +28,7 @@ cold-drinks-juices,concentrates-syrups,95,0,0,95,0,0,0,95,,,no
 cold-drinks-juices,energy-drinks,235,87,30,352,35,0,1,265,100%,94%,yes
 cold-drinks-juices,fruit-juices,292,66,32,390,41,2,5,286,100%,94%,yes
 cold-drinks-juices,hydration-drinks,15,42,25,82,16,0,0,37,100%,68%,yes
-cold-drinks-juices,instant-drink-mixes,3,42,32,77,13,0,0,42,100%,100%,yes
+cold-drinks-juices,instant-drink-mixes,3,43,32,78,13,0,0,42,100%,100%,yes
 cold-drinks-juices,kombucha-iced-tea,0,110,0,110,0,0,0,84,,,no
 cold-drinks-juices,mango-drinks,14,34,0,48,9,0,1,28,100%,88%,yes
 cold-drinks-juices,milk-based-drinks,0,59,0,59,0,0,0,59,,,no
@@ -45,11 +45,11 @@ oil-ghee,ghee,162,40,32,234,12,0,1,193,,,no
 tea-coffee,adult-nutrition,0,31,32,63,0,0,0,62,,,no
 tea-coffee,coffee,234,35,32,301,11,0,0,271,,,no
 tea-coffee,cold-coffee-iced-tea-rtd,12,9,16,37,8,1,0,19,,,no
-tea-coffee,drink-mixes,0,19,0,19,0,0,0,19,,,no
+tea-coffee,drink-mixes,0,18,0,18,0,0,0,18,,,no
 tea-coffee,filter-ground-coffee,0,35,0,35,0,0,0,35,,,no
-tea-coffee,green-herbal-tea,71,19,30,120,10,1,0,94,,,no
+tea-coffee,green-herbal-tea,77,19,30,126,8,0,0,106,,,no
 tea-coffee,herbal-infusion,42,0,0,42,0,0,0,42,,,no
 tea-coffee,hot-chocolate,12,0,0,12,0,0,0,12,,,no
 tea-coffee,milk-drinks,116,60,0,176,0,0,0,176,,,no
-tea-coffee,premixes,10,26,0,36,0,0,0,35,,,no
-tea-coffee,tea,154,33,36,223,15,0,0,186,,,no
+tea-coffee,premixes,5,26,0,31,0,0,0,31,,,no
+tea-coffee,tea,153,33,36,222,15,0,0,186,,,no

@@ -87,6 +87,7 @@ CLY0003351,4700BC Himalayan Salt Pretzels · 50 g (Pack of 3)
 CLY0004028,Lay's American Style Cream & Onion Chips · 143 g (Pack of 2)
 CLY0004027,Lay's (American Style Cream & Onion Flavour) Potato Chips · 143 g
 CLY0004029,Lay's American Style Cream & Onion Chips · 143 g (Pack of 3)
+CLY0008330,Lay'S Magic Masala & Chilli Potato · 140 g
 CLY0003962,Bingo Mad Angles Achaari Masti Masala Crisps · 125 g
 CLY0003963,Bingo Mad Angles Achaari Masti Masala Crisps · 125 g (Pack of 2)
 CLY0003964,Bingo Mad Angles Achaari Masti Masala Crisps · 125 g (Pack of 3)
@@ -138,13 +139,13 @@ CLY0004052,Too Yumm! Naagin Sauce Smoking Hot Bhoot Chips · 46 g (Pack of 2)
 CLY0004051,"Too Yumm Smoking Hot Bhoot Potato Chips, No Palm Oil Healthy Spicy Chips, 35% Less Saturated Fats · 46 g"
 CLY0003984,Chheda's Peri Banana Chips · 40 g
 CLY0007398,VS Mani & Co. Hot Potato Chilli Chips · 30 g
-CLY0007397,Lay'S Magic Masala & Chilli Potato
 CLY0003848,Modern Kitchens Tapioca Sticks · 180 g
 CLY0003849,Modern Kitchens Tapioca Sticks · 180 g (Pack of 2)
 CLY0003850,Modern Kitchens Tapioca Sticks · 180 g (Pack of 3)
 CLY0003875,Protein Chef Crunchy Coated Peanuts (Indian Masala) · 150 g
 CLY0003706,Balaji Crunchem Masala Masti Wafers · 140 g
 CLY0007317,Balaji Crunchem Tomato Twist Wafers · 140 g
+CLY0008329,Lay'S Magic Masala & Chilli Potato · 140 g
 CLY0003721,Bingo Mad Angles Achaari Masti Masala Crisps · 125 g
 CLY0003722,Bingo Mad Angles Achaari Masti Masala Crisps · 125 g (Pack of 2)
 CLY0003723,Bingo Mad Angles Achaari Masti Masala Crisps · 125 g (Pack of 3)
@@ -205,10 +206,10 @@ CLY0003914,"Too Yumm Smoking Hot Bhoot Potato Chips, No Palm Oil Healthy Spicy C
 CLY0003756,Chheda's Peri Banana Chips · 40 g
 CLY0007332,VS Mani & Co. Hot Potato Chilli Chips · 30 g
 CLY0003840,"Lo Foods Multigrain Puffs (High Protein, Gluten Free) · 25 g"
-CLY0007325,Lay'S Magic Masala & Chilli Potato
 CLY0004185,Lay's American Style Cream & Onion Chips · 143 g (Pack of 2)
 CLY0004184,Lay's (American Style Cream & Onion Flavour) Potato Chips · 143 g
 CLY0004186,Lay's American Style Cream & Onion Chips · 143 g (Pack of 3)
+CLY0008332,Lay'S Magic Masala & Chilli Potato · 140 g
 CLY0004162,Bingo Mad Angles Achaari Masti Masala Crisps · 125 g
 CLY0004163,Bingo Mad Angles Achaari Masti Masala Crisps · 125 g (Pack of 2)
 CLY0004164,Bingo Mad Angles Achaari Masti Masala Crisps · 125 g (Pack of 3)
@@ -260,7 +261,6 @@ CLY0004205,Too Yumm! Naagin Sauce Smoking Hot Bhoot Chips · 46 g (Pack of 2)
 CLY0004204,"Too Yumm Smoking Hot Bhoot Potato Chips, No Palm Oil Healthy Spicy Chips, 35% Less Saturated Fats · 46 g"
 CLY0004181,Chheda's Peri Banana Chips · 40 g
 CLY0007432,VS Mani & Co. Hot Potato Chilli Chips · 30 g
-CLY0007431,Lay'S Magic Masala & Chilli Potato
 CLY0004387,Dukes Chocolate Wafer Bar Creamy & Crunchy · 360 g
 CLY0004380,Delfi Twister Chocolate Cream Wafer Roll · 320 g
 CLY0004381,Delfi Twister Wafer Roll With Cappuccino Cream · 320 g
@@ -691,11 +691,14 @@ CLY0005700,Wagh Bakri Premium Leaf Tea Pouch · 250 g
 CLY0005685,Twinings Lemon Tea Bags · 50 g
 CLY0005627,Blue Tokai Easy Pour Mixed Coffee Bags (Light to Dark Roast)
 CLY0005628,Blue Tokai Easy Pour Vienna Dark Roast Coffee Bags (Bold & Strong)
+CLY0007483,Lipton Honey Lemon Green Tea Bags
 CLY0005626,Blue Tokai Easy Pour Attikan Medium Dark Roast Coffee Bags (Nutty & Chocolatey)
+CLY0007484,Tetley Lemon & Honey Green Tea Bags (with added Vitamin C)
 CLY0007485,Tetley Lemon & Honey Green Tea Bags ·  (Pack of 2)
 CLY0005689,Twinings Pure Peppermint Herbal Infusion Bags
 CLY0005686,Twinings Lemon & Ginger Herbal Infusion Bags
 CLY0005650,Lipton Tulsi Natura Green Tea Bags
+CLY0005679,"Tetley Ginger, Mint & Lemon Green Tea Bags (Immune with Added Vitamin C)"
 CLY0005651,Nescafe Choco Mocha Coffee Premix Sachets
 CLY0005649,Lipton Clear & Light Green Tea Bags
 CLY0005682,"Tetley Ginger, Mint & Lemon Green Tea Bags ·  (Pack of 2)"
@@ -706,10 +709,11 @@ CLY0005690,Twinings English Breakfast Tea Bags ·  (Pack of 2)
 CLY0005641,Colombian Brew Coffee Cappuccino Coffee Premix
 CLY0005640,Colombian Brew Coffee Hazelnut Coffee Premix
 CLY0005691,Vahdam Chamomile Mint Citrus Green Tea Bags
+CLY0005645,Girnar Detox Desi Kahwa
 CLY0005647,Girnar Detox Desi Kahwa ·  (Pack of 2)
 CLY0005652,Nescafe Cappuccino Coffee Premix Sachets
 CLY0005660,Roshi Assorted Green & Herbal Collection Green Tea Bags
 CLY0007482,Flurys Lemon And Honey Green Tea Bags
 CLY0005344,Tata Tea Gold Leaves Tea · 250 g (Pack of 2)
+CLY0008342,Lipton Honey Lemon Green Tea (Tea Bags) · 250 g
 CLY0005341,Tata Tea Gold Tea · 100 g (Pack of 2)
-CLY0005285,A TATA Product Organic India Tulsi Green Tea Lemon Ginger

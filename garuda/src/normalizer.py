@@ -75,7 +75,7 @@ UNIT_TO_BASE = {  # -> (base_unit, multiplier to base)
     "g": ("g", 1), "gm": ("g", 1), "gram": ("g", 1), "kg": ("g", 1000),
 }
 
-def parse_qty(pack_text, name=""):
+def parse_qty(pack_text, name="", net_weight_g=None):
     """Return (qty_value_base, qty_unit_base, qty_ml_or_g, pack_count)."""
     src = (pack_text or "")
     t = src.lower()
@@ -102,6 +102,17 @@ def parse_qty(pack_text, name=""):
     if not sizes and name:
         sizes = re.findall(unit_re, name.lower())
     if not sizes:
+        # FALLBACK: no size in the name or pack_text, but the raw often carries net_weight_g
+        # (candies "40 pcs", combos — size lives in the weight field, not the name). The field's
+        # declared unit is grams; liquids that state "(500 ml)" are already caught above, so this
+        # recovers unit-less solids without mislabelling drinks.
+        if net_weight_g not in (None, "", 0, "0"):
+            try:
+                nwg = round(float(net_weight_g))
+                if nwg > 0:
+                    return (nwg, "g", nwg, count)
+            except (TypeError, ValueError):
+                pass
         return (None, None, None, count)
     val, unit = sizes[0]
     base_unit, mult = UNIT_TO_BASE.get(unit, ("ml", 1))
@@ -124,7 +135,7 @@ for r in records:
         continue
     seen.add(key)
     nn = norm_name(r.get("name"))
-    qv, qu, qmg, pc = parse_qty(r.get("pack_text"), r.get("name") or "")
+    qv, qu, qmg, pc = parse_qty(r.get("pack_text"), r.get("name") or "", r.get("net_weight_g"))
     r = dict(r)
     r["norm_name"] = nn
     r["norm_brand"] = norm_brand(r.get("brand"))
