@@ -262,13 +262,16 @@ _FILLER = re.compile(
     r"soft drinks?|cold drinks?|carbonated beverage|carbonated|aerated|"
     r"diets? (?:&|and) lights?|flavou?red?|value pack|multipack|no added preservatives)\b", re.I)
 
-def _size_label(ml, pack):
-    if ml is None:
+def _size_label(qty, pack, measure="ml"):
+    # measure-aware: grams → g/kg, millilitres → ml/L. (Was ml-only — a leftover from the
+    # cold-drinks-only days that labelled every solid "300 ml"/"2 L" instead of "300 g"/"2 kg".)
+    big, small = ("kg", "g") if measure == "g" else ("L", "ml")
+    if qty is None:
         s = ""
-    elif ml >= 1000:
-        s = f"{ml/1000:g} L"                            # 1000->1 L, 1750->1.75 L, 2250->2.25 L
+    elif qty >= 1000:
+        s = f"{qty/1000:g} {big}"                       # 1000->1 kg/L, 1750->1.75, 2250->2.25
     else:
-        s = f"{ml} ml"
+        s = f"{qty} {small}"
     if pack and pack > 1:
         s += f" (Pack of {pack})"
     return s
@@ -309,7 +312,9 @@ def golden_title(members, ml, pack, variant, brand=""):
     if not cands:
         return ""
     cands.sort(reverse=True)                            # most variant words, then longest
-    size = _size_label(ml, pack)
+    _mu = (members[0].get("qty_unit") or "").lower()    # this product's own unit → g vs ml label
+    measure = "g" if _mu in ("g", "gm", "gram", "grams", "kg") else "ml"
+    size = _size_label(ml, pack, measure)
     return f"{cands[0][2]} · {size}" if size else cands[0][2]
 
 masters = []
