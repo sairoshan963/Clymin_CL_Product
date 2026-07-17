@@ -223,8 +223,7 @@ def main():
                     segment_type=(stype if stype and stype != "exclude" else ""),
                     variant=m.get("variant", ""), flavour=rep.get("flavour", ""),
                     sugar=rep.get("sugar", ""), add_in=rep.get("add_in", ""), form=rep.get("form", ""),
-                    measure=("g" if (rep.get("qty_unit") or "").lower() in ("g","gm","gram","grams","kg")
-                             else "ml" if (rep.get("qty_unit") or "").lower() in ("ml","l","ltr","litre","liter") else ""),
+                    measure=(rep.get("qty_unit") or ""),   # base unit from normalizer: g / ml / piece / m
                     qty_ml_or_g=m.get("qty_ml_or_g", ""), pack_count=m.get("pack_count", ""),
                     confidence=m.get("confidence", ""), review_status=m.get("review_status", ""),
                     flag_reason=m.get("flag_reason", ""))
@@ -269,8 +268,7 @@ def main():
                             segment_type=(xst if xst and xst != "exclude" else ""), variant="",
                             flavour=rec.get("flavour", ""), sugar=rec.get("sugar", ""),
                             add_in=rec.get("add_in", ""), form=rec.get("form", ""),
-                            measure=("g" if xu in ("g","gm","gram","grams","kg")
-                                     else "ml" if xu in ("ml","l","ltr","litre","liter") else ""),
+                            measure=(rec.get("qty_unit") or ""),   # base unit: g / ml / piece / m
                             qty_ml_or_g=rec.get("qty_ml_or_g", ""), pack_count=rec.get("pack_count") or 1,
                             confidence="", review_status="split-from-extra", flag_reason="")
                         prod_src[claim_cly].append({"status": "single", "flag_reason": ""})

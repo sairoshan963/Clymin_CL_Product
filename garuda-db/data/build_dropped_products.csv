@@ -375,27 +375,27 @@ CLY0001666,Prolyte ORS (Orange) · 21 g
 CLY0001667,Prolyte ORS (Orange) · 21 g (Pack of 3)
 CLY0001668,Prolyte ORS (Orange) · 21 g (Pack of 6)
 CLY0001513,Arth By Emcure Electrolyte (Lemon Ice Tea) · 20 g (Pack of 20)
+CLY0008420,Supply6 Salts Lime Electrolyte Mix · 18 pcs
+CLY0008422,Supply6 Electrolyte (Watermelon) · 18 pcs
+CLY0008421,Supply6 Salts Electrolyte Mix (Blue Raspberry) · 18 pcs
 CLY0001558,Glucon-D Recharge Instant Energy Drink Mix · 18 g (Pack of 5)
 CLY0001591,Liquid IV Hydration Multiplier Electrolyte Drink Mix Lemon Lime · 16 g (Pack of 3)
 CLY0001592,Liquid IV Hydration Multiplier Electrolyte Drink Mix Brazilian Orange · 16 g (Pack of 3)
 CLY0001590,Liquid IV Hydration Multiplier Electrolyte Drink Mix Acai Berry · 16 g (Pack of 3)
 CLY0001589,Liquid IV Hydration Multiplier Lemon Lime Electrolyte Drink Mix · 16 g (Pack of 12)
 CLY0001588,Liquid IV Hydration Multiplier Acai Berry Electrolyte Drink Mix · 16 g (Pack of 12)
+CLY0008416,Liquid IV Hydration Multiplier Brazilian Orange Electrolyte · 12 pcs
 CLY0001571,Glucon-D Lime Instant Energy Drink Mix · 8 g (Pack of 5)
+CLY0008415,hydRo 365 Hydration Electrolyte Drink Mix (Orange) · 7 pcs
 CLY0001687,The Func. Lab Assorted Electrolyte Hydration Mix (Salty) · 6 g (Pack of 15)
 CLY0001688,The Func. Lab Assorted Electrolyte Hydration Mix (Salty) · 6 g (Pack of 30)
+CLY0008414,Centrum Recharge Kids Powder Energy Drink Mix · 6 pcs (Pack of 3)
 CLY0001689,Total Routine Co Lemon Electrolyte Drink · 6 g (Pack of 15)
+CLY0008419,Liquid IV Sugar Free Raspberry Melon Electrolyte Drink Mix · 3 pcs
 CLY0001527,Fast&Up Reload Zero Sugar Electrolyte Drink Mix (Orange) · 3 g (Pack of 5)
+CLY0008417,Liquid IV Sugar Free Mango Pineapple Electrolyte Drink Mix · 3 pcs
+CLY0008418,Liquid IV Sugar Free Juicy Peach Electrolyte Drink Mix · 3 pcs
 CLY0001526,Fast&Up Instant Hydration Electrolyte Drink Mix · 3 g (Pack of 4)
-CLY0001684,Supply6 Salts Lime Electrolyte Mix
-CLY0001686,Supply6 Electrolyte (Watermelon)
-CLY0001598,Liquid IV Hydration Multiplier Brazilian Orange Electrolyte
-CLY0001600,Liquid IV Sugar Free Raspberry Melon Electrolyte Drink Mix
-CLY0001685,Supply6 Salts Electrolyte Mix (Blue Raspberry)
-CLY0001597,Liquid IV Sugar Free Mango Pineapple Electrolyte Drink Mix
-CLY0001599,Liquid IV Sugar Free Juicy Peach Electrolyte Drink Mix
-CLY0001577,hydRo 365 Hydration Electrolyte Drink Mix (Orange)
-CLY0001515,Centrum Recharge Kids Powder Energy Drink Mix ·  (Pack of 3)
 CLY0001810,Maaza Mango Drink · 1.5 L
 CLY0001844,Raw Pressery Alphonso Mango Drink · 1 L
 CLY0001817,Maaza Mango Drink · 600 ml
@@ -634,11 +634,11 @@ CLY0005857,Nescafe Iced Latte Cold Coffee · 170 ml (Pack of 4)
 CLY0005853,"Nescafe Cafe Style Cold Coffee, Iced Latte · 170 ml (Pack of 2)"
 CLY0005854,"Nescafe Cafe Style Cold Coffee, Iced Frappe · 170 ml (Pack of 2)"
 CLY0005919,Smoodh Chocolate Hazelnut · 150 ml
-CLY0005822,Chaayos Instant Lemon Ice Tea Premix
-CLY0005824,Chaayos Instant Lemon Ice Tea Premix ·  (Pack of 2)
-CLY0005764,Atlantis Instacup Lemon Ice Tea Premix
-CLY0005823,Chaayos Instant Peach Ice Tea Premix
-CLY0005825,Chaayos Instant Peach Ice Tea Premix ·  (Pack of 2)
+CLY0008647,Atlantis Instacup Lemon Ice Tea Premix · 15 pcs
+CLY0008648,Chaayos Instant Lemon Ice Tea Premix · 10 pcs
+CLY0008650,Chaayos Instant Lemon Ice Tea Premix · 10 pcs (Pack of 2)
+CLY0008649,Chaayos Instant Peach Ice Tea Premix · 10 pcs
+CLY0008651,Chaayos Instant Peach Ice Tea Premix · 10 pcs (Pack of 2)
 CLY0007035,Little Joys NutriMix 7+ milk mix with ragi & bajra · 350 g
 CLY0007040,Slurrp Farm No Sugar Chocolate Nutrition Powder Milk Mix Sweetened with Jaggery Powder · 250 g
 CLY0007036,MTR Badam Drink · 200 g
@@ -650,7 +650,7 @@ CLY0007032,Liquid IV Hydration Multplier Acai Berry · 48 g
 CLY0007034,Liquid IV Hydration Multplier Acai Berry · 48 g (Pack of 2)
 CLY0005569,Lipton Kombucha Strawberry Mint · 250 ml
 CLY0007100,Urban Platter Blue Butterfly Pea Flower Tea · 40 g
-CLY0007098,Twinings Lemon & Ginger Herbal Infusion Bags
+CLY0008598,Twinings Lemon & Ginger Herbal Infusion Bags · 25 pcs
 CLY0006052,Maiva Pro Coffee Plant Protein Shake with 20 Multivitamin · 300 ml (Pack of 2)
 CLY0006062,Maiva Pro Coffee Plant Protein Shake with 20 Multivitamin · 300 ml
 CLY0006057,Maiva Fresh Coffee Maiva Pro Plant Protein 20 Multivitamin Shake · 300 ml (Pack of 4)
@@ -688,32 +688,42 @@ CLY0005702,Wagh Bakri Vitamin C Boost Peach Ice Tea Premix · 250 g (Pack of 2)
 CLY0005698,Wagh Bakri Vitamin C Boost Lemon Ice Tea Premix · 250 g
 CLY0005701,Wagh Bakri Vitamin C Boost Lemon Ice Tea Premix · 250 g (Pack of 2)
 CLY0005700,Wagh Bakri Premium Leaf Tea Pouch · 250 g
+CLY0008620,Lipton Honey Lemon Green Tea Bags · 100 pcs
+CLY0008629,Tetley Lemon & Honey Green Tea Bags (with added Vitamin C) · 100 pcs
+CLY0008628,"Tetley Ginger, Mint & Lemon Green Tea Bags (Immune with Added Vitamin C) · 100 pcs"
+CLY0008612,Flurys Envelop Green Tea Bags · 100 pcs
+CLY0008623,Lipton Clear & Light Green Tea Bags · 50 pcs
 CLY0005685,Twinings Lemon Tea Bags · 50 g
-CLY0005627,Blue Tokai Easy Pour Mixed Coffee Bags (Light to Dark Roast)
-CLY0005628,Blue Tokai Easy Pour Vienna Dark Roast Coffee Bags (Bold & Strong)
-CLY0007483,Lipton Honey Lemon Green Tea Bags
-CLY0005626,Blue Tokai Easy Pour Attikan Medium Dark Roast Coffee Bags (Nutty & Chocolatey)
-CLY0007484,Tetley Lemon & Honey Green Tea Bags (with added Vitamin C)
-CLY0007485,Tetley Lemon & Honey Green Tea Bags ·  (Pack of 2)
-CLY0005689,Twinings Pure Peppermint Herbal Infusion Bags
-CLY0005686,Twinings Lemon & Ginger Herbal Infusion Bags
-CLY0005650,Lipton Tulsi Natura Green Tea Bags
-CLY0005679,"Tetley Ginger, Mint & Lemon Green Tea Bags (Immune with Added Vitamin C)"
-CLY0005651,Nescafe Choco Mocha Coffee Premix Sachets
-CLY0005649,Lipton Clear & Light Green Tea Bags
-CLY0005682,"Tetley Ginger, Mint & Lemon Green Tea Bags ·  (Pack of 2)"
-CLY0005678,Tea Culture of the World Kashmiri Khawa Tea Bags
-CLY0007486,Twinings Lemon & Honey Green Tea Bags
-CLY0005688,Twinings Mint Green Tea Bags
-CLY0005690,Twinings English Breakfast Tea Bags ·  (Pack of 2)
-CLY0005641,Colombian Brew Coffee Cappuccino Coffee Premix
-CLY0005640,Colombian Brew Coffee Hazelnut Coffee Premix
-CLY0005691,Vahdam Chamomile Mint Citrus Green Tea Bags
-CLY0005645,Girnar Detox Desi Kahwa
-CLY0005647,Girnar Detox Desi Kahwa ·  (Pack of 2)
-CLY0005652,Nescafe Cappuccino Coffee Premix Sachets
-CLY0005660,Roshi Assorted Green & Herbal Collection Green Tea Bags
-CLY0007482,Flurys Lemon And Honey Green Tea Bags
+CLY0008619,Girnar Detox Desi Kahwa · 36 pcs
+CLY0008621,Lipton Honey Lemon Green Tea Bags · 25 pcs
+CLY0008633,Tetley Lemon & Honey Green Tea Bags · 25 pcs
+CLY0008636,Tetley Lemon & Honey Green Tea Bags · 25 pcs (Pack of 2)
+CLY0008641,Twinings Pure Peppermint Herbal Infusion Bags · 25 pcs
+CLY0008609,Chaayos Masala Chai Tea Bags · 25 pcs
+CLY0008638,Twinings Lemon & Ginger Herbal Infusion Bags · 25 pcs
+CLY0008622,Lipton Tulsi Natura Green Tea Bags · 25 pcs
+CLY0008632,"Tetley Ginger, Mint & Lemon Green Tea Bags · 25 pcs"
+CLY0008635,"Tetley Ginger, Mint & Lemon Green Tea Bags · 25 pcs (Pack of 2)"
+CLY0008639,Twinings Lemon & Honey Green Tea Bags · 25 pcs
+CLY0008640,Twinings Mint Green Tea Bags · 25 pcs
+CLY0008642,Twinings English Breakfast Tea Bags · 25 pcs (Pack of 2)
+CLY0008634,Tetley Classic Green Tea Bags (Immune with added Vitamin C) · 25 pcs
+CLY0008637,Tetley Classic Green Tea Bags (Immune with added Vitamin C) · 25 pcs (Pack of 2)
+CLY0008626,Roshi Assorted Green & Herbal Collection Green Tea Bags · 25 pcs
+CLY0008614,Flurys Lemon And Honey Green Tea Bags · 25 pcs
+CLY0008613,Flurys Pure Chamomile Organic Herbal Infusion Bags · 20 pcs
+CLY0008627,Tea Culture of the World Kashmiri Khawa Tea Bags · 16 pcs
+CLY0008643,Vahdam Chamomile Mint Citrus Green Tea Bags · 15 pcs
+CLY0008616,Girnar Detox Desi Kahwa · 10 pcs
+CLY0008618,Girnar Detox Desi Kahwa · 10 pcs (Pack of 2)
+CLY0008611,Colombian Brew Coffee Cappuccino Coffee Premix · 8 pcs
+CLY0008602,Blue Tokai Easy Pour Mixed Coffee Bags (Light to Dark Roast) · 5 pcs
+CLY0008603,Blue Tokai Easy Pour Vienna Dark Roast Coffee Bags (Bold & Strong) · 5 pcs
+CLY0008601,Blue Tokai Easy Pour Attikan Medium Dark Roast Coffee Bags (Nutty & Chocolatey) · 5 pcs
+CLY0008624,Nescafe Choco Mocha Coffee Premix Sachets · 5 pcs
+CLY0008610,Colombian Brew Coffee Hazelnut Coffee Premix · 5 pcs
+CLY0008625,Nescafe Cappuccino Coffee Premix Sachets · 5 pcs
 CLY0005344,Tata Tea Gold Leaves Tea · 250 g (Pack of 2)
-CLY0008342,Lipton Honey Lemon Green Tea (Tea Bags) · 250 g
 CLY0005341,Tata Tea Gold Tea · 100 g (Pack of 2)
+CLY0008488,Lipton Lemongrass Ginger I 25 Tea Bags I Tasty Green Tea I Reduce Bally Fat · 25 pcs
+CLY0008489,Lipton Raspberry Mint I 25 Tea Bags I Tasty Green Tea I Reduce Bally Fat · 25 pcs

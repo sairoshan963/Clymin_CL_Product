@@ -20,9 +20,9 @@ chocolates,— category TOTAL —,999,102,131,1232,1257
 cold-drinks-juices,coconut-water,44,39,0,83,88
 cold-drinks-juices,cold-coffee-iced-tea,169,83,23,275,267
 cold-drinks-juices,concentrates-syrups,95,0,0,95,106
-cold-drinks-juices,energy-drinks,235,87,30,352,350
+cold-drinks-juices,energy-drinks,235,85,30,350,350
 cold-drinks-juices,fruit-juices,292,66,32,390,387
-cold-drinks-juices,hydration-drinks,15,42,25,82,228
+cold-drinks-juices,hydration-drinks,15,44,25,84,228
 cold-drinks-juices,instant-drink-mixes,3,43,32,78,68
 cold-drinks-juices,kombucha-iced-tea,0,110,0,110,112
 cold-drinks-juices,mango-drinks,14,34,0,48,103
@@ -45,11 +45,11 @@ tea-coffee,coffee,234,35,32,301,303
 tea-coffee,cold-coffee-iced-tea-rtd,12,9,16,37,296
 tea-coffee,drink-mixes,0,18,0,18,35
 tea-coffee,filter-ground-coffee,0,35,0,35,35
-tea-coffee,green-herbal-tea,77,19,30,126,147
-tea-coffee,herbal-infusion,42,0,0,42,47
+tea-coffee,green-herbal-tea,78,20,31,129,147
+tea-coffee,herbal-infusion,43,0,0,43,47
 tea-coffee,hot-chocolate,12,0,0,12,13
 tea-coffee,milk-drinks,116,60,0,176,204
-tea-coffee,premixes,5,26,0,31,105
-tea-coffee,tea,153,33,36,222,226
+tea-coffee,premixes,4,26,0,30,105
+tea-coffee,tea,152,32,35,219,226
 tea-coffee,— category TOTAL —,651,266,146,1063,1474
 ALL CATEGORIES,═ GRAND TOTAL ═,5425,1846,1103,8374,9601

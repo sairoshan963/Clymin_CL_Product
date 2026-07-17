@@ -69,55 +69,74 @@ def norm_brand(brand):
     b = re.sub(r"\s+", " ", brand.lower().strip())
     return BRAND_ALIAS.get(b, b)
 
-UNIT_TO_BASE = {  # -> (base_unit, multiplier to base)
-    "ml": ("ml", 1), "l": ("ml", 1000), "lt": ("ml", 1000), "ltr": ("ml", 1000),
-    "litre": ("ml", 1000), "liter": ("ml", 1000),
-    "g": ("g", 1), "gm": ("g", 1), "gram": ("g", 1), "kg": ("g", 1000),
-}
+# --- Config-driven FMCG unit map (garuda-veda/units.json): unit -> (family, base_unit, mult).
+# Families: weight(g) · volume(ml) · count(piece) · length(m). New units = one config line.
+# Unknown units are FLAGGED in _UNKNOWN_UNITS (never silently defaulted). ---
+_UNITS_CFG = json.load(open(os.path.join(ROOT, "garuda-veda", "units.json")))["units"]
+UNIT_MAP = {u.lower(): tuple(v) for u, v in _UNITS_CFG.items()}     # unit -> (family, base, mult)
+_UNIT_ALT = "|".join(sorted((re.escape(u) for u in UNIT_MAP), key=len, reverse=True))  # longest-first
+_SIZE_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(" + _UNIT_ALT + r")\b", re.I)
+_ANYUNIT_RE = re.compile(r"(\d+(?:\.\d+)?)\s*([a-zA-Z]{1,10})\b")   # to detect UNKNOWN units
+_NON_UNIT = {"x", "pack", "packs", "combo", "box", "jar", "bottle", "pet", "tin", "can", "carton",
+             "pouch", "tetra", "tpk", "of", "off", "rs", "mrp", "free", "value", "save", "new",
+             "days", "day", "month", "months", "year", "hrs", "hr", "kcal", "cal", "star"}
+_UNKNOWN_UNITS = {}   # unit -> [sample product names]  (surfaced at end of run; NOT defaulted)
 
 def parse_qty(pack_text, name="", net_weight_g=None):
-    """Return (qty_value_base, qty_unit_base, qty_ml_or_g, pack_count)."""
-    src = (pack_text or "")
-    t = src.lower()
-    paren = re.search(r"\(([^)]+)\)", t)       # Zepto "1 pc (750 ml)" -> use inside
+    """Return (qty_value_base, base_unit, qty_ml_or_g, pack_count, family)."""
+    t = (pack_text or "").lower()
+    paren = re.search(r"\(([^)]+)\)", t)       # Zepto "1 pc (750 ml)" -> use inside the parens
     inner = paren.group(1) if paren else t
     if not re.search(r"\d", inner) and name:
         inner = name.lower()
 
-    # pack count
+    # pack count (multipack): "8 x 250", "750 ml x 4", "pack of 6"
     count = 1
-    m = re.search(r"(\d+)\s*x\s*\d", inner)     # "8 x 250"
-    if m:
-        count = int(m.group(1))
+    m = re.search(r"(\d+)\s*x\s*\d", inner)
+    if m: count = int(m.group(1))
     else:
-        m = re.search(r"x\s*(\d+)", inner)      # "750 ml x 4"
+        m = re.search(r"x\s*(\d+)", inner)
         if m: count = int(m.group(1))
         else:
             m = re.search(r"pack of\s*(\d+)", inner)
             if m: count = int(m.group(1))
 
-    # single-unit size (first number followed by a unit)
-    unit_re = r"(\d+(?:\.\d+)?)\s*(ml|litre|liter|ltr|lt|kg|gm|gram|g|l)\b"
-    sizes = re.findall(unit_re, inner)
-    if not sizes and name:
-        sizes = re.findall(unit_re, name.lower())
-    if not sizes:
-        # FALLBACK: no size in the name or pack_text, but the raw often carries net_weight_g
-        # (candies "40 pcs", combos — size lives in the weight field, not the name). The field's
-        # declared unit is grams; liquids that state "(500 ml)" are already caught above, so this
-        # recovers unit-less solids without mislabelling drinks.
-        if net_weight_g not in (None, "", 0, "0"):
-            try:
-                nwg = round(float(net_weight_g))
-                if nwg > 0:
-                    return (nwg, "g", nwg, count)
-            except (TypeError, ValueError):
-                pass
-        return (None, None, None, count)
-    val, unit = sizes[0]
-    base_unit, mult = UNIT_TO_BASE.get(unit, ("ml", 1))
-    base = round(float(val) * mult)
-    return (base, base_unit, base, count)
+    sizes = _SIZE_RE.findall(inner) or (_SIZE_RE.findall(name.lower()) if name else [])
+
+    # 1) WEIGHT / VOLUME / LENGTH size wins (a per-item measurable quantity)
+    meas = [(v, u) for v, u in sizes if UNIT_MAP[u.lower()][0] != "count"]
+    if meas:
+        val, unit = meas[0]
+        fam, base, mult = UNIT_MAP[unit.lower()]
+        bv = round(float(val) * mult)
+        return (bv, base, bv, count, fam)
+
+    # 2) FALLBACK: net_weight_g (candies/combos carry size there; field's unit is grams)
+    if net_weight_g not in (None, "", 0, "0"):
+        try:
+            nwg = round(float(net_weight_g))
+            if nwg > 0:
+                return (nwg, "g", nwg, count, "weight")
+        except (TypeError, ValueError):
+            pass
+
+    # 3) COUNT family: "50 pcs", "14 tabs", "1 dozen" — the quantity IS a count (no ml/g)
+    cnt = [(v, u) for v, u in sizes if UNIT_MAP[u.lower()][0] == "count"]
+    if cnt:
+        val, unit = cnt[0]
+        fam, base, mult = UNIT_MAP[unit.lower()]     # count/piece; dozen -> x12
+        n = round(float(val) * mult)
+        if n > 0:
+            return (n, base, n, count, fam)
+
+    # 4) UNKNOWN unit in the pack text? FLAG it (surfaced at run end) — never default to ml
+    for v, w in _ANYUNIT_RE.findall(inner):
+        w = w.lower()
+        if w not in UNIT_MAP and w not in _NON_UNIT:
+            _UNKNOWN_UNITS.setdefault(w, [])
+            if name and len(_UNKNOWN_UNITS[w]) < 3:
+                _UNKNOWN_UNITS[w].append(name[:50])
+    return (None, None, None, count, None)
 
 # --- load the 3 clean lists ---
 records = []
@@ -135,13 +154,14 @@ for r in records:
         continue
     seen.add(key)
     nn = norm_name(r.get("name"))
-    qv, qu, qmg, pc = parse_qty(r.get("pack_text"), r.get("name") or "", r.get("net_weight_g"))
+    qv, qu, qmg, pc, fam = parse_qty(r.get("pack_text"), r.get("name") or "", r.get("net_weight_g"))
     r = dict(r)
     r["norm_name"] = nn
     r["norm_brand"] = norm_brand(r.get("brand"))
     r["qty_value"] = qv
     r["qty_unit"] = qu
     r["qty_ml_or_g"] = qmg
+    r["qty_family"] = fam                 # weight | volume | count | length | None
     r["pack_count"] = pc
     r["is_multipack"] = pc > 1
     # --- the FULL ID card (the real purpose of normalization) ---
@@ -220,6 +240,17 @@ print(f"total normalized products : {len(out)}   {dict(byplat)}")
 print(f"brand derived from name   : {derived}   | still missing brand: {nobrand}")
 print(f"missing qty (unparsed)    : {noqty}")
 print(f"multipacks                : {multi}")
+_fam = Counter(r.get("qty_family") or "none" for r in out)
+print(f"quantity families         : {dict(_fam)}   (weight=g · volume=ml · count=piece · length=m)")
+if _UNKNOWN_UNITS:
+    # SMOKE ALARM: a unit we've never seen appeared — add it to garuda-veda/units.json (don't guess).
+    print("\n⚠  UNKNOWN UNITS seen (NOT defaulted — add to garuda-veda/units.json):")
+    for u, samples in sorted(_UNKNOWN_UNITS.items(), key=lambda kv: -len(kv[1])):
+        print(f"     '{u}'  e.g. {samples}")
+    try:
+        json.dump(_UNKNOWN_UNITS, open(os.path.join(OUT_DIR, "_unknown_units.json"), "w"), indent=1, ensure_ascii=False)
+    except Exception:
+        pass
 conf = Counter(r["card_confidence"] for r in out)
 sp = sum(1 for r in out if r.get("single_product_brand"))
 print(f"card confidence           : {dict(conf)}   (low = flagged/held)")

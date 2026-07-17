@@ -87,7 +87,7 @@ blinkit,564013,560001,o cean strawberry lime flavoured water,CLY0001611,O'cean F
 blinkit,656466,560001,o cean strawberry lime flavoured water pack of 2,CLY0001620,O'cean Fruit Water Strawberry & Lime Vitamin & Electrolyte Hydration · 500 ml (Pack of 2),O'cean Strawberry & Lime Water · 500 ml (Pack of 2),0.54
 blinkit,506032,560001,prolyte nimbu paani ors,CLY0001654,Prolyte Ors Nimbu Paani · 200 ml,Prolyte Nimbu Paani ORS · 200 ml,0.73
 blinkit,506033,560001,prolyte mixed fruit ors,CLY0001657,Prolyte Ors Mixed Fruit Tetra · 200 ml,Prolyte Mixed Fruit ORS · 200 ml,0.69
-blinkit,633317,560001,centrum recharge kids powder energy drink mix,CLY0001514,Centrum Recharge Kids Powder Energy Drink Mix,Centrum Recharge Multivitamin Powder Energy Drink Mix,1.0
+blinkit,633317,560001,centrum recharge kids powder energy drink mix,CLY0008413,Centrum Recharge Kids Powder Energy Drink Mix · 6 pcs,Centrum Recharge Multivitamin Powder Energy Drink Mix · 6 pcs,0.92
 blinkit,674581,560001,paper boat nata de coco mango fruit drink,CLY0000597,Paper Boat Mango fruit drink with Chewy Cubes (Nata de Coco) · 250 ml,Paper Boat Nata De Coco Mango Fruit Drink · 250 ml,0.51
 blinkit,480576,560001,paper boat swing slurpy mango drink,CLY0001840,Paper Boat Swing Slurpy Mango Juice Enriched With Vitamin D No Gmos · 600 ml,Paper Boat Swing Slurpy Mango Drink · 600 ml,0.59
 blinkit,501567,560001,paper boat swing slurpy mango drink pack of 2,CLY0001841,Paper Boat Swing Slurpy Mango Juice Enriched With Vitamin D No Gmos · 600 ml (Pack of 2),Paper Boat Swing Slurpy Mango Drink · 600 ml (Pack of 2),0.65
@@ -131,26 +131,22 @@ blinkit,527950,560001,sepoy co tropical lemonade sparkling drink pack of 2,CLY00
 blinkit,529248,560001,sepoy co tropical lemonade sparkling drink pack of 3,CLY0000278,Sepoy & Co. Pink Rose Lemonade Sparkling Drink · 200 ml (Pack of 3),Sepoy & Co. Classic Lemonade · 200 ml (Pack of 3),0.77
 blinkit,525990,560001,jacob s creek unvined riesling non alcoholic wine 187 ml,CLY0000134,Jacob's Creek Unvined Riesling Non-Alcoholic Wine · 187 ml,Jacob's Creek Unvined Shiraz Non-Alcoholic Wine · 187 ml,0.95
 instamart,PAATRB1HG2,560001,schweppes zero calories flavoured sparkling water cranberry,CLY0000266,Schweppes Zero Calorie Sparkling Water (Cranberry) · 600 ml,Schweppes Zero Calories Sparkling Water Cranberry · 600 ml,0.81
-blinkit,381849,560001,tetley lemon honey green tea bags,CLY0007477,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Lemon & Honey)",Tetley Lemon & Honey Green Tea Bags (with added Vitamin C),0.49
-blinkit,381851,560001,tetley ginger mint lemon green tea bags,CLY0005603,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Ginger, Mint & Lemon)","Tetley Ginger, Mint & Lemon Green Tea Bags (Immune with Added Vitamin C)",0.43
+blinkit,381849,560001,tetley lemon honey green tea bags,CLY0008377,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Lemon & Honey) · 25 pcs",Tetley Lemon & Honey Green Tea Bags · 25 pcs,0.45
+blinkit,381851,560001,tetley ginger mint lemon green tea bags,CLY0008376,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Ginger, Mint & Lemon) · 25 pcs","Tetley Ginger, Mint & Lemon Green Tea Bags · 25 pcs",0.4
 blinkit,599081,560001,kesar gold tea,CLY0005564,Kesar Gold Tea · 500 g,Kesar 100% Assam Tea · 500 g,0.78
 blinkit,700437,560001,twinings the silk route collection tea gift set,CLY0005355,Twinings The Silk Route Collection Tea Gift Set · 66 g,Twinings The Royal British Garden Collection Green Tea Gift Pack · 66 g,0.93
 blinkit,707204,560001,blendart pure chamomile herbal infusion bags,CLY0005547,Blendart Pure Chamomile Herbal Infusion Bags · 50 g,Blendart Spearmint Herbal Infusion · 50 g,0.93
-blinkit,17688,560001,tetley lemon honey green tea bags with added vitamin c,CLY0007477,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Lemon & Honey)",Tetley Lemon & Honey Green Tea Bags (with added Vitamin C),0.61
-blinkit,44894,560001,tetley ginger mint lemon green tea bags immune with added vitamin c,CLY0005603,"Tetley Slim Care Green Tea Bags (With L-Carnitine, Ginger, Mint & Lemon)","Tetley Ginger, Mint & Lemon Green Tea Bags (Immune with Added Vitamin C)",0.53
-blinkit,3101,560001,twinings origins classic assam tea bags,CLY0005357,Twinings Origins Classic Assam Tea Bags,Twinings Pure Peppermint Herbal Infusion Bags,1.0
-blinkit,475576,560001,flurys envelop green tea bags,CLY0007466,Flurys Jasmine Green Tea Bags,Flurys Pure Chamomile Organic Herbal Infusion Bags,0.79
-blinkit,267,560001,twinings english breakfast tea bags,CLY0005357,Twinings Origins Classic Assam Tea Bags,Twinings Pure Peppermint Herbal Infusion Bags,0.59
-blinkit,78050,560001,twinings classics earl grey tea bags,CLY0005357,Twinings Origins Classic Assam Tea Bags,Twinings Pure Peppermint Herbal Infusion Bags,0.72
-blinkit,381844,560001,tetley classic green tea bags immune with added vitamin c,CLY0005605,Tetley Classic Green Tea Bags (With Added Vitamin C),Tetley Original Black Tea Bags,0.92
-blinkit,405870,560001,tetley classic green tea bags immune with added vitamin c pack of 2,CLY0005608,Tetley Classic Green Tea Bags (Immune with added Vitamin C) ·  (Pack of 2),Tetley Original Black Tea Bags ·  (Pack of 2),0.95
+blinkit,3101,560001,twinings origins classic assam tea bags,CLY0008497,Twinings Origins Classic Assam Tea Bags · 25 pcs,Twinings Pure Peppermint Herbal Infusion Bags · 25 pcs,0.9
+blinkit,267,560001,twinings english breakfast tea bags,CLY0008497,Twinings Origins Classic Assam Tea Bags · 25 pcs,Twinings Pure Peppermint Herbal Infusion Bags · 25 pcs,0.53
+blinkit,78050,560001,twinings classics earl grey tea bags,CLY0008497,Twinings Origins Classic Assam Tea Bags · 25 pcs,Twinings Pure Peppermint Herbal Infusion Bags · 25 pcs,0.64
 instamart,OCLQM296PO,560001,avt premium dust tea,CLY0005228,AVT Gold Cup Premium Dust Tea 100% Assam Blend · 500 g,Avt Premium Dust Tea · 500 g,0.54
 instamart,C6PTW59SJ8,560001,red label brooke bond tea,CLY0005659,Red Label Brooke Bond Tea · 250 g (Pack of 2),"Red Label Natural Care Tea, with 5 Ayurvedic Ingredients · 250 g (Pack of 2)",0.71
 instamart,9XL39ITDGZ,560001,red label natural care tea with 5 ayurvedic ingredients,CLY0005296,"Red Label Natural Care Tea, with 5 Ayurvedic Ingredients · 250 g (Pack of 2)",Red Label Brooke Bond Tea · 250 g (Pack of 2),0.84
 instamart,3J546JLGO1,560001,tata tea gold tea rich taste irresistible aroma,CLY0005675,"Tata Tea Gold Tea, Rich Taste & Irresistible Aroma · 250 g (Pack of 2)",Tata Tea Gold Leaves Tea · 250 g (Pack of 2),0.8
 instamart,KT4VHUZFZT,560001,wagh bakri premium leaf tea pouch,CLY0005361,"Wagh Bakri Premium Assam Leaf Tea Bold, Aromatic Kadak Chai · 250 g",Wagh Bakri Premium Leaf Tea Pouch · 250 g,0.62
+blinkit,11177,560001,brooke bond taj mahal tea bags,CLY0008604,Brooke Bond Taj Mahal Tea Bags · 100 pcs,Brooke Bond Taj Mahal Rich & Flavourful Tea · 100 g,0.86
+blinkit,141497,560001,flurys classic assam tea bags,CLY0008484,Flurys Classic Assam Tea Bags · 100 pcs,Flurys Envelop Green Tea Bags · 100 pcs,0.85
 instamart,XPIS46F72U,560001,tata tea gold premium assam tea rich taste irresistible aroma,CLY0005673,Tata Tea Gold Premium Assam Tea Rich Taste & Irresistible Aroma · 100 g (Pack of 2),Tata Tea Gold Tea · 100 g (Pack of 2),0.85
-blinkit,561689,560001,chaayos cardamom instant tea premix regular sugar,CLY0005637,Chaayos Cardamom Instant Tea Premix Regular Sugar,Chaayos Adrak Elaichi Instant Tea Premix (Low Sugar),1.0
-blinkit,565974,560001,chaayos cardamom instant tea premix regular sugar pack of 2,CLY0005639,Chaayos Cardamom Instant Tea Premix Regular Sugar ·  (Pack of 2),Chaayos Adrak Elaichi Instant Tea Premix (Low Sugar) ·  (Pack of 2),0.96
-blinkit,264,560001,twinings darjeeling tea bags,CLY0005357,Twinings Origins Classic Assam Tea Bags,Twinings Pure Peppermint Herbal Infusion Bags,0.63
-blinkit,141497,560001,flurys classic assam tea bags,CLY0005266,Flurys Classic Assam Tea Bags,Flurys Pure Chamomile Organic Herbal Infusion Bags,1.0
+blinkit,264,560001,twinings darjeeling tea bags,CLY0008497,Twinings Origins Classic Assam Tea Bags · 25 pcs,Twinings Pure Peppermint Herbal Infusion Bags · 25 pcs,0.55
+blinkit,561689,560001,chaayos cardamom instant tea premix regular sugar,CLY0008606,Chaayos Cardamom Instant Tea Premix Regular Sugar · 15 pcs,Chaayos Adrak Elaichi Instant Tea Premix (Low Sugar) · 15 pcs,0.92
+blinkit,565974,560001,chaayos cardamom instant tea premix regular sugar pack of 2,CLY0008608,Chaayos Cardamom Instant Tea Premix Regular Sugar · 15 pcs (Pack of 2),Chaayos Adrak Elaichi Instant Tea Premix (Low Sugar) · 15 pcs (Pack of 2),0.91

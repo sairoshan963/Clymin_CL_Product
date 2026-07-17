@@ -106,6 +106,8 @@ def _name_sim(x, y):
 
 def same_product(a, b):
     """Return (is_match, confidence). Only compares across different platforms."""
+    fa, fb = a.get("qty_family"), b.get("qty_family")
+    if fa and fb and fa != fb:               return (False, 0)   # different quantity family (count ≠ weight ≠ volume)
     if a["qty_ml_or_g"] != b["qty_ml_or_g"]: return (False, 0)
     if a["pack_count"] != b["pack_count"]:   return (False, 0)
     # SUGAR axis: strict — zero/diet ≠ regular (Coke Zero is NOT Coke)
@@ -229,7 +231,7 @@ edge_conf = {}   # (min index,max index) -> confidence
 # block by (size, pack) to avoid O(n^2) across everything
 blocks = defaultdict(list)
 for it in items:
-    blocks[(it["qty_ml_or_g"], it["pack_count"])].append(it)
+    blocks[(it.get("qty_family"), it["qty_ml_or_g"], it["pack_count"])].append(it)
 
 for key, group in blocks.items():
     for x in range(len(group)):
@@ -263,15 +265,16 @@ _FILLER = re.compile(
     r"diets? (?:&|and) lights?|flavou?red?|value pack|multipack|no added preservatives)\b", re.I)
 
 def _size_label(qty, pack, measure="ml"):
-    # measure-aware: grams → g/kg, millilitres → ml/L. (Was ml-only — a leftover from the
-    # cold-drinks-only days that labelled every solid "300 ml"/"2 L" instead of "300 g"/"2 kg".)
-    big, small = ("kg", "g") if measure == "g" else ("L", "ml")
+    # measure-aware label across all 4 FMCG families: weight→g/kg, volume→ml/L, count→pcs, length→m.
     if qty is None:
         s = ""
-    elif qty >= 1000:
-        s = f"{qty/1000:g} {big}"                       # 1000->1 kg/L, 1750->1.75, 2250->2.25
+    elif measure == "piece":
+        s = f"{qty} pc" if qty == 1 else f"{qty} pcs"
+    elif measure == "m":
+        s = f"{qty:g} m"
     else:
-        s = f"{qty} {small}"
+        big, small = ("kg", "g") if measure == "g" else ("L", "ml")
+        s = f"{qty/1000:g} {big}" if qty >= 1000 else f"{qty} {small}"   # 1000->1 kg/L, 2250->2.25
     if pack and pack > 1:
         s += f" (Pack of {pack})"
     return s
@@ -312,8 +315,7 @@ def golden_title(members, ml, pack, variant, brand=""):
     if not cands:
         return ""
     cands.sort(reverse=True)                            # most variant words, then longest
-    _mu = (members[0].get("qty_unit") or "").lower()    # this product's own unit → g vs ml label
-    measure = "g" if _mu in ("g", "gm", "gram", "grams", "kg") else "ml"
+    measure = (members[0].get("qty_unit") or "ml").lower()   # base unit: g / ml / piece / m
     size = _size_label(ml, pack, measure)
     return f"{cands[0][2]} · {size}" if size else cands[0][2]
 

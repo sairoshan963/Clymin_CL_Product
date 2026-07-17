@@ -1,0 +1,26 @@
+{
+  "_doc": "Config-driven FMCG quantity units. unit -> [family, base_unit, multiplier_to_base]. Families: weight(base g), volume(base ml), count(base piece), length(base m). Adding a new unit = ONE line here, no code change. Units NOT listed here are FLAGGED by the normalizer (never silently defaulted). Per India Legal Metrology (Packaged Commodities) Rules 2011: net qty is declared by weight, measure(volume/length), or number(count).",
+  "units": {
+    "ml": ["volume", "ml", 1], "millilitre": ["volume", "ml", 1], "milliliter": ["volume", "ml", 1],
+    "l": ["volume", "ml", 1000], "lt": ["volume", "ml", 1000], "ltr": ["volume", "ml", 1000],
+    "litre": ["volume", "ml", 1000], "liter": ["volume", "ml", 1000], "cl": ["volume", "ml", 10],
+
+    "g": ["weight", "g", 1], "gm": ["weight", "g", 1], "gms": ["weight", "g", 1],
+    "gram": ["weight", "g", 1], "grams": ["weight", "g", 1], "gr": ["weight", "g", 1],
+    "kg": ["weight", "g", 1000], "kgs": ["weight", "g", 1000], "kilogram": ["weight", "g", 1000],
+    "mg": ["weight", "g", 0.001],
+
+    "pc": ["count", "piece", 1], "pcs": ["count", "piece", 1], "piece": ["count", "piece", 1], "pieces": ["count", "piece", 1],
+    "u": ["count", "piece", 1], "unit": ["count", "piece", 1], "units": ["count", "piece", 1],
+    "tab": ["count", "piece", 1], "tabs": ["count", "piece", 1], "tablet": ["count", "piece", 1], "tablets": ["count", "piece", 1],
+    "cap": ["count", "piece", 1], "caps": ["count", "piece", 1], "capsule": ["count", "piece", 1], "capsules": ["count", "piece", 1],
+    "sachet": ["count", "piece", 1], "sachets": ["count", "piece", 1],
+    "teabag": ["count", "piece", 1], "teabags": ["count", "piece", 1],
+    "egg": ["count", "piece", 1], "eggs": ["count", "piece", 1],
+    "dozen": ["count", "piece", 12],
+
+    "m": ["length", "m", 1], "meter": ["length", "m", 1], "metre": ["length", "m", 1],
+    "meters": ["length", "m", 1], "metres": ["length", "m", 1],
+    "cm": ["length", "m", 0.01], "mm": ["length", "m", 0.001]
+  }
+}
