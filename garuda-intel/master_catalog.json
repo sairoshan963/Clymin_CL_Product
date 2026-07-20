@@ -1,5 +1,5 @@
 {
-  "next": 8654,
+  "next": 8655,
   "map": {
     "soft-drinks|3 sisters|250|1|regular": "CLY0000001",
     "soft-drinks|7up|2250|1|lime+zerosugar": "CLY0000002",
@@ -7754,6 +7754,7 @@
     "cold-coffee-iced-tea-rtd|chaayos|10|2|lemon": "CLY0008650",
     "cold-coffee-iced-tea-rtd|chaayos|10|2|peach": "CLY0008651",
     "milk-drinks|eat5|25|1|ragi": "CLY0008652",
-    "milk-drinks|nutty yogi|2|1|latte": "CLY0008653"
+    "milk-drinks|nutty yogi|2|1|latte": "CLY0008653",
+    "green-herbal-tea|tgl co.|73|1|+organic": "CLY0008654"
   }
 }

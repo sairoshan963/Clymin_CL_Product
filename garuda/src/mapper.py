@@ -104,44 +104,47 @@ def _name_sim(x, y):
     jac = len(tx & ty) / len(tx | ty) if (tx or ty) else 0.0
     return max(seq, jac)
 
-def same_product(a, b):
-    """Return (is_match, confidence). Only compares across different platforms."""
+IMG_THR = float(os.environ.get("GARUDA_IMG_THR", "0.80"))    # photo-evidence bar (stage 3 nomination)
+NAME_THR = float(os.environ.get("GARUDA_NAME_THR", "0.85"))  # text-evidence bar (names near-identical)
+
+
+def _physical_variant_ok(a, b):
+    """The OBJECTIVE + VARIANT gates image is BLIND to and must never override: quantity family, size,
+    pack-count, sugar, flavour, distinctive-token, formulation. Returns True iff a & b agree on ALL of them.
+    (Extracted verbatim from same_product so both the text rule and the image-bridge share one gate set.)"""
     fa, fb = a.get("qty_family"), b.get("qty_family")
-    if fa and fb and fa != fb:               return (False, 0)   # different quantity family (count ≠ weight ≠ volume)
-    if a["qty_ml_or_g"] != b["qty_ml_or_g"]: return (False, 0)
-    if a["pack_count"] != b["pack_count"]:   return (False, 0)
+    if fa and fb and fa != fb:               return False   # different quantity family (count ≠ weight ≠ volume)
+    if a["qty_ml_or_g"] != b["qty_ml_or_g"]: return False
+    if a["pack_count"] != b["pack_count"]:   return False
     # SUGAR axis: strict — zero/diet ≠ regular (Coke Zero is NOT Coke)
-    if sugar_flags(a["norm_name"]) != sugar_flags(b["norm_name"]): return (False, 0)
+    if sugar_flags(a["norm_name"]) != sugar_flags(b["norm_name"]): return False
     # FLAVOUR axis: split ONLY on a real CONFLICT — both name a flavour AND they differ.
-    # one side blank = flavour merely omitted from the name (fixes "Thums Up Cola" vs "Thums Up").
     fa, fb = flavour_flags(a["norm_name"]), flavour_flags(b["norm_name"])
-    if fa and fb and fa != fb: return (False, 0)        # both named a flavour & differ → conflict → split
-    # one side BLANK: safe only if the brand is SINGLE-flavour (blank = its base, e.g. Thums Up = cola).
-    # a MULTI-flavour brand (Real: mango/orange/mixed) → blank is AMBIGUOUS → don't merge (hold). (general rule)
+    if fa and fb and fa != fb: return False             # both named a flavour & differ → conflict → split
+    # one side BLANK: safe only if the brand is SINGLE-flavour (a MULTI-flavour brand → ambiguous → hold).
     if bool(fa) != bool(fb):
         if a.get("norm_brand") and len(brand_flavours.get(a["norm_brand"], ())) > 1:
-            return (False, 0)
-    # DATA-DRIVEN distinctive-token gate — generalizes the flavour axis BEYOND the fixed veda vocab, which
-    # is drink-centric and misses chips/coffee/tea flavours (peri-peri, tikka, hazelnut, vietnamese…). A
-    # product's "distinctive" tokens are the RARE ones in this subcat (its flavour/variant); generic format
-    # words (nachos, chips, coffee) are common and excluded. Two same-brand/size products where EACH carries
-    # a distinctive token the other lacks are different SKUs → split. This is what stops the over-grouped
-    # blobs at the SOURCE. Conservative by design (D-036): needs a token UNIQUE to each side, so subset/
-    # reworded names ("peri peri nachos" vs "peri peri") still merge.
+            return False
+    # DATA-DRIVEN distinctive-token gate (stops over-grouped blobs at the SOURCE; D-036).
     da, db = _distinctive(a), _distinctive(b)
     ua, ub = _uniq_tokens(da, db), _uniq_tokens(db, da)  # tokens with NO fuzzy match on the other side
     if ua and ub:
-        return (False, 0)                               # each side has a genuinely different variant word → split
-    #   (fuzzy so spelling/morphology variants — "krackjack"≈"krack jack", "salty"≈"salt" — are NOT a conflict)
+        return False                                    # each side has a genuinely different variant word → split
     if bool(da) != bool(db):                            # one specific, one blank
         br = a.get("norm_brand") or b.get("norm_brand")
         if br and _brand_multivariant.get(br):           # brand has CONTRASTING variants → blank is ambiguous
-            return (False, 0)
-    if _formulation_split(a, b): return (False, 0)      # add-in tier (with malai / +masala) — D-039
+            return False
+    if _formulation_split(a, b): return False           # add-in tier (with malai / +masala) — D-039
+    return True
+
+
+def same_product(a, b):
+    """Return (is_match, confidence). Only compares across different platforms. TEXT rule — UNCHANGED."""
+    if not _physical_variant_ok(a, b): return (False, 0)
     ba, bb = a.get("norm_brand"), b.get("norm_brand")
     sim = _name_sim(a["norm_name"], b["norm_name"])
     if ba and bb:
-        if ba != bb: return (False, 0)          # brands present but differ -> not same
+        if ba != bb: return (False, 0)          # brands present but differ -> not same (image can BRIDGE this)
         if sim >= 0.80: return (True, 0.95)
         if sim >= 0.55: return (True, 0.85)
         return (True, 0.75)                     # same brand+size+pack+variant, weak name
@@ -149,10 +152,61 @@ def same_product(a, b):
         if sim >= 0.75: return (True, 0.80)     # brand missing -> lean on name
         return (False, 0)
 
+
+def image_bridge(a, b, sim):
+    """NOMINATE a pair for the 2 judges (never an auto-merge). Fires only when the TEXT rule rejected the
+    pair for ONE reason: the BRAND-STRINGS differ ('Yippee' vs 'Sunfeast Yippee'). ALL physical/variant
+    gates stay mandatory, so image can never bridge a size/flavour gap.
+
+    THREE independent tickets — image is ONE witness, never the gatekeeper. (Before, image was the only
+    ticket, so a low photo score could VETO pairs the text already proved: 'real activ orange juice' vs
+    'real activ orange juice' was dropped at sim 0.78 purely because the apps used different pack-shots.)
+       (a) photos match            sim >= IMG_THR
+       (b) one brand CONTAINS the other   ('real activ' ⊃ 'real', 'alt co' ≈ 'alt co.')
+       (c) product names near-identical   (name similarity >= NAME_THR)
+    Whichever ticket gets it in, the 2 judges still make the final call."""
+    if not _physical_variant_ok(a, b): return False
+    ba, bb = a.get("norm_brand"), b.get("norm_brand")
+    if not (ba and bb and ba != bb): return False        # brand must be the ONLY disagreement
+    s = sim if sim is not None else 0.0
+    if s >= IMG_THR: return True                          # (a) image evidence
+    if (ba in bb) or (bb in ba): return True              # (b) brand evidence
+    if _name_sim(a["norm_name"], b["norm_name"]) >= NAME_THR: return True   # (c) text evidence
+    return False
+
+
+def _plausible_unverified(a, b, sim):
+    """A cross-app pair we did NOT send to a judge but which is still PLAUSIBLE.
+    Neither side may then be claimed 'single' — "single" is a CLIENT-FACING CLAIM ("nobody else
+    sells this"), and an unverified claim is worse than an admitted unknown. Such products go to
+    review (human) instead: held gets re-checked later, 'single' never does."""
+    s = sim if sim is not None else 0.0
+    if _physical_variant_ok(a, b):
+        return s >= 0.60                       # same size/flavour/pack, photos not unrelated
+    # blocked by a VARIANT gate — but was it a REAL conflict or just an AMBIGUOUS blank?
+    fa, fb = flavour_flags(a["norm_name"]), flavour_flags(b["norm_name"])
+    da, db = _distinctive(a), _distinctive(b)
+    conflict = (fa and fb and fa != fb) or (_uniq_tokens(da, db) and _uniq_tokens(db, da))
+    ambiguous = (bool(fa) != bool(fb)) or (bool(da) != bool(db))
+    return (not conflict) and ambiguous and s >= 0.80
+
 # --- load ---
 items = json.load(open(os.path.join(OUT_DIR, "normalized.json")))
 for i, it in enumerate(items):
     it["_i"] = i
+
+# --- stage-2 image embeddings (written by embed_listings.py); powers the image-bridge candidates ---
+import numpy as _numpy   # NOTE: `np` is a Counter later in this file — do not shadow it
+_EMB = {}
+_emb_path = os.path.join(OUT_DIR, "_embeddings.npz")
+if os.path.exists(_emb_path):
+    _z = _numpy.load(_emb_path); _EMB = {k: _z[k] for k in _z.files}
+
+def _img_sim(a, b):
+    ka = f'{a["platform"]}_{a["source_id"]}'; kb = f'{b["platform"]}_{b["source_id"]}'
+    if ka in _EMB and kb in _EMB:
+        return float(_numpy.dot(_EMB[ka], _EMB[kb]))   # vectors are L2-normalized → dot = cosine
+    return None
 
 # per-brand distinct flavours seen in the DATA → decides if a blank flavour is safe (single) or ambiguous (multi)
 brand_flavours = defaultdict(set)
@@ -233,6 +287,9 @@ blocks = defaultdict(list)
 for it in items:
     blocks[(it.get("qty_family"), it["qty_ml_or_g"], it["pack_count"])].append(it)
 
+unverified_single = set()   # listings with a plausible-but-unresolved counterpart → never "single"
+unverified_pairs = []       # the actual pairs → review queue (judge → VLM → human)
+image_cands = []       # brand-bridged image candidates (stage 3) — NEVER unioned here; the judge decides
 for key, group in blocks.items():
     for x in range(len(group)):
         for y in range(x+1, len(group)):
@@ -244,6 +301,16 @@ for key, group in blocks.items():
                 union(a["_i"], b["_i"])
                 e = (min(a["_i"], b["_i"]), max(a["_i"], b["_i"]))
                 edge_conf[e] = conf
+            else:
+                # TEXT rule said no. If the ONLY reason is the brand-string and the PHOTOS match,
+                # it's an image candidate for the judge (not merged here — precision stays with the judge).
+                s = _img_sim(a, b)
+                if image_bridge(a, b, s):
+                    image_cands.append((a, b, round(s, 3)))
+                elif _plausible_unverified(a, b, s):
+                    # plausible but unresolved → neither side may be claimed 'single'
+                    unverified_single.add(a["_i"]); unverified_single.add(b["_i"])
+                    unverified_pairs.append((a, b, round(s or 0, 3)))
 
 # --- build components (master products) ---
 comps = defaultdict(list)
@@ -339,17 +406,26 @@ for _, members in comps.items():
     idxs = [m["_i"] for m in members]
     econf = [c for (i, j), c in edge_conf.items() if i in idxs and j in idxs]
     conf = round(min(econf), 2) if econf else None
+    unverified_claim = False        # reset PER product (must not leak across the loop)
     if extras:
         status = "human"    # same-platform collision -> ambiguous, needs a look
     elif len(plats) >= 2:
         status = "auto" if (conf or 0) >= 0.90 else ("agent" if (conf or 0) >= 0.80 else "human")
     else:
-        status = "single"   # only on one platform (coverage/white-space signal)
+        # "single" is a CLIENT-FACING CLAIM ("no one else sells this"). Only assign it when we
+        # actually checked and found NO plausible counterpart. Otherwise → review (self-correcting).
+        if any(m["_i"] in unverified_single for m in members):
+            status = "human"
+            unverified_claim = True
+        else:
+            status = "single"   # verified: no plausible cross-app counterpart
 
     # sanity: matched platforms should have SIMILAR prices. Big DISAGREEMENT =
     # likely a bad match or bad pack/size data → quarantine. Category-INDEPENDENT
     # (replaces the old soft-drinks-specific ₹/100ml magic number — MAP-003/005).
     flag_reason = None
+    if unverified_claim:
+        flag_reason = "plausible cross-app counterpart NOT verified — not safe to claim 'single'"
     if len(plats) >= 2:
         prices = [e["price"] for e in matches.values() if e.get("price")]
         if prices and min(prices) > 0 and max(prices) / min(prices) >= PRICE_DISAGREE_RATIO:
@@ -398,6 +474,18 @@ masters.sort(key=lambda m: (-m["n_platforms"], -(m["qty_ml_or_g"] or 0)))
 
 json.dump(masters, open(os.path.join(OUT_DIR, "mapped.json"), "w"), indent=2, ensure_ascii=False)
 
+# --- stage-3 image candidates (brand-bridged pairs the TEXT rule missed) → go to the 2 judges, NOT merged here ---
+def _rec(x):
+    return {"platform": x["platform"], "source_id": x["source_id"],
+            "name": x.get("name") or x.get("norm_name", ""), "brand": x.get("norm_brand") or x.get("brand", ""),
+            "qty_ml_or_g": x["qty_ml_or_g"], "qty_unit": x.get("qty_unit", ""), "pack_count": x["pack_count"]}
+img_out = [{"a": _rec(a), "b": _rec(b), "img_sim": s} for a, b, s in image_cands]
+json.dump(img_out, open(os.path.join(OUT_DIR, "_image_candidates.json"), "w"), indent=2, ensure_ascii=False)
+
+# review queue: plausible-but-unverified pairs (why we refuse to call either side "single")
+rev_out = [{"a": _rec(a), "b": _rec(b), "img_sim": s} for a, b, s in unverified_pairs]
+json.dump(rev_out, open(os.path.join(OUT_DIR, "_review_pairs.json"), "w"), indent=2, ensure_ascii=False)
+
 # flat CSV
 csv_path = os.path.join(OUT_DIR, "mapped.csv")
 with open(csv_path, "w", newline="") as f:
@@ -424,6 +512,7 @@ print(f"  on 3 platforms        : {np.get(3,0)}")
 print(f"  on 2 platforms        : {np.get(2,0)}")
 print(f"  on 1 platform (single): {np.get(1,0)}")
 print(f"review_status           : {dict(st)}")
+print(f"image candidates (brand-bridged → judge): {len(image_cands)}  [embeddings loaded: {len(_EMB)}]")
 print(f"\nwrote: garuda-intel/soft-drinks/mapped.json  +  mapped.csv")
 print(f"\n--- cross-platform matches (up to 15) ---")
 for m in multi[:15]:

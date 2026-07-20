@@ -1,0 +1,55 @@
+category,subcategory,blinkit,instamart,zepto,real_listings,matched_before_image,image_added,matched_after_image,single_before,moved_to_review,single_after
+biscuits,cookies,270,33,34,337,10,7,17,317,4,313
+biscuits,crackers-salted,88,52,27,167,13,3,16,141,1,140
+biscuits,cream-biscuits,125,43,33,201,10,4,14,180,0,180
+biscuits,digestive-biscuits,106,52,25,183,11,9,20,161,3,158
+biscuits,glucose-marie,31,52,19,102,4,9,13,94,2,92
+biscuits,rusks-wafers,132,39,33,204,16,0,16,168,13,155
+biscuits,— category TOTAL —,752,271,171,1194,64,32,96,1061,23,1038
+chips-namkeen,chips-wafers,415,62,39,516,10,5,15,494,7,487
+chips-namkeen,nachos,110,62,34,206,11,1,12,184,2,182
+chips-namkeen,namkeens,267,62,33,362,4,6,10,354,6,348
+chips-namkeen,popcorn,98,62,32,192,8,0,8,174,9,165
+chips-namkeen,— category TOTAL —,890,248,138,1276,33,12,45,1206,24,1182
+chocolates,candies-gum-mints,287,0,32,319,8,2,10,301,1,300
+chocolates,chocolates,266,71,38,375,16,21,37,339,13,326
+chocolates,dark-chocolates,0,0,31,31,0,0,0,31,0,31
+chocolates,energy-bars,227,0,0,227,0,0,0,227,0,227
+chocolates,indian-sweets,242,31,32,305,12,4,16,276,39,237
+chocolates,— category TOTAL —,1022,102,133,1257,36,27,63,1174,53,1121
+cold-drinks-juices,coconut-water,44,44,0,88,13,5,18,61,25,36
+cold-drinks-juices,cold-coffee-iced-tea,187,80,0,267,35,0,35,196,3,193
+cold-drinks-juices,concentrates-syrups,106,0,0,106,0,0,0,106,0,106
+cold-drinks-juices,energy-drinks,253,74,23,350,34,2,36,260,31,229
+cold-drinks-juices,fruit-juices,297,58,32,387,40,0,40,297,22,275
+cold-drinks-juices,hydration-drinks,124,72,32,228,24,0,24,175,4,171
+cold-drinks-juices,instant-drink-mixes,0,36,32,68,7,0,7,54,0,54
+cold-drinks-juices,kombucha-iced-tea,0,112,0,112,0,0,0,112,0,112
+cold-drinks-juices,mango-drinks,42,61,0,103,24,1,25,54,5,49
+cold-drinks-juices,milk-based-drinks,0,77,0,77,0,0,0,77,0,77
+cold-drinks-juices,plant-milk,84,0,27,111,9,2,11,92,9,83
+cold-drinks-juices,soda-mixers,343,77,33,453,38,0,38,369,8,361
+cold-drinks-juices,soft-drinks,336,29,32,397,22,0,22,351,32,319
+cold-drinks-juices,water-ice-cubes,50,87,18,155,13,2,15,128,22,106
+cold-drinks-juices,— category TOTAL —,1866,807,229,2902,259,12,271,2332,161,2171
+dairy,cheese-butter,132,114,71,317,40,10,50,214,56,158
+dairy,curd-yogurt,138,41,41,220,25,3,28,157,31,126
+dairy,milk,51,50,30,131,19,5,24,75,15,60
+dairy,paneer,48,34,32,114,14,3,17,79,21,58
+dairy,— category TOTAL —,369,239,174,782,98,21,119,525,123,402
+oil-ghee,cooking-oil,223,199,60,482,69,6,75,323,0,323
+oil-ghee,ghee,162,40,32,234,17,6,23,183,92,91
+oil-ghee,— category TOTAL —,385,239,92,716,86,12,98,506,92,414
+tea-coffee,adult-nutrition,0,31,32,63,1,0,1,60,0,60
+tea-coffee,coffee,236,35,32,303,29,5,34,236,0,236
+tea-coffee,cold-coffee-iced-tea-rtd,187,70,39,296,45,0,45,192,5,187
+tea-coffee,drink-mixes,0,35,0,35,0,0,0,35,0,35
+tea-coffee,filter-ground-coffee,0,35,0,35,0,0,0,35,0,35
+tea-coffee,green-herbal-tea,88,26,33,147,6,0,6,132,9,123
+tea-coffee,herbal-infusion,47,0,0,47,0,0,0,47,0,47
+tea-coffee,hot-chocolate,13,0,0,13,0,0,0,13,0,13
+tea-coffee,milk-drinks,120,84,0,204,0,0,0,204,0,204
+tea-coffee,premixes,62,43,0,105,0,0,0,105,0,105
+tea-coffee,tea,155,38,33,226,15,8,23,191,0,191
+tea-coffee,— category TOTAL —,908,397,169,1474,96,13,109,1250,14,1236
+ALL CATEGORIES,═ GRAND TOTAL ═,6192,2303,1106,9601,672,129,801,8054,490,7564
