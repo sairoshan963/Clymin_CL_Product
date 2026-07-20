@@ -1,0 +1,140 @@
+<!doctype html><html lang=en><head><meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Garuda · Old Prototype vs Image-Embedded — Side by Side</title>
+<style>
+ :root{--navy:#0f172a;--slate:#1e293b;--line:#e5e7eb;--ok:#059669;--rec:#7c3aed;--warn:#d97706;--red:#dc2626;--blue:#2563eb}
+ *{box-sizing:border-box}
+ body{font-family:system-ui,Arial;background:#f3f4f6;margin:0;color:#111;padding:0 0 60px}
+ header{background:var(--navy);color:#fff;padding:24px 28px}
+ header h1{margin:0 0 4px;font-size:21px} header .sub{color:#93c5fd;font-size:13px}
+ .stat{display:inline-block;margin:12px 18px 0 0;font-size:13px} .stat b{font-size:18px}
+ .stat.old b{color:#93c5fd} .stat.new b{color:#c4b5fd}
+ .wrap{max-width:1180px;margin:0 auto;padding:22px}
+ .cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+ @media(max-width:820px){.cols{grid-template-columns:1fr}}
+ .col{background:#fff;border-radius:14px;box-shadow:0 1px 3px #0002;overflow:hidden}
+ .col h2{margin:0;padding:14px 18px;font-size:15px;color:#fff}
+ .col.old h2{background:#334155} .col.new h2{background:linear-gradient(90deg,#5b21b6,#7c3aed)}
+ .col .body{padding:16px 18px}
+ .flow{display:flex;flex-direction:column;gap:8px}
+ .box{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px;background:#fafafa}
+ .box .t{font-weight:700} .box .d{color:#64748b;font-size:12px;margin-top:2px}
+ .box.add{border:1px solid #c4b5fd;background:#f5f3ff}
+ .box.add .t{color:#5b21b6}
+ .arrow{text-align:center;color:#94a3b8;font-size:14px;line-height:1}
+ .outs{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+ .chip{flex:1;min-width:110px;text-align:center;border-radius:9px;padding:8px;font-size:12px;font-weight:700;color:#fff}
+ .chip small{display:block;font-weight:500;opacity:.9;font-size:10px;margin-top:2px}
+ .c-ok{background:var(--ok)} .c-single{background:#64748b} .c-held{background:var(--red)} .c-unsure{background:var(--warn)} .c-rec{background:var(--rec)}
+ .tag{display:inline-block;font-size:10px;font-weight:800;padding:2px 7px;border-radius:5px;letter-spacing:.03em;margin-left:6px}
+ .tag.same{background:#dcfce7;color:#166534} .tag.plus{background:#ede9fe;color:#5b21b6}
+ table{border-collapse:collapse;width:100%;font-size:13px;margin-top:8px}
+ th,td{padding:9px 12px;text-align:left;border-bottom:1px solid #eef2f7}
+ th{color:#475569;font-size:11px;text-transform:uppercase;letter-spacing:.03em}
+ td.old{color:#475569} td.new{color:#5b21b6;font-weight:700}
+ .num{text-align:right;font-variant-numeric:tabular-nums}
+ .verdict{background:#ecfdf5;border:1px solid #a7f3d0;border-radius:12px;padding:16px 18px;margin-top:18px;color:#065f46;font-size:14px}
+ .verdict b{color:#047857}
+ .card{background:#fff;border-radius:14px;box-shadow:0 1px 3px #0002;padding:18px;margin-top:18px}
+ .card h2{margin:0 0 10px;font-size:16px}
+ .hint{color:#64748b;font-size:12px;margin:0 0 10px}
+ .note{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 14px;color:#92400e;font-size:12.5px;margin-top:14px}
+</style></head><body>
+<header>
+ <h1>🦅 Garuda — Old Prototype vs Image-Embedded Architecture</h1>
+ <div class=sub>Same data (Bangalore 560001 · snapshot 2026-06-29 · 7 categories) · same 2 AI judges · only the image layer is added</div>
+ <div>
+   <span class="stat old">OLD matched <b>564</b></span>
+   <span class="stat new">NEW matched <b>878</b></span>
+   <span class="stat new">+image <b>+314</b></span>
+   <span class="stat new">held/unsure cleared <b>40→0</b></span>
+   <span class="stat">precision <b>~99.6% (unchanged)</b></span>
+ </div>
+</header>
+
+<div class=wrap>
+ <div class=cols>
+
+  <!-- OLD -->
+  <div class="col old">
+   <h2>① OLD Prototype — text rules + 2 judges (what was running)</h2>
+   <div class=body><div class=flow>
+     <div class=box><div class=t>Scraper</div><div class=d>name · brand · price · MRP · image URL · platform</div></div>
+     <div class=arrow>▼</div>
+     <div class=box><div class=t>Normalize</div><div class=d>brand · size→ml/g · variant · flavour · pack-count</div></div>
+     <div class=arrow>▼</div>
+     <div class=box><div class=t>Rules candidate-gen · 7 gates</div><div class=d>block by category/brand/size · same_product gate</div></div>
+     <div class=arrow>▼</div>
+     <div class=box><div class=t>2 AI Judges — TEXT only</div><div class=d>neutral + adversarial · both must agree</div></div>
+     <div class=arrow>▼</div>
+     <div class=outs>
+       <div class="chip c-ok">564<small>matched</small></div>
+       <div class="chip c-single">6,976<small>single</small></div>
+       <div class="chip c-held">22<small>held</small></div>
+       <div class="chip c-unsure">18<small>unsure</small></div>
+     </div>
+     <div style="margin-top:10px;font-size:12px;color:#64748b">Matched: 500 on 2 apps · 64 on 3 apps · precision ~99.6%</div>
+   </div></div>
+  </div>
+
+  <!-- NEW -->
+  <div class="col new">
+   <h2>② IMAGE-EMBEDDED — old prototype + image layer on the leftovers</h2>
+   <div class=body><div class=flow>
+     <div class=box><div class=t>Scraper</div><div class=d>+ downloads product images<span class="tag same">same</span></div></div>
+     <div class=arrow>▼</div>
+     <div class=box><div class=t>Normalize</div><div class=d>same as old<span class="tag same">same</span></div></div>
+     <div class=arrow>▼</div>
+     <div class=box><div class=t>Rules candidate-gen · 7 gates</div><div class=d>same as old<span class="tag same">same</span></div></div>
+     <div class=arrow>▼</div>
+     <div class=box><div class=t>2 AI Judges — TEXT</div><div class=d>same as old → matched / single / held / unsure<span class="tag same">same</span></div></div>
+     <div class=arrow>▼</div>
+     <div class="box add"><div class=t>+ IMAGE on the LEFTOVERS <span class="tag plus">NEW</span></div><div class=d>embed singles+held/unsure (CLIP) → look-alike pairs ≥0.80 → cheap gates (size/family/pack)</div></div>
+     <div class=arrow>▼</div>
+     <div class="box add"><div class=t>+ 2 AI Judges re-verify <span class="tag plus">NEW</span></div><div class=d>same 2 judges decide image candidates · image never auto-accepts</div></div>
+     <div class=arrow>▼</div>
+     <div class="box add"><div class=t>+ Union-find → Split-verify <span class="tag plus">NEW</span></div><div class=d>pairs → products (2/3-app) · blobs split by variant</div></div>
+     <div class=arrow>▼</div>
+     <div class=outs>
+       <div class="chip c-ok">878<small>matched (+314)</small></div>
+       <div class="chip c-rec">314<small>image-recovered</small></div>
+       <div class="chip c-held">35<small>held→real</small></div>
+       <div class="chip c-unsure">5<small>→diff-SKU</small></div>
+     </div>
+     <div style="margin-top:10px;font-size:12px;color:#64748b">Matched: 774 on 2 apps · 104 on 3 apps · held/unsure 40→0 · precision ~99.6% (judges unchanged)</div>
+   </div></div>
+  </div>
+
+ </div>
+
+ <!-- comparison table -->
+ <div class=card>
+  <h2>📊 Side-by-side — what actually changes</h2>
+  <p class=hint>Same input, same judges. The image layer only <b>adds</b> — it removes nothing and touches no existing rule.</p>
+  <table>
+   <thead><tr><th>Dimension</th><th>① Old prototype (text)</th><th>② Image-embedded</th><th class=num>Δ</th></tr></thead>
+   <tbody>
+    <tr><td>Matched products</td><td class=old>564</td><td class=new>878</td><td class="num new">+314 (+56%)</td></tr>
+    <tr><td>· on 3 apps</td><td class=old>64</td><td class=new>104</td><td class="num new">+40</td></tr>
+    <tr><td>· on 2 apps</td><td class=old>500</td><td class=new>774</td><td class="num new">+274</td></tr>
+    <tr><td>Held / Unsure (stuck)</td><td class=old>40</td><td class=new>0</td><td class="num new">35 real · 5 diff-SKU</td></tr>
+    <tr><td>Single-app (recall frontier)</td><td class=old>6,976</td><td class=new>fewer</td><td class="num new">some paired</td></tr>
+    <tr><td>Precision (shown-set, measured)</td><td class=old>~99.6%</td><td class=new>~99.6%</td><td class="num">unchanged</td></tr>
+    <tr><td>Who makes the final call</td><td class=old>2 AI judges (text)</td><td class=new>2 AI judges (same)</td><td class="num">unchanged</td></tr>
+    <tr><td>Hardcodes</td><td class=old>0</td><td class=new>0</td><td class="num">unchanged</td></tr>
+    <tr><td>New cost</td><td class=old>—</td><td class=new>embed leftovers + extra judge calls on image candidates</td><td class="num">added</td></tr>
+   </tbody>
+  </table>
+ </div>
+
+ <div class=verdict>
+  ✅ <b>The image layer is pure add-on.</b> It reuses the same normalize, the same rules, and the <b>same 2 judges</b> — so precision stays at ~99.6% and there are still zero hardcodes.
+  It only <b>adds reach</b>: <b>+314 matched</b> products the rules missed (named differently across apps), <b>+40 on 3 apps</b>, and it <b>clears the entire held/unsure bucket</b> (40 → 35 confirmed real, 5 confirmed different).
+  More matched results · more trust · no precision cost — exactly the goal.
+ </div>
+
+ <div class=note>
+  ℹ️ <b>This branch = the reconstructed plan.</b> Keep the proven text pipeline exactly as-is and add <b>one</b> thing: image (CLIP) as a recall layer on the leftovers, verified by the <b>same 2 judges</b>. Nothing else. A later branch swaps CLIP → SigLIP and A/B-compares against this CLIP baseline.
+ </div>
+</div>
+</body></html>

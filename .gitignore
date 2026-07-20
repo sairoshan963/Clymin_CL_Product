@@ -30,3 +30,7 @@ garuda-intel/HELD_RESOLUTION.html
 .venv/
 garuda-intel/.pre_cly_fix_backup/
 scratchpad/
+
+# image POC: large regenerable artifacts (keep on disk, not in git)
+garuda-intel/IMAGE_MATCH_VERIFY.html
+scratchpad/embeddings.npz
