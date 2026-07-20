@@ -314,11 +314,30 @@ for key, group in blocks.items():
                 # it's an image candidate for the judge (not merged here — precision stays with the judge).
                 s = _img_sim(a, b)
                 if image_bridge(a, b, s):
-                    image_cands.append((a, b, round(s, 3)))
+                    image_cands.append((a, b, round(s, 3) if s is not None else None))
                 elif _plausible_unverified(a, b, s):
                     # plausible but unresolved → neither side may be claimed 'single'
                     unverified_single.add(a["_i"]); unverified_single.add(b["_i"])
                     unverified_pairs.append((a, b, round(s or 0, 3)))
+
+# --- FEEDBACK LOOP: apply CONFIRMED merges (double-verified) as PERMANENT unions ---
+# Two sources: stage-4 image-confirmed (both judges SAME) + stage-5 cascade-matched (2-of-3 checks SAME).
+# Both were candidates the TEXT rules missed. Union-find collapses chains → distinct products (no pair
+# inflation). Applied post-block so a confirmed pair unions even if size/pack put the two in different blocks.
+_sid2i = {(it["platform"], str(it["source_id"])): it["_i"] for it in items}
+for _fname, _label, _c in (("_image_confirmed.json", "stage-4 image", 0.95),
+                           ("_cascade_matched.json", "stage-5 cascade", 0.9)):
+    _p = os.path.join(OUT_DIR, _fname)
+    _applied = 0
+    if os.path.exists(_p):
+        for c in json.load(open(_p)):
+            ia = _sid2i.get((c["a"]["platform"], str(c["a"]["source_id"])))
+            ib = _sid2i.get((c["b"]["platform"], str(c["b"]["source_id"])))
+            if ia is not None and ib is not None and find(ia) != find(ib):
+                union(ia, ib)
+                edge_conf[(min(ia, ib), max(ia, ib))] = _c
+                _applied += 1
+        print(f"feedback: applied {_applied} {_label} confirmed merges (union-find)")
 
 # --- build components (master products) ---
 comps = defaultdict(list)

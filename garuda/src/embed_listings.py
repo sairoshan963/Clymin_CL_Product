@@ -16,6 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import subcategories as SC
 
 MODEL_NAME = os.environ.get("GARUDA_EMBED_MODEL", "clip-ViT-B-32")
+DL_WORKERS = int(os.environ.get("GARUDA_DL_WORKERS", "32"))   # parallel image downloads: 32 laptop / 100 server (tune, don't hardcode)
 SUB = os.environ.get("GARUDA_SUBCAT")
 if not SUB:
     sys.exit("set GARUDA_SUBCAT")
@@ -71,7 +72,7 @@ def main():
         from sentence_transformers import SentenceTransformer
         model = SentenceTransformer(MODEL_NAME)
         # download in parallel (the real bottleneck), then batch-encode
-        with ThreadPoolExecutor(max_workers=16) as ex:
+        with ThreadPoolExecutor(max_workers=DL_WORKERS) as ex:
             imgs = list(ex.map(lambda t: (t[0], fetch(t[1])), todo))
         keys = [k for k, im in imgs if im is not None]
         pics = [im for k, im in imgs if im is not None]
