@@ -176,13 +176,21 @@ def image_bridge(a, b, sim):
 
 
 def _plausible_unverified(a, b, sim):
-    """A cross-app pair we did NOT send to a judge but which is still PLAUSIBLE.
-    Neither side may then be claimed 'single' — "single" is a CLIENT-FACING CLAIM ("nobody else
-    sells this"), and an unverified claim is worse than an admitted unknown. Such products go to
-    review (human) instead: held gets re-checked later, 'single' never does."""
+    """A cross-app pair we did NOT send to a judge but which is still PLAUSIBLE — meaning it could
+    genuinely be the SAME product, so neither side may be claimed 'single' until checked.
+
+    CRUCIAL: a plausible COUNTERPART must share a COMPATIBLE brand. Two DIFFERENT-brand products that
+    merely look alike (Amul ghee vs Nandini ghee — both ghee in similar jars, so high image) are NOT
+    counterparts: "Amul is single" is in no way contradicted by "Nandini exists elsewhere". Only a
+    same/contained-brand look-alike is evidence against 'single'. (Different brand + look-alike →
+    they are simply two different products; each can still be a legitimate single.)"""
+    ba, bb = a.get("norm_brand"), b.get("norm_brand")
+    brand_compatible = bool(ba and bb and (ba == bb or ba in bb or bb in ba)) or not (ba and bb)
+    if not brand_compatible:
+        return False                           # different brands → not a counterpart → does NOT block 'single'
     s = sim if sim is not None else 0.0
     if _physical_variant_ok(a, b):
-        return s >= 0.60                       # same size/flavour/pack, photos not unrelated
+        return s >= 0.60                       # same brand-family + size/flavour/pack, photos not unrelated
     # blocked by a VARIANT gate — but was it a REAL conflict or just an AMBIGUOUS blank?
     fa, fb = flavour_flags(a["norm_name"]), flavour_flags(b["norm_name"])
     da, db = _distinctive(a), _distinctive(b)
