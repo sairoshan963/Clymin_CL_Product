@@ -1,0 +1,1772 @@
+{
+ "3 Sisters Super Cola | Powered by Dates": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "7 Up Zero Sugar soft Drink PET": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "7UP Lime Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "7UP Lime Soft Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "7UP Lime Soft Drink - Pack of 4": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "7UP Nimbooz with Lemon Juice": {
+  "confidence": "high",
+  "flavour": "lemon",
+  "type": "carbonated_soft_drink"
+ },
+ "7UP Zero Lime Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "7UP Zero Lime Soft Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "7UP Zero Sugar Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "7UP Zero Sugar Soft Drink Can": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Aloha! Peach Flavoured Soft Drink": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Aloha! Strawberry Lime Soft Drink": {
+  "confidence": "high",
+  "flavour": "strawberry-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Aloha! Watermelon Lime Soft Drink": {
+  "confidence": "high",
+  "flavour": "watermelon-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Anothr Prebiotic Cold Drink (Lemon)": {
+  "confidence": "high",
+  "flavour": "lemon",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Anothr Prebiotic Soft Drink (Litchi Mango)": {
+  "confidence": "high",
+  "flavour": "litchi-mango",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Appy Fizz Sparkling Drink (Apple Flavoured)": {
+  "confidence": "high",
+  "flavour": "apple",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Appy Fizz Sparkling Drink - Apple Flavoured (Can)": {
+  "confidence": "high",
+  "flavour": "apple",
+  "type": "flavoured_sparkling_drink"
+ },
+ "B Fizz Malt Flavoured Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "malt",
+  "type": "flavoured_sparkling_drink"
+ },
+ "B Natural Coco Nut Cola": {
+  "confidence": "medium",
+  "flavour": "coconut cola",
+  "type": "carbonated_soft_drink"
+ },
+ "B Natural Coconut Cola Soft Drink": {
+  "confidence": "medium",
+  "flavour": "coconut cola",
+  "type": "carbonated_soft_drink"
+ },
+ "BOOHZ 100% Buzz Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Bacardi Mixr Mojito Premium Cocktail Mix": {
+  "confidence": "high",
+  "flavour": "mojito",
+  "type": "mixer"
+ },
+ "Barbican Lemon Flavoured Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "lemon",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Bindu Fizz Jeera Carbonated Masala Soda": {
+  "confidence": "high",
+  "flavour": "jeera masala",
+  "type": "masala_soda"
+ },
+ "Bindu Fizz Jeera Carbonated Masala Soda (600 ml)": {
+  "confidence": "high",
+  "flavour": "jeera masala",
+  "type": "masala_soda"
+ },
+ "Bindu Fizz Jeera Carbonated Masala Soda - 1 ltr": {
+  "confidence": "high",
+  "flavour": "jeera masala",
+  "type": "masala_soda"
+ },
+ "Bindu Fizz Jeera Carbonated Masala Soda - 2 ltr": {
+  "confidence": "high",
+  "flavour": "jeera masala",
+  "type": "masala_soda"
+ },
+ "Bindu Fizz Jeera Masala Soda | Refreshing Summer Carbonated Soft Drink": {
+  "confidence": "high",
+  "flavour": "jeera masala",
+  "type": "masala_soda"
+ },
+ "Bindu Jeera Masala Soda": {
+  "confidence": "high",
+  "flavour": "jeera masala",
+  "type": "masala_soda"
+ },
+ "Bindu Salt Soda": {
+  "confidence": "high",
+  "flavour": "salt",
+  "type": "masala_soda"
+ },
+ "Bisleri Limonata Limey Minty Cooler Lime Soft Drink": {
+  "confidence": "high",
+  "flavour": "lime-mint",
+  "type": "carbonated_soft_drink"
+ },
+ "Bisleri Limonata Limey Minty Cooler Soft Drink": {
+  "confidence": "high",
+  "flavour": "lime-mint",
+  "type": "carbonated_soft_drink"
+ },
+ "Bisleri Pop Orange Flavour Orange Soft Drink": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Bisleri Vedica Sparkling Water": {
+  "confidence": "high",
+  "flavour": "",
+  "type": "sparkling_water"
+ },
+ "Bombay 99 Ginger Ale": {
+  "confidence": "high",
+  "flavour": "ginger",
+  "type": "mixer"
+ },
+ "Bombay Banta Black Jeera Masala Soda": {
+  "confidence": "high",
+  "flavour": "black jeera masala",
+  "type": "masala_soda"
+ },
+ "Bombay Banta Cola Masala Soda": {
+  "confidence": "high",
+  "flavour": "cola masala",
+  "type": "masala_soda"
+ },
+ "Bombay Banta Kala Khatta Masala Soda": {
+  "confidence": "high",
+  "flavour": "kala khatta",
+  "type": "masala_soda"
+ },
+ "Bombay Banta Lemon Soda Pack of 12": {
+  "confidence": "high",
+  "flavour": "lemon",
+  "type": "masala_soda"
+ },
+ "Bombay Banta Masala Shikanji": {
+  "confidence": "high",
+  "flavour": "masala shikanji",
+  "type": "masala_soda"
+ },
+ "Bombay Banta Masala Soda": {
+  "confidence": "high",
+  "flavour": "masala",
+  "type": "masala_soda"
+ },
+ "Bombay Banta Nimbu Shikanji": {
+  "confidence": "high",
+  "flavour": "nimbu",
+  "type": "masala_soda"
+ },
+ "Borecha Masala Cola Probiotics & Prebiotics": {
+  "confidence": "medium",
+  "flavour": "masala cola",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Budweiser Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coca-Cola Cherry (Zero Sugar) Soft Drink": {
+  "confidence": "high",
+  "flavour": "cherry cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Cherry Flavoured Soft Drink": {
+  "confidence": "high",
+  "flavour": "cherry cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Cherry Float Cola Soft Drink": {
+  "confidence": "high",
+  "flavour": "cherry cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Cherry Float Zero Cola Soft Drink": {
+  "confidence": "high",
+  "flavour": "cherry cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Cherry Zero Sugar Soft Drink Can": {
+  "confidence": "high",
+  "flavour": "cherry cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Classic Imported Cola Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Cola Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Cola Soft Drink (300 ml) - Pack of 4": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Cola Soft Drink (300 ml) - Pack of 6": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Cola Soft Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Diet Coke Diets & Lights": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Diet Coke Diets & Lights - Pack of 6": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Diet Coke Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Diet Coke Soft Drink No Caffeine": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Lemon Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Light Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola No Sugar Soft Drink - Pack of 8": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Original Taste Soft Drink - Pack of 8": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Plus Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Soft Drink (750 ml) - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Soft Drink (750 ml) - Pack of 4": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Soft Drink Bottle": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Soft Drink Can": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Soft Drink Can | Carbonated Beverage": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Soft Drink bottle": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Soft Drink | Carbonated Beverage": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Vanilla Soft Drink": {
+  "confidence": "high",
+  "flavour": "vanilla cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Vanilla Soft Drink (320 ml)": {
+  "confidence": "high",
+  "flavour": "vanilla cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Vanilla Soft Drink (Zero Sugar)": {
+  "confidence": "high",
+  "flavour": "vanilla cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Zero Soft Drink Can": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Zero Soft drink Pet Bottle": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Zero Sugar Diets & Lights Soft Drink Can": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Zero Sugar Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Zero Sugar Soft Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Zero Sugar Soft Drink - Pack of 4": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Zero Sugar Soft Drink - Pack of 6": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Zero Sugar Soft Drink Can | Fizzy & Refreshing": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coca-Cola Zero Sugar Soft Drink | Low-Calorie Refreshment": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coke Zero Pet*8 Mp": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Coolberg Cranberry Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "cranberry",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Cranberry Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cranberry",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Diet Non-Alcoholic Beer": {
+  "confidence": "medium",
+  "flavour": "",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Diet Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "medium",
+  "flavour": "",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Diet Peach Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Diet Peach Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Diet Strawberry Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "strawberry",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Diet Strawberry Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "high",
+  "flavour": "strawberry",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Ginger Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "ginger",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Ginger Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "high",
+  "flavour": "ginger",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Ginger-Lemon Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "ginger-lemon",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Ginger-Lemon Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "high",
+  "flavour": "ginger-lemon",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Malt Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "malt",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Malt Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "high",
+  "flavour": "malt",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Mint Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "mint",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Mint Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "high",
+  "flavour": "mint",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Non Alcoholic Non-Alcoholic Beer (Assorted)": {
+  "confidence": "medium",
+  "flavour": "assorted",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Peach Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Peach Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Strawberry Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "strawberry",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Coolberg Strawberry Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "high",
+  "flavour": "strawberry",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Corona Cero 0.0 Non-Alcoholic Beer": {
+  "confidence": "medium",
+  "flavour": "",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "DEAD HONEST Fermented Probiotic Drink - Pina Colada": {
+  "confidence": "high",
+  "flavour": "pina colada",
+  "type": "flavoured_sparkling_drink"
+ },
+ "DRIX Better Soda Prebiotic Soda - Cola": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Dead Honest Fermented Probiotic Beverage - Mango Chilli": {
+  "confidence": "high",
+  "flavour": "mango chilli",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Dobra Blueberry Goli Soda": {
+  "confidence": "high",
+  "flavour": "blueberry",
+  "type": "masala_soda"
+ },
+ "Dobra Pop Goli Soda - Grape +  Mango Goli Soda +  Blueberry Goli Soda Combo": {
+  "confidence": "high",
+  "flavour": "blueberry+grape+mango",
+  "type": "masala_soda"
+ },
+ "Dobra Pop Goli Soda - Nimbu Masala": {
+  "confidence": "high",
+  "flavour": "nimbu masala",
+  "type": "masala_soda"
+ },
+ "Dobra Pop Goli Soda - Nimbu Masala +  Pop Goli Soda - Kokum Jeera +  Pop Goli Soda - Apple Mojito Combo": {
+  "confidence": "high",
+  "flavour": "apple mojito+kokum jeera+nimbu masala",
+  "type": "masala_soda"
+ },
+ "Dobra Rose Apple Soda": {
+  "confidence": "high",
+  "flavour": "rose apple",
+  "type": "masala_soda"
+ },
+ "Dr Pepper Sparkling Fruit Flavour Soft Drink": {
+  "confidence": "high",
+  "flavour": "dr pepper",
+  "type": "carbonated_soft_drink"
+ },
+ "Evian Sparkling Carbonated Mineral Water": {
+  "confidence": "high",
+  "flavour": "",
+  "type": "sparkling_water"
+ },
+ "Fanta - Orange Soft Drink": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Anggur Grape Soft Drink": {
+  "confidence": "high",
+  "flavour": "grape",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Berry Soft Drink": {
+  "confidence": "high",
+  "flavour": "berry",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Fruit Soda Flavour Soft Drink": {
+  "confidence": "medium",
+  "flavour": "fruit",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Fruit Twist Soft Drink": {
+  "confidence": "medium",
+  "flavour": "fruit twist",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Lemon Flavour Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Orange Soft Drink": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Orange Soft Drink (2.25 l)": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Orange Soft Drink (2.25 l) - Pack of 2": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Orange Soft Drink (Zero Sugar)": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Orange Soft Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Orange Zero Sugar Soft Drink": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Premium Lemon Lime Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Soft Drink Bottle": {
+  "confidence": "medium",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Strawberry Soft Drink": {
+  "confidence": "high",
+  "flavour": "strawberry",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Tutti Frutti Soft Drink Zero Sugar": {
+  "confidence": "high",
+  "flavour": "tutti frutti",
+  "type": "carbonated_soft_drink"
+ },
+ "Fanta Tutti Frutti Zero Sugar": {
+  "confidence": "high",
+  "flavour": "tutti frutti",
+  "type": "carbonated_soft_drink"
+ },
+ "Gunsberg Ginger Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "ginger",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Gunsberg Ginger Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "high",
+  "flavour": "ginger",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Guppy Mom's Sugar Free Masala Iced Lemonade": {
+  "confidence": "high",
+  "flavour": "masala lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Haki Probiotic Soda, Zero Sugar, Zero Junk, Lemon Mint Fizz Cold Drink 250ml": {
+  "confidence": "high",
+  "flavour": "lemon mint",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Heineken 0.0 Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Jacob's Creek Unvined Riesling Non-Alcoholic Wine": {
+  "confidence": "high",
+  "flavour": "riesling",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Jacob's Creek Unvined Riesling Non-Alcoholic Wine (187 ml)": {
+  "confidence": "high",
+  "flavour": "riesling",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Jade Forest Berry Blush Iced Tea": {
+  "confidence": "high",
+  "flavour": "berry blush",
+  "type": "iced_tea_coffee"
+ },
+ "Jade Forest Berry Blush Iced Tea - Pack of 2": {
+  "confidence": "high",
+  "flavour": "berry blush",
+  "type": "iced_tea_coffee"
+ },
+ "Jameson Ginger Ale": {
+  "confidence": "high",
+  "flavour": "ginger ale",
+  "type": "mixer"
+ },
+ "Jameson Ginger Ale - Pack of 2": {
+  "confidence": "high",
+  "flavour": "ginger ale",
+  "type": "mixer"
+ },
+ "Jameson Ginger Ale - Pack of 4": {
+  "confidence": "high",
+  "flavour": "ginger ale",
+  "type": "mixer"
+ },
+ "Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Ginger & Apricot)": {
+  "confidence": "high",
+  "flavour": "ginger apricot",
+  "type": "mixer"
+ },
+ "Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Ginger & Apricot) - Pack of 2": {
+  "confidence": "high",
+  "flavour": "ginger apricot",
+  "type": "mixer"
+ },
+ "Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Ginger & Apricot) - Pack of 4": {
+  "confidence": "high",
+  "flavour": "ginger apricot",
+  "type": "mixer"
+ },
+ "Jimmy's Cranberry Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "cranberry",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Jimmy's Cranberry Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cranberry",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Jimmy's Cranberry Non-Alcoholic Beer - Pack of 4": {
+  "confidence": "high",
+  "flavour": "cranberry",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Jimmy's Malt Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "malt",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Jimmy's Malt Non-Alcoholic Beer - Pack of 4": {
+  "confidence": "high",
+  "flavour": "malt",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Jimmy's Mint Mojito Cocktail Mix": {
+  "confidence": "high",
+  "flavour": "mint mojito",
+  "type": "mixer"
+ },
+ "Jimmy's Mint Mojito Cocktail Mix - Pack of 2": {
+  "confidence": "high",
+  "flavour": "mint mojito",
+  "type": "mixer"
+ },
+ "Jimmy's Mint Mojito Cocktail Mix - Pack of 4": {
+  "confidence": "high",
+  "flavour": "mint mojito",
+  "type": "mixer"
+ },
+ "Jimmy's Peach Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Jimmy's Peach Non-Alcoholic Beer - Pack of 4": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Jimmy's Zero Sugar Cocktail Mix (Mango Passion)": {
+  "confidence": "high",
+  "flavour": "mango passion",
+  "type": "mixer"
+ },
+ "Jimmy's Zero Sugar Cocktail Mix (Mango Passion) - Pack of 4": {
+  "confidence": "high",
+  "flavour": "mango passion",
+  "type": "mixer"
+ },
+ "Jimmy's Zero Sugar Cranberry Lime Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "cranberry lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Jimmy's Zero Sugar Cranberry Lime Sparkling Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cranberry lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Jimmy's Zero Sugar Cranberry Lime Sparkling Drink - Pack of 4": {
+  "confidence": "high",
+  "flavour": "cranberry lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Jimmy's Zero Sugar Mango Passion Sparkling Water 600ml": {
+  "confidence": "high",
+  "flavour": "mango passion",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Jimmy's Zero Sugar Sparkling Water (Green Apple)": {
+  "confidence": "high",
+  "flavour": "green apple",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Jimmy's Zero Sugar Sparkling Water (Green Apple) - Pack of 4": {
+  "confidence": "high",
+  "flavour": "green apple",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Jimmy's Zero Sugar Sparkling Water (Lime & Lemon)": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Jimmy's Zero Sugar Sparkling Water (Lime & Lemon) - Pack of 4": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Jimmy's Zero Sugar Sparkling Water (Peach)": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Jimmy's Zero Sugar Sparkling Water (Peach) - Pack of 4": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Jimmy's Zero Sugar Sparkling Water (Smoked Cinnamon Apple)": {
+  "confidence": "high",
+  "flavour": "smoked cinnamon apple",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Jimmy's Zero Sugar Sparkling Water (Smoked Cinnamon Apple) - Pack of 4": {
+  "confidence": "high",
+  "flavour": "smoked cinnamon apple",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Jimmy's Zero Sugar Tonic Water": {
+  "confidence": "high",
+  "flavour": "",
+  "type": "mixer"
+ },
+ "Limca Lemon 'N' Lime Soft Drink 750 ml": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Limca Lemon 'N' Lime Soft Drink 750 ml - Pack of 2": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Limca Lemon 'N' Lime Soft Drink 750 ml - Pack of 4": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Local All Natural Soda Ginger Ale Soda": {
+  "confidence": "medium",
+  "flavour": "ginger ale",
+  "type": "mixer"
+ },
+ "Local All Natural Soda Orange Soda": {
+  "confidence": "medium",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Malaki Pop Zero Ice Cream Soda": {
+  "confidence": "medium",
+  "flavour": "ice cream soda",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Milaf Dates Cola Limited Edition Zero Sugar Soft Drink": {
+  "confidence": "high",
+  "flavour": "dates cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Mirinda Orange Soft Drink": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Mirinda Orange Soft Drink (2.25 l)": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Mirinda Orange Soft Drink (2.25 l) - Pack of 2": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Mirinda Orange Soft Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Mirinda Soda Kem Soft Drink": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Mirinda Soft Drink": {
+  "confidence": "high",
+  "flavour": "orange",
+  "type": "carbonated_soft_drink"
+ },
+ "Mountain Dew Black Soft Drink": {
+  "confidence": "medium",
+  "flavour": "black",
+  "type": "carbonated_soft_drink"
+ },
+ "Mountain Dew Blue Shock Soft Drink": {
+  "confidence": "high",
+  "flavour": "blue shock",
+  "type": "carbonated_soft_drink"
+ },
+ "Mountain Dew Grip Lime Soft Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Mountain Dew Grip Soft Drink": {
+  "confidence": "medium",
+  "flavour": "lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Mountain Dew Lime Soft Drink (2.25 l)": {
+  "confidence": "high",
+  "flavour": "lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Mountain Dew Lime Soft Drink (2.25 l) - Pack of 2": {
+  "confidence": "high",
+  "flavour": "lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Mountain Dew Soft Drink": {
+  "confidence": "high",
+  "flavour": "lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Paper Boat Cranberry Lime Prebiotics Soda": {
+  "confidence": "high",
+  "flavour": "cranberry-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Lemon Lime Prebiotics Soda": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Mango Passion Sparkling Water": {
+  "confidence": "high",
+  "flavour": "mango-passion",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Mango Passion Sparkling Water - Pack of 2": {
+  "confidence": "high",
+  "flavour": "mango-passion",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Prebiotics Soda": {
+  "confidence": "low",
+  "flavour": "",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Swing Jeera Masala Soda": {
+  "confidence": "high",
+  "flavour": "jeera masala",
+  "type": "masala_soda"
+ },
+ "Paper Boat Swing Jeera Masala Soda - Pack of 2": {
+  "confidence": "high",
+  "flavour": "jeera masala",
+  "type": "masala_soda"
+ },
+ "Paper Boat Zero Cranberry Lime Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "cranberry-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Cranberry Lime Sparkling Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cranberry-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Dark Roast Coffee Sparkling Drink (Sugar Free)": {
+  "confidence": "high",
+  "flavour": "dark roast coffee",
+  "type": "iced_tea_coffee"
+ },
+ "Paper Boat Zero Dark Roast Coffee Sparkling Drink (Sugar Free) - Pack of 2": {
+  "confidence": "high",
+  "flavour": "dark roast coffee",
+  "type": "iced_tea_coffee"
+ },
+ "Paper Boat Zero Prebiotic Prebiotic Soda (Mint Mojito) - Pack of 2": {
+  "confidence": "high",
+  "flavour": "mint mojito",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Prebiotic Prebiotic Soda (Mint Mojito) - Pack of 4": {
+  "confidence": "high",
+  "flavour": "mint mojito",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Prebiotic Soda (Cranberry Lime)": {
+  "confidence": "high",
+  "flavour": "cranberry-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Prebiotic Soda (Lemon Lime)": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Prebiotic Soda (Mint Mojito)": {
+  "confidence": "high",
+  "flavour": "mint mojito",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Prebiotic Soda (Yuzu Orange)": {
+  "confidence": "high",
+  "flavour": "yuzu orange",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Prebiotic Soda Yuzu Orange, 5g Fibre, Caffeinated Sugar Free Cold Drink": {
+  "confidence": "high",
+  "flavour": "yuzu orange",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Sugar Ginger Lemon Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "ginger-lemon",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Sugar Ginger Lemon Sparkling Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "ginger-lemon",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Sugar Green Apple Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "green apple",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Sugar Green Apple Sparkling Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "green apple",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Sugar Lemon Lime Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Sugar Lemon Lime Sparkling Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Sugar Mint Mojito Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "mint mojito",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Sugar Mint Mojito Sparkling Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "mint mojito",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Sugar Peach Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Sugar Peach Sparkling Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Sugar Sparkling Coffee (Dark Roast)": {
+  "confidence": "high",
+  "flavour": "dark roast coffee",
+  "type": "iced_tea_coffee"
+ },
+ "Paper Boat Zero Sugar Sparkling Coffee Dark Roast, Sugar Free Coffee Drink": {
+  "confidence": "high",
+  "flavour": "dark roast coffee",
+  "type": "iced_tea_coffee"
+ },
+ "Paper Boat Zero Sugar Yuzu Orange Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "yuzu orange",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Paper Boat Zero Sugar Yuzu Orange Sparkling Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "yuzu orange",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Peping Watermelon Zing | Prebiotic Digestive Drink(250ml)": {
+  "confidence": "high",
+  "flavour": "watermelon",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Pepsi Cola Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Cola Soft Drink (2.25 l)": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Cola Soft Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Cola Soft Drink - Pack of 4": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Cola Soft Drink - Pack of 6": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Cream Soda Flavoured Soft Drink": {
+  "confidence": "high",
+  "flavour": "cream soda",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Lime Zero Sugar Soft Drink": {
+  "confidence": "high",
+  "flavour": "lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Max Mango No Sugar Soft Drink": {
+  "confidence": "high",
+  "flavour": "mango",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Soft Drink Bottle": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi UK Zero Sugar Cream Soda | Cold Drink": {
+  "confidence": "high",
+  "flavour": "cream soda",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi UK Zero Sugar Strawberries and Cream Flavored Cold Drink Can": {
+  "confidence": "high",
+  "flavour": "strawberries and cream",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Vietnam Raspberry Zero Sugar | Soft Drink": {
+  "confidence": "high",
+  "flavour": "raspberry",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Zero Lemon Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Zero Sugar Carbonated Diets & Lights": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Zero Sugar Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Zero Sugar Soft Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Zero Sugar Soft Drink - Pack of 4": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Zero Sugar Soft Drink | Carbonated Beverage": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Pepsi Zero Sugar Soft Drink | Zero Calories": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Perrier Carbonated Sparkling Water": {
+  "confidence": "high",
+  "flavour": "",
+  "type": "sparkling_water"
+ },
+ "Perrier Sparkling Water": {
+  "confidence": "high",
+  "flavour": "",
+  "type": "sparkling_water"
+ },
+ "Perrier Sparkling Water (Sparkling Water) - Pack of 4": {
+  "confidence": "high",
+  "flavour": "",
+  "type": "sparkling_water"
+ },
+ "Plix Apple Aura Fizzy Prebiotic Soda": {
+  "confidence": "high",
+  "flavour": "apple",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Plix Apple Aura Fizzy Prebiotic Soda - Pack of 2": {
+  "confidence": "high",
+  "flavour": "apple",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Plix Apple Aura Fizzy Soft Drink Can | Low Calorie & Zero Sugar | Prebiotics with 6g Fibre | Soda": {
+  "confidence": "high",
+  "flavour": "apple",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Plix Grape Fizzy Prebiotic Soda": {
+  "confidence": "high",
+  "flavour": "grape",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Plix Grape Fizzy Prebiotic Soda - Pack of 2": {
+  "confidence": "high",
+  "flavour": "grape",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Plix Grape G.O.A.T Fizzy Soft Drink Can | Low Calorie & Zero Sugar | Prebiotics with 6g Fibre | Soda": {
+  "confidence": "high",
+  "flavour": "grape",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Plix Strawberry Lime Bomb Fizzy Soft Drink Can|Low Calorie & Zero Sugar|Prebiotics with 6g Fibre | Soda": {
+  "confidence": "high",
+  "flavour": "strawberry-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Plix Strawberry Lime Bomb Prebiotic Soda": {
+  "confidence": "high",
+  "flavour": "strawberry-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Plix Strawberry Lime Bomb Prebiotic Soda - Pack of 2": {
+  "confidence": "high",
+  "flavour": "strawberry-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Plix Watermelon Lime Rizz Fizzy Soft Drink Can|Low Calorie & Zero Sugar|Prebiotics with 6g Fibre | Soda": {
+  "confidence": "high",
+  "flavour": "watermelon-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Plix Watermelon Lime Rizz Prebiotic Soda": {
+  "confidence": "high",
+  "flavour": "watermelon-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Plix Watermelon Lime Rizz Prebiotic Soda - Pack of 2": {
+  "confidence": "high",
+  "flavour": "watermelon-lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Raw Pressery Aam Panna": {
+  "confidence": "high",
+  "flavour": "aam panna (raw mango)",
+  "type": "juice"
+ },
+ "Raw Pressery Masala Shikanji": {
+  "confidence": "high",
+  "flavour": "masala shikanji",
+  "type": "juice"
+ },
+ "Raw Pressery Nimbu Paani Lemonade": {
+  "confidence": "high",
+  "flavour": "nimbu pani (lemonade)",
+  "type": "juice"
+ },
+ "Raw Pressery Nimbu Pani/ Lemonade": {
+  "confidence": "high",
+  "flavour": "nimbu pani (lemonade)",
+  "type": "juice"
+ },
+ "Raw Pressery Refreshing Jal Jeera Drink": {
+  "confidence": "high",
+  "flavour": "jal jeera",
+  "type": "juice"
+ },
+ "Raw Pressery Turmeric Twist Health Drink +  Berry Healthy Anti-Inflammatory Juice Combo": {
+  "confidence": "medium",
+  "flavour": "turmeric-berry",
+  "type": "juice"
+ },
+ "Real Cheers Ginger Ale Cocktail Mix": {
+  "confidence": "high",
+  "flavour": "ginger ale",
+  "type": "mixer"
+ },
+ "Real Cheers Ginger Ale Cocktail Mix - Pack of 2": {
+  "confidence": "high",
+  "flavour": "ginger ale",
+  "type": "mixer"
+ },
+ "Real Cheers Ginger Ale Cocktail Mix - Pack of 4": {
+  "confidence": "high",
+  "flavour": "ginger ale",
+  "type": "mixer"
+ },
+ "Schweppes Ginger Ale": {
+  "confidence": "high",
+  "flavour": "ginger ale",
+  "type": "mixer"
+ },
+ "Schweppes Ginger Ale - Pack of 4": {
+  "confidence": "high",
+  "flavour": "ginger ale",
+  "type": "mixer"
+ },
+ "Schweppes Ginger Ale - Pack of 6": {
+  "confidence": "high",
+  "flavour": "ginger ale",
+  "type": "mixer"
+ },
+ "Schweppes Zero Calorie Sparkling Water (Cranberry)": {
+  "confidence": "high",
+  "flavour": "cranberry",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Schweppes Zero Calories Flavoured Sparkling Drink (Peach)": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Schweppes Zero Calories Flavoured Sparkling Water (Zesty Lime)": {
+  "confidence": "high",
+  "flavour": "lime",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Schweppes Zero Calories Flavoured Sparkling Water - Cranberry": {
+  "confidence": "high",
+  "flavour": "cranberry",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Schweppes Zero Calories Flavoured Sparkling Water - Peach 600ml": {
+  "confidence": "high",
+  "flavour": "peach",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Classic Lemonade": {
+  "confidence": "high",
+  "flavour": "lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Classic Lemonade + Sepoy & Co. Original Ginger Ale Combo": {
+  "confidence": "medium",
+  "flavour": "lemonade-ginger ale combo",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Classic Lemonade - Pack of 2": {
+  "confidence": "high",
+  "flavour": "lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Classic Lemonade - Pack of 3": {
+  "confidence": "high",
+  "flavour": "lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Mixed Berry Lemonade Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "mixed berry lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Mixed Berry Lemonade Sparkling Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "mixed berry lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Mixed Berry Lemonade Sparkling Drink - Pack of 3": {
+  "confidence": "high",
+  "flavour": "mixed berry lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Peach Lemonade Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "peach lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Peach Lemonade Sparkling Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "peach lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Peach Lemonade Sparkling Drink - Pack of 3": {
+  "confidence": "high",
+  "flavour": "peach lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Pink Rose Lemonade + Sepoy & Co. Mixed Berry Lemonade Combo": {
+  "confidence": "medium",
+  "flavour": "pink rose-mixed berry lemonade combo",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Pink Rose Lemonade Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "pink rose lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Pink Rose Lemonade Sparkling Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "pink rose lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Pink Rose Lemonade Sparkling Drink - Pack of 3": {
+  "confidence": "high",
+  "flavour": "pink rose lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Premium Ginger Non-Alcoholic Beer": {
+  "confidence": "high",
+  "flavour": "ginger",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Sepoy & Co. Premium Ginger Non-Alcoholic Beer - Pack of 2": {
+  "confidence": "high",
+  "flavour": "ginger",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Sepoy & Co. Premium Ginger Non-Alcoholic Beer - Pack of 3": {
+  "confidence": "high",
+  "flavour": "ginger",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Sepoy & Co. Tropical Lemonade Sparkling Drink": {
+  "confidence": "high",
+  "flavour": "tropical lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Tropical Lemonade Sparkling Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "tropical lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sepoy & Co. Tropical Lemonade Sparkling Drink - Pack of 3": {
+  "confidence": "high",
+  "flavour": "tropical lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Sober & Co Zero Calorie Ginger Ale": {
+  "confidence": "high",
+  "flavour": "ginger ale",
+  "type": "mixer"
+ },
+ "Sprite Lemon Plus + Zero Sugar Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Lemon Plus Zero Sugar": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Lemon Soft Drink | Carbonated Beverage": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Lime Flavored Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Lime Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Lime Soft Drink (1.25 l)": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Lime Soft Drink (2.25 l)": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Lime Soft Drink (2.25 l) - Pack of 2": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Lime Soft Drink - Pack of 4": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Lime Soft Drink - Pack of 6": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Soft Drink Bottle": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Zero Lemon Diet Soft Drink Can | Crisp & Light": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Zero Lemon Diet Soft Drink | Zero Sugar": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Zero Lime Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Zero Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Zero Soft Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Zero Soft Drink - Pack of 4": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Zero Soft Drink - Pack of 6": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Sprite Zero Sugar Soft Drink": {
+  "confidence": "high",
+  "flavour": "lemon-lime",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Cola Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Cola Soft Drink (2.25 l)": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Cola Soft Drink (2.25 l) - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Cola Soft Drink (300 ml) - Pack of 4": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Cola Soft Drink (300 ml) - Pack of 6": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Cola Soft Drink (750 ml) - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Cola Soft Drink (750 ml) - Pack of 4": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Cola Soft Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Cola Soft Drink - Pack of 8 - Pack of 16": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Soft Drink - Pack of 8": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Soft Drink Bottle": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Soft Drink Can | Carbonated Beverage": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up Soft Drink | Carbonated Beverage": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up X Force Zero Sugar Cola Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up X Force Zero Sugar Cola Soft Drink - Pack of 2": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up X Force Zero Sugar Cola Soft Drink - Pack of 4": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up X Force Zero Sugar Cola Soft Drink - Pack of 6": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up X Force Zero Sugar Soft Drink Can | Zero Calories | Carbonated Beverage": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Thums Up X Force | Zero Sugar": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Tipsy Tiger Fresh Lime Soda Sparkling Lemonade": {
+  "confidence": "high",
+  "flavour": "lime lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Tipsy Tiger Fresh Lime Soda Sparkling Lemonade - Pack of 2": {
+  "confidence": "high",
+  "flavour": "lime lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Tipsy Tiger Fresh Lime Soda Sparkling Lemonade - Pack of 6": {
+  "confidence": "high",
+  "flavour": "lime lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Tipsy Tiger Ginger Ale (Real Ginger)": {
+  "confidence": "high",
+  "flavour": "ginger",
+  "type": "mixer"
+ },
+ "Tipsy Tiger Ginger Ale (Real Ginger) Pack of 2": {
+  "confidence": "high",
+  "flavour": "ginger",
+  "type": "mixer"
+ },
+ "Tipsy Tiger Ginger Ale (Real Ginger) Pack of 6": {
+  "confidence": "high",
+  "flavour": "ginger",
+  "type": "mixer"
+ },
+ "Tipsy Tiger Zero Sugar Fresh Lime Soda Sparkling Lemonade": {
+  "confidence": "high",
+  "flavour": "lime lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Tipsy Tiger Zero Sugar Orange Sparkling Lemonade": {
+  "confidence": "high",
+  "flavour": "orange lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Tipsy Tiger Zero Sugar Orange Sparkling Lemonade - Pack of 2": {
+  "confidence": "high",
+  "flavour": "orange lemonade",
+  "type": "flavoured_sparkling_drink"
+ },
+ "Tribe Kombucha OG Classic & Zesty Gingerade Probiotic Sparkling Drink": {
+  "confidence": "medium",
+  "flavour": "ginger",
+  "type": "iced_tea_coffee"
+ },
+ "Umami Brew Pineapple Spice Kombucha": {
+  "confidence": "high",
+  "flavour": "pineapple spice",
+  "type": "iced_tea_coffee"
+ },
+ "William's Wine Red Violet Non Alcoholic Wine": {
+  "confidence": "medium",
+  "flavour": "red violet grape",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "William's Wine Red Violet Wine": {
+  "confidence": "medium",
+  "flavour": "red violet grape",
+  "type": "non_alcoholic_beer_wine"
+ },
+ "Zyro by Karan Aujla Vita Cola Soft Drink": {
+  "confidence": "high",
+  "flavour": "cola",
+  "type": "carbonated_soft_drink"
+ },
+ "Zyro by Karan Aujla Zero Sugar Masala Cola Soft Drink": {
+  "confidence": "high",
+  "flavour": "masala cola",
+  "type": "carbonated_soft_drink"
+ }
+}
