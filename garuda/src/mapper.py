@@ -93,6 +93,18 @@ def flavour_flags(name):
     vf |= {_FLAV_SYN[t] for t in toks if t in _FLAV_SYN}
     return frozenset(vf)
 
+
+def _flav_full(x):
+    """Flavour from norm_name PLUS the already-extracted `flavour` field. The `flavour` field is read
+    from the FULL name at normalize-time, so it catches flavours hidden in a '|' marketing tail
+    (e.g. 'Popcorn | Butter Lover's') that norm_name strips. Used ONLY in the HELD decision — never in
+    same_product (merging), so the matched count is unaffected. (Lesson: Zepto hides flavour in tails.)"""
+    ff = set(flavour_flags(x.get("norm_name")))
+    fld = (x.get("flavour") or "").strip().lower()
+    if fld and fld != "regular":
+        ff |= set(t for t in re.split(r"[+/,\s]+", fld) if t)
+    return frozenset(ff)
+
 def _name_sim(x, y):
     """Name similarity that IGNORES word order (apps reword titles: 'X by Sunfeast'
     == 'Sunfeast X'). Take the MAX of order-sensitive ratio and bag-of-words overlap
@@ -192,7 +204,10 @@ def _plausible_unverified(a, b, sim):
     if _physical_variant_ok(a, b):
         return s >= 0.60                       # same brand-family + size/flavour/pack, photos not unrelated
     # blocked by a VARIANT gate — but was it a REAL conflict or just an AMBIGUOUS blank?
-    fa, fb = flavour_flags(a["norm_name"]), flavour_flags(b["norm_name"])
+    # use the FULL flavour (norm_name + the captured `flavour` field) so a flavour hidden in a
+    # stripped '|' tail (Cheese vs Butter Lover's) reads as a REAL conflict → different → single,
+    # not a false "blank vs flavour" ambiguity → held.
+    fa, fb = _flav_full(a), _flav_full(b)
     da, db = _distinctive(a), _distinctive(b)
     conflict = (fa and fb and fa != fb) or (_uniq_tokens(da, db) and _uniq_tokens(db, da))
     ambiguous = (bool(fa) != bool(fb)) or (bool(da) != bool(db))
@@ -298,6 +313,22 @@ for it in items:
 unverified_single = set()   # listings with a plausible-but-unresolved counterpart → never "single"
 unverified_pairs = []       # the actual pairs → review queue (judge → VLM → human)
 image_cands = []       # brand-bridged image candidates (stage 3) — NEVER unioned here; the judge decides
+
+# stage-5 FEEDBACK: pairs the cascade already ruled DIFFERENT (→ single). Once resolved, do NOT re-hold
+# them — the hold is released and each side can earn 'single'. (matched verdicts are unioned below.)
+def _cascade_single_keys():
+    p = os.path.join(OUT_DIR, "_cascade_single.json")
+    out = set()
+    if os.path.exists(p):
+        for c in json.load(open(p)):
+            out.add(frozenset({(c["a"]["platform"], str(c["a"]["source_id"])),
+                               (c["b"]["platform"], str(c["b"]["source_id"]))}))
+    return out
+_resolved_diff = _cascade_single_keys()
+
+def _pk(a, b):
+    return frozenset({(a["platform"], str(a["source_id"])), (b["platform"], str(b["source_id"]))})
+
 for key, group in blocks.items():
     for x in range(len(group)):
         for y in range(x+1, len(group)):
@@ -315,8 +346,9 @@ for key, group in blocks.items():
                 s = _img_sim(a, b)
                 if image_bridge(a, b, s):
                     image_cands.append((a, b, round(s, 3) if s is not None else None))
-                elif _plausible_unverified(a, b, s):
+                elif _plausible_unverified(a, b, s) and _pk(a, b) not in _resolved_diff:
                     # plausible but unresolved → neither side may be claimed 'single'
+                    # (skip if stage-5 cascade already ruled this pair DIFFERENT → hold released)
                     unverified_single.add(a["_i"]); unverified_single.add(b["_i"])
                     unverified_pairs.append((a, b, round(s or 0, 3)))
 
@@ -495,6 +527,17 @@ for m in sorted(masters, key=lambda x: x["_identity_key"]):
 json.dump(_catalog, open(CATALOG_PATH, "w"), indent=2, ensure_ascii=False)
 for m in masters:
     del m["_identity_key"]
+
+# --- GUARD (flavour-in-tail): flag listings whose `flavour` field is set but got STRIPPED from
+# norm_name (flavour hidden in a '|' tail). These would cause false HELDs if a gate re-read norm_name.
+# It's an ALARM, not a fix — it tells us to add the pattern/flavour to veda for new categories. ---
+_tail_lost = [it for it in items
+              if (it.get("flavour") and str(it["flavour"]).lower() != "regular"
+                  and not flavour_flags(it.get("norm_name")))]
+if _tail_lost:
+    print(f"⚠ GUARD flavour-in-tail: {len(_tail_lost)} listings have a flavour that norm_name dropped "
+          f"(e.g. {_tail_lost[0].get('name','')[:50]!r}) — matcher uses the flavour field (fixed); "
+          f"add any NEW flavour words to veda.")
 
 # sort: multi-platform first, then by size
 masters.sort(key=lambda m: (-m["n_platforms"], -(m["qty_ml_or_g"] or 0)))
