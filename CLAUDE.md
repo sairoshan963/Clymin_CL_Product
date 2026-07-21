@@ -52,3 +52,14 @@ stage 1 extract → 2 normalize+embed → 3 mapper → 3.5 dedup → 4 judges �
 - **Encode every fix** as rule + automated guard + regression test, so it cannot recur.
 - **Platform data for anything the app shows** (name/price/size/pack/stock); web only for
   company/sub-brand, which the platform cannot supply.
+- **A CONSUMER finds what the producer cannot see.** The mapping engine can only check *itself*
+  ("do my counts reconcile? did I converge?") and the answer is always yes. The rival engine asks
+  the question the matcher cannot ask itself: *does this answer make sense in the real world?*
+  Sprite competing with Sprite is obviously absurd to a human and completely invisible to a gate
+  checking arithmetic. **You only discover whether data is CORRECT when something DEPENDS on it** —
+  a field nobody uses is never wrong, only unverified. Building rivals surfaced the brand-slot bug,
+  13 scraper brand errors, and a stage-3 recall-miss detector. Expect every new use case to do the
+  same: that is the system working, not breaking. So when a consumer trips, fix the ROOT upstream
+  (engine branch) and never patch around it in the consumer.
+- **GREEN ≠ CLEAN.** A gate that checks numbers proves consistency, not correctness. Audit the
+  FIELD before building on it (`data_sanity.py`, check G).
