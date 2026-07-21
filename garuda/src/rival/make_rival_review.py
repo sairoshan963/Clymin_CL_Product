@@ -95,25 +95,24 @@ input,select{background:#0c0e12;color:var(--ink);border:1px solid var(--line);bo
 input[type=search]{min-width:230px}
 .stats{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:12px;color:var(--dim)}
 .stats b{color:var(--ink);font-variant-numeric:tabular-nums}
-main{padding:16px 18px;display:flex;flex-direction:column;gap:12px}
-.row{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:12px;display:grid;grid-template-columns:300px 1fr;gap:14px}
-@media(max-width:900px){.row{grid-template-columns:1fr}}
-.me{border-right:1px solid var(--line);padding-right:12px}
-@media(max-width:900px){.me{border-right:0;border-bottom:1px solid var(--line);padding:0 0 10px}}
-.prod{display:flex;gap:10px}
-img{width:62px;height:62px;object-fit:contain;background:#fff;border-radius:8px;flex:none}
-.noimg{width:62px;height:62px;border-radius:8px;background:#20242e;display:grid;place-items:center;color:#4b5361;font-size:10px;flex:none}
-.nm{font-weight:600;font-size:13px;line-height:1.3}
-.meta{color:var(--dim);font-size:11.5px;margin-top:3px}
-.tag{display:inline-block;background:#20242e;border:1px solid var(--line);border-radius:5px;padding:1px 6px;margin:2px 3px 0 0;font-size:10.5px;color:var(--dim)}
-.price{font-size:16px;font-weight:650;font-variant-numeric:tabular-nums}
+main{padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(460px,1fr));gap:18px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+      box-shadow:0 1px 3px #0006,0 8px 24px #0003;transition:transform .12s ease,border-color .12s ease}
+.card:hover{transform:translateY(-2px);border-color:#3a4152}
+.head{padding:18px;display:flex;gap:16px;border-bottom:1px solid var(--line);background:#1b1f28}
+.body{padding:13px 15px 16px;display:flex;flex-direction:column;gap:10px}
+img{width:120px;height:120px;object-fit:contain;background:#fff;border-radius:11px;flex:none}
+.noimg{width:120px;height:120px;border-radius:11px;background:#20242e;display:grid;place-items:center;color:#4b5361;font-size:10px;flex:none}
+.nm{font-weight:600;font-size:15px;line-height:1.35}
+.meta{color:var(--dim);font-size:12.5px;margin-top:4px}
+.tag{display:inline-block;background:#20242e;border:1px solid var(--line);border-radius:6px;padding:2px 8px;margin:4px 4px 0 0;font-size:11.5px;color:var(--dim)}
+.price{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}
 .mrp{color:var(--dim);text-decoration:line-through;font-size:11.5px;margin-left:5px}
-.rivals{display:flex;flex-direction:column;gap:8px}
-.rv{display:flex;gap:10px;align-items:center;background:#12151b;border:1px solid var(--line);border-radius:8px;padding:8px 10px}
-.rv img,.rv .noimg{width:44px;height:44px}
-.gap{margin-left:auto;text-align:right;font-variant-numeric:tabular-nums;flex:none}
-.cheap{color:var(--bad);font-weight:650}.dear{color:var(--ok);font-weight:650}.same{color:var(--dim)}
-.none{color:var(--dim);font-style:italic;padding:10px 2px;font-size:12.5px}
+.lbl{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin:2px 0 1px}
+.rv{display:flex;gap:13px;align-items:center;background:#12151b;border:1px solid var(--line);border-radius:11px;padding:11px 12px}
+.rv img,.rv .noimg{width:84px;height:84px;border-radius:9px}
+.rp{margin-left:auto;text-align:right;flex:none;font-variant-numeric:tabular-nums}
+.none{color:var(--dim);font-style:italic;font-size:12px;padding:4px 2px}
 .sib{background:#2b2416;border-color:#4a3c1a;color:var(--warn)}
 .also{font-size:10.5px;color:var(--dim);margin-top:2px}
 .hidden{display:none}
@@ -129,7 +128,6 @@ img{width:62px;height:62px;object-fit:contain;background:#fff;border-radius:8px;
     <select id="sg"><option value="">all sugar</option><option>regular</option><option>zero</option><option>diet</option><option>light</option></select>
     <select id="rc"><option value="">any rival count</option><option value="0">no rivals</option><option value="1">has rivals</option></select>
     <select id="sc"><option value="">siblings + outside</option><option value="out">has an OUTSIDE rival</option><option value="sib">siblings only</option></select>
-    <select id="pg"><option value="">any price gap</option><option value="lo">a rival is CHEAPER</option><option value="hi">I am cheapest</option></select>
     <select id="ap"><option value="">any app</option><option>blinkit</option><option>instamart</option><option>zepto</option></select>
   </div>
   <div class="stats" id="stats"></div>
@@ -142,46 +140,40 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;',
 const rs=v=>v==null?'—':'₹'+v;
 function img(u,alt){return u?`<img src="${u}" alt="${esc(alt)}" loading="lazy">`:`<div class="noimg">no&nbsp;photo</div>`;}
 
-function gapOf(me,rv){ if(me.pr==null||rv.pr==null) return null; return rv.pr-me.pr; }
-
 function card(r){
-  const rivals = r.rv.length ? r.rv.map(v=>{
-    const g=gapOf(r,v);
-    const cls = g==null?'same':(g<0?'cheap':(g>0?'dear':'same'));
-    const pct = (g!=null&&r.pr)? (100*g/r.pr).toFixed(1)+'%' : '';
-    const sign = g>0?'+':'';
-    return `<div class="rv">
-      ${img(v.img,v.n)}
-      <div style="min-width:0">
-        <div class="nm">${esc(v.n)}</div>
-        <div class="meta">${esc(v.b)}${v.co?' · '+esc(v.co):''} · ${v.sz}${r.sz>999?'':''} · pack ${v.pk} · ${v.ap.join(', ')}</div>
-        ${v.sc?'<span class="tag sib">same company</span>':''}
-        ${v.al.length?`<div class="also">also listed as: ${v.al.map(esc).join(' · ')}</div>`:''}
-      </div>
-      <div class="gap">
-        <div class="price">${rs(v.pr)}</div>
-        <div class="${cls}">${g==null?'':sign+g+' ('+sign+pct+')'}</div>
-      </div></div>`;
-  }).join('') : `<div class="none">No rival under the current rules — nobody competes with this product on this shelf.</div>`;
-
-  return `<div class="row" data-i="${r._i}">
-    <div class="me">
-      <div class="prod">${img(r.img,r.n)}
+  const rivals = r.rv.length ? r.rv.map(v=>`
+      <div class="rv">
+        ${img(v.img,v.n)}
         <div style="min-width:0">
-          <div class="nm">${esc(r.n)}</div>
-          <div class="meta">${esc(r.b)}${r.co?' · '+esc(r.co):''}</div>
-          <div class="price">${rs(r.pr)}${r.mrp&&r.mrp!=r.pr?`<span class="mrp">${rs(r.mrp)}</span>`:''}</div>
-        </div></div>
-      <div style="margin-top:6px">
-        <span class="tag">${r.sz} ${'·'} pack ${r.pk}</span>
-        ${r.t?`<span class="tag">${esc(r.t)}</span>`:''}
-        ${r.f?`<span class="tag">${esc(r.f)}</span>`:''}
-        ${r.s?`<span class="tag">${esc(r.s)}</span>`:''}
-        ${r.ap.map(a=>`<span class="tag">${esc(a)}</span>`).join('')}
-        <span class="tag">${r.nr} rival${r.nr==1?'':'s'}</span>
+          <div class="nm">${esc(v.n)}</div>
+          <div class="meta">${esc(v.b)} · ${v.sz} · pack ${v.pk} · ${v.ap.join(', ')}</div>
+          ${v.sc?'<span class="tag sib">same company</span>':''}
+          ${v.al.length?`<div class="also">also listed as: ${v.al.map(esc).join(' · ')}</div>`:''}
+        </div>
+        <div class="rp"><div class="price">${rs(v.pr)}</div></div>
+      </div>`).join('')
+    : `<div class="none">No rival under the current rules — nobody competes with this product on this shelf.</div>`;
+
+  return `<div class="card">
+    <div class="head">
+      ${img(r.img,r.n)}
+      <div style="min-width:0">
+        <div class="nm">${esc(r.n)}</div>
+        <div class="meta">${esc(r.b)}${r.co?' · '+esc(r.co):''}</div>
+        <div class="price">${rs(r.pr)}${r.mrp&&r.mrp!=r.pr?`<span class="mrp">${rs(r.mrp)}</span>`:''}</div>
+        <div>
+          <span class="tag">${r.sz} · pack ${r.pk}</span>
+          ${r.t?`<span class="tag">${esc(r.t)}</span>`:''}
+          ${r.f?`<span class="tag">${esc(r.f)}</span>`:''}
+          ${r.s?`<span class="tag">${esc(r.s)}</span>`:''}
+          ${r.ap.map(a=>`<span class="tag">${esc(a)}</span>`).join('')}
+        </div>
       </div>
     </div>
-    <div class="rivals">${rivals}</div></div>`;
+    <div class="body">
+      <div class="lbl">${r.nr} rival${r.nr==1?'':'s'}</div>
+      ${rivals}
+    </div></div>`;
 }
 
 DATA.forEach((r,i)=>r._i=i);
@@ -198,9 +190,6 @@ function passes(r){
   const sc=$('#sc').value;
   if(sc==='out'&&!r.rv.some(v=>!v.sc))return false;
   if(sc==='sib'&&!(r.rv.length&&r.rv.every(v=>v.sc)))return false;
-  const pg=$('#pg').value;
-  if(pg==='lo'&&!r.rv.some(v=>{const g=gapOf(r,v);return g!=null&&g<0;}))return false;
-  if(pg==='hi'&&!(r.rv.length&&r.rv.every(v=>{const g=gapOf(r,v);return g!=null&&g>=0;})))return false;
   if($('#ap').value && !r.ap.includes($('#ap').value))return false;
   return true;
 }
@@ -210,13 +199,11 @@ function render(){
   $('#list').innerHTML = vis.length? vis.map(card).join('') : '<div class="none">Nothing matches these filters.</div>';
   const pairs=vis.reduce((a,r)=>a+r.nr,0);
   const zero=vis.filter(r=>r.nr===0).length;
-  const cheaper=vis.filter(r=>r.rv.some(v=>{const g=gapOf(r,v);return g!=null&&g<0;})).length;
   const sibOnly=vis.filter(r=>r.rv.length&&r.rv.every(v=>v.sc)).length;
   $('#stats').innerHTML =
     `showing <b>${vis.length}</b> of <b>${DATA.length}</b> products`
    +` · <b>${pairs}</b> rival pairs`
    +` · <b>${zero}</b> with no rival`
-   +` · <b>${cheaper}</b> undercut by a rival`
    +` · <b>${sibOnly}</b> siblings only`;
 }
 document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',render));
