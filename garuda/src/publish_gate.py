@@ -96,6 +96,25 @@ reconcile = (c.get("matched", 0) + c.get("single", 0) + c.get("held", 0)) == tot
 check("D. counts reconcile (matched+single+held = total)", reconcile,
       f"{c} vs total {total}")
 
+# ---- F. GLOBAL DEDUP present + FRESH (stage 3.5) ----
+# The per-shelf sums double-count products the apps list on 2 shelves. Every headline number must
+# come from the deduped catalog — and it must be NEWER than the mapped.json it was built from
+# (staleness guard: the drift bug that bit us on the cascade).
+gpath = os.path.join(ROOT, "garuda-intel", "products_global.json")
+# check A re-ran the mappers, so regenerate the dedup NOW (correct pipeline order:
+# mappers settle -> stage 3.5 dedup -> verify). Then the freshness check must pass.
+subprocess.run([sys.executable, os.path.join(SRC, "dedup_products.py")], capture_output=True)
+if not os.path.exists(gpath):
+    check("F. global dedup present (stage 3.5)", False, "products_global.json missing — run dedup_products.py")
+else:
+    g = json.load(open(gpath))
+    newest = max(os.path.getmtime(os.path.join(SC.out_dir(s), "mapped.json")) for s in subs)
+    fresh = g.get("generated_at", 0) >= newest
+    check("F. global dedup present + FRESH", fresh,
+          "products_global.json is STALE (mapped.json changed after it) — re-run dedup_products.py")
+    print(f"     deduped: {g['distinct_products']} products "
+          f"(merged {g['merged_duplicates']}) · counts {g['counts']}")
+
 # ---- E. REGRESSION TESTS ----
 rt = subprocess.run([sys.executable, os.path.join(ROOT, "garuda", "tests", "test_flavour_tail.py")],
                     capture_output=True, text=True)
@@ -107,5 +126,9 @@ if fails:
     for f in fails:
         print("   -", f)
     sys.exit(1)
-print(f"✅ GREEN — safe to publish.  {counts()}")
+# report the DEDUPED numbers — the per-shelf sums double-count and must never be the headline
+_g = json.load(open(gpath)) if os.path.exists(gpath) else {}
+print(f"✅ GREEN — safe to publish.")
+print(f"   HEADLINE (deduped, stage 3.5): {_g.get('counts')}  ·  {_g.get('distinct_products')} distinct products")
+print(f"   (per-shelf sums, do NOT quote: {counts()})")
 sys.exit(0)

@@ -124,7 +124,8 @@ for sub, cfg in SC.CONFIG.items():
         for p, e in m.get("matches", {}).items():
             members.add((p, str(e["source_id"])))
             r = idx.get((p, str(e["source_id"])), {})
-            sides.append({"app": p, "name": r.get("name") or e.get("name") or "",
+            sides.append({"app": p, "sid": str(e["source_id"]),   # sid = dedup key (stage-3.5)
+                          "name": r.get("name") or e.get("name") or "",
                           "size": r.get("pack_text") or r.get("net_weight_g") or m.get("qty_ml_or_g"),
                           "price": e.get("price") or r.get("price"), "mrp": e.get("mrp") or r.get("mrp"),
                           "img": thumb_url(img_url(p, r.get("image_url")))})
@@ -179,6 +180,57 @@ for sub, cfg in SC.CONFIG.items():
             "price": min(prices) if prices else None, "mrp": min(mrps) if mrps else None,
             "sides": sides, "cp": counterparts,
         })
+
+# --- GLOBAL DEDUP (stage-3.5): the SAME product can be built on TWO subcategory shelves
+# (Schweppes in soft-drinks AND soda-mixers; Maaza in fruit-juices AND mango-drinks), because we
+# process per-subcategory. Two records that SHARE ANY listing are the SAME product → merge them into
+# one card carrying every shelf it appears on. Without this, counts are inflated and a rival could
+# be listed twice. (measured: 8,901 records -> 7,891 real products; 802 matched -> 769.)
+_par = {}
+def _find(x):
+    _par.setdefault(x, x)
+    while _par[x] != x:
+        _par[x] = _par[_par[x]]; x = _par[x]
+    return x
+def _union(a, b):
+    ra, rb = _find(a), _find(b)
+    if ra != rb:
+        _par[ra] = rb
+
+_by_listing = {}
+for i, p in enumerate(products):
+    _find(i)
+    for s in p["sides"]:
+        key = (s["app"], s.get("sid"))
+        if key[1] is None:
+            continue
+        if key in _by_listing:
+            _union(_by_listing[key], i)
+        else:
+            _by_listing[key] = i
+
+_groups = {}
+for i, p in enumerate(products):
+    _groups.setdefault(_find(i), []).append(p)
+
+_merged = []
+for grp in _groups.values():
+    base = max(grp, key=lambda p: (p.get("n") or 0, len(p["sides"])))   # richest record wins
+    shelves = sorted({f'{p["cat"]}/{p["sub"]}' for p in grp})
+    seen_side, sides = set(), []
+    for p in grp:
+        for s in p["sides"]:
+            k = (s["app"], s.get("sid"))
+            if k not in seen_side:
+                seen_side.add(k); sides.append(s)
+    base = dict(base)
+    base["sides"] = sides
+    base["shelves"] = shelves          # every subcategory shelf this product appears on
+    base["nshelf"] = len(shelves)
+    _merged.append(base)
+_dupes = len(products) - len(_merged)
+products = _merged
+print(f"  global dedup: merged {_dupes} duplicate product records (same product on 2+ shelves)")
 
 # order for review: matched first (the review priority), then held, then single; interleaved by category
 _ord = {"matched": 0, "held": 1, "single": 2}
@@ -331,6 +383,7 @@ function card(d){
   (d.type==='matched'?`<span class="b app">${d.n}-app</span>`:(d.type==='single'?`<span class="b app">1-app</span>`:''))+
   `<span class="b app">${d.pack==='single'?'single-pack':'multipack ×'+d.pack_count}</span>`+
   (d.type==='single'&&d.sreason?`<span class="b app">why: ${d.sreason}</span>`:'')+
+  (d.nshelf>1?`<span class="b ri" title="${(d.shelves||[]).join(' + ')}">on ${d.nshelf} shelves</span>`:'')+
   (d.conf!=null?`<span class="b app">conf ${d.conf}</span>`:'');
  const imgs=d.sides.map(s=>`<div class="ph">${s.img?`<img loading="lazy" src="${s.img}" alt="">`:'<div class="none">no img</div>'}<span class="apl">${s.app}</span></div>`).join('');
  const lines=d.sides.map(s=>`<div class="pl"><span class="ap">${s.app}</span><span class="nmm">${esc(s.name)}<div class="meta">${s.size??''}</div></span><span class="pr">₹${s.price??'-'}<div class="meta">MRP ${s.mrp??'-'}</div></span></div>`).join('');
