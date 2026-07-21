@@ -93,6 +93,14 @@ def _ze_dy(ns):
 def _dy(bl, ins, ze):
     return {"category": "dairy", "blinkit_dir": _bl_dy(bl), "instamart_dir": _in_dy(ins), "zepto_file": _ze_dy(ze)}
 
+# --- INSTANT-FOOD category (2026-07-21) — FIRST genuinely-new-category onboarding test (noodles).
+#     Blinkit instant-food/<f>, Instamart snacks-drinks/<f>, Zepto packaged-food_<n>.html. ₹/100g style. ---
+def _bl_if(f): return os.path.join(DATA_ROOT, "Blinkit_raw_responses_560001", "raw_responsessssssss", "instant-food", f) if f else None
+def _in_if(f): return os.path.join(DATA_ROOT, "Instamart_raw_responses_560001", "raw_responses", "snacks-drinks", f) if f else None
+def _ze_if(n): return os.path.join(DATA_ROOT, "zepto_56001", "packaged-food", f"packaged-food_{n}.html") if n else None
+def _if(bl, ins, ze):
+    return {"category": "instant-food", "blinkit_dir": _bl_if(bl), "instamart_dir": _in_if(ins), "zepto_file": _ze_if(ze)}
+
 # Subcategories of Cold Drinks & Juices (folder names aligned across platforms;
 # None = that platform doesn't have this subcategory → extractor yields empty, pipeline uses fewer platforms).
 # The 14 REAL product buckets. Merchandising/overlap shelves are deliberately EXCLUDED (they'd double-count
@@ -156,6 +164,8 @@ CONFIG = {
     "paneer":        _dy(["paneer-tofu"], ["paneer-and-tofu"], ["paneer-cream"]),
     "curd-yogurt":   _dy(["curd-yogurt"], ["curd-and-yogurts"], ["curd-probiotic-drink", "yogurts-dahi"]),
     "cheese-butter": _dy(["cheese-butter"], ["butter", "cheese"], ["butter", "cheese"]),
+    # --- INSTANT-FOOD (new-category onboarding test, 2026-07-21) ---
+    "noodles":       _if("noodles", "noodles-pasta-vermicelli", "noodles-vermicelli"),
 }
 
 def cfg():
