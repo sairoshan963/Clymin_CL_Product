@@ -118,12 +118,27 @@ def _name_sim(x, y):
 
 IMG_THR = float(os.environ.get("GARUDA_IMG_THR", "0.80"))    # photo-evidence bar (stage 3 nomination)
 NAME_THR = float(os.environ.get("GARUDA_NAME_THR", "0.85"))  # text-evidence bar (names near-identical)
+# sub-brand gate (brand-hierarchy): same brand + DIFFERENT product line = different product.
+# MEASURED A/B (2026-07-21, all 47 subcats): 812 -> 812 matched (no gain); of the 2 products it changed,
+# 1 was a REGRESSION — "Monster Zero Sugar Ultra" (blinkit) vs "Monster Energy Ultra Zero Sugar"
+# (instamart/zepto) are the SAME product, but word-order made sub_brand extract differently
+# ("Monster Zero Sugar" vs "Monster Energy") → the gate wrongly split a correct 3-app match.
+# ROOT CAUSE: sub_brand is string-matched off the product NAME, so it is word-order sensitive and
+# not stable across platforms — not reliable enough to gate matching on. DEFAULT OFF.
+# (sub_brand remains a useful FIELD for rival mapping/display; enable with GARUDA_SUBBRAND_GATE=1 to retest.)
+SUBBRAND_GATE = os.environ.get("GARUDA_SUBBRAND_GATE", "0") != "0"
 
 
 def _physical_variant_ok(a, b):
     """The OBJECTIVE + VARIANT gates image is BLIND to and must never override: quantity family, size,
     pack-count, sugar, flavour, distinctive-token, formulation. Returns True iff a & b agree on ALL of them.
     (Extracted verbatim from same_product so both the text rule and the image-bridge share one gate set.)"""
+    # SUB-BRAND gate (brand-hierarchy, from the veda registry): two products of the SAME brand but
+    # DIFFERENT product LINES are different products (Sunfeast Dark Fantasy ≠ Sunfeast Mom's Magic).
+    # Only fires when BOTH sides carry a sub_brand — a blank is "not stated", never a conflict.
+    if SUBBRAND_GATE:
+        sa, sb = (a.get("sub_brand") or "").strip().lower(), (b.get("sub_brand") or "").strip().lower()
+        if sa and sb and sa != sb:           return False   # different product line → different product
     fa, fb = a.get("qty_family"), b.get("qty_family")
     if fa and fb and fa != fb:               return False   # different quantity family (count ≠ weight ≠ volume)
     if a["qty_ml_or_g"] != b["qty_ml_or_g"]: return False
@@ -509,6 +524,11 @@ for _, members in comps.items():
         "_identity_key": identity_key,
         "display_name": golden_title(members, members[0]["qty_ml_or_g"], members[0]["pack_count"], variant, brand),
         "brand": brand,
+        # COMPANY carried up from the member listings (stamped there by the normalizer from the veda
+        # brand registry). Needed at PRODUCT level for rival mapping's "don't fight your own teammate"
+        # rule (Sunfeast vs Bingo are both ITC). All members share a brand, so they share a company;
+        # take the first non-blank. Blank stays blank — never guessed.
+        "company": next((m.get("company") for m in members if m.get("company")), ""),
         "variant": variant,
         "qty_ml_or_g": members[0]["qty_ml_or_g"],
         "pack_count": members[0]["pack_count"],
@@ -560,11 +580,12 @@ json.dump(rev_out, open(os.path.join(OUT_DIR, "_review_pairs.json"), "w"), inden
 csv_path = os.path.join(OUT_DIR, "mapped.csv")
 with open(csv_path, "w", newline="") as f:
     w = csv.writer(f)
-    w.writerow(["master_id","display_name","brand","qty_ml_or_g","pack_count","n_platforms",
+    w.writerow(["master_id","display_name","brand","company","qty_ml_or_g","pack_count","n_platforms",
                 "blinkit_price","instamart_price","zepto_price","confidence","review_status"])
     for m in masters:
         g = m["matches"]
-        w.writerow([m["master_id"], m["display_name"], m["brand"], m["qty_ml_or_g"], m["pack_count"],
+        w.writerow([m["master_id"], m["display_name"], m["brand"], m.get("company",""),
+                    m["qty_ml_or_g"], m["pack_count"],
                     m["n_platforms"],
                     g.get("blinkit",{}).get("price",""), g.get("instamart",{}).get("price",""),
                     g.get("zepto",{}).get("price",""), m["confidence"], m["review_status"]])

@@ -206,6 +206,34 @@ for r in out:
         r["card_confidence"] = "medium"     # can't cross-check its variants → a notch lower
         r["card_flags"] = r["card_flags"] + ["single-product-brand"]
 
+# --- BRAND HIERARCHY: stamp COMPANY + SUB_BRAND from the brand registry (garuda-veda) ---
+# The registry is a per-BRAND fact learned ONCE (AI) and cached — normalization only LOOKS IT UP.
+#   company   = the owning parent (sunfeast -> ITC). Blank when genuinely unknown (small/local brands).
+#   sub_brand = the product LINE, matched from the brand's known lines against this product's name
+#               (sunfeast + "Dark Fantasy Choco Fills" -> "Dark Fantasy"). Blank is normal.
+# Additive metadata only — must never change matching.
+_REG_PATH = os.path.join(ROOT, "garuda-veda", "brand_registry.json")
+_REG = json.load(open(_REG_PATH)) if os.path.exists(_REG_PATH) else {}
+_n_co = _n_sb = 0
+for r in out:
+    b = (r.get("norm_brand") or "").strip().lower()
+    ent = _REG.get(b) or {}
+    r["company"] = ent.get("company", "") or ""
+    if r["company"]:
+        _n_co += 1
+    sb = ""
+    name_l = (r.get("name") or "").lower()
+    # longest matching sub-brand wins ("Kool Cafe" before "Kool")
+    for cand in sorted(ent.get("sub_brands", []), key=len, reverse=True):
+        if cand and cand.lower() in name_l:
+            sb = cand
+            break
+    r["sub_brand"] = sb
+    if sb:
+        _n_sb += 1
+print(f"brand hierarchy: company filled {_n_co}/{len(out)} · sub_brand filled {_n_sb}/{len(out)} "
+      f"(registry brands: {len(_REG)})")
+
 # card_flags list → clean string for output
 for r in out:
     r["card_flags"] = "|".join(r.get("card_flags") or [])
@@ -216,6 +244,7 @@ json.dump(out, open(json_path, "w"), indent=2, ensure_ascii=False)
 
 csv_path = os.path.join(OUT_DIR, "normalized.csv")
 cols = ["platform","source_id","name","norm_name","brand","norm_brand",
+        "company","sub_brand",                                   # ← brand hierarchy (from veda registry)
         "qty_ml_or_g","qty_unit","pack_count","is_multipack",
         "flavour","add_in","sugar","form",                       # ← the full ID card
         "card_confidence","card_flags","single_product_brand",   # ← #2/#3 confidence

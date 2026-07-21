@@ -1,0 +1,6300 @@
+{
+ "137 degrees": {
+  "company": "Simple Foods",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "1950 origins": {
+  "company": "Bengal Tea & Fabrics Limited",
+  "company_confidence": "high",
+  "company_evidence": "Business Standard/EquityBulls: 'Bengal Tea & Fabrics Limited launches 1950 Origins brand tea'; 1950origins.com confirms.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "24 mantra": {
+  "company": "Sresta Natural Bioproducts",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "24 mantra organic": {
+  "company": "Sresta Natural Bioproducts",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "2pm": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "3 roses": {
+  "company": "Hindustan Unilever",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "3 sisters": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "4700bc": {
+  "company": "Zee Maize",
+  "company_confidence": "low",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "7up": {
+  "company": "PepsiCo",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": [
+   "Nimbooz"
+  ]
+ },
+ "a2b": {
+  "company": "Adyar Ananda Bhavan",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "aadhaar": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "aadhyam": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "aadiras": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "aaree": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "aashirvaad": {
+  "company": "ITC",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Svasti"
+  ]
+ },
+ "aashirvaad svasti": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "aava": {
+  "company": "Sheelpe Enterprises Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "easyleadz.com/tracxn.com: Aava launched by Behram Mehta 2005, operates under Sheelpe Enterprises Private Limited, Ahmedabad",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "aazol": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "abbie's": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "absolut": {
+  "company": "Pernod Ricard",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "ace blend": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "act ii": {
+  "company": "ConAgra Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "activhippy": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "adrenaline rush": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "adukale": {
+  "company": "Sankethi Nutriments Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "Tracxn/IndiaMart: Adukale Foods is operated by Sankethi Nutriments Private Limited, Bengaluru; CEO Bharat Kaushik",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "ah-ssa": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "akshayakalpa": {
+  "company": "Akshayakalpa Farms & Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "akshayakalpa organic": {
+  "company": "Akshayakalpa Farms & Foods",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "akunka": {
+  "company": "Akunka Foods Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "akunkafoods.com: brand operated by Akunka Foods Private Limited",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "alepa farm": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "alo frut": {
+  "company": "Axiom Ayurveda Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "axiomayurveda.com is the brand's own product page; product listings describe Alo Frut as produced by Axiom Ayurveda Private Limited, Ambala",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "aloha!": {
+  "company": "Karmic Beverage Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "sayaloha.in / LinkedIn: Aloha is a registered trademark of Karmic Beverage Pvt. Ltd., Mumbai",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "alpenliebe": {
+  "company": "Perfetti Van Melle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Juicyfills",
+   "Juzt Jelly"
+  ]
+ },
+ "alpenliebe juzt jelly": {
+  "company": "Perfetti Van Melle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "alt co": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "alt co.": {
+  "company": "Alt Co",
+  "company_confidence": "low",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "amayu": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "american garden": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "amezo": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "amrita naturals": {
+  "company": "Amrita Naturals",
+  "company_confidence": "low",
+  "company_evidence": "amritanaturals.co.in: brand since 2009, no distinct parent-company legal name found (brand may be the company itself, unconfirmed)",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "amrove": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "amul": {
+  "company": "GCMMF",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Kool",
+   "Lite",
+   "Pro",
+   "Gold",
+   "Taaza"
+  ]
+ },
+ "amul kool": {
+  "company": "GCMMF",
+  "confidence": "high",
+  "sub_brands": [
+   "Kool Cafe"
+  ]
+ },
+ "amul kool cafe": {
+  "company": "GCMMF",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "amul lite": {
+  "company": "GCMMF",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "amul pro": {
+  "company": "GCMMF",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "amyra farms": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "anand": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "anand sweet": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "anand sweets": {
+  "company": "Anand Sweets and Savouries",
+  "company_confidence": "high",
+  "company_evidence": "anandsweets.in / indiamart: Anand Sweets And Savouries, Bengaluru, founded 1988 by Anand Dadu",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "ancient farmer": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "anjali gold": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "anjani chirawa wala": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "anothr": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "anveshan": {
+  "company": "Amaara Food and Wellness",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "appy fizz": {
+  "company": "Parle Agro",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "aqua mist": {
+  "company": "Eight Trees Ventures Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "Amazon.in product listing: packed by Eight Trees Ventures Private Limited, Bawana, Delhi",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "aquafina": {
+  "company": "PepsiCo",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "aroga foods": {
+  "company": "Aroga Foods",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "arokya": {
+  "company": "Hatsun Agro",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "aroma": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "arth": {
+  "company": "Emcure",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "artinci": {
+  "company": "Artinci Artisanal Foods Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "artinci.com + IndiaMART listing 'Artinci Artisanal Foods, Bengaluru'; founded by Aarti Laxman.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "artisanal": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "aruba": {
+  "company": "3 Sisters",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "asha": {
+  "company": "Asha Sweet Center",
+  "company_confidence": "low",
+  "company_evidence": "ashasweetcenter.com/zomato.com: Bangalore sweet/namkeen shop since 1951 selling thattai & baklava products matching product names, but link to packaged q-commerce SKUs not fully confirmed",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "atharva": {
+  "company": "Atharva Foods",
+  "company_confidence": "medium",
+  "company_evidence": "atharvafoods.com/foodwalas: Atharva Foods, Bangalore, makes cold pressed oils and flours; own-brand D2C company",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "atlantis": {
+  "company": "Vending Updates India Private Limited",
+  "company_confidence": "medium",
+  "company_evidence": "vendingupdates.com listing: Atlantis InstaCup products by Vending Updates India Pvt Ltd, Noida",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "atmosphere studio": {
+  "company": "Atmosphere Wellness",
+  "company_confidence": "medium",
+  "company_evidence": "atmospherestudio.in (site titled 'Atmosphere Wellness'): founded 2018 by Rebekah and Ariella, New Delhi",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "auora": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "avolt": {
+  "company": "Avolt Nutrition",
+  "company_confidence": "high",
+  "company_evidence": "avoltnutrition.com/tracxn.com: founded by Shashank Dhir, Mumbai; brand is its own company, launched India's first protein wafer bar Dec 2022",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "avt": {
+  "company": "AVT Natural Products / A.V. Thomas Group",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "avvatar": {
+  "company": "Zydus Wellness",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "ayuvya": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "b fizz": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "b natural": {
+  "company": "Dabur",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "bab louie & co.": {
+  "company": "Bab Louie India LLP",
+  "company_confidence": "high",
+  "company_evidence": "bablouie.com (brand's own site) + IndiaMART: 'Bab Louie India LLP, New Delhi' as the beverages-mixes company behind the brand",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bacardi": {
+  "company": "Bacardi Limited",
+  "confidence": "medium",
+  "sub_brands": [
+   "Mixr"
+  ]
+ },
+ "backbay": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bagicha by jay shree tea": {
+  "company": "Jay Shree Tea & Industries",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bagrry's": {
+  "company": "Bagrry's India",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "baidyanath": {
+  "company": "Shree Baidyanath Ayurved Bhawan",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "bakemate": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "balaji": {
+  "company": "Balaji Wafers",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": [
+   "Crunchem"
+  ]
+ },
+ "ballantines": {
+  "company": "Pernod Ricard",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bansiwala": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "barbican": {
+  "company": "Aujan Coca-Cola Beverages Company",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "barosi": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bartisans": {
+  "company": "Bartisans",
+  "company_confidence": "medium",
+  "company_evidence": "Whalesbook: Tilaknagar Industries invested ₹8 Cr in Bartisans; founded 2021 by Jovita & Jordan Mascarenhas, Mumbai — investor stake, not full ownership",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bayar's": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bayar's coffee": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "beanly": {
+  "company": "Beanly Beverages Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "indiamart.com: 'Beanly Beverages Private Limited' listed as service provider/seller of Beanly coffee and chocolate spread products, New Delhi",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bertolli": {
+  "company": "Deoleo",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "bevzilla": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "beyond snack": {
+  "company": "Beyond Snack",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "beyond water": {
+  "company": "Beyond Water",
+  "company_confidence": "medium",
+  "company_evidence": "insightssuccess.in/businessremedies.com: founded 2020 by Devang & Shachi Singhania, Kolkata; brand is its own company",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "big babool": {
+  "company": "Perfetti Van Melle",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "bikaji": {
+  "company": "Bikaji Foods International",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": [
+   "Nut Cracker"
+  ]
+ },
+ "bikano": {
+  "company": "Bikanervala Foods",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "bili hu coffees": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bindu": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bingo": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": [
+   "Mad Angles",
+   "Tedhe Medhe"
+  ]
+ },
+ "bingo mad angles": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "bingo tedhe medhe": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "bingo!": {
+  "company": "ITC",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Mad Angles",
+   "Tedhe Medhe"
+  ]
+ },
+ "bio nutrients pure diet": {
+  "company": "Bio Nutrients Pure Diet",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bisk farm": {
+  "company": "SAJ Food Products",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "biskfarm": {
+  "company": "SAJ Food Products",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": [
+   "Googly"
+  ]
+ },
+ "bisleri": {
+  "company": "Bisleri International",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Vedica",
+   "Pop",
+   "Limonata"
+  ]
+ },
+ "black & white": {
+  "company": "Diageo India",
+  "company_confidence": "high",
+  "company_evidence": "diageoindia.com press release: Diageo India introduces Black & White Ginger Ale; manufactured by Pushpam Food & Beverages Pvt Ltd, Pune",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "blendart": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bloody bubbly": {
+  "company": "ELXR Beverages",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "blue dragon": {
+  "company": "Associated British Foods",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "blue tea": {
+  "company": "Redplum",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "blue tokai": {
+  "company": "Blue Tokai Coffee Roasters",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "boba bhai": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bolt": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bombay 99": {
+  "company": "Parle Agro",
+  "company_confidence": "high",
+  "company_evidence": "parleagro.com brand page + Creative Boom/Logopedia: Bombay 99 is a Parle Agro brand launched 2021, from the makers of Bailley",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bombay banta": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bombucha": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "boohz": {
+  "company": "Booch Beverages",
+  "company_confidence": "medium",
+  "company_evidence": "Amazon listing: 'Booch Beverages Non-Alcoholic Beer' matches BOOHZ product (100% Buzz No-Hangover); boohz.com is the brand site.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "boomer": {
+  "company": "Perfetti Van Melle",
+  "confidence": "medium",
+  "sub_brands": [
+   "Krunch"
+  ]
+ },
+ "boost": {
+  "company": "Hindustan Unilever",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "borecha": {
+  "company": "Latambarcem Brewers",
+  "company_confidence": "high",
+  "company_evidence": "Same brand as 'Borécha' (accent variant) — Latambarcem Brewers, Goa",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "borges": {
+  "company": "Borges",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "borécha": {
+  "company": "Latambarcem Brewers",
+  "company_confidence": "high",
+  "company_evidence": "founderthesis.com/businessgoa.in: Borécha is part of Latambarcem Brewers (Goa), founded by Aditya Ishan Varshnei and Anish Varshnei, alongside Maka Di craft beer",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bounty": {
+  "company": "Mars, Incorporated",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "bournville": {
+  "company": "Mondelez",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "bournvita": {
+  "company": "Mondelez",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "bournvita biscuits": {
+  "company": "Mondelez",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "brb": {
+  "company": "Forbidden Foods Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "brbchips.com / Internshala / Tracxn: BRB Popped Chips is a brand of Forbidden Foods Private Limited, founded 2018 by Anuj Krishan, Tanmoy Mukherjee, Abhishek Agarwal, Apurva Anand",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bree matcha": {
+  "company": "Essenzaa Nutrition",
+  "company_confidence": "high",
+  "company_evidence": "mediainfoline/businessoffood: Bree Matcha launched by Sanya Malhotra in partnership with Essenzaa Nutrition (Dr. Kunal Shah, Siddharth Shah)",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "britannia": {
+  "company": "Britannia Industries",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Good Day",
+   "Little Hearts",
+   "Marie Gold",
+   "Bourbon",
+   "Tiger",
+   "NutriChoice",
+   "Milk Bikis",
+   "Treat",
+   "50-50"
+  ]
+ },
+ "britannia 5050": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": [
+   "Potazos"
+  ]
+ },
+ "britannia dairy": {
+  "company": "Britannia Industries",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": [
+   "Laughing Cow"
+  ]
+ },
+ "britannia good day": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": [
+   "Chunkies"
+  ]
+ },
+ "britannia good day chunkies": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "britannia laughing cow": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "britannia little hearts": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "britannia marie gold": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": [
+   "Vita Marie"
+  ]
+ },
+ "britannia milk bikis": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "britannia nice time": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "britannia nutrichoice": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "britannia pure magic": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": [
+   "Chocolush",
+   "Choco Stars"
+  ]
+ },
+ "britannia tiger krunch": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "britannia treat": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "britannia treat jim jam": {
+  "company": "Britannia Industries",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "briyas": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "brooke bond 3 roses": {
+  "company": "Hindustan Unilever",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "brooke bond red label": {
+  "company": "Hindustan Unilever",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "brooke bond taaza": {
+  "company": "Hindustan Unilever",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "brooke bond taj mahal": {
+  "company": "Hindustan Unilever",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "brooklane": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "bru": {
+  "company": "Hindustan Unilever",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Bru Gold",
+   "Bru Instant",
+   "Bru Green Label"
+  ]
+ },
+ "bru gold": {
+  "company": "Hindustan Unilever",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "bubz": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "budweiser": {
+  "company": "Anheuser-Busch InBev",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "butlers": {
+  "company": "Butlers Chocolates",
+  "company_confidence": "low",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "cadbury": {
+  "company": "Mondelez",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Dairy Milk",
+   "Silk",
+   "Bournville",
+   "5 Star",
+   "Perk",
+   "Gems",
+   "Choclairs",
+   "Fuse",
+   "Chocobakes",
+   "Temptations"
+  ]
+ },
+ "cadbury (imported)": {
+  "company": "Mondelez",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "cadbury 5 star": {
+  "company": "Mondelez",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "cadbury bournville": {
+  "company": "Mondelez",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "cadbury bournvita": {
+  "company": "Mondelez",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "cadbury choclairs": {
+  "company": "Mondelez",
+  "confidence": "high",
+  "sub_brands": [
+   "Choclairs Gold"
+  ]
+ },
+ "cadbury chocobakes": {
+  "company": "Mondelez",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "cadbury dairy milk": {
+  "company": "Mondelez",
+  "confidence": "high",
+  "sub_brands": [
+   "Silk",
+   "Milkinis"
+  ]
+ },
+ "cadbury dairy milk silk": {
+  "company": "Mondelez",
+  "confidence": "high",
+  "sub_brands": [
+   "Bubbly"
+  ]
+ },
+ "cadbury fuse": {
+  "company": "Mondelez",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "cadbury gems": {
+  "company": "Mondelez",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "cadbury perk": {
+  "company": "Mondelez",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "cadbury temptations": {
+  "company": "Mondelez",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "caffino": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "calibar": {
+  "company": "Discovery Nutrition",
+  "company_confidence": "high",
+  "company_evidence": "tracxn/calibar.in: CaliBar is a brand of Nutrition bars from the house of Discovery Nutrition, founded by Kapil, Yatin & Dhruv Dua",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "cambridge tea party": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "candiexotics": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "candyman": {
+  "company": "ITC",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "careus pharmaceuticals": {
+  "company": "Careus Pharmaceuticals",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "carra": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "catwalk": {
+  "company": "Catwalk Botanics Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "catwalkbotanics.com is the brand's own site; product listing states manufacturer as Catwalk Botanics Private Limited",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "cavendish & harvey": {
+  "company": "Cavendish & Harvey Sweets GmbH",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "cavin's": {
+  "company": "Cavinkare",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "center fresh": {
+  "company": "Perfetti Van Melle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "centrum": {
+  "company": "Haleon",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "chaayos": {
+  "company": "Sunshine Teahouse (Chaayos)",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "chacha chaudhary": {
+  "company": "Shree Girraj Food Products",
+  "company_confidence": "high",
+  "company_evidence": "chachanamkeen.com about-us: Chacha Chaudhary Namkeen is a brand under Shree Girraj Food Products, Hathras UP, est. 1995",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "chai point": {
+  "company": "Chai Point",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "chaknow": {
+  "company": "Anand Sweets and Savouries",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "chandan": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "charliee": {
+  "company": "Charliee",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "chayam tea": {
+  "company": "DarshanAnand Holdings Pvt. Ltd.",
+  "company_confidence": "high",
+  "company_evidence": "tracxn/yourstory: Chayam Tea's legal name is DarshanAnand Holdings Pvt. Ltd., Kolkata, founded 2018 by Aditya Agarwal",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "cheetos": {
+  "company": "PepsiCo",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "chekko": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "chheda's": {
+  "company": "Chheda Specialities Foods",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "ching's secret": {
+  "company": "Capital Foods (Tata Consumer Products)",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "chitale": {
+  "company": "Chitale Bandhu Mithaiwale",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "chitale bandhu": {
+  "company": "Chitale Bandhu Mithaiwale",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "choc coin": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "chokhi dhani": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "choki choki": {
+  "company": "Perfetti Van Melle",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "choko la": {
+  "company": "Cosmic Kitchen",
+  "company_confidence": "high",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "christopher": {
+  "company": "Ozori Industries Pvt. Ltd.",
+  "company_confidence": "medium",
+  "company_evidence": "christophercocoa.com / search result: Christopher Cocoa manufactured by Ozori Industries Pvt. Ltd., Pune",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "christopher cocoa": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "chupa chups": {
+  "company": "Perfetti Van Melle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "cipla prolyte": {
+  "company": "Cipla",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "clear": {
+  "company": "Energy Beverages",
+  "company_confidence": "high",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "coca-cola": {
+  "company": "Coca-Cola",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "coco charge": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "coco soul": {
+  "company": "Marico",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "cocon": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "cocosutra": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "coffeeza": {
+  "company": "Coffeeza",
+  "company_confidence": "medium",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "cofsils": {
+  "company": "Cipla Health",
+  "company_confidence": "high",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "colgate": {
+  "company": "Colgate-Palmolive",
+  "confidence": "high",
+  "sub_brands": [
+   "MaxFresh",
+   "Total",
+   "Sensitive",
+   "Vedshakti"
+  ]
+ },
+ "colombian brew": {
+  "company": "Ozori Industries",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "colombian brew coffee": {
+  "company": "Ozori Industries",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "complan": {
+  "company": "Zydus Wellness",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "conscious food": {
+  "company": "Conscious Food",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "continental": {
+  "company": "CCL Products",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": [
+   "Malgudi",
+   "Speciale"
+  ]
+ },
+ "cookieman": {
+  "company": "Australian Foods (India)",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "coolberg": {
+  "company": "Ghodawat Consumer",
+  "company_confidence": "high",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "cornitos": {
+  "company": "Greendot Health Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Pop n Crunch"
+  ]
+ },
+ "cornitos pop n crunch": {
+  "company": "Greendot Health Foods",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "corona": {
+  "company": "AB InBev",
+  "confidence": "medium",
+  "sub_brands": [
+   "Cero"
+  ]
+ },
+ "cothas": {
+  "company": "Cothas Coffee",
+  "company_confidence": "medium",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "cotton candy station": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "country bean": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "country delight": {
+  "company": "Country Delight",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "cravely": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "crax": {
+  "company": "DFM Foods",
+  "company_confidence": "medium",
+  "company_source": "web",
+  "confidence": "medium",
+  "sub_brands": [
+   "Fritts",
+   "Curls"
+  ]
+ },
+ "cremeitalia": {
+  "company": "Cremeitalia",
+  "company_confidence": "medium",
+  "company_evidence": "Tracxn: founded 2018 by Rajas Dhote & Prateek Mittal, Mumbai; IndiaMART lists manufacturer as 'M D Food Product Private Limited' under Cremeitalia brand.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "cremica": {
+  "company": "Cremica Food Industries",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "curio lifestyle": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "d'lecta": {
+  "company": "Zydus Wellness",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "daadi's": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "dabur": {
+  "company": "Dabur India",
+  "confidence": "high",
+  "sub_brands": [
+   "Real",
+   "Hommade",
+   "Glucoplus-C"
+  ]
+ },
+ "dabur glucoplus-c": {
+  "company": "Dabur India",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "dabur hommade": {
+  "company": "Dabur India",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "dabur otc": {
+  "company": "Dabur India",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": [
+   "Glucoplus-C"
+  ]
+ },
+ "daily good": {
+  "company": "Zepto",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "dalda": {
+  "company": "Bunge India",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "danaram": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "dancing cow": {
+  "company": "Dancing Cow",
+  "company_confidence": "medium",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "darkins chocolates": {
+  "company": "Liz Chocotarian",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "davidoff": {
+  "company": "JDE Peet's",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": [
+   "Rich Aroma"
+  ]
+ },
+ "dead honest": {
+  "company": "Dead Honest",
+  "company_confidence": "low",
+  "company_evidence": "deadhonest.co — D2C brand, 'India's First Fermented Probiotic Beverage'; no distinct parent company name found beyond the brand itself, so left low confidence per instructions.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "del monte": {
+  "company": "Del Monte Foods / FieldFresh Foods",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "del monte premium oils": {
+  "company": "Del Monte Foods / FieldFresh Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "delci": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "delfi": {
+  "company": "Delfi Limited",
+  "company_confidence": "high",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "delicious": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "delulu": {
+  "company": "Ishots Beverages",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "deseo": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "desi farms": {
+  "company": "SNA Milk & Milk Products",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "desi farms ghee": {
+  "company": "SNA Milk & Milk Products",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "desire": {
+  "company": "Desire Foods",
+  "company_confidence": "medium",
+  "company_evidence": "Flipkart listings: 'Desire Foods Pop Corn Kernels'; brand tagline 'Serving Good Food For Your Healthy Life'",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "dhara": {
+  "company": "Adani Wilmar",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "dht": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "diablo": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "didier & frank": {
+  "company": "Didier & Frank Chocolate",
+  "company_confidence": "medium",
+  "company_evidence": "didierandfrank.com — founded 2016 by Laukik Bothara, Pune; brand is its own company, no separate parent found.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "disano": {
+  "company": "Reliance Retail",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "dlecta": {
+  "company": "Schreiber Dynamix Dairies",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "dmb sweets": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "dobra": {
+  "company": "Dobra",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "doki": {
+  "company": "Doki Foods",
+  "company_confidence": "medium",
+  "company_evidence": "dokifoods.com — Internet-first D2C brand founded 2022 by Bharat Dhody and Bharat Kaushish; brand and company are effectively the same (Doki Foods).",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "dollin": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "doppio by korebi coffee": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "doritos": {
+  "company": "PepsiCo",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "doublemint": {
+  "company": "Mars Wrigley",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "dr cubes": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "dr pepper": {
+  "company": "Keurig Dr Pepper",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "dr. cubes": {
+  "company": "Dr. Cubes",
+  "company_confidence": "medium",
+  "company_evidence": "yourstory.com/tracxn: Dr Cubes is itself the operating company (Shark Tank India S2); no separate parent entity name confirmed",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "dras ice": {
+  "company": "Dras Ice",
+  "company_confidence": "medium",
+  "company_evidence": "tracxn/primeinsights: Dras Ice is itself the company, founded 2021 by Abhinav Duggal, Ayush Agarwal, Shashank Singhal; no separate parent found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "drix better soda": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "dukes": {
+  "company": "Ravi Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": [
+   "Waffy"
+  ]
+ },
+ "dukes waffy": {
+  "company": "Ravi Foods",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "e.wedel": {
+  "company": "LOTTE",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "early foods": {
+  "company": "Early Foods",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "eat anytime": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "eat better co": {
+  "company": "Eat Better Ventures",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "eat5": {
+  "company": "Khepri Enterprises Private Limited",
+  "company_confidence": "medium",
+  "company_evidence": "eat5foods.com / search: Eat5 operated by Khepri Enterprises Private Limited, Manesar, Gurugram",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "elite": {
+  "company": "Elite Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "emami": {
+  "company": "Emami",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "emami healthy & tasty": {
+  "company": "Emami",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "energy max": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "enerzal": {
+  "company": "Heinz India",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "ensure": {
+  "company": "Abbott",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "epigamia": {
+  "company": "Danone",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "estuary": {
+  "company": "Diageo",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "evervess": {
+  "company": "PepsiCo",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "evian": {
+  "company": "Danone",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "fabelle": {
+  "company": "ITC",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "fanta": {
+  "company": "Coca-Cola",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "farmley": {
+  "company": "Farmley",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "farmlite": {
+  "company": "ITC",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "fast&up": {
+  "company": "Fast&Up",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": [
+   "Reload"
+  ]
+ },
+ "fidelo": {
+  "company": "Fidelo Farms Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "fidelo.in / indiamart: Fidelo Farms Private Limited, Jaipur, Rajasthan",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "figaro": {
+  "company": "Deoleo",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "fiona": {
+  "company": "KTV Health Food",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "fitelo": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "flaveo": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "flavours of calicut": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "flurys": {
+  "company": "Flury's",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "fortune": {
+  "company": "Adani Wilmar",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Xpert",
+   "Pehli Dhar"
+  ]
+ },
+ "fortune pehli dhar": {
+  "company": "Adani Wilmar",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "fortune xpert": {
+  "company": "Adani Wilmar",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "freedom": {
+  "company": "Gemini Edibles & Fats (3F Oil)",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "fresh brew co.": {
+  "company": "Greenbuild Enertech Private Limited",
+  "company_confidence": "medium",
+  "company_evidence": "Tracxn/search: Fresh Brew Co. associated with Greenbuild Enertech Pvt Ltd, Delhi, founded 2015 by Rohan & Karan Tibrawalla; freshbrewco.in",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "fresh ice": {
+  "company": "Spwave Pvt Ltd",
+  "company_confidence": "medium",
+  "company_evidence": "Swiggy Instamart listing info: 'seller of Fresh Ice Icelings Cubes is Spwave Pvt Ltd, based in Bangalore' (distinct from unrelated Mumbai company Icelings which shares the word 'Icelings')",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "freshbury": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "freshinthebox": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "freshleaf": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "freshmill oils": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "from granny": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "frooti": {
+  "company": "Parle Agro",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "fruits and vegetables": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "fruittella": {
+  "company": "Perfetti Van Melle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "fuell": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "fun flips": {
+  "company": "JK Foods",
+  "company_confidence": "high",
+  "company_evidence": "Tribune India: 'Fun Flips by JK Foods' — brand acquired by JK Group's food business JK Foods.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "funpops": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "fusen": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "galaxy": {
+  "company": "Mars",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "garden": {
+  "company": "CavinKare",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "garh ganga farmers": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "gatorade": {
+  "company": "PepsiCo",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "gem's gold": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "gemini": {
+  "company": "Gemini Edibles & Fats",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "getkrrackin": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "gimi gimi": {
+  "company": "Gimi Michi",
+  "company_confidence": "medium",
+  "company_evidence": "gimimichi.com / Business Standard: IIM-A founded Korean ramen FMCG startup 'Gimi Michi' (brand appears as Gimi Gimi/Gimi Michi on listings, same product line)",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "girnar": {
+  "company": "Girnar Foods & Beverages",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "gits": {
+  "company": "Gits Food Products",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "glenburn": {
+  "company": "Glenburn Tea",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "glucon-d": {
+  "company": "Zydus Wellness",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "glucose-d": {
+  "company": "Dabur India Limited",
+  "company_confidence": "medium",
+  "company_evidence": "dabur.com 'Dabur Glucose D & Glucoplus C'; product line matches sample 'Glucose-D Energy Drink Mix' though exact packaging naming could not be double-confirmed against listing images.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "go": {
+  "company": "Vadilal (Go Cheese)",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "go cheese": {
+  "company": "Parag Milk Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "go desi": {
+  "company": "Go Desi",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "go fresho": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "godrej jersey": {
+  "company": "Godrej Agrovet",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "gold winner": {
+  "company": "Gemini Edibles & Fats",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "good monk": {
+  "company": "Good Monk",
+  "company_confidence": "medium",
+  "company_evidence": "goodmonk.in: 'As Seen on Shark Tank India'; brand operates as its own company, no distinct parent found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "gordon's": {
+  "company": "Diageo",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "gowardhan": {
+  "company": "Parag Milk Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "grabenord": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "gramin bytes": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "gramiyaa": {
+  "company": "Trichi Kaveri Foods Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "30stades.com/thebetterindia.com: Gramiyaa founded by Sibi Manivannan et al, manufactured & marketed by Trichi Kaveri Foods Pvt Ltd, Bengaluru",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "granamma": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "grb": {
+  "company": "GRB Dairy Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "grb sweets": {
+  "company": "GRB Dairy Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "green gainz": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "green protein": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "greenbrrew": {
+  "company": "Shri Vinayak Services",
+  "company_confidence": "medium",
+  "company_evidence": "greenbrrew.com about-us / indiamart: Greenbrrew manufactured by Shri Vinayak Services, New Delhi, founder Lokesh Gupta",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "grenzo": {
+  "company": "Noblex Creation Pvt Ltd",
+  "company_confidence": "medium",
+  "company_evidence": "grenzo.in/Amazon listing: manufacturer Noblex Creation Pvt Ltd, New Delhi",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "gritzo": {
+  "company": "HealthKart",
+  "confidence": "high",
+  "sub_brands": [
+   "SuperMilk"
+  ]
+ },
+ "gubgub": {
+  "company": "Gub Gub Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "getdistributors.com listing: 'Gub Gub Pvt Ltd'; gubgub.in: founded by two mothers, own D2C kids-snack brand",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "gud gum": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "gulab": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "gulabs": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "gunsberg": {
+  "company": "Libation Crafts Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "yourstory.com: Gunsberg is 'associated with Libation Crafts Private Limited', founded by Sarthak Aggarwal & Abhishek Bajaj, Chandigarh",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "guppy mom's": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "guruji": {
+  "company": "Guruji Thandaiwala Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "gurujithandai.com/getdistributors.com: Guruji Thandaiwala Pvt. Ltd., Kolkata, est. 1965/1992 as pvt ltd",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "gynesutra": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "habanero": {
+  "company": "Habanero Foods International Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "openpr.com/habanero.in: Habanero Foods International Pvt Ltd, Bengaluru, launched Nachos line Dec 2025",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "haki": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "haldiram's": {
+  "company": "Haldiram's",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "haldiram's nagpur": {
+  "company": "Haldiram's",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "hamdard": {
+  "company": "Hamdard Laboratories",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Rooh Afza"
+  ]
+ },
+ "hanuta": {
+  "company": "Ferrero",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "happilo": {
+  "company": "Happilo",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "happydent": {
+  "company": "Perfetti Van Melle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Wave"
+  ]
+ },
+ "haribo": {
+  "company": "Haribo",
+  "confidence": "high",
+  "sub_brands": [
+   "Goldbears",
+   "Chamallows"
+  ]
+ },
+ "haribol": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "hartbeat": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "hatsun": {
+  "company": "Hatsun Agro Product",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Arun Ice Cream",
+   "Arokya"
+  ]
+ },
+ "hayyan": {
+  "company": "Ayyan & Co",
+  "company_confidence": "high",
+  "company_evidence": "indiamart/amazon: HAYYAN products sold under Ayyan & Co, Tiruppur/Coimbatore, farmer-based oil producer",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "hb bakers choice": {
+  "company": "Om Hari Om Bakery",
+  "company_confidence": "medium",
+  "company_evidence": "Search result stated 'HB Bakers Choice is a sub-brand of Om Hari Om Bakery'; own site hbbakerschoice.com exists but ownership line came from a secondary search summary, not directly verified on offici",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "headshot": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "health fields": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "health on plants": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "heapwell superfoods": {
+  "company": "Heapwell Superfoods",
+  "company_confidence": "medium",
+  "company_evidence": "heapwell.in about page: family-owned brand founded by Utkarsh and Ninad Pednekar; brand is its own company, no separate parent found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "heeralal's": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "heineken": {
+  "company": "Heineken N.V.",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "hell energy": {
+  "company": "Hell Energy",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "hell energy drink": {
+  "company": "Hell Energy",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "hello tempayy": {
+  "company": "Vegolution India",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "herbolina": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "heritage": {
+  "company": "Heritage Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "hershey's": {
+  "company": "The Hershey Company",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Kisses"
+  ]
+ },
+ "hesthetic": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "hexhive soul food": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "hichkie": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "hide & seek": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "hide & seek milano": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "himalayan": {
+  "company": "Tata Consumer Products",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "himalayan elevation": {
+  "company": "Tata Consumer Products",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "himalayan natives": {
+  "company": "Khanal Foods",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "hitkary": {
+  "company": "Hitkary Pharmacy",
+  "company_confidence": "high",
+  "company_evidence": "tracxn.com/hitkary.in: Hitkary founded 2009 by Nitin Malhotra & S S Malhotra, entity Hitkary Pharmacy (India) Pvt Ltd, Delhi",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "home blend": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "hommade": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "honitus": {
+  "company": "Dabur",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "horlicks": {
+  "company": "HUL",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Classic Malt",
+   "Women's Plus",
+   "Junior"
+  ]
+ },
+ "house of veda": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "huckleberry’s": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "hullo": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "hydro 365": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "hyvita tea": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "ice breakers": {
+  "company": "Mondelez",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "ice port": {
+  "company": "Iceport LLP",
+  "company_confidence": "high",
+  "company_evidence": "iceport.in + IndiaMART: 'Iceport LLP, Bengaluru' — cold drink and bar accessories manufacturer",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "icy basil": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "id": {
+  "company": "ID Fresh Food",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "id fresh": {
+  "company": "ID Fresh Food",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "idhayam": {
+  "company": "Idhayam Aachi Group",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "impact": {
+  "company": "Perfetti Van Melle",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "impact mint": {
+  "company": "Perfetti Van Melle",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "impact water": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "impulse coffees": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "indic wisdom": {
+  "company": "Indic Wisdom",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "indicow": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "indicwisdom": {
+  "company": "Indic Wisdom",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "indomie": {
+  "company": "Indofood",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "iyengar's bakery": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "jabsons": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "jacob's creek": {
+  "company": "Pernod Ricard",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "jade forest": {
+  "company": "Jade Forest",
+  "company_confidence": "medium",
+  "company_evidence": "jadeforest.in / Restaurant India: launched 2019 by Shuchir Suri and Punweet Singh; no parent company found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "jaggic": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "jam o'jam": {
+  "company": "ITC",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "jameson": {
+  "company": "Pernod Ricard",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "japanese choice": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "jeram's": {
+  "company": "Sunbeam Mercantile Ventures Pvt Ltd",
+  "company_confidence": "medium",
+  "company_evidence": "sunbeamventures.in — 'imported and distributed by Sunbeam Mercantile Ventures Pvt Ltd, India'; product itself made in Malaysia (brand owner overseas not identified).",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "jharna": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "jimmy's": {
+  "company": "Radiohead Brands",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "jivika": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "jivo": {
+  "company": "Jivo Wellness",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "johnnie walker luxe blended water": {
+  "company": "Diageo",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "jolochip": {
+  "company": "Jolochip Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "Tracxn/Tofler: Jolochip Private Limited, Gurugram, founded 2018 by Nitin Kumar and Kajal Sisodia; own D2C brand",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "junior horlicks": {
+  "company": "HUL",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "just organik": {
+  "company": "Treta Agro Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "justorganik.com / Tracxn: Just Organik owned by Treta Agro Pvt Ltd, Uttarakhand, founded by Pankaj Agarwal",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "jvapa": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kab's jackpot": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kalour": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kapiva": {
+  "company": "Kapiva Ayurveda",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "kapiva ayurveda": {
+  "company": "Kapiva Ayurveda",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "kappo": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "karachi bakery": {
+  "company": "Karachi Bakery",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kari kari": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "karikku": {
+  "company": "Agricoles Naturel Foods",
+  "company_confidence": "medium",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kasika": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kazima": {
+  "company": "Kazima Aromatics",
+  "company_confidence": "medium",
+  "company_evidence": "kazima.in about page: Kazima Aromatics, New Delhi, manufacturer of olive oil, essential oils and cosmetics",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kents coffee": {
+  "company": "Kents Coffee",
+  "company_confidence": "medium",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kesar": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kettle studio": {
+  "company": "Excelus Brands LLP",
+  "company_confidence": "medium",
+  "company_evidence": "Tracxn: Kettle Studio founded 2016 by Tushar Parekh, Mumbai, associated with Excelus Brands LLP as operating entity",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "keya": {
+  "company": "Keya Foods International",
+  "company_confidence": "medium",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "khari foods": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kilobeaters": {
+  "company": "Kilobeaters",
+  "company_confidence": "medium",
+  "company_evidence": "kilobeaters.com: Pune-based diabetic/keto food company, brand is its own company, no separate parent found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kinder": {
+  "company": "Ferrero",
+  "confidence": "high",
+  "sub_brands": [
+   "Bueno",
+   "Joy",
+   "Schoko Bons",
+   "Surprise"
+  ]
+ },
+ "kinder joy": {
+  "company": "Ferrero",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "kings coffee": {
+  "company": "Kings Coffee",
+  "company_confidence": "medium",
+  "company_evidence": "yourstory.com/kingscoffeeindia.co.in: founded 2017 by Abhishek Khurana, New Delhi; brand is its own company",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kinley": {
+  "company": "Coca-Cola",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "kit-kat": {
+  "company": "Nestle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Pops",
+   "Delights"
+  ]
+ },
+ "kitkat": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": [
+   "Pops",
+   "Delights"
+  ]
+ },
+ "kitkat delights": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "kitoko": {
+  "company": "Hemcha Food International LLP",
+  "company_confidence": "high",
+  "company_evidence": "kitoko.in / tradeindia: Kitoko brand manufactured by Hemcha Food International LLP, Rajkot, est. 2022",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "klean nutrition": {
+  "company": "Ayurveda House Private Limited",
+  "company_confidence": "low",
+  "company_evidence": "kleanutrition.com / search: brand appears associated with Ayurveda House Private Limited based on testimonials, not fully confirmed",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "klf": {
+  "company": "KLF Nirmal Industries",
+  "confidence": "medium",
+  "sub_brands": [
+   "Coconad",
+   "Nirmal",
+   "Tilnad"
+  ]
+ },
+ "klf coconad": {
+  "company": "KLF Nirmal Industries",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "klf nirmal": {
+  "company": "KLF Nirmal Industries",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "knorr": {
+  "company": "Unilever",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "kodai": {
+  "company": "Kodai Dairy Products",
+  "company_confidence": "medium",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "koka": {
+  "company": "Sin Ghee Huat / Koka Noodles Pte Ltd",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "koodi tea": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kopiko": {
+  "company": "Mayora Indah",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "krishi cress": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "krishna's herbal & ayurveda": {
+  "company": "Krishna's Herbal & Ayurveda",
+  "company_confidence": "low",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kroff": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kultur'd": {
+  "company": "Kultur'd",
+  "company_confidence": "medium",
+  "company_evidence": "kulturd.co about page: founded 2020 by Siddhi, Jaipur-based microfermentry; brand is its own company",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kumbayah kombucha": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "kurkure": {
+  "company": "PepsiCo",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Masala Munch",
+   "Puffcorn"
+  ]
+ },
+ "la bonte": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "lal": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "lal sweets": {
+  "company": "Lal Sweets",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "lavazza": {
+  "company": "Lavazza Group",
+  "confidence": "high",
+  "sub_brands": [
+   "Crema E Gusto",
+   "Qualita Oro",
+   "Il Mattino"
+  ]
+ },
+ "lay's": {
+  "company": "PepsiCo",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "lehar": {
+  "company": "PepsiCo",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "leonardo": {
+  "company": "Cargill Foods",
+  "company_confidence": "high",
+  "company_evidence": "newhope.com/marwar.com: Leonardo Olive Oil launched by Dalmia Continental in 2003, acquired by Cargill Foods in Nov 2015",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "let's try": {
+  "company": "Earth Crust Company",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "levista": {
+  "company": "Narasus Coffee Company",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "li'l sprouts": {
+  "company": "Li'l Sprouts",
+  "company_confidence": "high",
+  "company_evidence": "thelilsprouts.in About Us: Li'l Sprouts is the D2C baby-food company itself, no separate parent found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "light up": {
+  "company": "Light Up Lifestyle Pvt Ltd",
+  "company_confidence": "medium",
+  "company_evidence": "Amazon product label: marketed by Light Up Lifestyle Pvt Ltd, New Delhi; manufactured by Budwhite Teas Private Limited",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "limca": {
+  "company": "Coca-Cola",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "lindt": {
+  "company": "Lindt & Sprüngli",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Excellence",
+   "Lindor"
+  ]
+ },
+ "lindt excellence": {
+  "company": "Lindt & Sprungli",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "lindt lindor": {
+  "company": "Lindt & Sprüngli",
+  "confidence": "high",
+  "sub_brands": [
+   "Lindor",
+   "Excellence"
+  ]
+ },
+ "lion": {
+  "company": "Lion Dates Impex",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "lipton": {
+  "company": "Unilever",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Ice Tea",
+   "Yellow Label"
+  ]
+ },
+ "liquid iv": {
+  "company": "Unilever",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": [
+   "Hydration Multiplier",
+   "Energy Multiplier"
+  ]
+ },
+ "listerine": {
+  "company": "Kenvue",
+  "confidence": "high",
+  "sub_brands": [
+   "Total Care"
+  ]
+ },
+ "little joys": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "lluvia": {
+  "company": "Snowfall Agro Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "lluviatea.com/tracxn: Lluvia Tea's parent company is Snowfall Agro Pvt Ltd, Guwahati, founded 2020",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "lmb": {
+  "company": "Laxmi Misthan Bhandar",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "lo foods": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "lo! foods": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "loacker": {
+  "company": "Loacker",
+  "confidence": "high",
+  "sub_brands": [
+   "Quadratini"
+  ]
+ },
+ "local all natural soda": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "local ferment co.": {
+  "company": "Local Ferment Co.",
+  "company_confidence": "medium",
+  "company_evidence": "localfermentco.in/tracxn.com: founder-led brewery founded by Akash Devaraju, Bangalore; brand is its own company",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "lotte": {
+  "company": "Lotte Corporation",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Pepero",
+   "Toppo",
+   "Koala's March"
+  ]
+ },
+ "lotte pepero": {
+  "company": "Lotte Corporation",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "lotte toppo": {
+  "company": "Lotte Corporation",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "lotus biscoff": {
+  "company": "Lotus Bakeries",
+  "confidence": "high",
+  "sub_brands": [
+   "Biscoff & Go"
+  ]
+ },
+ "lotus-s imported": {
+  "company": "Lotus Bakeries",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "loyka": {
+  "company": "August Assortments Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "loyka.co / product listings: Loyka operated by August Assortments Pvt. Ltd.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "maaza": {
+  "company": "Coca-Cola",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "maddox": {
+  "company": "Rama Vision",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "maggi": {
+  "company": "Nestle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Nutri-licious",
+   "Cuppa Noodles",
+   "Hot Heads"
+  ]
+ },
+ "maggi atta": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "maggi chicken": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "maggi cuppa": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "maggi nutrilicious": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "maggi special": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "maggi spicy": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "maggi veggie masala": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "magic pops": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "maharishi ayurveda": {
+  "company": "Maharishi Ayurveda Products",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "maiva": {
+  "company": "Armaara Innoventures Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "news report (webindia123.com): Maiva Fresh manufactured by Armaara Innoventures Pvt Ltd, Thane, Mumbai",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "maiva fresh": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "maiva pro": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "malaki": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "malkist": {
+  "company": "Mayora Indah",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "mama beans": {
+  "company": "Berko Trading",
+  "company_confidence": "medium",
+  "company_evidence": "mamabeanscoffee.in about-us: Mama Beans Coffee is a subsidiary of Berko Trading",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "manam chocolate": {
+  "company": "Distinct Origins",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "manna": {
+  "company": "Southern Health Foods",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "maraca": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "mars": {
+  "company": "Mars Incorporated",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "marvel": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "masterchow": {
+  "company": "MasterChow",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "mathas coffee": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "max care": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "max protein": {
+  "company": "RiteBite",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "may & co.": {
+  "company": "May & Co.",
+  "company_confidence": "medium",
+  "company_evidence": "mayandco.in: founded by Mayank Mohindra, New Delhi; brand is its own company",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "mcvitie's": {
+  "company": "Pladis",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Digestive",
+   "Hobnobs",
+   "Tasties"
+  ]
+ },
+ "mcvities": {
+  "company": "Pladis",
+  "confidence": "high",
+  "sub_brands": [
+   "Digestive",
+   "Hobnobs",
+   "Tasties"
+  ]
+ },
+ "meiji": {
+  "company": "Meiji Holdings",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": [
+   "Yan Yan",
+   "Hello Panda"
+  ]
+ },
+ "meiji hello panda": {
+  "company": "Meiji Holdings",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "melted joy": {
+  "company": "Melted Joy",
+  "company_confidence": "high",
+  "company_evidence": "meltedjoy.com/theblunttimes.in: founded Aug 2025 by Nayanava De, India's 'portion-first' chocolate brand, own D2C company",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "mentos": {
+  "company": "Perfetti Van Melle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Pure Fresh"
+  ]
+ },
+ "mevano": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "mezame": {
+  "company": "Shri Dadudayal Beverages",
+  "company_confidence": "high",
+  "company_evidence": "yourstory/mezame.in: Mezame's legal name is Shri Dadudayal Beverages, Bangalore, founded 2024 by Anushka & Shubham Bansal",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "milaf cola": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "milking": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "milky mist": {
+  "company": "Milky Mist Dairy Food",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "milkybar": {
+  "company": "Nestle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "millet bisco": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "milo": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": [
+   "Activ-Go"
+  ]
+ },
+ "minute maid": {
+  "company": "Coca-Cola",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Pulpy Orange"
+  ]
+ },
+ "mirinda": {
+  "company": "PepsiCo",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "moccona": {
+  "company": "Jacobs Douwe Egberts",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": [
+   "Espresso Style",
+   "Indulgence"
+  ]
+ },
+ "modern": {
+  "company": "Britannia",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "modern kitchen": {
+  "company": "Modern Kitchen",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "modern kitchens": {
+  "company": "Ace Foods Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "acefoodspl.com + foodwalas.com: Modern Kitchens (Mangalore) is manufactured/owned by Ace Foods Pvt Ltd, est. 1984",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "mogu mogu": {
+  "company": "Sappe",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "moi soi": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "mojoco": {
+  "company": "Kashish Solutions Private Limited",
+  "company_confidence": "medium",
+  "company_evidence": "indiamart listing: Mojoco Coconut Water offered by Kashish Solutions Private Limited",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "momsmade": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "monin": {
+  "company": "Monin",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "monkey bar": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "monster": {
+  "company": "Monster Beverage Corporation",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": [
+   "Monster Ultra",
+   "Java Monster"
+  ]
+ },
+ "mooz": {
+  "company": "Mooz Formaggio",
+  "company_confidence": "medium",
+  "company_evidence": "moozformaggio.in — tofu/cheese brand, Faridabad-based, internet-first (brand appears to be its own company)",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "mooz formaggio": {
+  "company": "Mooz Formaggio",
+  "company_confidence": "medium",
+  "company_evidence": "moozformaggio.in official site; brand is its own company, HQ Faridabad",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "morbagh": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "morde": {
+  "company": "Morde Foods",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "morinaga": {
+  "company": "Morinaga & Co.",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "morning fresh": {
+  "company": "Sericare",
+  "company_confidence": "medium",
+  "company_evidence": "homegrown.co.in / entrepreneur.com: 'Morning Fresh is a subsidiary of Sericare'; one source also says 'manufactured by Healthline Pvt. Ltd.' — two different names surfaced, not fully reconciled.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "mossant": {
+  "company": "Mossant",
+  "company_confidence": "medium",
+  "company_evidence": "mossant.in/lbb.in: founded 2019 by Shishir Sathyan & Adithya Kidambi, Bengaluru; brand is its own company",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "mossant fermentary": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "mother dairy": {
+  "company": "Mother Dairy",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Safal",
+   "Dhara"
+  ]
+ },
+ "mountain dew": {
+  "company": "PepsiCo",
+  "confidence": "high",
+  "sub_brands": [
+   "Mountain Dew Blue Shock",
+   "Mountain Dew Black",
+   "Mountain Dew Ice"
+  ]
+ },
+ "movenpick": {
+  "company": "Nestle",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "mr beast": {
+  "company": "Feastables",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "mr. gold": {
+  "company": "Gemini Edibles & Fats India",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "mr. merchant": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "mr.gold": {
+  "company": "Gemini Edibles & Fats India",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "mtr": {
+  "company": "MTR Foods (Orkla)",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "munch": {
+  "company": "Nestle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Munch Max"
+  ]
+ },
+ "munch max": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "muscleblaze": {
+  "company": "Zydus Wellness",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": [
+   "WrathX"
+  ]
+ },
+ "mustapure": {
+  "company": "Gulati Oils",
+  "company_confidence": "high",
+  "company_evidence": "mustapure.com about-us: MustaPure is a flagship brand of Gulati Oils (India) Pvt. Limited, founded 1988, Jammu",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "namhya": {
+  "company": "Namhya Foods",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "nandini": {
+  "company": "Karnataka Milk Federation (KMF)",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Nandini Goodlife"
+  ]
+ },
+ "nandini goodlife": {
+  "company": "Karnataka Milk Federation (KMF)",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "napuor": {
+  "company": "Napuor",
+  "company_confidence": "low",
+  "company_evidence": "napuororganic.com: founded 2015 by Archana; brand appears to be its own entity 'napuor', legal company name not confirmed",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "narad-g": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "narasu's": {
+  "company": "Narasu's Coffee Company",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "naselin": {
+  "company": "Cipla Health Limited",
+  "company_confidence": "high",
+  "company_evidence": "ciplahealth.in / press releases: Naselin and Prolyte ORS are both listed as brands in Cipla Health Limited's portfolio",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "natch": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "native": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "native again heritage": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "native origin": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "natural 9": {
+  "company": "Sri Venkatarama Oil Industries Limited",
+  "company_confidence": "high",
+  "company_evidence": "svrgaia.com: Natural 9 Rice Bran Oil made by Sri Venkatarama Oil Industries Limited, Samalkot, Andhra Pradesh",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "natural tattva": {
+  "company": "Mehrotra Consumer Products Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "Tracxn: Organic Tattva/Natural Tattva associated with Mehrotra Consumer Products Private Limited",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "naturally yours": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nature fresh": {
+  "company": "Gemini Edibles & Fats India",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "nature valley": {
+  "company": "General Mills",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nature's trunk": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "natureland organics": {
+  "company": "Natureland Organic Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "natureway": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "naturgized": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "naturo": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "neateveryday": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "neenu's natural": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nescafe": {
+  "company": "Nestle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Nescafe Gold",
+   "Nescafe Sunrise",
+   "Nescafe Roastery"
+  ]
+ },
+ "nescafe classic": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nescafe classic black roast": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nescafe gold": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nescafe roastery": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nescafe sunrise": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nestea": {
+  "company": "Nestle / Coca-Cola (licensed)",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "nestle": {
+  "company": "Nestle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nestle a+": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nestle classic": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nestle kitkat": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nestle lactogrow": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nestle milkybar": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nestle milo": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nestle munch": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nestle nangrow": {
+  "company": "Nestle",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nestlé munch": {
+  "company": "Nestle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "neurogum": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "ngl": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nighthawk- energy drink": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nimbooz": {
+  "company": "PepsiCo",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "ninety two": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nion": {
+  "company": "Nion Foods LLP",
+  "company_confidence": "high",
+  "company_evidence": "nionfoods.com: Nion Foods LLP, Hadapsar Industrial Estate, Pune",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nissin": {
+  "company": "Nissin Foods",
+  "confidence": "high",
+  "sub_brands": [
+   "Cup Noodles",
+   "Top Ramen"
+  ]
+ },
+ "nissin cup noodles": {
+  "company": "Nissin Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nissin geki": {
+  "company": "Nissin Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "no filter": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "noice": {
+  "company": "Noice Beverages Private Limited",
+  "company_confidence": "medium",
+  "company_evidence": "Zaubacorp/Tracxn: NOICE BEVERAGES PRIVATE LIMITED registered entity; also reported as marketed by Scootsy Logistics (Swiggy-linked); founded by Sri Harsha Majety, Nandan Reddy, Rahul Jaimini",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nongshim": {
+  "company": "Nongshim Co.",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "nooky": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nova nova": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nutella": {
+  "company": "Ferrero",
+  "confidence": "high",
+  "sub_brands": [
+   "Nutella & Go"
+  ]
+ },
+ "nutella 2024": {
+  "company": "Ferrero",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "nutilite": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nutndiet": {
+  "company": "Nutndiet",
+  "company_confidence": "medium",
+  "company_evidence": "nutndiet.com: Bangalore-based 'Healthy Grocer' brand selling under its own name; no separate parent entity found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nutoras": {
+  "company": "Nutoras Foods Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "thecompanycheck.com/nutoras.com: brand operated by Nutoras Foods Private Limited, Mumbai",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nutralite": {
+  "company": "Zydus Wellness",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "DoodhShakti"
+  ]
+ },
+ "nutrisum": {
+  "company": "Gyannam Nutrigo",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nutriway": {
+  "company": "Amway",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "nutty gritties": {
+  "company": "Nutty Gritties",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nutty yogi": {
+  "company": "Nutty Yogi",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nuvie": {
+  "company": "Nugain Wellness Private Limited",
+  "company_confidence": "medium",
+  "company_evidence": "ipoplatform.com startup funding listing ties Nuvie to 'Nugain Wellness Private Limited'; founded 2024 by Prashant Paliwal & Hem Narayan, Bengaluru",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "nyi nature yield international": {
+  "company": "Nature Yield International",
+  "company_confidence": "low",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "o'cean": {
+  "company": "O'Cean Beverages",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "oatmlk": {
+  "company": "Oatmlk",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "old hill": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "oleev": {
+  "company": "Adani Wilmar",
+  "confidence": "high",
+  "sub_brands": [
+   "Active",
+   "Smart"
+  ]
+ },
+ "oleev kitchen": {
+  "company": "Adani Wilmar",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "only earth": {
+  "company": "Only Earth",
+  "company_confidence": "medium",
+  "company_evidence": "YourStory/LinkedIn: plant-based beverage brand founded by Kunal Mutha (Singapore/India, 2021); brand is its own company, no distinct parent found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "only what's needed": {
+  "company": "OWN Nutrition",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "oorla": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "open secret": {
+  "company": "Immaculate Bites",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "open secret pf": {
+  "company": "Immaculate Bites",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "optimum nutrition": {
+  "company": "Glanbia",
+  "confidence": "high",
+  "sub_brands": [
+   "Gold Standard 100% Whey"
+  ]
+ },
+ "orbit": {
+  "company": "Mondelez",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "oreo": {
+  "company": "Mondelez",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "organic": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "organic india": {
+  "company": "Tata Consumer Products",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "organic mandya": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "organic tattva": {
+  "company": "Mehrotra Consumer Products",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "organic wisdom": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "orika": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "orion": {
+  "company": "Orion Corporation",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Choco Pie"
+  ]
+ },
+ "otoki": {
+  "company": "Ottogi",
+  "confidence": "medium",
+  "sub_brands": [
+   "Jin Ramen"
+  ]
+ },
+ "ottogi": {
+  "company": "Ottogi",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "paancho": {
+  "company": "August Assortments Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "Blinkit product page: Paancho Choco Paan Dates manufactured by August Assortments Pvt Ltd",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "paaramparik naturals": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "palan poshan": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "palekar": {
+  "company": "Palekar",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "palm era": {
+  "company": "Palm Era Foods Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "thecompanycheck.com: Palm Era Foods Private Limited, CIN U15490TN2022PTC157049, Tiruchendur, Tamil Nadu",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "panduranga coffee": {
+  "company": "Panduranga Coffee",
+  "company_confidence": "low",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "pansari": {
+  "company": "Pansari",
+  "company_confidence": "low",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "papanata": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "paper boat": {
+  "company": "Hector Beverages",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle": {
+  "company": "Parle Products",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Hide & Seek",
+   "Parle-G",
+   "Krackjack",
+   "Monaco",
+   "20-20",
+   "Melody",
+   "Kismi",
+   "Mango Bite",
+   "Poppins"
+  ]
+ },
+ "parle 20-20": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": [
+   "Gold Cashew",
+   "Nice"
+  ]
+ },
+ "parle 2in1 eclairs": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle happy happy": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle kismi": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle krackjack": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle mango bite": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle marie": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle melody": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle milano": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle monaco": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle orange bite": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle platina": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle poppins": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "parle-g": {
+  "company": "Parle Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "patang": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "patanjali": {
+  "company": "Patanjali Ayurved",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "pediasure": {
+  "company": "Abbott",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "peping": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "peppy": {
+  "company": "Venkataramana Food Specialities",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "pepsi": {
+  "company": "PepsiCo",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "perfora": {
+  "company": "Honasa Consumer",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "peri's bakehouse": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "perrier": {
+  "company": "Nestle",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "perrier france": {
+  "company": "Nestle",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "phab": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "phalada pure & sure": {
+  "company": "Phalada Agro Research Foundation",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "piknik": {
+  "company": "Venkataramana Food Specialities",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "pintola": {
+  "company": "Das Foodtech Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "dasfoodindia.com About Us + Tracxn/LinkedIn confirm Das Foodtech Pvt Ltd (Kamlesh Patel) makes Pintola peanut butter.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "plix": {
+  "company": "Satiya Nutraceuticals",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "pluckk": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "pluffs": {
+  "company": "Dugar Overseas",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "pocky": {
+  "company": "Ezaki Glico",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "pokka": {
+  "company": "Pokka Sapporo",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "poko loko": {
+  "company": "Dugar Overseas Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "pokoloko.sapphireconfectionery.com / product listings: packed by Dugar Overseas Pvt Ltd (New Delhi), manufactured by Toveephol Product Co. Ltd (Bangkok), sold under Sapphire brand family",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "polka pop": {
+  "company": "Duhkaar Food & Beverages Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "polkapop.in footer: 'Duhkaar Food & Beverages Pvt Ltd'",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "polo": {
+  "company": "Mondelez",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "poppacorn": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "powerade": {
+  "company": "Coca-Cola",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "praakritik": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "predator": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "predator energy": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "pride of cows": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "pride of cows ghee": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "prime": {
+  "company": "Prime Hydration LLC",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "pringles": {
+  "company": "Kellanova",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "pro nature": {
+  "company": "Pro Nature Organic Foods Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "pronatureorganic.com about page + Tracxn: Pro Nature Organic Foods Pvt Ltd, Bengaluru-based, founded by Nidhi & Varun Gupta",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "prolicious": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "prolyte": {
+  "company": "Cipla Health Ltd",
+  "company_confidence": "high",
+  "company_evidence": "ciplahealth.in brand page: Prolyte ORS is a Cipla Health Ltd brand, manufactured by Halewood Laboratories Pvt Ltd",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "prospera": {
+  "company": "Prospera Coffee Roasters",
+  "company_confidence": "low",
+  "company_evidence": "prosperaroasters.com / Tracxn: Prospera Coffee Roasters, Kolkata, founded 2025 by Archit Ganeriwal — brand IS the company, no registered entity name confirmed",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "protein chef": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "protinex": {
+  "company": "Danone",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "pukka": {
+  "company": "Unilever",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "pulse": {
+  "company": "DS Group",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "puramio": {
+  "company": "Marvellous Overseas India Pvt. Ltd.",
+  "company_confidence": "medium",
+  "company_evidence": "Search summary linked Puramio brand to Marvellous Overseas India Pvt. Ltd. (distinct from similarly-named Purimo/Puramate Foods entities); not independently corroborated on an official page",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "purenut": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "puretive": {
+  "company": "Huedlife",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "puro miles": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "raag": {
+  "company": "AWL Agri Business Limited",
+  "company_confidence": "medium",
+  "company_evidence": "awl.in edible oil portfolio page lists Raag Gold; not a direct primary-source confirmation but consistent across trade listings",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "raflore": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "rajamudi": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "rajdhani": {
+  "company": "Rajdhani Foods",
+  "company_confidence": "high",
+  "company_evidence": "rajdhanifoods.com: Rajdhani Roasted Chana sold by Rajdhani Foods, India's leading besan brand since 1956",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "rasna": {
+  "company": "Rasna Pvt Ltd",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": [
+   "Fruit Plus",
+   "Fruit Fun"
+  ]
+ },
+ "rasna fruit fun": {
+  "company": "Rasna Pvt Ltd",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "rasna fruit plus": {
+  "company": "Rasna Pvt Ltd",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "raw pressery": {
+  "company": "Rakyan Beverages",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "reactive organics": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "real": {
+  "company": "Dabur",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Real Activ",
+   "Real Fruit Power"
+  ]
+ },
+ "real activ": {
+  "company": "Dabur",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "real cheers": {
+  "company": "Dabur",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "real fruit power": {
+  "company": "Dabur",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "real thai": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "red bull": {
+  "company": "Red Bull GmbH",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "red label": {
+  "company": "Hindustan Unilever",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Natural Care"
+  ]
+ },
+ "red label natural care": {
+  "company": "Hindustan Unilever",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "red rock deli": {
+  "company": "PepsiCo",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "rice cake": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "right shift": {
+  "company": "ITC Limited",
+  "company_confidence": "high",
+  "company_evidence": "afaqs/sociapanews: 'Right Shift' is a nutrition product line launched by ITC in Aug 2024 targeting consumers 40+",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "rise up kombucha": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "ritebite": {
+  "company": "Naturell India",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": [
+   "Max Protein",
+   "Max Protein Roots"
+  ]
+ },
+ "ritebite max protein": {
+  "company": "Naturell India",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": [
+   "Roots"
+  ]
+ },
+ "ritebite max protein roots": {
+  "company": "Naturell India",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "ritter sport": {
+  "company": "Alfred Ritter GmbH",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "rkg": {
+  "company": "R.K. Ganapathi Chettiar",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "rkg ghee": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "roastea": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "rooh afza": {
+  "company": "Hamdard",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "roshi": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "rosier": {
+  "company": "Rosier Foods Pvt. Ltd.",
+  "company_confidence": "high",
+  "company_evidence": "rosierfoods.com: Rosier Foods Pvt. Ltd., Meerut, Uttar Pradesh, makers of A2 Gir ghee and honey",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "ruchi gold": {
+  "company": "Ruchi Soya Industries (Patanjali Group)",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "rulife": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "ruskle": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "safal": {
+  "company": "Mother Dairy",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "saffola": {
+  "company": "Marico",
+  "confidence": "high",
+  "sub_brands": [
+   "Active",
+   "Gold",
+   "Tasty",
+   "Total"
+  ]
+ },
+ "sahu gajak bhandar": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sakas": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sakura": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "samyang": {
+  "company": "Samyang Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Buldak"
+  ]
+ },
+ "sapphire": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "saravana's": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "satvik": {
+  "company": "Riks India Foods",
+  "company_confidence": "medium",
+  "company_evidence": "Search result states Satvik ghee owned by Riks India Foods, Ahmedabad — single source, not independently corroborated",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "satvikveda": {
+  "company": "Satvik Organics and Naturals",
+  "company_confidence": "medium",
+  "company_evidence": "satvikveda.in / product label: manufactured by Satvik Organics and Naturals, Bhavnagar, Gujarat",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sbooch": {
+  "company": "Sbooch",
+  "company_confidence": "medium",
+  "company_evidence": "indianretailer.com/restaurantindia.in: founded by Niraj Manek & Kajall N Manek; brand is its own company, partnered with Suniel Shetty",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "schweppes": {
+  "company": "Coca-Cola",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "senor pepito": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sepoy & co.": {
+  "company": "Sepoy Beverages LLP",
+  "company_confidence": "high",
+  "company_evidence": "sepoyandco.com + Zaubacorp: Sepoy Beverages LLP, founded 2018 by Angad Soni, independent (unfunded)",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "shadani": {
+  "company": "Shadani Group",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "shareat": {
+  "company": "SharEat Foods",
+  "company_confidence": "high",
+  "company_evidence": "shareatfoods.com: SharEat Foods, founded 2015 by Jayesh Patel & Pankaj Dadhaniya, India's first FSSAI-certified hygienic pani puri manufacturer",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "shiva organic": {
+  "company": "Shiva Organic",
+  "company_confidence": "medium",
+  "company_evidence": "Tracxn: Shiva Organic is itself an internet-first brand (Jaipur, founded 2022 by Tamanna Aggarwal et al.), no separate parent company found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "shree anandhaas": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "shreem vrindavan": {
+  "company": "Shree Ashtalakshmi Enterprises",
+  "company_confidence": "low",
+  "company_evidence": "IndiaMART listing associates Shree Vrindavan Cow Ghee with Shree Ashtalakshmi Enterprises, New Delhi; not a confirmed corporate/about-us source",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "shrego": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "shuddh swad": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sid's farm": {
+  "company": "Sid's Farm",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "sids farm": {
+  "company": "Sid's Farm",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "simply rooted": {
+  "company": "Simply Rooted Foods",
+  "company_confidence": "medium",
+  "company_evidence": "simplyrootedfoods.com — brand operates under its own name 'Simply Rooted Foods', no separate parent found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sixleaf": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "skc": {
+  "company": "A1 SKC Food Products Pvt. Ltd.",
+  "company_confidence": "high",
+  "company_evidence": "a1skconline.com/tradeindia: A1 SKC Food Products Pvt Ltd, Tirupur, Tamil Nadu, founded 1975 by T.R. Somasundaram & R. Gopalswamy",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "skinny": {
+  "company": "Shellz India Pvt Ltd",
+  "company_confidence": "medium",
+  "company_evidence": "Amazon.in product listing: Skinny Buttons manufactured by Shellz India Pvt Ltd, packed by Brio Hospitality Pvt Ltd, Mumbai",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "skippi": {
+  "company": "Skippi Ice Pops",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "skittles": {
+  "company": "Mars, Incorporated",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "sleepy owl": {
+  "company": "Sleepy Owl Coffee",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "slice": {
+  "company": "PepsiCo",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "sling shot": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "slurrp farm": {
+  "company": "Slurrp Farm",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "smoodh": {
+  "company": "Hatsun Agro",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "smoor": {
+  "company": "Smoor Chocolates",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "snack it up": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "snackible": {
+  "company": "Snackible",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "snickers": {
+  "company": "Mars",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "so good": {
+  "company": "Vitasoy",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "sober & co": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sober monkey": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "society": {
+  "company": "Kanan Devan Hills Plantations",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "society tea": {
+  "company": "Kanan Devan Hills Plantations",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "sofit": {
+  "company": "Zydus Wellness",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "sooprlife": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "soul bakes": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sour punk": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sowik": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "soyarich": {
+  "company": "Soyarich Foods",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sprite": {
+  "company": "Coca-Cola",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "sri ganeshram's 777": {
+  "company": "Sri Ganeshram & Company",
+  "company_confidence": "high",
+  "company_evidence": "sgr777foods.com/indiamart: parent 'Sri Ganeshram & Company' since 1954, current entity 'SGR (777) Foods Private Limited', Chennai",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sskullhit": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "star": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "starbucks": {
+  "company": "Starbucks Corporation",
+  "confidence": "high",
+  "sub_brands": [
+   "Frappuccino"
+  ]
+ },
+ "sting": {
+  "company": "PepsiCo",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "storia": {
+  "company": "Storia Foods & Beverages",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "stroom": {
+  "company": "Stroom",
+  "company_confidence": "medium",
+  "company_evidence": "stroom.in — Ahmedabad-based D2C startup (Shark Tank India S5) founded by Darshan Gattani, Shiven Chaturvedi, Rohan Shah; brand is its own company, no separate parent entity found.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "suchali's artisan bakehouse": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sugar free": {
+  "company": "Zydus Wellness",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": [
+   "D'lite"
+  ]
+ },
+ "sugar free d'lite": {
+  "company": "Zydus Wellness",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "suhana": {
+  "company": "Suhana Masala (DS Group)",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "suma coffee": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sunbean": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sunder": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sundrop": {
+  "company": "Conagra Brands",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "sunfeast": {
+  "company": "ITC",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Dark Fantasy",
+   "Mom's Magic",
+   "Bounce",
+   "Marie Light",
+   "Yippee",
+   "Farmlite"
+  ]
+ },
+ "sunfeast baked creations": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "sunfeast bounce": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "sunfeast bourbon": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "sunfeast dark fantasy": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": [
+   "Choco Fills",
+   "Choco Loaded",
+   "Yumfills"
+  ]
+ },
+ "sunfeast fantastik": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "sunfeast farmlite": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": [
+   "5 Seed & Herb"
+  ]
+ },
+ "sunfeast glucose": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "sunfeast marie light": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "sunfeast mom's magic": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": [
+   "Shines"
+  ]
+ },
+ "sunfeast nice": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "sunfeast wowzers": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "sunpure": {
+  "company": "Gemini Edibles & Fats India",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "super streak": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "superfuels.": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "superyou": {
+  "company": "SuperYou",
+  "company_confidence": "medium",
+  "company_evidence": "superyou.in / Storyboard18: SuperYou founded by actor Ranveer Singh and entrepreneur Nikunj Biyani — brand is its own company, no distinct parent found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "supply6": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "supreem superfoods": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "supreme harvest": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "surili": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "suruchi ghee": {
+  "company": "Upadrasta Dairy Specialities Ltd.",
+  "company_confidence": "high",
+  "company_evidence": "upadrastadairy.com: UDSL established 1989, introduced brand 'Suruchi' in 1995; note a separate unrelated 'Suruchi Dairy Industries Pvt Ltd' Pune also exists — used product-context match (ghee/dairy sp",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "suvisudh": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "svaras": {
+  "company": "Zenskaa",
+  "company_confidence": "medium",
+  "company_evidence": "indiamart.com listing: Svaras khakhra distributed by Zenskaa Retail, Bengaluru, est. 2020",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "svasthyaa": {
+  "company": "Bombay Snacking Pvt Ltd",
+  "company_confidence": "medium",
+  "company_evidence": "svasthyaa.com Moong Jor product page: 'copyrighted by Bombay Snacking P Ltd'",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "swad": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "swee10": {
+  "company": "Sankethi Nutriments Pvt Ltd",
+  "company_confidence": "high",
+  "company_evidence": "pricehistory.app/sweetenlife.in listing: 'manufacturer is Sankethi Nutriments Pvt Ltd, seller/distributor Spwave Pvt Ltd'",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "sweet karam coffee": {
+  "company": "Sweet Karam Coffee",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "syruppo": {
+  "company": "Fiesta Packaging Pvt Ltd",
+  "company_confidence": "medium",
+  "company_evidence": "search result: Syruppo syrups manufactured by Fiesta Packaging Pvt Ltd, Greater Noida",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "taali": {
+  "company": "Taali Foods",
+  "company_confidence": "medium",
+  "company_evidence": "taalifoods.in/tracxn.com: Taali founded 2019 by Aditya Sameer Kaji & Aarti Kochhar Kaji, Mumbai; brand is its own company (Taali Foods India)",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "tabs": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "taj mahal": {
+  "company": "Hindustan Unilever",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Deccan Rose"
+  ]
+ },
+ "takis": {
+  "company": "PepsiCo",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tang": {
+  "company": "Mondelez",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tata": {
+  "company": "Tata Consumer Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tata coffee": {
+  "company": "Tata Consumer Products",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tata coffee gold": {
+  "company": "Tata Consumer Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tata copper plus": {
+  "company": "Tata Consumer Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tata simply better": {
+  "company": "Tata Consumer Products",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tata soulfull": {
+  "company": "Tata Consumer Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tata tea": {
+  "company": "Tata Consumer Products",
+  "confidence": "high",
+  "sub_brands": [
+   "Gold",
+   "Agni",
+   "Premium",
+   "Gold Care"
+  ]
+ },
+ "tata tea agni": {
+  "company": "Tata Consumer Products",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tata tea chakra gold": {
+  "company": "Tata Consumer Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tata tea gold": {
+  "company": "Tata Consumer Products",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tata tea gold care": {
+  "company": "Tata Consumer Products",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tata tea kanan devan": {
+  "company": "Tata Consumer Products",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tata tea premium": {
+  "company": "Tata Consumer Products",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tbh - to be honest": {
+  "company": "Ghodawat Consumer Limited",
+  "company_confidence": "high",
+  "company_evidence": "tobehonest.in about page: 'India's leading D2C brand from Ghodawat Consumer Limited (GCL), FMCG arm of Sanjay Ghodawat Group'",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "tchibo": {
+  "company": "Tchibo GmbH",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "tea culture of the world": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "tea leaf & co.": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "teabox": {
+  "company": "Teabox",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "teahues": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "teamonk global": {
+  "company": "Teamonk",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "tencha": {
+  "company": "Sixty9 Solutions",
+  "company_confidence": "low",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "tetley": {
+  "company": "Tata Consumer Products",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tgl co.": {
+  "company": "Panella Foods and Beverages",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "thakar": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the achaar library": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the baker's dozen": {
+  "company": "The Baker's Dozen",
+  "company_confidence": "medium",
+  "company_evidence": "thebakersdozen.in about-us: founded 2013 by Sneh Jain, Aditi Handa, Siddharth Handa; raised funding from Wipro Consumer Care Ventures/Fireside Ventures — brand is itself the company, no distinct paren",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the bean co roasters": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the cinnamon kitchen": {
+  "company": "TCKI Plant Foods",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the divine foods": {
+  "company": "Vishnuthulsi International",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the func. lab": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the good bug": {
+  "company": "The Good Bug",
+  "company_confidence": "medium",
+  "company_source": "knowledge",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the health factory": {
+  "company": "Nutri Being",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the healthy binge": {
+  "company": "The Healthy Binge",
+  "company_confidence": "high",
+  "company_evidence": "healthybinge.co.in / Tracxn: Pune startup founded by Pranav & Karan Korke, own D2C brand, Shark Tank India featured",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the krshna farms": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the nutra company": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the right rituals": {
+  "company": "Nainani Ventures Private Limited",
+  "company_confidence": "medium",
+  "company_evidence": "Amazon.in listing: 'The Right Rituals Tender Coconut Water is sold by Nainani Ventures Private Limited'",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the select aisle": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the south factory": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the tea trove": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the theatre project": {
+  "company": "Shree Ashtavinayak Theatre Ventures Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "thetheatreproject.co.in: company registered as Shree Ashtavinayak Theatre Ventures Private Limited, Indore MP",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the wellness shop": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "the whole truth": {
+  "company": "The Whole Truth Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "theloffy": {
+  "company": "The Loffy",
+  "company_confidence": "medium",
+  "company_evidence": "theloffy.com/theloffy.in — chikki manufacturer, Surat, Gujarat, is its own D2C brand/company; no separate parent entity found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "theobroma": {
+  "company": "Theobroma Foods",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "threptin": {
+  "company": "Abbott",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "thums up": {
+  "company": "Coca-Cola",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tic tac": {
+  "company": "Ferrero",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "tiffany": {
+  "company": "Tiffany Industries",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "tipsy tiger": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "to be honest": {
+  "company": "Ghodawat Consumer Limited",
+  "company_confidence": "medium",
+  "company_evidence": "foodnbeveragesprocessing.com: To Be Honest (TBH) is a D2C brand from Ghodawat Consumer Limited (GCL), FMCG arm of Sanjay Ghodawat Group (one source also names founder Mayank Gupta - conflicting)",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "toblerone": {
+  "company": "Mondelez",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "toffee coffee roasters": {
+  "company": "Toffee Coffee Roasters Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "zaubacorp/tracxn: Toffee Coffee Roasters Private Limited, Mumbai, founded 2019 by Rishabh Nigam & Nandini Shrivastava",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "tong garden": {
+  "company": "Tong Garden Co.",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "too yumm": {
+  "company": "Guiltfree Industries (RP-Sanjiv Goenka Group)",
+  "confidence": "medium",
+  "sub_brands": [
+   "Bhoot Karare"
+  ]
+ },
+ "too yumm!": {
+  "company": "Guiltfree Industries (RP-Sanjiv Goenka Group)",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "medium",
+  "sub_brands": [
+   "Bhoot Karare"
+  ]
+ },
+ "top ramen": {
+  "company": "Nissin",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "total routine co": {
+  "company": "Total Routine Co",
+  "company_confidence": "medium",
+  "company_evidence": "totalroutine.co: brand is itself the operating company, no separate parent found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "town bus": {
+  "company": "GRB Dairy Foods",
+  "company_confidence": "medium",
+  "company_evidence": "desiclik/littleindia listings: 'Town Bus by GRB' — brand created by GRB (Ganapathy Rathnam Balasubramaniam / GRB Dairy Foods)",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "toyo kombucha": {
+  "company": "K95 Foods",
+  "company_confidence": "medium",
+  "company_source": "platform",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "tribe kombucha": {
+  "company": "Mountaintribe Foods Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "tribekombucha.in / mountaintribe.in: Tribe Kombucha operated by Mountaintribe Foods Pvt Ltd, founded by Harshvardhan Chauhan",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "trident": {
+  "company": "Mondelez",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "troovy": {
+  "company": "Troovy Foods",
+  "company_confidence": "medium",
+  "company_evidence": "troovyfoods.com/firesideventures.com: founded 2021 by Aditya Mukherjee & Mansi Baranwal, Gurugram; brand is its own company",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "tropicana": {
+  "company": "PepsiCo",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Delight",
+   "Essentials"
+  ]
+ },
+ "true elements": {
+  "company": "True Elements",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "twin cities": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "twinings": {
+  "company": "Associated British Foods",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "twitch": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "twix": {
+  "company": "Mars",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "two brothers": {
+  "company": "Two Brothers Organic Farms",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "two brothers organic farms": {
+  "company": "Two Brothers Organic Farms",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "udupi munch": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "ultra mintz": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "umami brew": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "uncle chipps": {
+  "company": "PepsiCo",
+  "company_confidence": "high",
+  "company_source": "knowledge",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "unibic": {
+  "company": "Unibic Foods India",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": [
+   "Swaadesi"
+  ]
+ },
+ "unibic swaadesi": {
+  "company": "Unibic Foods India",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "unwrap happiness": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "upnourish by pluckk": {
+  "company": "Pluckk",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "urban platter": {
+  "company": "Urban Platter",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "vahdam": {
+  "company": "Vahdam Teas",
+  "company_confidence": "high",
+  "company_source": "web",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "vaideek wellness": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "vaishnavi estate": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "ved a2": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "veerabhadra": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "vistevia": {
+  "company": "Vistevia Agro Private Limited",
+  "company_confidence": "medium",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "voss": {
+  "company": "Voss of Norway",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "vs mani & co.": {
+  "company": "VS Mani & Co.",
+  "company_confidence": "medium",
+  "company_evidence": "Forbes India/Blume/TheBetterIndia: founded 2020 in Bengaluru by GD Prasad and co-founders; Shark Tank India deal; no distinct parent company found",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "vvd piriyam": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "wagh bakri": {
+  "company": "Wagh Bakri Tea Group",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "wah luft": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "wai wai": {
+  "company": "Chaudhary Group (CG Foods)",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "water delight": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "we (win everyday)": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "wellbeing nutrition": {
+  "company": "Wellbeing Nutrition",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "wellwith": {
+  "company": "WellWith",
+  "company_confidence": "high",
+  "company_evidence": "wellwithlife.com / trustpilot: 'WellWith - The Original Sea Buckthorn Company'; brand is its own D2C company",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "what you need": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "wheafree": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "wholicious": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "wickedgud": {
+  "company": "WickedGud",
+  "company_confidence": "medium",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "william's wine": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "wingreens farms": {
+  "company": "Wingreens Farms",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "wok tok by veeba": {
+  "company": "Veeba Foods",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "wonderland foods": {
+  "company": "Wonderland Foods",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "wow life science": {
+  "company": "WOW Life Science",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "wow noodles": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "wow!": {
+  "company": "WOW Skin Science",
+  "confidence": "low",
+  "sub_brands": [
+   "Coco Charge"
+  ]
+ },
+ "wowzers": {
+  "company": "ITC",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "wrigley's": {
+  "company": "Mars",
+  "confidence": "high",
+  "sub_brands": [
+   "Hubba Bubba",
+   "Doublemint",
+   "Orbit"
+  ]
+ },
+ "wrigley's doublemint": {
+  "company": "Mars",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "wrigley's hubba bubba": {
+  "company": "Mars, Incorporated",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "xclamation": {
+  "company": "Pernod Ricard India",
+  "company_confidence": "high",
+  "company_evidence": "scanx.trade/trademarking.in: 'Pernod Ricard Launches Xclamation Range in India'; trademark held by Pernod Ricard India Private Limited",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "xtcy": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "xtract organic": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "yakult": {
+  "company": "Yakult Honsha",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "yalla delights": {
+  "company": "Yalla Foods",
+  "company_confidence": "medium",
+  "company_evidence": "yallafoods.ae / instagram yalladelightsdxb — UAE-based brand (Dubai), imported into India via Blinkit; not an Indian company.",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "yellow diamond": {
+  "company": "Prataap Snacks",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "yippee": {
+  "company": "ITC",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "yodley": {
+  "company": "Worksnack Innovations Private Limited",
+  "company_confidence": "high",
+  "company_evidence": "Amazon listing / product info: Yodley products operate under WORKSNACK INNOVATIONS PRIVATE LIMITED",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "yoga bar": {
+  "company": "Sprig Foods (Yoga Bar)",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "yogabar": {
+  "company": "Sprig Foods (Yoga Bar)",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "yopokki": {
+  "company": "Young Poong (Korea)",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "yu": {
+  "company": "Yu Foodlabs",
+  "company_confidence": "high",
+  "company_evidence": "Tracxn/Crunchbase: Yu Foodlabs founded 2020 by Bharat Bhalla & Varun Kapur; legal entity Ikayu Foodlabs Private Limited; yufoodsco.com is brand site",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "zandu": {
+  "company": "Emami",
+  "confidence": "high",
+  "sub_brands": []
+ },
+ "zapp": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "zepto cafe": {
+  "company": "Zepto",
+  "company_confidence": "high",
+  "company_source": "platform",
+  "confidence": "medium",
+  "sub_brands": []
+ },
+ "zeveda organic": {
+  "company": "",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "zpc milanowek": {
+  "company": "ZPC Milanówek (Poland)",
+  "confidence": "low",
+  "sub_brands": []
+ },
+ "zyro": {
+  "company": "VRB Consumer Products",
+  "company_confidence": "medium",
+  "company_source": "web",
+  "confidence": "low",
+  "sub_brands": []
+ }
+}
