@@ -29,13 +29,14 @@ Run: GARUDA_SUBCAT=soft-drinks python3 garuda/src/rival/rival_gate.py
 """
 import json, os, sys, csv, hashlib
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
-sys.path.insert(0, os.path.join(ROOT, "garuda", "src"))
-import subcategories as SC
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import rival_paths as RP           # OUR config — zero engine imports (isolation rule)
+
+ROOT = RP.ROOT
 
 SUB = os.environ.get("GARUDA_SUBCAT", "soft-drinks")
 SIZE_DELTA = 0.10          # must mirror rival_map.py — asserted below, never assumed
-CATALOG = os.path.join(ROOT, "garuda-intel", "products_global.json")
+CATALOG = RP.CATALOG
 
 fails = []
 
@@ -52,7 +53,7 @@ cat = json.load(open(CATALOG))
 fp_now = hashlib.sha1(open(CATALOG, "rb").read()).hexdigest()[:12]
 prods = [p for p in cat["products"] if p.get("sub") == SUB]
 cat_dir = prods[0]["cat"] if prods else None
-outdir = os.path.join(ROOT, "garuda-intel", cat_dir or "", SUB, "rivals")
+outdir = RP.rivals_dir(SUB)
 jpath, cpath = os.path.join(outdir, "rivals.json"), os.path.join(outdir, "rivals.csv")
 
 if not (os.path.exists(jpath) and os.path.exists(cpath)):
@@ -69,8 +70,8 @@ check("R1. fresh (built from TODAY's catalog)", fp_built == fp_now,
       f"built from {fp_built}, catalog is now {fp_now} — re-run rival_map.py")
 
 # ---- R2 ENGINE GREEN: the catalog is itself fresh vs the mappers ----
-subs_with_map = [s for s in SC.CONFIG if os.path.exists(os.path.join(SC.out_dir(s), "mapped.json"))]
-newest_map = max(os.path.getmtime(os.path.join(SC.out_dir(s), "mapped.json")) for s in subs_with_map)
+maps = [os.path.join(RP.subcat_dir(s) or "", "mapped.json") for s in RP.subcategories()]
+newest_map = max(os.path.getmtime(m) for m in maps if os.path.exists(m))
 check("R2. engine catalog fresh (stage 3.5 newer than mappers)",
       cat.get("generated_at", 0) >= newest_map,
       "products_global.json is older than mapped.json — run publish_gate.py first")
@@ -78,9 +79,9 @@ check("R2. engine catalog fresh (stage 3.5 newer than mappers)",
 # ---- R3 RULES HELD: re-derive every pair independently ----
 # Build the same attribute view rival_map builds, from the SAME sources, but with our own code.
 sugar = {}
-for r in json.load(open(os.path.join(SC.out_dir(SUB), "normalized.json"))):
+for r in json.load(open(RP.normalized(SUB))):
     sugar[(r["platform"], str(r["source_id"]))] = (r.get("sugar") or "").strip()
-labels_path = os.path.join(ROOT, "garuda-veda", f"product_types_{SUB.replace('-', '')}.json")
+labels_path = RP.labels(SUB)
 labels = json.load(open(labels_path)) if os.path.exists(labels_path) else {}
 
 attrs = {}
@@ -133,7 +134,21 @@ zero_rows = sum(1 for r in rows if not r.get("rival_name"))
 check("R5. no silent drop (every product present, incl. zero-rival)", not missing,
       f"{len(missing)} product(s) in the catalog never appear in the CSV")
 
+# ---- R6 our COPIED config still resolves (isolation has a cost: drift must fail LOUDLY) ----
+probs = RP.paths_ok(SUB)
+check("R6. rival's own paths still resolve", not probs, "; ".join(probs))
+
+# ---- R7 every photo came from IDENTITY, never a name guess ----
+# The bug this exists for: joining photos on display name gave 0 exact matches out of 314 and put
+# Diet Coke's picture on Coca-Cola 750ml. A wrong photo on a review page is worse than no photo,
+# because it looks right. Any product whose photo was not resolved by (platform, source_id) fails.
+guessed = [p["product"] for p in rj["products"] if p.get("image_source") not in ("identity", "none")]
+noimg = sum(1 for p in rj["products"] if p.get("image_source") == "none")
+check("R7. photos resolved by identity, never by name", not guessed,
+      f"{len(guessed)} product(s) have a guessed photo")
+
 print("=" * 46)
+print(f"   photos: {len(rj['products']) - noimg} by identity · {noimg} with no photo")
 print(f"   {len(prods)} products · {len(rows)} CSV rows "
       f"({len(rows) - zero_rows} pairs + {zero_rows} zero-rival)")
 print(f"   rules: {rj.get('rules')}")

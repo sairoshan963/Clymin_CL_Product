@@ -19,23 +19,36 @@ Run: GARUDA_SUBCAT=soft-drinks python3 garuda/src/rival/rival_map.py
 """
 import json, os, sys, hashlib, time
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
-sys.path.insert(0, os.path.join(ROOT, "garuda", "src"))
-import subcategories as SC
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+import rival_paths as RP           # OUR config — zero engine imports (isolation rule)
+
+ROOT = RP.ROOT
 SUB = os.environ.get("GARUDA_SUBCAT", "soft-drinks")
 SIZE_DELTA = 0.10          # ±10% on total quantity
-CATALOG = os.path.join(ROOT, "garuda-intel", "products_global.json")
-LABELS = os.path.join(ROOT, "garuda-veda", f"product_types_{SUB.replace('-', '')}.json")
+CATALOG = RP.CATALOG
+LABELS = RP.labels(SUB)
 
 cat = json.load(open(CATALOG))
 CAT_FP = hashlib.sha1(open(CATALOG, "rb").read()).hexdigest()[:12]   # staleness stamp
 labels = json.load(open(LABELS)) if os.path.exists(LABELS) else {}
 
-# sugar lives on the normalized listing
-sugar = {}
-for r in json.load(open(os.path.join(SC.out_dir(SUB), "normalized.json"))):
-    sugar[(r["platform"], str(r["source_id"]))] = (r.get("sugar") or "").strip()
+# Listing attributes are keyed by IDENTITY (platform, source_id) — NEVER by product name.
+# BUG THIS FIXES (2026-07-21, caught by Roshan before Yash saw it): the review page joined photos
+# on the display name ("Coca-Cola · 750 ml") against the app name ("Coca-Cola Diet Coke Diets &
+# Lights"). They never match, so a startswith() fallback grabbed whatever shared a prefix — 0 exact
+# matches out of 314, and Coca-Cola 750ml was showing DIET COKE's photo. Names are not identities;
+# they get reworded and joins on them rot silently. So rival_map now carries photo/form/sugar
+# through on the identity key and the page has nothing left to guess.
+listing = {}
+for r in json.load(open(RP.normalized(SUB))):
+    listing[(r["platform"], str(r["source_id"]))] = {
+        "sugar": (r.get("sugar") or "").strip(),
+        "form": (r.get("form") or "").strip(),          # can / bottle / tetra / pet — mostly blank today
+        "image_url": r.get("image_url") or "",
+        "name": r.get("name") or "",
+    }
+sugar = {k: v["sugar"] for k, v in listing.items()}
 
 prods = [p for p in cat["products"] if p.get("sub") == SUB]
 
@@ -55,6 +68,14 @@ def enrich(p):
     mr = [l["mrp"] for l in p.get("listings", []) if isinstance(l.get("mrp"), (int, float))]
     p["_mrp"] = max(mr) if mr else None
     p["_apps"] = sorted({l["platform"] for l in p.get("listings", [])})
+    # photo + form by IDENTITY — first listing that actually has one. Never name-matched.
+    ids = [(l["platform"], str(l["source_id"])) for l in p.get("listings", [])]
+    p["_ids"] = ["|".join(i) for i in ids]
+    p["_img"] = next((listing[i]["image_url"] for i in ids
+                      if i in listing and listing[i]["image_url"]), "")
+    p["_form"] = next((listing[i]["form"] for i in ids
+                       if i in listing and listing[i]["form"]), "")
+    p["_img_src"] = "identity" if p["_img"] else "none"     # never "guessed" — that path is gone
     return p
 
 
@@ -127,19 +148,24 @@ for me in prods:
         "product": me.get("name"), "brand": me.get("brand"), "company": me.get("company"),
         "type": me["_type"], "flavour": me["_flav"], "sugar": me["_sugar"],
         "size": me["_qty"], "pack": me["_pack"], "price": me["_price"], "mrp": me["_mrp"], "apps": me["_apps"],
+        "form": me["_form"], "image_url": me["_img"], "image_source": me["_img_src"], "listing_ids": me["_ids"],
         "n_rivals": len(riv),
         # same_company flag (decision 1, 2026-07-21): siblings STAY in for POC — 89% of lists already
         # carry a real outside rival — but each row is tagged so a client can filter siblings out later.
+        # A rival carries the SAME fields as the product (type/flavour/sugar too, not just price):
+        # they must be equal for it to BE a rival, so printing them on both sides is how a reviewer
+        # verifies the rule actually held instead of taking the engine's word for it.
         "rivals": sorted([{ "product": r.get("name"), "brand": r.get("brand"), "company": r.get("company"),
+                            "type": r["_type"], "flavour": r["_flav"], "sugar": r["_sugar"],
                             "same_company": bool(r.get("company")) and (r.get("company") or "").strip().lower()
                                             == (me.get("company") or "#").strip().lower(),
                             "size": r["_qty"], "pack": r["_pack"], "price": r["_price"], "mrp": r["_mrp"], "apps": r["_apps"],
+                            "form": r["_form"], "image_url": r["_img"], "listing_ids": r["_ids"],
                             "also_listed_as": r.get("_also_listed_as", [])}
                           for r in riv], key=lambda x: (x["price"] is None, x["price"])),
     })
 
-outdir = os.path.join(ROOT, "garuda-intel", prods[0]["cat"], SUB, "rivals")
-os.makedirs(outdir, exist_ok=True)
+outdir = RP.rivals_dir(SUB)
 outp = os.path.join(outdir, "rivals.json")
 json.dump({"built_from": {"catalog_fingerprint": CAT_FP, "catalog_products": cat.get("distinct_products")},
            "generated_at": time.time(), "subcategory": SUB,
@@ -188,8 +214,7 @@ CSV_COLS = [
     "catalog_fingerprint", "rules_version", "generated_at",
 ]
 RULES_VERSION = "rival-v1-strict-2026-07-21"
-_pin, _city = SC.PINCODE, SC.CITY
-_snap = SC.SNAPSHOT.split("@")[-1]
+_pin, _city, _snap = RP.PINCODE, RP.CITY, RP.SNAPSHOT_DATE
 _gen = time.strftime("%Y-%m-%dT%H:%M:%S")
 
 csv_rows = []

@@ -14,9 +14,10 @@ Out:  garuda-intel/<cat>/<sub>/rivals/RIVAL_REVIEW.html   (open in a browser)
 """
 import json, os, sys, html, time
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
-sys.path.insert(0, os.path.join(ROOT, "garuda", "src"))
-import subcategories as SC
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import rival_paths as RP           # OUR config — zero engine imports (isolation rule)
+
+ROOT = RP.ROOT
 
 SUB = os.environ.get("GARUDA_SUBCAT", "soft-drinks")
 
@@ -37,32 +38,12 @@ def thumb_url(u, w=200):
     return u
 
 
-# --- photos live on the normalized listings; the rival JSON carries names, so join on name ---
-photo, plat_of = {}, {}
-for r in json.load(open(os.path.join(SC.out_dir(SUB), "normalized.json"))):
-    nm = (r.get("name") or "").strip()
-    if nm and r.get("image_url") and nm not in photo:
-        photo[nm] = thumb_url(r["image_url"])
-        plat_of[nm] = r["platform"]
-
-cat = json.load(open(os.path.join(ROOT, "garuda-intel", "products_global.json")))
-cat_dir = next((p["cat"] for p in cat["products"] if p.get("sub") == SUB), "")
-outdir = os.path.join(ROOT, "garuda-intel", cat_dir, SUB, "rivals")
+# Photos arrive already resolved on the rival data, keyed by (platform, source_id) upstream in
+# rival_map. The old name-guessing layer here is DELETED — it produced 0 exact matches out of 314
+# and put Diet Coke's photo on Coca-Cola 750ml. Names are not identities.
+cat_dir = RP._cat_of(SUB)
+outdir = RP.rivals_dir(SUB)
 rj = json.load(open(os.path.join(outdir, "rivals.json")))
-
-# product name -> photo. The rival file stores the display name ("Thums Up · 750 ml"), the normalized
-# file stores the raw app name, so match on the part before the " · " separator.
-def pic(name):
-    if not name:
-        return None
-    if name in photo:
-        return photo[name]
-    base = name.split(" · ")[0].strip()
-    for k, v in photo.items():
-        if k.startswith(base) or base.startswith(k):
-            return v
-    return None
-
 
 rows = []
 for p in rj["products"]:
@@ -70,11 +51,12 @@ for p in rj["products"]:
         "n": p["product"], "b": p["brand"] or "", "co": p["company"] or "",
         "t": p["type"] or "", "f": p["flavour"] or "", "s": p["sugar"] or "",
         "sz": p["size"], "pk": p["pack"], "pr": p["price"], "mrp": p.get("mrp"),
-        "ap": p["apps"], "nr": p["n_rivals"], "img": pic(p["product"]),
+        "ap": p["apps"], "nr": p["n_rivals"], "img": thumb_url(p.get("image_url")),
         "rv": [{"n": v["product"], "b": v["brand"] or "", "co": v["company"] or "",
+                "t": v.get("type") or "", "f": v.get("flavour") or "", "s": v.get("sugar") or "",
                 "sc": bool(v.get("same_company")), "sz": v["size"], "pk": v["pack"],
                 "pr": v["price"], "mrp": v.get("mrp"), "ap": v["apps"],
-                "al": v.get("also_listed_as") or [], "img": pic(v["product"])}
+                "al": v.get("also_listed_as") or [], "img": thumb_url(v.get("image_url"))}
                for v in p["rivals"]],
     })
 
@@ -109,7 +91,7 @@ img{width:120px;height:120px;object-fit:contain;background:#fff;border-radius:11
 .price{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}
 .mrp{color:var(--dim);text-decoration:line-through;font-size:11.5px;margin-left:5px}
 .lbl{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin:2px 0 1px}
-.rv{display:flex;gap:13px;align-items:center;background:#12151b;border:1px solid var(--line);border-radius:11px;padding:11px 12px}
+.rv{display:flex;gap:13px;align-items:flex-start;background:#12151b;border:1px solid var(--line);border-radius:11px;padding:11px 12px}
 .rv img,.rv .noimg{width:84px;height:84px;border-radius:9px}
 .rp{margin-left:auto;text-align:right;flex:none;font-variant-numeric:tabular-nums}
 .none{color:var(--dim);font-style:italic;font-size:12px;padding:4px 2px}
@@ -146,11 +128,18 @@ function card(r){
         ${img(v.img,v.n)}
         <div style="min-width:0">
           <div class="nm">${esc(v.n)}</div>
-          <div class="meta">${esc(v.b)} · ${v.sz} · pack ${v.pk} · ${v.ap.join(', ')}</div>
-          ${v.sc?'<span class="tag sib">same company</span>':''}
+          <div class="meta">${esc(v.b)}${v.co?' · '+esc(v.co):''}</div>
+          <div class="price">${rs(v.pr)}${v.mrp&&v.mrp!=v.pr?`<span class="mrp">${rs(v.mrp)}</span>`:''}</div>
+          <div>
+            <span class="tag">${v.sz} · pack ${v.pk}</span>
+            ${v.t?`<span class="tag">${esc(v.t)}</span>`:''}
+            ${v.f?`<span class="tag">${esc(v.f)}</span>`:''}
+            ${v.s?`<span class="tag">${esc(v.s)}</span>`:''}
+            ${v.ap.map(a=>`<span class="tag">${esc(a)}</span>`).join('')}
+            ${v.sc?'<span class="tag sib">same company</span>':''}
+          </div>
           ${v.al.length?`<div class="also">also listed as: ${v.al.map(esc).join(' · ')}</div>`:''}
         </div>
-        <div class="rp"><div class="price">${rs(v.pr)}</div></div>
       </div>`).join('')
     : `<div class="none">No rival under the current rules — nobody competes with this product on this shelf.</div>`;
 
