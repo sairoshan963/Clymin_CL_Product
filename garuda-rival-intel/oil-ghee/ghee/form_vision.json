@@ -1,0 +1,806 @@
+{
+ "blinkit_66229": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_400419": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_400420": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_499479": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_206766": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_524499": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_3744": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_726335": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_206768": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_540275": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_492194": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_492195": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_532815": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_563593": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_563595": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_475108": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_475111": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_748579": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_560443": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_627716": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_778904": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_513170": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_608697": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_723813": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_531042": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_755269": {
+  "form": "tin",
+  "source": "claude-vision"
+ },
+ "blinkit_609703": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_676182": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_717925": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_559807": {
+  "form": "tin",
+  "source": "claude-vision"
+ },
+ "blinkit_526377": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_526376": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_532550": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_723827": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_725608": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_733969": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_576679": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_686484": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_740337": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_711524": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_497535": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_760397": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_529852": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_631550": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_533342": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_732101": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_724940": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_559415": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_502545": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_721912": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_745634": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_591673": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_600799": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_693524": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_713024": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_670147": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_732114": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_697923": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_706601": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_497059": {
+  "form": "tin",
+  "source": "claude-vision"
+ },
+ "blinkit_727333": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_715712": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_480537": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_522315": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_528543": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_534820": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_485961": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_454312": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_689387": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_525988": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_533349": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_599926": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_95091": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_547188": {
+  "form": "tin",
+  "source": "claude-vision"
+ },
+ "blinkit_722955": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_95090": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_519846": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_499221": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_499430": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_95089": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_600851": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_600853": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_780439": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_691081": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_616766": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_746668": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_36": {
+  "form": "tin",
+  "source": "claude-vision"
+ },
+ "blinkit_534634": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_8K3Q721ICT": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_83V5XF4O07": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_SK23WI6G24": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_XZ9BOOSKI0": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_R5LJJBLFL9": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_PQC68955HU": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_VC0P2DH4BG": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_QK9FDTQR4P": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_UZPRT11YI1": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_5WCI1AX1TI": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_Y1O4S5J448": {
+  "form": "tin",
+  "source": "claude-vision"
+ },
+ "instamart_GH173AWN7S": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_RR004QS6JS": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_B018COMIXZ": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_V6WNI6KB8W": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_OAVTOH4RT7": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_WG99QAUVMC": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_QM9GJFIYYJ": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_IVWV9LD55Q": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_VY3GMW12AT": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_44H8HRDXOR": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_9FDHZH6WCH": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "zepto_165c0d57-667c-5d53-bb4c-44dff11278be": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "zepto_74706db5-afc4-5de8-9eb4-5fe30afc0e0a": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "zepto_ff5d7d48-4b23-500e-9ae6-98544fceef98": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "zepto_07c49029-a9a3-5426-bddd-319c35049d98": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "zepto_8b309082-33ed-5aec-8025-36143aa7002f": {
+  "form": "tin",
+  "source": "claude-vision"
+ },
+ "zepto_27b44e8f-dae8-5c15-bf2c-b95c12d80908": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "zepto_40413fd2-df43-534d-aed4-7d1aaccb180a": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "zepto_b438487c-6501-55ee-82df-bd69cdd40fb4": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "zepto_70ba89a3-b731-5b31-8c12-f9f1fcb81f97": {
+  "form": "tin",
+  "source": "claude-vision"
+ },
+ "zepto_9f2f6de3-2681-5da6-a0ae-9f7b86047603": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_61356": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_496538": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_94478": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_103414": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_206767": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_344932": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_202095": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_52594": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_35951": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_279087": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_539542": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_28164": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_28165": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_535166": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_752953": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_486019": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_383534": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_493192": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_76743": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_11328": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_594356": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_780209": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_72114": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_487110": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_780229": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_786257": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_137044": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_699928": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_426655": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_426654": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_267321": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_580108": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_605761": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_497061": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_674727": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_746616": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_755565": {
+  "form": "tin",
+  "source": "claude-vision"
+ },
+ "blinkit_722895": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_740912": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_694318": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_719297": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_755044": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_716387": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_548595": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_728942": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_149474": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_616755": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_61352": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_72115": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_733704": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_27125": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_540274": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_72112": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_362803": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_726660": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_66195": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_519400": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_734669": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_532578": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_732124": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_9D4GFXLQPJ": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "instamart_XGXOY68NBP": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_LCSHCMPTP3": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_SURBUGGDUI": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_9TLTR5GDVZ": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_JOMFB402PH": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_92BAJDA5D3": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "instamart_IV6R6CN90C": {
+  "form": "tin",
+  "source": "claude-vision"
+ },
+ "zepto_2cc73496-c5f2-5c84-be86-befad87786d4": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_497701": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_497330": {
+  "form": "pouch",
+  "source": "claude-vision"
+ },
+ "blinkit_85130": {
+  "form": "carton",
+  "source": "claude-vision"
+ },
+ "blinkit_788667": {
+  "form": "jar",
+  "source": "claude-vision"
+ },
+ "blinkit_385846": {
+  "form": "carton",
+  "source": "claude-vision"
+ },
+ "blinkit_498992": {
+  "form": "carton",
+  "source": "claude-vision"
+ },
+ "blinkit_38944": {
+  "form": "carton",
+  "source": "claude-vision"
+ },
+ "blinkit_24479": {
+  "form": "carton",
+  "source": "claude-vision"
+ },
+ "blinkit_11196": {
+  "form": "carton",
+  "source": "claude-vision"
+ },
+ "blinkit_15520": {
+  "form": "carton",
+  "source": "claude-vision"
+ },
+ "zepto_942acbfb-ea0c-5f32-84db-917380676444": {
+  "form": "carton",
+  "source": "claude-vision"
+ },
+ "zepto_d641df84-a05c-58e4-b070-edf0df581aa4": {
+  "form": "carton",
+  "source": "claude-vision"
+ }
+}

@@ -13,11 +13,14 @@ the pairs (the inputs — type/flavour/form — were AI-verified upstream in Sta
 CHECKS
   G1 FRESH        rivals.json newer than the rival_products.csv it was built from
   G2 RULES HOLD   re-derive every emitted pair; each must satisfy different-brand + same
-                  type/flavour/sugar-tier + size ±delta + pack exact + form soft-gate
+                  type/flavour/sugar-tier + size ±delta + pack exact + STRICT form (both known, equal)
   G3 NO SELF      no product is its own rival; no rival shares the product's brand
   G4 NO DUP       no rival product appears twice in one product's list
   G5 NO SILENT DROP every Stage-3 product appears in the output (incl. zero-rival)
   G6 IDS          cly_riv_id unique across products
+  G7 FORM CONFIRMED  no emitted pair has a blank form on either side, and no product is claimed
+                  'uncontested' while a same-slot counterpart's form is unread (the 2026-07-22 guard:
+                  a TIN was shown competing with a blank that was really a CARTON — never again)
 
 Exit 0 = GREEN, 1 = RED (failures listed).
 Run: GARUDA_SUBCAT=soft-drinks python3 garuda/src/rival/stage5_gate.py
@@ -72,8 +75,9 @@ for p in rj["products"]:
         elif p["pack_count"] != o["pack_count"]:                              why = "pack"
         else:
             a = float(p["qty_ml_or_g"] or 0); b = float(o["qty_ml_or_g"] or 0)
+            pf = (p["form"] or "").strip(); of = (o["form"] or "").strip()
             if not a or not b or not (1 - DELTA <= b / a <= 1 + DELTA):       why = "size"
-            elif p["form"] and o["form"] and p["form"] != o["form"]:          why = "form (both known, differ)"
+            elif not pf or not of or pf != of:                               why = "form not confirmed same"
         if why:
             broken.append(f"{p['product_name'][:22]} -> {v['rival_name'][:22]} ({why})")
 check("G2. rules hold (re-derived independently)", not broken,
@@ -103,6 +107,35 @@ check("G5. no silent drop (every product present, incl. zero-rival)", not missin
 # ---- G6 IDS unique ----
 check("G6. cly_riv_id unique", len(out_ids) == len(rj["products"]),
       "duplicate cly_riv_id in the output")
+
+# ---- G7 FORM CONFIRMED (independent guard for the strict-form fix) ----
+# (a) no emitted rival pair may carry a blank form on either side;
+# (b) no product labelled 'uncontested' may have a same-slot counterpart whose form is unread —
+#     that product should have been HELD ('single must be earned'). Re-derived independently.
+plist = list(rj["products"])
+def _core(a, b):
+    if a is b: return False
+    if a["norm_brand"].strip().lower() == b["norm_brand"].strip().lower(): return False
+    if not a["type"] or a["type"] != b["type"]: return False
+    if a["flavour"] != b["flavour"]: return False
+    if tier(a["sugar"]) != tier(b["sugar"]): return False
+    if a["pack_count"] != b["pack_count"]: return False
+    x = float(a["qty_ml_or_g"] or 0); y = float(b["qty_ml_or_g"] or 0)
+    return bool(x) and bool(y) and (1 - DELTA <= y / x <= 1 + DELTA)
+blank_pairs = sum(1 for p in plist for v in p["rivals"]
+                  if not (p["form"] or "").strip() or not (v["rival_form"] or "").strip())
+bad_unc = []
+for p in plist:
+    if p.get("bucket") != "uncontested":
+        continue
+    if not (p["form"] or "").strip():
+        bad_unc.append(f"{p['product_name'][:24]} (own form blank)")
+        continue
+    if any(_core(p, o) and not (o["form"] or "").strip() for o in plist):
+        bad_unc.append(f"{p['product_name'][:24]} (blank-form counterpart)")
+check("G7. form confirmed (no blank mixed; uncontested earned)", blank_pairs == 0 and not bad_unc,
+      f"{blank_pairs} rival pair(s) with a blank form; {len(bad_unc)} over-claimed uncontested: "
+      + " | ".join(bad_unc[:3]))
 
 print("=" * 46)
 pairs = sum(p["n_rivals"] for p in rj["products"])

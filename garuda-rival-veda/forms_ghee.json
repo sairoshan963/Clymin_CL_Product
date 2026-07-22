@@ -1,0 +1,30 @@
+{
+ "_what": "Container forms on the GHEE shelf + photo phrases to read them with CLIP/vision.",
+ "_why": "Ghee is the form-critical case: a 1L POUCH, 1L JAR and 1L TIN are the SAME size but different products at different prices. Unlike soft-drinks (where size separates cans/bottles), on ghee FORM is THE separator, so getting it right matters most here. Only ~30% of names state the form; the rest need the photo cascade (CLIP -> Claude vision).",
+ "_rule": "List ONLY forms a shopper actually buys as ghee packaging.",
+ "subcategory": "ghee",
+ "forms": {
+  "pouch": [
+   "a photo of a ghee in a soft plastic pouch",
+   "a flexible sealed pouch of ghee",
+   "a laminated pouch pack of ghee"
+  ],
+  "jar": [
+   "a photo of ghee in a clear PET jar",
+   "a wide-mouth plastic jar of ghee",
+   "a transparent tub of ghee"
+  ],
+  "tin": [
+   "a photo of ghee in a metal tin",
+   "a metal can of ghee",
+   "a tin container of ghee"
+  ],
+  "carton": [
+   "a photo of ghee in a rigid cardboard carton box",
+   "a printed paperboard carton of ghee",
+   "a tetra-style carton pack of ghee"
+  ]
+ },
+ "_bottle_note": "bottle merged into jar for ghee (2026-07-22): a ghee PET bottle is functionally a wide jar; they compete. pouch/jar/tin are the real distinctions.",
+ "_carton_note": "carton added 2026-07-22: Amul/Baidyanath sell ghee in a rigid cardboard CARTON — a real 4th form. It was landing BLANK, so the soft gate let a carton compete with a tin (Amul tin ← Baidyanath carton). A carton is not a jar/tin/pouch; it gets its own bucket and competes only with cartons. The word 'carton' in the name resolves by text; the rest by Claude vision."
+}

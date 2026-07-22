@@ -79,14 +79,25 @@ def labels(sub):
     return os.path.join(RIVAL_VEDA, f"product_types_{sub.replace('-', '')}.json")
 
 
-def size_delta(sub):
-    """Per-subcategory size-band tolerance (garuda-rival-veda/rival_config.json). Each shelf has its
-    own size ladder, so the delta is config-per-shelf, not a hardcoded magic number. Falls back to
-    the default if the shelf isn't listed."""
+def _cfg(sub):
     cfg_path = os.path.join(RIVAL_VEDA, "rival_config.json")
     cfg = json.load(open(cfg_path)) if os.path.exists(cfg_path) else {}
-    sub_cfg = (cfg.get("subcategories") or {}).get(sub, {})
-    return sub_cfg.get("size_delta", (cfg.get("default") or {}).get("size_delta", 0.15))
+    return (cfg.get("subcategories") or {}).get(sub, {}), (cfg.get("default") or {})
+
+
+def size_delta(sub):
+    """Per-subcategory size-band tolerance (garuda-rival-veda/rival_config.json). Each shelf has its
+    own size ladder, so the delta is config-per-shelf, not a hardcoded magic number."""
+    s, d = _cfg(sub)
+    return s.get("size_delta", d.get("size_delta", 0.15))
+
+
+def trust_clip_form(sub):
+    """Does this shelf trust CLIP zero-shot for form? Default True (obvious forms like can/bottle).
+    False for form-critical shelves where forms are visually subtle (ghee: jar/tin/pouch ~84% on
+    CLIP) -> skip CLIP, use text -> Claude vision -> blank instead."""
+    s, d = _cfg(sub)
+    return s.get("trust_clip_form", d.get("trust_clip_form", True))
 
 
 def forms(sub):

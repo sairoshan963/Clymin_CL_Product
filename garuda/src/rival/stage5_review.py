@@ -47,6 +47,7 @@ for p in rj["products"]:
         "ty": p["type"], "fl": p["flavour"], "fm": p["form"], "sg": p["sugar"],
         "sz": p["qty_ml_or_g"], "pk": p["pack_count"], "ap": p["platforms"], "pr": p["price_by_app"],
         "img": thumb(PHOTO.get(p["cly_riv_id"], "")), "nr": p["n_rivals"],
+        "bk": p.get("bucket", "matched"),
         "id": p["cly_riv_id"], "mrp": MRP.get(p["cly_riv_id"], ""), "nl": NLIST.get(p["cly_riv_id"], 1),
         "rv": [{"n": v["rival_name"], "b": v["rival_brand"], "sc": v["same_company"],
                 "ty": v.get("rival_type",""), "fl": v.get("rival_flavour",""), "sg": v.get("rival_sugar",""),
@@ -99,6 +100,8 @@ main{padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fill,minma
 .gid{color:#8b95a5;font-variant-numeric:tabular-nums}
 .tag.brand{background:#e7efff;border-color:#bcd4ff;color:#1d4ed8;font-weight:700;text-transform:capitalize}
 .none{color:var(--dim);font-style:italic;font-size:12.5px;padding:4px 0}
+.tag.held{background:#fdeceb;border-color:#f4b5ad;color:#b42318;font-weight:700}
+.none.held{color:#b42318;background:#fdeceb;border:1px solid #f4b5ad;border-radius:8px;padding:10px 12px;font-style:normal;font-weight:600;line-height:1.5}
 </style>
 <header>
   <h1>@@SUB@@ · rival review</h1>
@@ -112,6 +115,7 @@ main{padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fill,minma
     <select id="fm"><option value="">all formats</option>@@FORMS@@</select>
     <select id="pk"><option value="">all packs</option>@@PACKS@@</select>
     <select id="rc"><option value="">any rival count</option><option value="1">has rivals</option><option value="0">no rivals</option></select>
+    <select id="st"><option value="">all statuses</option><option value="matched">has rivals</option><option value="uncontested">only you (uncontested)</option><option value="held">form unconfirmed (held)</option></select>
     <span class="rng">rivals ≥ <b id="rval">0</b> <input type="range" id="rbar" min="0" max="@@MAXR@@" value="0" step="1"></span>
     <select id="sc"><option value="">siblings + outside</option><option value="out">has an OUTSIDE rival</option><option value="sib">siblings only</option></select>
     <select id="ap"><option value="">any platform</option><option>blinkit</option><option>instamart</option><option>zepto</option></select>
@@ -144,7 +148,9 @@ function card(r){
         </div>
         <div class="price">${prices(v.pr)}${mrp(v.mrp)}</div>
       </div></div>`).join('')
-    : `<div class="none">No rival — nobody competes with this product on this shelf.</div>`;
+    : (r.bk==='form-unconfirmed'
+        ? `<div class="none held">⚠ Form not confirmed — HELD. We could not read this pack's form (jar / tin / pouch / carton) from its name or photo, so we will NOT guess a rival. Shown separately until the form is confirmed — never mixed, never claimed "only you".</div>`
+        : `<div class="none">No rival — nobody competes with this product on this shelf.</div>`);
   return `<div class="card">
     <div class="head">${img(r.img)}
       <div style="min-width:0">
@@ -156,6 +162,7 @@ function card(r){
           ${r.ty?`<span class="tag">${esc(r.ty)}</span>`:''}
           ${r.fl?`<span class="tag">${esc(r.fl)}</span>`:''}
           ${r.fm?`<span class="tag">${esc(r.fm)}</span>`:''}
+          ${r.bk==='form-unconfirmed'?'<span class="tag held">⚠ form unconfirmed</span>':''}
           ${r.sg?`<span class="tag">${esc(r.sg)}</span>`:''}
           <span class="tag">${esc(r.ap)}</span>
         </div>
@@ -172,6 +179,10 @@ function passes(r){
   if($('#fm').value && r.fm!==$('#fm').value)return false;
   const pk=$('#pk').value; if(pk){const lbl=(String(r.pk)==='1')?'single':r.pk+'-pack'; if(lbl!==pk)return false;}
   const rc=$('#rc').value; if(rc==='1'&&r.nr===0)return false; if(rc==='0'&&r.nr!==0)return false;
+  const st=$('#st').value;
+  if(st==='matched'&&r.bk!=='matched')return false;
+  if(st==='uncontested'&&r.bk!=='uncontested')return false;
+  if(st==='held'&&r.bk!=='form-unconfirmed')return false;
   if(r.nr < +$('#rbar').value)return false;
   const sc=$('#sc').value;
   if(sc==='out'&&!r.rv.some(v=>!v.sc))return false;
@@ -182,8 +193,10 @@ function passes(r){
 function render(){
   const vis=DATA.filter(passes);
   $('#grid').innerHTML = vis.length? vis.map(card).join('') : '<div class="none">Nothing matches.</div>';
-  const pairs=vis.reduce((a,r)=>a+r.nr,0), zero=vis.filter(r=>r.nr===0).length;
-  $('#stats').innerHTML=`showing <b>${vis.length}</b> of <b>${DATA.length}</b> products · <b>${pairs}</b> rival pairs · <b>${zero}</b> with no rival`;
+  const pairs=vis.reduce((a,r)=>a+r.nr,0);
+  const held=vis.filter(r=>r.bk==='form-unconfirmed').length;
+  const unc=vis.filter(r=>r.bk==='uncontested').length;
+  $('#stats').innerHTML=`showing <b>${vis.length}</b> of <b>${DATA.length}</b> products · <b>${pairs}</b> rival pairs · <b>${unc}</b> uncontested · <b>${held}</b> held (form unconfirmed)`;
 }
 $('#rbar').addEventListener('input',()=>{$('#rval').textContent=$('#rbar').value;});
 document.querySelectorAll('select,input').forEach(e=>e.addEventListener('input',render));

@@ -1,0 +1,907 @@
+{
+ "A TATA Product - Organic India Bilona Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "AAREE Authentic Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "AMAYU A2 Gir Cow Ghee (Bilona Churned)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "AMUL Pure Ghee": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Aadiras Desi A2 Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Aashirvaad Pure Cow Ghee | Pet Jar | Rich Aroma": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Aashirvaad Pure Cow Ghee | Pouch | Rich Aroma": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Aashirvaad Svasti Low Cholesterol Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Aashirvaad Svasti Organic Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Aashirvaad Svasti Pure Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Akshayakalpa Organic Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Akshayakalpa Organic Desi Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Akshayakalpa Organic Desi Organic Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Akshayakalpa Organic Ghee": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul Buffalo Ghee (Tuppa)": {
+  "type": "buffalo_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul Cow Ghee Pouch": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul Cow Ghee | Carton/Refill": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul Cow Ghee | Pouch": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul High Aroma Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul High Aroma Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul High Aroma Cow Ghee Jar": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul High Aroma Ghee | Pouch": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul High Aroma Ghee | Tin": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul Pure Ghee (Pouch) (Tuppa)": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul Pure Ghee (Tuppa)": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul Pure Ghee Pouch": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul Pure Ghee Pouch | Classic & Authentic": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul Pure Ghee Tin": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul Pure Ghee | Carton | Classic & Authentic": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Amul Pure Ghee | Tin | Classic & Authentic": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Ancient Farmer Cow A2 Gir Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Anveshan A2 Gir Cow Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Anveshan A2 Gir Cow Ghee (Bilona Churned)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Anveshan A2 Gir Cow Ghee with Dolchi": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Anveshan Desi Cow A2 Ghee (Bilona Churned)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Anveshan Desi Cow A2 Ghee - Bilona Churned": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Anveshan Desi Cow A2 Ghee with Dolchi": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Ayuvya Desi Cow Ghee (Handchurned Bilona)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Baidyanath Premium Pure Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Barosi Cultured Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Barosi Danedar Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Barosi Desi Buffalo A2 Ghee (A2 Tuppa)": {
+  "type": "buffalo_ghee",
+  "flavour": "plain",
+  "confidence": "medium"
+ },
+ "Barosi Desi Cow A2 Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Barosi Desi Cow A2 Ghee (500 ml) (A2 Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Barosi Desi Cow A2 Ghee (A2 Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Conscious Food Desi A2 Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Country Delight Desi Danedar Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Country Delight Desi Danedar Cow Ghee - Pack of 2": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Country Delight Desi Danedar Ghee": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Curio Lifestyle Cow Ghee (Himalayan Badri)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Daily Good Pure Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Dalda Vanaspati": {
+  "type": "vanaspati",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Delci A2 Desi Cow Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Desi Farms Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Fidelo Bilona Hand Churned Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "FreshInTheBox A2 Gir Cow Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "FreshMill Oils Desi Cow A2 Ghee (A2 Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Buffalo Ghee (Tuppa)": {
+  "type": "buffalo_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Cow Ghee Bottle": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Cow Ghee | Standee Pouch": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Desi Cow Ghee (Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Desi Cow Ghee - Pack of 10 (Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Desi Cow Ghee - Pack of 5 (Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Ghee": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Ghee (Tuppa)": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Ghee | Bottle | Pure & Classic": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Ghee | Jar": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "GRB Ghee | Pouch": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Garh Ganga Farmers A2 Desi Cow Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Garh Ganga Farmers Desi Cow A2 Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Garh Ganga Farmers Desi Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Go Fresho A2 Handmade Cow Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Godrej Jersey Buffalo Ghee (Tuppa)": {
+  "type": "buffalo_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Godrej Jersey Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Godrej Jersey Cow Ghee - 500 ml (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Gold Winner Vanaspati (Tuppa)": {
+  "type": "vanaspati",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Gowardhan Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Gowardhan Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Gowardhan Premium Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Gowardhan Pure Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Gowardhan Pure Cow Ghee (Jar)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Gowardhan Pure Cow Ghee | Jar": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Gowardhan Pure Cow Ghee | Pouch": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Gramin Bytes A2 Bilona Desi Cow Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "HARI:BOL Premium A2 Desi Gir Cow Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Haribol Bilona Cow A2 Ghee (A2 Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Haribol Desi Cow A2 Ghee (A2 Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Haribol Desi Cow A2 Gir Ghee (A2 Gir Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Haribol Desi Cow Gir A2 Ghee (A2 Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Heritage - Buffalo Ghee (Tuppa)": {
+  "type": "buffalo_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Heritage Buffalo Ghee (Tuppa)": {
+  "type": "buffalo_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Heritage Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Heritage Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Heritage Cow Ghee | Pouch | Pure & Classic": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Heritage Hi Aroma Ghee": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Hichkie Desi Cow A2 Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Himalayan Natives A2 Gir cow Bilona ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Himalayan Natives Bilona Organic Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Himalayan Natives Bilona Organic Ghee": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Himalayan Natives Cow Ghee Original": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Himalayan Natives Organic Bilona Ghee": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Himalayan Natives Original Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Himalayan Natives Truly Natural Pahadi Ghee | Jar": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "House of Veda Desi Gir A2 Cow Ghee (Bilona Churned)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Indicow A2 Kankrej Bilona Cow Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Indicow Kankrej Bilona Cow A2 Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Indicow Murrah Bilona Buffalo Ghee": {
+  "type": "buffalo_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Jharna Brown Ghee 100 g (Kempu Tuppa)": {
+  "type": "brown_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Jharna Brown Ghee 250 g (Kempu Tuppa)": {
+  "type": "brown_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Jharna Brown Ghee 500 g (Kempu Tuppa)": {
+  "type": "brown_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Jivika A2 Buffalo Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Just Organik A2 Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Kapiva Desi A2 Ghee (Cow) (A2 Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Kapiva Organic Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "MAHARISHI ayurveda Organic Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Milky Mist Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Milky Mist Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Milky Mist Cow Ghee | Pet Jar": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Milky Mist Cow Ghee | Pouch": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Nandini Ghee | Pet Jar": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Nandini Ghee | Pouch": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Nandini Goodlife Pure Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Nandini Pure Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Nandini Pure Cow Ghee (Jar) (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Nandini Pure Cow Ghee (Pouch) (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Nandini Pure Cow Ghee Jar": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Nandini Pure Cow Ghee Pouch": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Nandini Pure Ghee | Pouch": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Native Again Heritage Sacred Cow A2 Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Native Desi Gir Bilona Cow A2 Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Natural Tattva Cow A2 Ghee (A2 Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Natureland Organics Premium Desi Organic Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Organic India Pure Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Organic Tattva Organic Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Palan Poshan Cow A2 Gir Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Patanjali Cow Ghee (1 l) (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Patanjali Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Patanjali Cow Ghee | Desi Danedar | Rich Aroma | Natural & Healthy": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Patanjali Pure Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Praakritik Desi A2 Gir Ghee (Cow) (A2 Gir Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Praakritik Desi Ghee": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Praakritik Pure Cow Ghee 1 Ltr – Fresh Desi cow ghee, Aromatic, Rich Healthy Fat": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Pride Of Cows Pure Cow Ghee | Single Origin Jar": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Pride of Cows Pure Cow Ghee - Single Origin (1 ltr) (Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Pride of Cows Pure Cow Ghee - Single Origin (200 ml) (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Pro Nature A2 Gir Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Pro Nature Gir A2 Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Puro Miles Bilona A2 Gir Ghee (Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "RKG Agmark Ghee | Jar": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "RKG Ghee Agmark Ghee (Tuppa)": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Raflore A2 Desi Cow Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Rosier Bilona A2 Gir Ghee (Made from Curd) (Hasuvina Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Rulife Desi Cow A2 Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "SKC Gold Ghee": {
+  "type": "plain_ghee",
+  "flavour": "plain",
+  "confidence": "medium"
+ },
+ "SKC Pure Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Satvik A2 Gir Ghee (A2 Gir Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Shiva Organic Cow A2 Gir Ghee (A2 Gir Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Shreem Vrindavan Pure Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Sid's Farm Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Sid's Farm Desi cow ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Sid's Farm Desi cow ghee_350 GM (Pack of 3)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Sids Farm Buffalo Ghee (Tuppa)": {
+  "type": "buffalo_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Sids Farm Cow Ghee (Hasuvina Tuppa)": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Sids Farm Desi Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Simply Rooted Gir Cow A2 Bilona Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "SixLeaf Sattva Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Suruchi Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Suruchi Ghee Brown Ghee": {
+  "type": "brown_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "The Krshna Farms Desi Cow A2 Gir Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Two Brothers Bharat ka A2 Desi Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Two Brothers Cultured Buffalo A2 Ghee (Yemme Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Two Brothers Cultured Desi Cow A2 Gir Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Two Brothers Cultured Desi Cow A2 Gir Ghee (A2 Gir Tuppa)": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Vaideek Wellness Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Ved A2 Gir Cow Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Ved A2 Premium Gir Cow Cultured Ghee": {
+  "type": "a2_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ },
+ "Xtract Organic Desi Organic Cow Ghee": {
+  "type": "cow_ghee",
+  "flavour": "plain",
+  "confidence": "high"
+ }
+}

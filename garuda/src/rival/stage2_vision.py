@@ -55,11 +55,16 @@ def prep():
         sys.exit("run rival_form.py (or stage2_enrich.py) first to produce FORM_REVIEW.csv")
     review = list(csv.DictReader(open(fr)))
     clean = {(r["platform"], str(r["source_id"])): r for r in load_clean()}
+    # already-resolved by a PRIOR vision run — don't re-classify these (saves agent work on re-runs)
+    vpath = os.path.join(outdir, "form_vision.json")
+    already = set(json.load(open(vpath))) if os.path.exists(vpath) else set()
     blanks, controls = [], []
     for rv in review:
         k = (rv["platform"], str(rv["source_id"]))
         img = clean.get(k, {}).get("image_url", "")
         if not img:
+            continue
+        if f"{k[0]}_{k[1]}" in already:          # a prior vision run already classified this listing
             continue
         if not rv["final_form"]:
             blanks.append((k, img, rv["name"]))
@@ -137,15 +142,23 @@ def ingest():
     if tot and acc < MIN_CONTROL_ACC:
         sys.exit(f"REFUSED: control accuracy {round(100*acc)}% below bar {int(MIN_CONTROL_ACC*100)}% — do NOT trust these verdicts")
 
-    cache = {}
+    # accept ONLY the forms that exist on THIS shelf (from forms_<sub>.json) — not a hardcoded list
+    fp = RP.forms(SUB)
+    shelf_forms = set(json.load(open(fp))["forms"]) if os.path.exists(fp) else set()
+    cpath = os.path.join(outdir, "form_vision.json")
+    cache = json.load(open(cpath)) if os.path.exists(cpath) else {}   # MERGE with any prior run
+    added = 0
     for mid, m in man.items():
         if m["truth"]:
             continue
         v = verdicts.get(mid)
-        if v in ("can", "bottle", "tetra", "pouch", "powder"):
-            cache[f"{m['platform']}_{m['source_id']}"] = {"form": v, "source": "claude-vision"}
-    json.dump(cache, open(os.path.join(outdir, "form_vision.json"), "w"), indent=1)
-    print(f"  wrote form_vision.json: {len(cache)} vision-resolved forms (controls passed)")
+        if v in shelf_forms:
+            k = f"{m['platform']}_{m['source_id']}"
+            if k not in cache:
+                added += 1
+            cache[k] = {"form": v, "source": "claude-vision"}
+    json.dump(cache, open(cpath, "w"), indent=1)
+    print(f"  form_vision.json: +{added} new · {len(cache)} total vision-resolved forms (controls passed)")
 
 
 if __name__ == "__main__":

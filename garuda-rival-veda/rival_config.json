@@ -1,17 +1,19 @@
 {
-  "_what": "Per-subcategory RIVAL tunables. The knobs that differ shelf-to-shelf live here, not hardcoded — so each category gets its own value (Roshan's 'each category has its own style').",
-  "_why": "A single delta for every category is a brittle magic number. A soft-drinks size ladder (250/300/750...) is not a cookies ladder. Config per shelf, measured per shelf.",
-
-  "_size_delta": "size-band tolerance: a rival's size must be within ±delta of the product's size. MEASURED on soft-drinks 2026-07-22: 10% and 15% give near-identical results (513 vs 515 pairs) because of natural gaps in the size ladder; 20% is a cliff (+175 pairs, merges genuinely different sizes). Safe anywhere 10-15%.",
-
-  "default": {
-    "size_delta": 0.15
+ "_what": "Per-subcategory RIVAL tunables. The knobs that differ shelf-to-shelf live here, not hardcoded — so each category gets its own value (Roshan's 'each category has its own style').",
+ "_why": "A single delta for every category is a brittle magic number. A soft-drinks size ladder (250/300/750...) is not a cookies ladder. Config per shelf, measured per shelf.",
+ "_size_delta": "size-band tolerance: a rival's size must be within ±delta of the product's size. MEASURED on soft-drinks 2026-07-22: 10% and 15% give near-identical results (513 vs 515 pairs) because of natural gaps in the size ladder; 20% is a cliff (+175 pairs, merges genuinely different sizes). Safe anywhere 10-15%.",
+ "default": {
+  "size_delta": 0.15
+ },
+ "subcategories": {
+  "soft-drinks": {
+   "size_delta": 0.15,
+   "_note": "measured; 15% chosen (upper end of 10-15%, a little tolerance, well below the 20% danger)"
   },
-
-  "subcategories": {
-    "soft-drinks": {
-      "size_delta": 0.15,
-      "_note": "measured; 15% chosen (upper end of 10-15%, a little tolerance, well below the 20% danger)"
-    }
+  "ghee": {
+   "trust_clip_form": false,
+   "_form_note": "CLIP is only ~84% on ghee (jar/tin/pouch look alike in a photo); blind re-verify found 4/17 CLIP mislabels. So SKIP CLIP here: form = text -> Claude vision -> blank. Claude vision passed 15/15 controls."
   }
+ },
+ "_trust_clip_form": "per-shelf: trust CLIP for form? default true (obvious forms like can/bottle). Set false for form-critical shelves where forms are visually subtle (ghee) -> use Claude vision instead."
 }

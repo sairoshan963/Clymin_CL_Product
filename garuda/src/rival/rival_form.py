@@ -61,17 +61,26 @@ if not os.path.exists(emb_path):
     sys.exit(f"no embeddings at {emb_path} — run the engine's embed step for {SUB} first")
 Z = np.load(emb_path, allow_pickle=True)
 
-# what the TEXT already states — this is our answer key, and it always outranks the photo
-TEXT_TOKENS = {"can": "can", "tin": "can", "bottle": "bottle", "pet": "bottle",
-               "tetra": "tetra", "pouch": "pouch", "sachet": "pouch"}
+# what the TEXT already states — the answer key, always outranks the photo. SHELF-AWARE:
+# match the shelf's OWN form names first, then a few SAFE synonyms. Fixed 2026-07-22 (ghee):
+#   - "pet" is a MATERIAL (plastic), NOT a shape — a "PET Jar" is a jar, a "PET Bottle" is a bottle.
+#     The shape word decides, not the material. (Old "pet -> bottle" mis-read every PET Jar as a bottle.)
+#   - "tin" is a FORM on the ghee shelf (metal tin), but a synonym for "can" on the drinks shelf.
+#     So "tin" resolves to whichever the shelf actually has. (Old "tin -> can" broke ghee tins.)
+FORM_SYNONYMS = {"sachet": "pouch", "standee": "pouch", "pillow": "pouch", "carton": "tetra"}
 
 
 def text_form(rec):
-    """The app's own words. Only returns a form this shelf actually allows — if a soft-drink name
-    said 'tetra' it would be a data error, not a new bucket."""
+    """The app's own words → a form THIS shelf allows. Matches the shelf's own form names, then safe
+    synonyms. Material words (PET) are ignored; the shape word wins."""
     blob = ((rec.get("name") or "") + " " + (rec.get("pack_text") or "")).lower()
-    for tok, form in TEXT_TOKENS.items():
-        if form in PROMPTS and re.search(r"\b" + tok + r"\b", blob):
+    for form in PROMPTS:                                   # the shelf's OWN forms (jar/tin/pouch/...)
+        if re.search(r"\b" + re.escape(form) + r"\b", blob):
+            return form
+    if "can" in PROMPTS and re.search(r"\btin\b", blob):   # drinks: a "tin" is a can (ghee has real tins)
+        return "can"
+    for syn, form in FORM_SYNONYMS.items():
+        if form in PROMPTS and re.search(r"\b" + syn + r"\b", blob):
             return form
     return ""
 
@@ -90,13 +99,18 @@ out, stats = {}, {"vision": 0, "text": 0, "blank_unsure": 0, "blank_novec": 0}
 agree = disagree = 0
 review = []
 
+# CLIP trust is per-shelf: on form-critical shelves where forms look alike (ghee jar/tin/pouch, ~84%
+# on CLIP), we SKIP CLIP entirely — text -> Claude vision -> blank — because the blind re-verify
+# proved every CLIP mislabel was on ghee. On drinks (can/bottle obvious, 100%) CLIP stays on.
+TRUST_CLIP = RP.trust_clip_form(SUB)
+
 for r in rows:
     key = f"{r['platform']}_{r['source_id']}"
     tf = text_form(r)
     vec = Z[key] if key in Z.files else None
 
     vf, margin = "", 0.0
-    if vec is not None:
+    if vec is not None and TRUST_CLIP:
         v = np.asarray(vec, dtype=np.float32)
         v = v / (np.linalg.norm(v) + 1e-9)
         sims = T @ v

@@ -22,9 +22,14 @@ It is independent of the mapping engine (reads its OUTPUTS, never its code; writ
   (settled by 6 web checks · `garuda-rival-veda/segment_rules.json`)
 - **SIZE within ±delta** of the PER-UNIT size — per-shelf delta (`rival_config.json`, default 15%)
 - **PACK exact** — single↔single, 2↔2, 6↔6 (a single never rivals a multipack)
-- **FORM soft gate** — can≠bottle only when BOTH known; blank does not block
+- **FORM STRICT gate** — pair ONLY when BOTH forms are KNOWN and EQUAL. A blank form is
+  UNCONFIRMED → never mixed. (Changed from a soft gate 2026-07-22 — see Lessons below.)
 - **PRICE** carried as a fact, NEVER used to filter
-- **no rivals → KEPT** as a zero-rival ("uncontested") row — a real finding
+- **no rivals → KEPT**, split THREE ways so a claim is never over-stated:
+  - `matched` — has ≥1 confirmed same-form rival
+  - `uncontested` — form KNOWN and no counterpart at all (a true "only you")
+  - `form-unconfirmed` — form blank, or a same-slot counterpart's form unread → HELD, shown
+    separately (`rivals_form_unconfirmed.csv` + HTML "held" filter). Never mixed, never "only you".
 
 ## Two-level identity
 
@@ -38,8 +43,11 @@ It is independent of the mapping engine (reads its OUTPUTS, never its code; writ
 Only TWO config files per shelf; then the 5 stages run unchanged:
 
 1. `garuda-rival-veda/product_types_<sub>.json` — type + flavour labels (AI-built once, cached)
-2. `garuda-rival-veda/forms_<sub>.json` — the container forms that exist on THIS shelf + photo phrases
-3. (optional) a `rival_config.json` entry for a non-default size delta
+2. `garuda-rival-veda/forms_<sub>.json` — **EVERY** container form that exists on THIS shelf + photo
+   phrases. List them ALL — a form you forget (e.g. carton on ghee) leaves those products BLANK, and
+   a blank form is held out of rivals. When unsure, scan the names/photos for container words first.
+3. (optional) a `rival_config.json` entry: non-default size delta, and `trust_clip_form: false` for
+   FORM-CRITICAL shelves (forms look alike in a photo — ghee jar/tin/pouch/carton) → text→vision→blank.
 
 Then:
 ```bash
@@ -70,3 +78,33 @@ the SQL-style foundation. `RIVAL_REVIEW.html` = the rivals. Two different files,
 166 rival pairs · 246 uncontested · gate 6/6 GREEN
 form 100% (text 29 · CLIP 273 · Claude-vision 95, vision controls 15/15)
 ```
+
+## Verified state · ghee (2026-07-22, form-critical)
+
+```
+234 listings → 185 distinct products
+1952 rival pairs · 39 uncontested · 0 held · gate 7/7 GREEN
+form 100% (text 26 · Claude-vision 159, no CLIP; controls 15/15, blind re-verify 21/21)
+all 1952 pairs same-form: jar↔jar 1800 · pouch↔pouch 130 · carton↔carton 20 · tin↔tin 2 (0 mismatch)
+```
+
+## LESSONS (do not repeat)
+
+**L1 · A rule that is safe on one shelf can be WRONG on another — validate per shelf.**
+The FORM gate began SOFT ("block only when both forms known and differ") and that was fine on
+soft-drinks: can/bottle are obvious in a photo (few blanks) and SIZE already separates products.
+On **ghee it broke**: jar/tin/pouch/carton look alike (many blanks) and every form shares the same
+1L size, so FORM is THE separator. A TIN got shown competing with a BLANK that was really a
+pouch/carton. Root = a soft-drinks assumption carried onto a form-critical shelf unchecked.
+→ Fix: FORM gate is now **STRICT** (blank = "don't know" = never mixed); a blank lands in the
+`form-unconfirmed` HELD bucket. Guard **G7** in `stage5_gate.py` fails RED if any blank/mismatched
+pair appears; `tests/test_form_gate.py` locks the Amul-tin case forever.
+
+**L2 · List EVERY form a shelf sells.** Ghee's `forms_*.json` was missing **carton** (Amul/
+Baidyanath/Patanjali cardboard packs), so those products stayed blank. A forgotten form silently
+becomes a pile of blanks. Scan names + photos for container words before locking the vocab.
+
+**L3 · GREEN ≠ CLEAN.** The gate stayed green through all of this because its arithmetic was
+consistent. A numbers-check proves consistency, NOT real-world correctness — a HUMAN eye caught the
+tin-vs-pouch card. Expect the consumer (the person reading the output) to surface what the producer
+(the gate checking itself) cannot see. When they do, fix the ROOT upstream, never patch the symptom.
