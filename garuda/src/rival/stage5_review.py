@@ -54,6 +54,11 @@ for p in rj["products"]:
                 "fm": v["rival_form"], "sz": v["rival_size_ml_g"], "pk": v["rival_pack_count"], "ap": v["rival_platforms"],
                 "pr": v["rival_price_by_app"], "mrp": v.get("rival_mrp",""), "img": thumb(PHOTO.get(v["rival_id"], ""))}
                for v in p["rivals"]],
+        "nct": p.get("n_cross_tier", 0),
+        "ct": [{"n": v["rival_name"], "b": v["rival_brand"], "fm": v["rival_form"], "sz": v["rival_size_ml_g"],
+                "pk": v["rival_pack_count"], "ap": v["rival_platforms"], "pr": v["rival_price_by_app"],
+                "ratio": v.get("price_ratio",""), "tier": v.get("tier",""), "img": thumb(PHOTO.get(v["rival_id"], ""))}
+               for v in p.get("cross_tier", [])],
     })
 
 MAXR = max((r["nr"] for r in rows), default=0)
@@ -102,6 +107,11 @@ main{padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fill,minma
 .none{color:var(--dim);font-style:italic;font-size:12.5px;padding:4px 0}
 .tag.held{background:#fdeceb;border-color:#f4b5ad;color:#b42318;font-weight:700}
 .none.held{color:#b42318;background:#fdeceb;border:1px solid #f4b5ad;border-radius:8px;padding:10px 12px;font-style:normal;font-weight:600;line-height:1.5}
+.lbl.ctlbl{color:#6941c6;margin-top:14px}
+.rv.ctrow{border-left:3px solid #b692f6;background:#faf8ff}
+.tag.ct{font-weight:700}
+.tag.ct.up{background:#fef3f2;border-color:#fda29b;color:#b42318}
+.tag.ct.down{background:#ecfdf3;border-color:#a6f4c5;color:#067647}
 </style>
 <header>
   <h1>@@SUB@@ · rival review</h1>
@@ -115,7 +125,7 @@ main{padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fill,minma
     <select id="fm"><option value="">all formats</option>@@FORMS@@</select>
     <select id="pk"><option value="">all packs</option>@@PACKS@@</select>
     <select id="rc"><option value="">any rival count</option><option value="1">has rivals</option><option value="0">no rivals</option></select>
-    <select id="st"><option value="">all statuses</option><option value="matched">has rivals</option><option value="uncontested">only you (uncontested)</option><option value="held">form unconfirmed (held)</option></select>
+    <select id="st"><option value="">all statuses</option><option value="matched">has rivals</option><option value="uncontested">only you (uncontested)</option><option value="held">form unconfirmed (held)</option><option value="crosstier">has different price tier</option></select>
     <span class="rng">rivals ≥ <b id="rval">0</b> <input type="range" id="rbar" min="0" max="@@MAXR@@" value="0" step="1"></span>
     <select id="sc"><option value="">siblings + outside</option><option value="out">has an OUTSIDE rival</option><option value="sib">siblings only</option></select>
     <select id="ap"><option value="">any platform</option><option>blinkit</option><option>instamart</option><option>zepto</option></select>
@@ -151,6 +161,20 @@ function card(r){
     : (r.bk==='form-unconfirmed'
         ? `<div class="none held">⚠ Form not confirmed — HELD. We could not read this pack's form (jar / tin / pouch / carton) from its name or photo, so we will NOT guess a rival. Shown separately until the form is confirmed — never mixed, never claimed "only you".</div>`
         : `<div class="none">No rival — nobody competes with this product on this shelf.</div>`);
+  const ct = r.ct && r.ct.length ? `<div class="lbl ctlbl">⚖ ${r.nct} in a DIFFERENT price tier (not a direct rival — kept visible)</div>` + r.ct.map(v=>`
+    <div class="rv ctrow">${img(v.img)}
+      <div style="min-width:0;flex:1">
+        <div class="rvn">${esc(v.n)}</div>
+        <div class="rvm">${esc(v.b)}</div>
+        <div class="tags">
+          <span class="tag brand">${esc(v.b)}</span>
+          <span class="tag">${v.sz}ml${v.pk>1?' ×'+v.pk:''}</span>
+          ${v.fm?`<span class="tag">${esc(v.fm)}</span>`:''}
+          <span class="tag ct ${v.tier==='pricier'?'up':'down'}">${v.tier} · ${v.ratio}×</span>
+          <span class="tag">${esc(v.ap)}</span>
+        </div>
+        <div class="price">${prices(v.pr)}</div>
+      </div></div>`).join('') : '';
   return `<div class="card">
     <div class="head">${img(r.img)}
       <div style="min-width:0">
@@ -168,7 +192,7 @@ function card(r){
         </div>
         <div class="price">${prices(r.pr)}${mrp(r.mrp)}</div>
       </div></div>
-    <div class="body"><div class="lbl">${r.nr} rival${r.nr==1?'':'s'}</div>${rv}</div></div>`;
+    <div class="body"><div class="lbl">${r.nr} rival${r.nr==1?'':'s'}</div>${rv}${ct}</div></div>`;
 }
 function passes(r){
   const q=$('#q').value.trim().toLowerCase();
@@ -183,6 +207,7 @@ function passes(r){
   if(st==='matched'&&r.bk!=='matched')return false;
   if(st==='uncontested'&&r.bk!=='uncontested')return false;
   if(st==='held'&&r.bk!=='form-unconfirmed')return false;
+  if(st==='crosstier'&&!(r.nct>0))return false;
   if(r.nr < +$('#rbar').value)return false;
   const sc=$('#sc').value;
   if(sc==='out'&&!r.rv.some(v=>!v.sc))return false;
@@ -195,8 +220,9 @@ function render(){
   $('#grid').innerHTML = vis.length? vis.map(card).join('') : '<div class="none">Nothing matches.</div>';
   const pairs=vis.reduce((a,r)=>a+r.nr,0);
   const held=vis.filter(r=>r.bk==='form-unconfirmed').length;
+  const ctp=vis.reduce((a,r)=>a+(r.nct||0),0);
   const unc=vis.filter(r=>r.bk==='uncontested').length;
-  $('#stats').innerHTML=`showing <b>${vis.length}</b> of <b>${DATA.length}</b> products · <b>${pairs}</b> rival pairs · <b>${unc}</b> uncontested · <b>${held}</b> held (form unconfirmed)`;
+  $('#stats').innerHTML=`showing <b>${vis.length}</b> of <b>${DATA.length}</b> products · <b>${pairs}</b> rival pairs · <b>${unc}</b> uncontested · <b>${held}</b> held (form) · <b>${ctp}</b> cross-tier (diff price)`;
 }
 $('#rbar').addEventListener('input',()=>{$('#rval').textContent=$('#rbar').value;});
 document.querySelectorAll('select,input').forEach(e=>e.addEventListener('input',render));

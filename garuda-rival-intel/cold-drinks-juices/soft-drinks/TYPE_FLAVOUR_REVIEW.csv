@@ -1,0 +1,355 @@
+type,flavour,confidence,product
+carbonated_soft_drink,berry,high,Fanta Berry Soft Drink
+carbonated_soft_drink,black,medium,Mountain Dew Black Soft Drink
+carbonated_soft_drink,blue shock,high,Mountain Dew Blue Shock Soft Drink
+carbonated_soft_drink,cherry cola,high,Coca-Cola Cherry (Zero Sugar) Soft Drink
+carbonated_soft_drink,cherry cola,high,Coca-Cola Cherry Flavoured Soft Drink
+carbonated_soft_drink,cherry cola,high,Coca-Cola Cherry Float Cola Soft Drink
+carbonated_soft_drink,cherry cola,high,Coca-Cola Cherry Float Zero Cola Soft Drink
+carbonated_soft_drink,cherry cola,high,Coca-Cola Cherry Zero Sugar Soft Drink Can
+carbonated_soft_drink,coconut cola,medium,B Natural Coco Nut Cola
+carbonated_soft_drink,coconut cola,medium,B Natural Coconut Cola Soft Drink
+carbonated_soft_drink,cola,high,3 Sisters Super Cola | Powered by Dates
+carbonated_soft_drink,cola,high,Coca-Cola Classic Imported Cola Soft Drink
+carbonated_soft_drink,cola,high,Coca-Cola Cola Soft Drink
+carbonated_soft_drink,cola,high,Coca-Cola Cola Soft Drink (300 ml) - Pack of 4
+carbonated_soft_drink,cola,high,Coca-Cola Cola Soft Drink (300 ml) - Pack of 6
+carbonated_soft_drink,cola,high,Coca-Cola Cola Soft Drink - Pack of 2
+carbonated_soft_drink,cola,high,Coca-Cola Diet Coke Diets & Lights
+carbonated_soft_drink,cola,high,Coca-Cola Diet Coke Diets & Lights - Pack of 6
+carbonated_soft_drink,cola,high,Coca-Cola Diet Coke Soft Drink
+carbonated_soft_drink,cola,high,Coca-Cola Diet Coke Soft Drink No Caffeine
+carbonated_soft_drink,cola,high,Coca-Cola Light Soft Drink
+carbonated_soft_drink,cola,high,Coca-Cola No Sugar Soft Drink - Pack of 8
+carbonated_soft_drink,cola,high,Coca-Cola Original Taste Soft Drink - Pack of 8
+carbonated_soft_drink,cola,high,Coca-Cola Plus Soft Drink
+carbonated_soft_drink,cola,high,Coca-Cola Soft Drink
+carbonated_soft_drink,cola,high,Coca-Cola Soft Drink (750 ml) - Pack of 2
+carbonated_soft_drink,cola,high,Coca-Cola Soft Drink (750 ml) - Pack of 4
+carbonated_soft_drink,cola,high,Coca-Cola Soft Drink Bottle
+carbonated_soft_drink,cola,high,Coca-Cola Soft Drink Can
+carbonated_soft_drink,cola,high,Coca-Cola Soft Drink Can | Carbonated Beverage
+carbonated_soft_drink,cola,high,Coca-Cola Soft Drink bottle
+carbonated_soft_drink,cola,high,Coca-Cola Soft Drink | Carbonated Beverage
+carbonated_soft_drink,cola,high,Coca-Cola Zero Soft Drink Can
+carbonated_soft_drink,cola,high,Coca-Cola Zero Soft drink Pet Bottle
+carbonated_soft_drink,cola,high,Coca-Cola Zero Sugar Diets & Lights Soft Drink Can
+carbonated_soft_drink,cola,high,Coca-Cola Zero Sugar Soft Drink
+carbonated_soft_drink,cola,high,Coca-Cola Zero Sugar Soft Drink - Pack of 2
+carbonated_soft_drink,cola,high,Coca-Cola Zero Sugar Soft Drink - Pack of 4
+carbonated_soft_drink,cola,high,Coca-Cola Zero Sugar Soft Drink - Pack of 6
+carbonated_soft_drink,cola,high,Coca-Cola Zero Sugar Soft Drink Can | Fizzy & Refreshing
+carbonated_soft_drink,cola,high,Coca-Cola Zero Sugar Soft Drink | Low-Calorie Refreshment
+carbonated_soft_drink,cola,high,Coke Zero Pet*8 Mp
+carbonated_soft_drink,cola,high,Pepsi Cola Soft Drink
+carbonated_soft_drink,cola,high,Pepsi Cola Soft Drink (2.25 l)
+carbonated_soft_drink,cola,high,Pepsi Cola Soft Drink - Pack of 2
+carbonated_soft_drink,cola,high,Pepsi Cola Soft Drink - Pack of 4
+carbonated_soft_drink,cola,high,Pepsi Cola Soft Drink - Pack of 6
+carbonated_soft_drink,cola,high,Pepsi Soft Drink
+carbonated_soft_drink,cola,high,Pepsi Soft Drink Bottle
+carbonated_soft_drink,cola,high,Pepsi Zero Sugar Carbonated Diets & Lights
+carbonated_soft_drink,cola,high,Pepsi Zero Sugar Soft Drink
+carbonated_soft_drink,cola,high,Pepsi Zero Sugar Soft Drink - Pack of 2
+carbonated_soft_drink,cola,high,Pepsi Zero Sugar Soft Drink - Pack of 4
+carbonated_soft_drink,cola,high,Pepsi Zero Sugar Soft Drink | Carbonated Beverage
+carbonated_soft_drink,cola,high,Pepsi Zero Sugar Soft Drink | Zero Calories
+carbonated_soft_drink,cola,high,Thums Up Cola Soft Drink
+carbonated_soft_drink,cola,high,Thums Up Cola Soft Drink (2.25 l)
+carbonated_soft_drink,cola,high,Thums Up Cola Soft Drink (2.25 l) - Pack of 2
+carbonated_soft_drink,cola,high,Thums Up Cola Soft Drink (300 ml) - Pack of 4
+carbonated_soft_drink,cola,high,Thums Up Cola Soft Drink (300 ml) - Pack of 6
+carbonated_soft_drink,cola,high,Thums Up Cola Soft Drink (750 ml) - Pack of 2
+carbonated_soft_drink,cola,high,Thums Up Cola Soft Drink (750 ml) - Pack of 4
+carbonated_soft_drink,cola,high,Thums Up Cola Soft Drink - Pack of 2
+carbonated_soft_drink,cola,high,Thums Up Cola Soft Drink - Pack of 8 - Pack of 16
+carbonated_soft_drink,cola,high,Thums Up Soft Drink
+carbonated_soft_drink,cola,high,Thums Up Soft Drink - Pack of 8
+carbonated_soft_drink,cola,high,Thums Up Soft Drink Bottle
+carbonated_soft_drink,cola,high,Thums Up Soft Drink Can | Carbonated Beverage
+carbonated_soft_drink,cola,high,Thums Up Soft Drink | Carbonated Beverage
+carbonated_soft_drink,cola,high,Thums Up X Force Zero Sugar Cola Soft Drink
+carbonated_soft_drink,cola,high,Thums Up X Force Zero Sugar Cola Soft Drink - Pack of 2
+carbonated_soft_drink,cola,high,Thums Up X Force Zero Sugar Cola Soft Drink - Pack of 4
+carbonated_soft_drink,cola,high,Thums Up X Force Zero Sugar Cola Soft Drink - Pack of 6
+carbonated_soft_drink,cola,high,Thums Up X Force Zero Sugar Soft Drink Can | Zero Calories | Carbonated Beverage
+carbonated_soft_drink,cola,high,Thums Up X Force | Zero Sugar
+carbonated_soft_drink,cola,high,Zyro by Karan Aujla Vita Cola Soft Drink
+carbonated_soft_drink,cream soda,high,Pepsi Cream Soda Flavoured Soft Drink
+carbonated_soft_drink,cream soda,high,Pepsi UK Zero Sugar Cream Soda | Cold Drink
+carbonated_soft_drink,dates cola,high,Milaf Dates Cola Limited Edition Zero Sugar Soft Drink
+carbonated_soft_drink,dr pepper,high,Dr Pepper Sparkling Fruit Flavour Soft Drink
+carbonated_soft_drink,fruit,medium,Fanta Fruit Soda Flavour Soft Drink
+carbonated_soft_drink,fruit twist,medium,Fanta Fruit Twist Soft Drink
+carbonated_soft_drink,grape,high,Fanta Anggur Grape Soft Drink
+carbonated_soft_drink,lemon,high,7UP Nimbooz with Lemon Juice
+carbonated_soft_drink,lemon,high,Fanta Lemon Flavour Soft Drink
+carbonated_soft_drink,lemon,high,Pepsi Zero Lemon Soft Drink
+carbonated_soft_drink,lemon cola,high,Coca-Cola Lemon Soft Drink
+carbonated_soft_drink,lemon-lime,high,7 Up Zero Sugar soft Drink PET
+carbonated_soft_drink,lemon-lime,high,7UP Lime Soft Drink
+carbonated_soft_drink,lemon-lime,high,7UP Lime Soft Drink - Pack of 2
+carbonated_soft_drink,lemon-lime,high,7UP Lime Soft Drink - Pack of 4
+carbonated_soft_drink,lemon-lime,high,7UP Zero Lime Soft Drink
+carbonated_soft_drink,lemon-lime,high,7UP Zero Lime Soft Drink - Pack of 2
+carbonated_soft_drink,lemon-lime,high,7UP Zero Sugar Soft Drink
+carbonated_soft_drink,lemon-lime,high,7UP Zero Sugar Soft Drink Can
+carbonated_soft_drink,lemon-lime,high,Fanta Premium Lemon Lime Soft Drink
+carbonated_soft_drink,lemon-lime,high,Limca Lemon 'N' Lime Soft Drink 750 ml
+carbonated_soft_drink,lemon-lime,high,Limca Lemon 'N' Lime Soft Drink 750 ml - Pack of 2
+carbonated_soft_drink,lemon-lime,high,Limca Lemon 'N' Lime Soft Drink 750 ml - Pack of 4
+carbonated_soft_drink,lemon-lime,high,Sprite Lemon Plus + Zero Sugar Soft Drink
+carbonated_soft_drink,lemon-lime,high,Sprite Lemon Plus Zero Sugar
+carbonated_soft_drink,lemon-lime,high,Sprite Lemon Soft Drink | Carbonated Beverage
+carbonated_soft_drink,lemon-lime,high,Sprite Lime Flavored Soft Drink
+carbonated_soft_drink,lemon-lime,high,Sprite Lime Soft Drink
+carbonated_soft_drink,lemon-lime,high,Sprite Lime Soft Drink (1.25 l)
+carbonated_soft_drink,lemon-lime,high,Sprite Lime Soft Drink (2.25 l)
+carbonated_soft_drink,lemon-lime,high,Sprite Lime Soft Drink (2.25 l) - Pack of 2
+carbonated_soft_drink,lemon-lime,high,Sprite Lime Soft Drink - Pack of 4
+carbonated_soft_drink,lemon-lime,high,Sprite Lime Soft Drink - Pack of 6
+carbonated_soft_drink,lemon-lime,high,Sprite Soft Drink
+carbonated_soft_drink,lemon-lime,high,Sprite Soft Drink Bottle
+carbonated_soft_drink,lemon-lime,high,Sprite Zero Lemon Diet Soft Drink Can | Crisp & Light
+carbonated_soft_drink,lemon-lime,high,Sprite Zero Lemon Diet Soft Drink | Zero Sugar
+carbonated_soft_drink,lemon-lime,high,Sprite Zero Lime Soft Drink
+carbonated_soft_drink,lemon-lime,high,Sprite Zero Soft Drink
+carbonated_soft_drink,lemon-lime,high,Sprite Zero Soft Drink - Pack of 2
+carbonated_soft_drink,lemon-lime,high,Sprite Zero Soft Drink - Pack of 4
+carbonated_soft_drink,lemon-lime,high,Sprite Zero Soft Drink - Pack of 6
+carbonated_soft_drink,lemon-lime,high,Sprite Zero Sugar Soft Drink
+carbonated_soft_drink,lime,high,Mountain Dew Grip Lime Soft Drink - Pack of 2
+carbonated_soft_drink,lime,medium,Mountain Dew Grip Soft Drink
+carbonated_soft_drink,lime,high,Mountain Dew Lime Soft Drink (2.25 l)
+carbonated_soft_drink,lime,high,Mountain Dew Lime Soft Drink (2.25 l) - Pack of 2
+carbonated_soft_drink,lime,high,Mountain Dew Soft Drink
+carbonated_soft_drink,lime,high,Pepsi Lime Zero Sugar Soft Drink
+carbonated_soft_drink,lime-mint,high,Bisleri Limonata Limey Minty Cooler Lime Soft Drink
+carbonated_soft_drink,lime-mint,high,Bisleri Limonata Limey Minty Cooler Soft Drink
+carbonated_soft_drink,mango,high,Pepsi Max Mango No Sugar Soft Drink
+carbonated_soft_drink,masala cola,high,Zyro by Karan Aujla Zero Sugar Masala Cola Soft Drink
+carbonated_soft_drink,orange,high,Bisleri Pop Orange Flavour Orange Soft Drink
+carbonated_soft_drink,orange,high,Fanta - Orange Soft Drink
+carbonated_soft_drink,orange,high,Fanta Orange Soft Drink
+carbonated_soft_drink,orange,high,Fanta Orange Soft Drink (2.25 l)
+carbonated_soft_drink,orange,high,Fanta Orange Soft Drink (2.25 l) - Pack of 2
+carbonated_soft_drink,orange,high,Fanta Orange Soft Drink (Zero Sugar)
+carbonated_soft_drink,orange,high,Fanta Orange Soft Drink - Pack of 2
+carbonated_soft_drink,orange,high,Fanta Orange Zero Sugar Soft Drink
+carbonated_soft_drink,orange,medium,Fanta Soft Drink Bottle
+carbonated_soft_drink,orange,medium,Local All Natural Soda Orange Soda
+carbonated_soft_drink,orange,high,Mirinda Orange Soft Drink
+carbonated_soft_drink,orange,high,Mirinda Orange Soft Drink (2.25 l)
+carbonated_soft_drink,orange,high,Mirinda Orange Soft Drink (2.25 l) - Pack of 2
+carbonated_soft_drink,orange,high,Mirinda Orange Soft Drink - Pack of 2
+carbonated_soft_drink,orange,high,Mirinda Soda Kem Soft Drink
+carbonated_soft_drink,orange,high,Mirinda Soft Drink
+carbonated_soft_drink,raspberry,high,Pepsi Vietnam Raspberry Zero Sugar | Soft Drink
+carbonated_soft_drink,strawberries and cream,high,Pepsi UK Zero Sugar Strawberries and Cream Flavored Cold Drink Can
+carbonated_soft_drink,strawberry,high,Fanta Strawberry Soft Drink
+carbonated_soft_drink,tutti frutti,high,Fanta Tutti Frutti Soft Drink Zero Sugar
+carbonated_soft_drink,tutti frutti,high,Fanta Tutti Frutti Zero Sugar
+carbonated_soft_drink,vanilla cola,high,Coca-Cola Vanilla Soft Drink
+carbonated_soft_drink,vanilla cola,high,Coca-Cola Vanilla Soft Drink (320 ml)
+carbonated_soft_drink,vanilla cola,high,Coca-Cola Vanilla Soft Drink (Zero Sugar)
+masala_soda,apple mojito+kokum jeera+nimbu masala,high,Dobra Pop Goli Soda - Nimbu Masala +  Pop Goli Soda - Kokum Jeera +  Pop Goli Soda - Apple Mojito Combo
+masala_soda,black jeera masala,high,Bombay Banta Black Jeera Masala Soda
+masala_soda,blueberry,high,Dobra Blueberry Goli Soda
+masala_soda,blueberry+grape+mango,high,Dobra Pop Goli Soda - Grape +  Mango Goli Soda +  Blueberry Goli Soda Combo
+masala_soda,cola masala,high,Bombay Banta Cola Masala Soda
+masala_soda,jeera masala,high,Bindu Fizz Jeera Carbonated Masala Soda
+masala_soda,jeera masala,high,Bindu Fizz Jeera Carbonated Masala Soda (600 ml)
+masala_soda,jeera masala,high,Bindu Fizz Jeera Carbonated Masala Soda - 1 ltr
+masala_soda,jeera masala,high,Bindu Fizz Jeera Carbonated Masala Soda - 2 ltr
+masala_soda,jeera masala,high,Bindu Fizz Jeera Masala Soda | Refreshing Summer Carbonated Soft Drink
+masala_soda,jeera masala,high,Bindu Jeera Masala Soda
+masala_soda,jeera masala,high,Paper Boat Swing Jeera Masala Soda
+masala_soda,jeera masala,high,Paper Boat Swing Jeera Masala Soda - Pack of 2
+masala_soda,kala khatta,high,Bombay Banta Kala Khatta Masala Soda
+masala_soda,lemon,high,Bombay Banta Lemon Soda Pack of 12
+masala_soda,masala,high,Bombay Banta Masala Soda
+masala_soda,masala shikanji,high,Bombay Banta Masala Shikanji
+masala_soda,nimbu,high,Bombay Banta Nimbu Shikanji
+masala_soda,nimbu masala,high,Dobra Pop Goli Soda - Nimbu Masala
+masala_soda,rose apple,high,Dobra Rose Apple Soda
+masala_soda,salt,high,Bindu Salt Soda
+flavoured_sparkling_drink,,low,Paper Boat Prebiotics Soda
+flavoured_sparkling_drink,apple,high,Appy Fizz Sparkling Drink (Apple Flavoured)
+flavoured_sparkling_drink,apple,high,Appy Fizz Sparkling Drink - Apple Flavoured (Can)
+flavoured_sparkling_drink,apple,high,Plix Apple Aura Fizzy Prebiotic Soda
+flavoured_sparkling_drink,apple,high,Plix Apple Aura Fizzy Prebiotic Soda - Pack of 2
+flavoured_sparkling_drink,apple,high,Plix Apple Aura Fizzy Soft Drink Can | Low Calorie & Zero Sugar | Prebiotics with 6g Fibre | Soda
+flavoured_sparkling_drink,cola,high,DRIX Better Soda Prebiotic Soda - Cola
+flavoured_sparkling_drink,cranberry,high,Schweppes Zero Calorie Sparkling Water (Cranberry)
+flavoured_sparkling_drink,cranberry,high,Schweppes Zero Calories Flavoured Sparkling Water - Cranberry
+flavoured_sparkling_drink,cranberry lime,high,Jimmy's Zero Sugar Cranberry Lime Sparkling Drink
+flavoured_sparkling_drink,cranberry lime,high,Jimmy's Zero Sugar Cranberry Lime Sparkling Drink - Pack of 2
+flavoured_sparkling_drink,cranberry lime,high,Jimmy's Zero Sugar Cranberry Lime Sparkling Drink - Pack of 4
+flavoured_sparkling_drink,cranberry-lime,high,Paper Boat Cranberry Lime Prebiotics Soda
+flavoured_sparkling_drink,cranberry-lime,high,Paper Boat Zero Cranberry Lime Sparkling Drink
+flavoured_sparkling_drink,cranberry-lime,high,Paper Boat Zero Cranberry Lime Sparkling Drink - Pack of 2
+flavoured_sparkling_drink,cranberry-lime,high,Paper Boat Zero Prebiotic Soda (Cranberry Lime)
+flavoured_sparkling_drink,ginger-lemon,high,Paper Boat Zero Sugar Ginger Lemon Sparkling Drink
+flavoured_sparkling_drink,ginger-lemon,high,Paper Boat Zero Sugar Ginger Lemon Sparkling Drink - Pack of 2
+flavoured_sparkling_drink,grape,high,Plix Grape Fizzy Prebiotic Soda
+flavoured_sparkling_drink,grape,high,Plix Grape Fizzy Prebiotic Soda - Pack of 2
+flavoured_sparkling_drink,grape,high,Plix Grape G.O.A.T Fizzy Soft Drink Can | Low Calorie & Zero Sugar | Prebiotics with 6g Fibre | Soda
+flavoured_sparkling_drink,green apple,high,Jimmy's Zero Sugar Sparkling Water (Green Apple)
+flavoured_sparkling_drink,green apple,high,Jimmy's Zero Sugar Sparkling Water (Green Apple) - Pack of 4
+flavoured_sparkling_drink,green apple,high,Paper Boat Zero Sugar Green Apple Sparkling Drink
+flavoured_sparkling_drink,green apple,high,Paper Boat Zero Sugar Green Apple Sparkling Drink - Pack of 2
+flavoured_sparkling_drink,ice cream soda,medium,Malaki Pop Zero Ice Cream Soda
+flavoured_sparkling_drink,lemon,high,Anothr Prebiotic Cold Drink (Lemon)
+flavoured_sparkling_drink,lemon mint,high,"Haki Probiotic Soda, Zero Sugar, Zero Junk, Lemon Mint Fizz Cold Drink 250ml"
+flavoured_sparkling_drink,lemon-lime,high,Jimmy's Zero Sugar Sparkling Water (Lime & Lemon)
+flavoured_sparkling_drink,lemon-lime,high,Jimmy's Zero Sugar Sparkling Water (Lime & Lemon) - Pack of 4
+flavoured_sparkling_drink,lemon-lime,high,Paper Boat Lemon Lime Prebiotics Soda
+flavoured_sparkling_drink,lemon-lime,high,Paper Boat Zero Prebiotic Soda (Lemon Lime)
+flavoured_sparkling_drink,lemon-lime,high,Paper Boat Zero Sugar Lemon Lime Sparkling Drink
+flavoured_sparkling_drink,lemon-lime,high,Paper Boat Zero Sugar Lemon Lime Sparkling Drink - Pack of 2
+flavoured_sparkling_drink,lemonade,high,Sepoy & Co. Classic Lemonade
+flavoured_sparkling_drink,lemonade,high,Sepoy & Co. Classic Lemonade - Pack of 2
+flavoured_sparkling_drink,lemonade,high,Sepoy & Co. Classic Lemonade - Pack of 3
+flavoured_sparkling_drink,lemonade-ginger ale combo,medium,Sepoy & Co. Classic Lemonade + Sepoy & Co. Original Ginger Ale Combo
+flavoured_sparkling_drink,lime,high,Schweppes Zero Calories Flavoured Sparkling Water (Zesty Lime)
+flavoured_sparkling_drink,lime lemonade,high,Tipsy Tiger Fresh Lime Soda Sparkling Lemonade
+flavoured_sparkling_drink,lime lemonade,high,Tipsy Tiger Fresh Lime Soda Sparkling Lemonade - Pack of 2
+flavoured_sparkling_drink,lime lemonade,high,Tipsy Tiger Fresh Lime Soda Sparkling Lemonade - Pack of 6
+flavoured_sparkling_drink,lime lemonade,high,Tipsy Tiger Zero Sugar Fresh Lime Soda Sparkling Lemonade
+flavoured_sparkling_drink,litchi-mango,high,Anothr Prebiotic Soft Drink (Litchi Mango)
+flavoured_sparkling_drink,malt,high,B Fizz Malt Flavoured Sparkling Drink
+flavoured_sparkling_drink,mango chilli,high,Dead Honest Fermented Probiotic Beverage - Mango Chilli
+flavoured_sparkling_drink,mango passion,high,Jimmy's Zero Sugar Mango Passion Sparkling Water 600ml
+flavoured_sparkling_drink,mango-passion,high,Paper Boat Mango Passion Sparkling Water
+flavoured_sparkling_drink,mango-passion,high,Paper Boat Mango Passion Sparkling Water - Pack of 2
+flavoured_sparkling_drink,masala cola,medium,Borecha Masala Cola Probiotics & Prebiotics
+flavoured_sparkling_drink,masala lemonade,high,Guppy Mom's Sugar Free Masala Iced Lemonade
+flavoured_sparkling_drink,mint mojito,high,Paper Boat Zero Prebiotic Prebiotic Soda (Mint Mojito) - Pack of 2
+flavoured_sparkling_drink,mint mojito,high,Paper Boat Zero Prebiotic Prebiotic Soda (Mint Mojito) - Pack of 4
+flavoured_sparkling_drink,mint mojito,high,Paper Boat Zero Prebiotic Soda (Mint Mojito)
+flavoured_sparkling_drink,mint mojito,high,Paper Boat Zero Sugar Mint Mojito Sparkling Drink
+flavoured_sparkling_drink,mint mojito,high,Paper Boat Zero Sugar Mint Mojito Sparkling Drink - Pack of 2
+flavoured_sparkling_drink,mixed berry lemonade,high,Sepoy & Co. Mixed Berry Lemonade Sparkling Drink
+flavoured_sparkling_drink,mixed berry lemonade,high,Sepoy & Co. Mixed Berry Lemonade Sparkling Drink - Pack of 2
+flavoured_sparkling_drink,mixed berry lemonade,high,Sepoy & Co. Mixed Berry Lemonade Sparkling Drink - Pack of 3
+flavoured_sparkling_drink,orange lemonade,high,Tipsy Tiger Zero Sugar Orange Sparkling Lemonade
+flavoured_sparkling_drink,orange lemonade,high,Tipsy Tiger Zero Sugar Orange Sparkling Lemonade - Pack of 2
+flavoured_sparkling_drink,peach,high,Aloha! Peach Flavoured Soft Drink
+flavoured_sparkling_drink,peach,high,Jimmy's Zero Sugar Sparkling Water (Peach)
+flavoured_sparkling_drink,peach,high,Jimmy's Zero Sugar Sparkling Water (Peach) - Pack of 4
+flavoured_sparkling_drink,peach,high,Paper Boat Zero Sugar Peach Sparkling Drink
+flavoured_sparkling_drink,peach,high,Paper Boat Zero Sugar Peach Sparkling Drink - Pack of 2
+flavoured_sparkling_drink,peach,high,Schweppes Zero Calories Flavoured Sparkling Drink (Peach)
+flavoured_sparkling_drink,peach,high,Schweppes Zero Calories Flavoured Sparkling Water - Peach 600ml
+flavoured_sparkling_drink,peach lemonade,high,Sepoy & Co. Peach Lemonade Sparkling Drink
+flavoured_sparkling_drink,peach lemonade,high,Sepoy & Co. Peach Lemonade Sparkling Drink - Pack of 2
+flavoured_sparkling_drink,peach lemonade,high,Sepoy & Co. Peach Lemonade Sparkling Drink - Pack of 3
+flavoured_sparkling_drink,pina colada,high,DEAD HONEST Fermented Probiotic Drink - Pina Colada
+flavoured_sparkling_drink,pink rose lemonade,high,Sepoy & Co. Pink Rose Lemonade Sparkling Drink
+flavoured_sparkling_drink,pink rose lemonade,high,Sepoy & Co. Pink Rose Lemonade Sparkling Drink - Pack of 2
+flavoured_sparkling_drink,pink rose lemonade,high,Sepoy & Co. Pink Rose Lemonade Sparkling Drink - Pack of 3
+flavoured_sparkling_drink,pink rose-mixed berry lemonade combo,medium,Sepoy & Co. Pink Rose Lemonade + Sepoy & Co. Mixed Berry Lemonade Combo
+flavoured_sparkling_drink,smoked cinnamon apple,high,Jimmy's Zero Sugar Sparkling Water (Smoked Cinnamon Apple)
+flavoured_sparkling_drink,smoked cinnamon apple,high,Jimmy's Zero Sugar Sparkling Water (Smoked Cinnamon Apple) - Pack of 4
+flavoured_sparkling_drink,strawberry-lime,high,Aloha! Strawberry Lime Soft Drink
+flavoured_sparkling_drink,strawberry-lime,high,Plix Strawberry Lime Bomb Fizzy Soft Drink Can|Low Calorie & Zero Sugar|Prebiotics with 6g Fibre | Soda
+flavoured_sparkling_drink,strawberry-lime,high,Plix Strawberry Lime Bomb Prebiotic Soda
+flavoured_sparkling_drink,strawberry-lime,high,Plix Strawberry Lime Bomb Prebiotic Soda - Pack of 2
+flavoured_sparkling_drink,tropical lemonade,high,Sepoy & Co. Tropical Lemonade Sparkling Drink
+flavoured_sparkling_drink,tropical lemonade,high,Sepoy & Co. Tropical Lemonade Sparkling Drink - Pack of 2
+flavoured_sparkling_drink,tropical lemonade,high,Sepoy & Co. Tropical Lemonade Sparkling Drink - Pack of 3
+flavoured_sparkling_drink,watermelon,high,Peping Watermelon Zing | Prebiotic Digestive Drink(250ml)
+flavoured_sparkling_drink,watermelon-lime,high,Aloha! Watermelon Lime Soft Drink
+flavoured_sparkling_drink,watermelon-lime,high,Plix Watermelon Lime Rizz Fizzy Soft Drink Can|Low Calorie & Zero Sugar|Prebiotics with 6g Fibre | Soda
+flavoured_sparkling_drink,watermelon-lime,high,Plix Watermelon Lime Rizz Prebiotic Soda
+flavoured_sparkling_drink,watermelon-lime,high,Plix Watermelon Lime Rizz Prebiotic Soda - Pack of 2
+flavoured_sparkling_drink,yuzu orange,high,Paper Boat Zero Prebiotic Soda (Yuzu Orange)
+flavoured_sparkling_drink,yuzu orange,high,"Paper Boat Zero Prebiotic Soda Yuzu Orange, 5g Fibre, Caffeinated Sugar Free Cold Drink"
+flavoured_sparkling_drink,yuzu orange,high,Paper Boat Zero Sugar Yuzu Orange Sparkling Drink
+flavoured_sparkling_drink,yuzu orange,high,Paper Boat Zero Sugar Yuzu Orange Sparkling Drink - Pack of 2
+sparkling_water,,high,Bisleri Vedica Sparkling Water
+sparkling_water,,high,Evian Sparkling Carbonated Mineral Water
+sparkling_water,,high,Perrier Carbonated Sparkling Water
+sparkling_water,,high,Perrier Sparkling Water
+sparkling_water,,high,Perrier Sparkling Water (Sparkling Water) - Pack of 4
+mixer,,high,Jimmy's Zero Sugar Tonic Water
+mixer,ginger,high,Bombay 99 Ginger Ale
+mixer,ginger,high,Tipsy Tiger Ginger Ale (Real Ginger)
+mixer,ginger,high,Tipsy Tiger Ginger Ale (Real Ginger) Pack of 2
+mixer,ginger,high,Tipsy Tiger Ginger Ale (Real Ginger) Pack of 6
+mixer,ginger ale,high,Jameson Ginger Ale
+mixer,ginger ale,high,Jameson Ginger Ale - Pack of 2
+mixer,ginger ale,high,Jameson Ginger Ale - Pack of 4
+mixer,ginger ale,medium,Local All Natural Soda Ginger Ale Soda
+mixer,ginger ale,high,Real Cheers Ginger Ale Cocktail Mix
+mixer,ginger ale,high,Real Cheers Ginger Ale Cocktail Mix - Pack of 2
+mixer,ginger ale,high,Real Cheers Ginger Ale Cocktail Mix - Pack of 4
+mixer,ginger ale,high,Schweppes Ginger Ale
+mixer,ginger ale,high,Schweppes Ginger Ale - Pack of 4
+mixer,ginger ale,high,Schweppes Ginger Ale - Pack of 6
+mixer,ginger ale,high,Sober & Co Zero Calorie Ginger Ale
+mixer,ginger apricot,high,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Ginger & Apricot)
+mixer,ginger apricot,high,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Ginger & Apricot) - Pack of 2
+mixer,ginger apricot,high,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Ginger & Apricot) - Pack of 4
+mixer,mango passion,high,Jimmy's Zero Sugar Cocktail Mix (Mango Passion)
+mixer,mango passion,high,Jimmy's Zero Sugar Cocktail Mix (Mango Passion) - Pack of 4
+mixer,mint mojito,high,Jimmy's Mint Mojito Cocktail Mix
+mixer,mint mojito,high,Jimmy's Mint Mojito Cocktail Mix - Pack of 2
+mixer,mint mojito,high,Jimmy's Mint Mojito Cocktail Mix - Pack of 4
+mixer,mojito,high,Bacardi Mixr Mojito Premium Cocktail Mix
+non_alcoholic_beer_wine,,high,BOOHZ 100% Buzz Non-Alcoholic Beer
+non_alcoholic_beer_wine,,high,Budweiser Non-Alcoholic Beer
+non_alcoholic_beer_wine,,medium,Coolberg Diet Non-Alcoholic Beer
+non_alcoholic_beer_wine,,medium,Coolberg Diet Non-Alcoholic Beer - Pack of 2
+non_alcoholic_beer_wine,,medium,Corona Cero 0.0 Non-Alcoholic Beer
+non_alcoholic_beer_wine,,high,Heineken 0.0 Non-Alcoholic Beer
+non_alcoholic_beer_wine,assorted,medium,Coolberg Non Alcoholic Non-Alcoholic Beer (Assorted)
+non_alcoholic_beer_wine,cranberry,high,Coolberg Cranberry Non-Alcoholic Beer
+non_alcoholic_beer_wine,cranberry,high,Coolberg Cranberry Non-Alcoholic Beer - Pack of 2
+non_alcoholic_beer_wine,cranberry,high,Jimmy's Cranberry Non-Alcoholic Beer
+non_alcoholic_beer_wine,cranberry,high,Jimmy's Cranberry Non-Alcoholic Beer - Pack of 2
+non_alcoholic_beer_wine,cranberry,high,Jimmy's Cranberry Non-Alcoholic Beer - Pack of 4
+non_alcoholic_beer_wine,ginger,high,Coolberg Ginger Non-Alcoholic Beer
+non_alcoholic_beer_wine,ginger,high,Coolberg Ginger Non-Alcoholic Beer - Pack of 2
+non_alcoholic_beer_wine,ginger,high,Gunsberg Ginger Non-Alcoholic Beer
+non_alcoholic_beer_wine,ginger,high,Gunsberg Ginger Non-Alcoholic Beer - Pack of 2
+non_alcoholic_beer_wine,ginger,high,Sepoy & Co. Premium Ginger Non-Alcoholic Beer
+non_alcoholic_beer_wine,ginger,high,Sepoy & Co. Premium Ginger Non-Alcoholic Beer - Pack of 2
+non_alcoholic_beer_wine,ginger,high,Sepoy & Co. Premium Ginger Non-Alcoholic Beer - Pack of 3
+non_alcoholic_beer_wine,ginger-lemon,high,Coolberg Ginger-Lemon Non-Alcoholic Beer
+non_alcoholic_beer_wine,ginger-lemon,high,Coolberg Ginger-Lemon Non-Alcoholic Beer - Pack of 2
+non_alcoholic_beer_wine,lemon,high,Barbican Lemon Flavoured Non-Alcoholic Beer
+non_alcoholic_beer_wine,malt,high,Coolberg Malt Non-Alcoholic Beer
+non_alcoholic_beer_wine,malt,high,Coolberg Malt Non-Alcoholic Beer - Pack of 2
+non_alcoholic_beer_wine,malt,high,Jimmy's Malt Non-Alcoholic Beer
+non_alcoholic_beer_wine,malt,high,Jimmy's Malt Non-Alcoholic Beer - Pack of 4
+non_alcoholic_beer_wine,mint,high,Coolberg Mint Non-Alcoholic Beer
+non_alcoholic_beer_wine,mint,high,Coolberg Mint Non-Alcoholic Beer - Pack of 2
+non_alcoholic_beer_wine,peach,high,Coolberg Diet Peach Non-Alcoholic Beer
+non_alcoholic_beer_wine,peach,high,Coolberg Diet Peach Non-Alcoholic Beer - Pack of 2
+non_alcoholic_beer_wine,peach,high,Coolberg Peach Non-Alcoholic Beer
+non_alcoholic_beer_wine,peach,high,Coolberg Peach Non-Alcoholic Beer - Pack of 2
+non_alcoholic_beer_wine,peach,high,Jimmy's Peach Non-Alcoholic Beer
+non_alcoholic_beer_wine,peach,high,Jimmy's Peach Non-Alcoholic Beer - Pack of 4
+non_alcoholic_beer_wine,red violet grape,medium,William's Wine Red Violet Non Alcoholic Wine
+non_alcoholic_beer_wine,red violet grape,medium,William's Wine Red Violet Wine
+non_alcoholic_beer_wine,riesling,high,Jacob's Creek Unvined Riesling Non-Alcoholic Wine
+non_alcoholic_beer_wine,riesling,high,Jacob's Creek Unvined Riesling Non-Alcoholic Wine (187 ml)
+non_alcoholic_beer_wine,strawberry,high,Coolberg Diet Strawberry Non-Alcoholic Beer
+non_alcoholic_beer_wine,strawberry,high,Coolberg Diet Strawberry Non-Alcoholic Beer - Pack of 2
+non_alcoholic_beer_wine,strawberry,high,Coolberg Strawberry Non-Alcoholic Beer
+non_alcoholic_beer_wine,strawberry,high,Coolberg Strawberry Non-Alcoholic Beer - Pack of 2
+juice,aam panna (raw mango),high,Raw Pressery Aam Panna
+juice,jal jeera,high,Raw Pressery Refreshing Jal Jeera Drink
+juice,masala shikanji,high,Raw Pressery Masala Shikanji
+juice,nimbu pani (lemonade),high,Raw Pressery Nimbu Paani Lemonade
+juice,nimbu pani (lemonade),high,Raw Pressery Nimbu Pani/ Lemonade
+juice,turmeric-berry,medium,Raw Pressery Turmeric Twist Health Drink +  Berry Healthy Anti-Inflammatory Juice Combo
+iced_tea_coffee,berry blush,high,Jade Forest Berry Blush Iced Tea
+iced_tea_coffee,berry blush,high,Jade Forest Berry Blush Iced Tea - Pack of 2
+iced_tea_coffee,dark roast coffee,high,Paper Boat Zero Dark Roast Coffee Sparkling Drink (Sugar Free)
+iced_tea_coffee,dark roast coffee,high,Paper Boat Zero Dark Roast Coffee Sparkling Drink (Sugar Free) - Pack of 2
+iced_tea_coffee,dark roast coffee,high,Paper Boat Zero Sugar Sparkling Coffee (Dark Roast)
+iced_tea_coffee,dark roast coffee,high,"Paper Boat Zero Sugar Sparkling Coffee Dark Roast, Sugar Free Coffee Drink"
+iced_tea_coffee,ginger,medium,Tribe Kombucha OG Classic & Zesty Gingerade Probiotic Sparkling Drink
+iced_tea_coffee,pineapple spice,high,Umami Brew Pineapple Spice Kombucha

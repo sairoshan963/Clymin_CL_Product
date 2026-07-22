@@ -1,6 +1,6 @@
 {
  "subcategory": "ghee",
- "size_delta": 0.15,
+ "size_delta": 0.1278,
  "n_products": 185,
  "products": [
   {
@@ -224,7 +224,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1319.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000435",
@@ -240,26 +242,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:460",
    "min_price": "460.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -634,6 +619,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 3.91,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -806,7 +813,9 @@
      "rival_min_price": "791.0",
      "rival_mrp": "885.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000527",
@@ -1097,7 +1106,9 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000381",
@@ -1269,7 +1280,9 @@
      "rival_min_price": "791.0",
      "rival_mrp": "885.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000559",
@@ -1356,7 +1369,9 @@
      "rival_min_price": "752.0",
      "rival_mrp": "800.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000534",
@@ -1528,7 +1543,9 @@
      "rival_min_price": "455.0",
      "rival_mrp": "550.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000535",
@@ -1544,26 +1561,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:395",
    "min_price": "395.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -1938,6 +1938,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 4.56,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -1954,7 +1976,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:1692",
    "min_price": "1692.0",
-   "n_rivals": 16,
+   "n_rivals": 15,
    "bucket": "matched",
    "rivals": [
     {
@@ -2024,23 +2046,6 @@
      "rival_price_by_app": "blinkit:1966",
      "rival_min_price": "1966.0",
      "rival_mrp": "2500.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000525",
-     "rival_name": "Desi Farms Cow Ghee",
-     "rival_brand": "desi farms ghee",
-     "rival_company": "SNA Milk & Milk Products",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "1000",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:539",
-     "rival_min_price": "539.0",
-     "rival_mrp": "830.0"
     },
     {
      "rival_id": "CLY-RIV-000541",
@@ -2229,6 +2234,28 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000525",
+     "rival_name": "Desi Farms Cow Ghee",
+     "rival_brand": "desi farms ghee",
+     "rival_company": "SNA Milk & Milk Products",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "1000",
+     "rival_pack_count": "1",
+     "rival_platforms": "zepto",
+     "rival_price_by_app": "zepto:539",
+     "rival_min_price": "539.0",
+     "rival_mrp": "830.0",
+     "price_ratio": 3.14,
+     "tier": "cheaper"
+    }
    ]
   },
   {
@@ -2247,7 +2274,9 @@
    "min_price": "664.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000554",
@@ -2419,7 +2448,9 @@
      "rival_min_price": "455.0",
      "rival_mrp": "550.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000553",
@@ -2506,7 +2537,9 @@
      "rival_min_price": "535.0",
      "rival_mrp": "615.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000355",
@@ -2678,7 +2711,9 @@
      "rival_min_price": "455.0",
      "rival_mrp": "550.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000449",
@@ -2696,7 +2731,9 @@
    "min_price": "741.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000448",
@@ -3106,7 +3143,9 @@
      "rival_min_price": "821.0",
      "rival_mrp": "999.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000424",
@@ -3550,7 +3589,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000468",
@@ -3568,7 +3609,9 @@
    "min_price": "669.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000557",
@@ -3655,7 +3698,9 @@
      "rival_min_price": "825.0",
      "rival_mrp": "840.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000511",
@@ -3691,7 +3736,9 @@
      "rival_min_price": "934.0",
      "rival_mrp": "985.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000521",
@@ -3863,7 +3910,9 @@
      "rival_min_price": "791.0",
      "rival_mrp": "885.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000352",
@@ -4035,7 +4084,9 @@
      "rival_min_price": "455.0",
      "rival_mrp": "550.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000353",
@@ -4051,26 +4102,9 @@
    "platforms": "blinkit|instamart",
    "price_by_app": "blinkit:363|instamart:369",
    "min_price": "363.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -4445,6 +4479,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 4.96,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -4549,7 +4605,9 @@
      "rival_min_price": "409.0",
      "rival_mrp": "470.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000508",
@@ -4567,7 +4625,9 @@
    "min_price": "730.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000564",
@@ -4585,7 +4645,9 @@
    "min_price": "605.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000486",
@@ -4603,7 +4665,9 @@
    "min_price": "620.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000498",
@@ -4621,7 +4685,9 @@
    "min_price": "1249.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000464",
@@ -4674,7 +4740,9 @@
      "rival_min_price": "790.0",
      "rival_mrp": "885.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000463",
@@ -4710,7 +4778,9 @@
      "rival_min_price": "327.0",
      "rival_mrp": "350.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000501",
@@ -4728,7 +4798,9 @@
    "min_price": "612.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000437",
@@ -4951,7 +5023,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1319.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000383",
@@ -5174,7 +5248,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1319.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000390",
@@ -5192,7 +5268,9 @@
    "min_price": "180.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000382",
@@ -5636,7 +5714,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000394",
@@ -5654,7 +5734,9 @@
    "min_price": "7609.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000431",
@@ -6081,7 +6163,9 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000560",
@@ -6168,7 +6252,9 @@
      "rival_min_price": "825.0",
      "rival_mrp": "840.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000375",
@@ -6391,7 +6477,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1319.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000376",
@@ -6409,7 +6497,9 @@
    "min_price": "499.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000452",
@@ -6853,7 +6943,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000487",
@@ -6889,7 +6981,9 @@
      "rival_min_price": "335.0",
      "rival_mrp": "393.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000456",
@@ -7180,7 +7274,9 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000455",
@@ -7590,7 +7686,9 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000407",
@@ -7626,7 +7724,9 @@
      "rival_min_price": "599.0",
      "rival_mrp": "789.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000416",
@@ -7849,7 +7949,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1319.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000384",
@@ -7885,7 +7987,9 @@
      "rival_min_price": "859.0",
      "rival_mrp": "949.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000558",
@@ -7903,7 +8007,9 @@
    "min_price": "1158.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000494",
@@ -7921,7 +8027,9 @@
    "min_price": "659.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000438",
@@ -7937,298 +8045,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:1800",
    "min_price": "1800.0",
-   "n_rivals": 23,
+   "n_rivals": 6,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000359",
-     "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
-     "rival_brand": "nandini",
-     "rival_company": "Karnataka Milk Federation (KMF)",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit|instamart",
-     "rival_price_by_app": "blinkit:325|instamart:358",
-     "rival_min_price": "325.0",
-     "rival_mrp": "360.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000542",
-     "rival_name": "Godrej Jersey Cow Ghee (Hasuvina Tuppa)",
-     "rival_brand": "godrej jersey",
-     "rival_company": "Godrej Agrovet",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:334",
-     "rival_min_price": "334.0",
-     "rival_mrp": "393.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000353",
-     "rival_name": "Amul High Aroma Cow Ghee (Hasuvina Tuppa)",
-     "rival_brand": "amul",
-     "rival_company": "GCMMF",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit|instamart",
-     "rival_price_by_app": "blinkit:363|instamart:369",
-     "rival_min_price": "363.0",
-     "rival_mrp": "385.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000537",
-     "rival_name": "Milky Mist Cow Ghee (Hasuvina Tuppa)",
-     "rival_brand": "milky mist",
-     "rival_company": "Milky Mist Dairy Food",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:367",
-     "rival_min_price": "367.0",
-     "rival_mrp": "480.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000392",
-     "rival_name": "Heritage Cow Ghee (Hasuvina Tuppa)",
-     "rival_brand": "heritage",
-     "rival_company": "Heritage Foods",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:373",
-     "rival_min_price": "373.0",
-     "rival_mrp": "405.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000502",
-     "rival_name": "Gowardhan Cow Ghee",
-     "rival_brand": "gowardhan",
-     "rival_company": "Parag Milk Foods",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit|instamart",
-     "rival_price_by_app": "blinkit:374|instamart:400",
-     "rival_min_price": "374.0",
-     "rival_mrp": "460.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000535",
-     "rival_name": "Aashirvaad Svasti Low Cholesterol Cow Ghee (Hasuvina Tuppa)",
-     "rival_brand": "aashirvaad svasti",
-     "rival_company": "ITC",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:395",
-     "rival_min_price": "395.0",
-     "rival_mrp": "799.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000490",
-     "rival_name": "Garh Ganga Farmers Desi Cow Ghee",
-     "rival_brand": "garh ganga farmers",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:400",
-     "rival_min_price": "400.0",
-     "rival_mrp": "500.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000399",
-     "rival_name": "Shreem Vrindavan Pure Cow Ghee",
-     "rival_brand": "shreem vrindavan",
-     "rival_company": "Shree Ashtalakshmi Enterprises",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:405",
-     "rival_min_price": "405.0",
-     "rival_mrp": "550.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000531",
-     "rival_name": "GRB Cow Ghee (Hasuvina Tuppa)",
-     "rival_brand": "grb",
-     "rival_company": "GRB Dairy Foods",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit|instamart",
-     "rival_price_by_app": "blinkit:412|instamart:443",
-     "rival_min_price": "412.0",
-     "rival_mrp": "475.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000450",
-     "rival_name": "Himalayan Natives Cow Ghee Original",
-     "rival_brand": "himalayan natives",
-     "rival_company": "Khanal Foods",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit|instamart",
-     "rival_price_by_app": "blinkit:677|instamart:441",
-     "rival_min_price": "441.0",
-     "rival_mrp": "949.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000405",
-     "rival_name": "Patanjali Pure Cow Ghee (Hasuvina Tuppa)",
-     "rival_brand": "patanjali",
-     "rival_company": "Patanjali Ayurved",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "450",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:443",
-     "rival_min_price": "443.0",
-     "rival_mrp": "492.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000430",
-     "rival_name": "SKC Pure Cow Ghee",
-     "rival_brand": "skc",
-     "rival_company": "A1 SKC Food Products Pvt. Ltd.",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:449",
-     "rival_min_price": "449.0",
-     "rival_mrp": "514.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000435",
-     "rival_name": "AAREE Authentic Cow Ghee",
-     "rival_brand": "aaree",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:460",
-     "rival_min_price": "460.0",
-     "rival_mrp": "496.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000406",
-     "rival_name": "Kapiva Organic Cow Ghee",
-     "rival_brand": "kapiva",
-     "rival_company": "Kapiva Ayurveda",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:474",
-     "rival_min_price": "474.0",
-     "rival_mrp": "749.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000447",
-     "rival_name": "Xtract Organic Desi Organic Cow Ghee",
-     "rival_brand": "xtract organic",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:500",
-     "rival_min_price": "500.0",
-     "rival_mrp": "850.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000480",
-     "rival_name": "MAHARISHI ayurveda Organic Cow Ghee",
-     "rival_brand": "maharishi ayurveda",
-     "rival_company": "Maharishi Ayurveda Products",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:599",
-     "rival_min_price": "599.0",
-     "rival_mrp": "797.0"
-    },
     {
      "rival_id": "CLY-RIV-000363",
      "rival_name": "Organic India Pure Cow Ghee",
@@ -8331,6 +8150,332 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 17,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000359",
+     "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
+     "rival_brand": "nandini",
+     "rival_company": "Karnataka Milk Federation (KMF)",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit|instamart",
+     "rival_price_by_app": "blinkit:325|instamart:358",
+     "rival_min_price": "325.0",
+     "rival_mrp": "360.0",
+     "price_ratio": 5.54,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000542",
+     "rival_name": "Godrej Jersey Cow Ghee (Hasuvina Tuppa)",
+     "rival_brand": "godrej jersey",
+     "rival_company": "Godrej Agrovet",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:334",
+     "rival_min_price": "334.0",
+     "rival_mrp": "393.0",
+     "price_ratio": 5.39,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000353",
+     "rival_name": "Amul High Aroma Cow Ghee (Hasuvina Tuppa)",
+     "rival_brand": "amul",
+     "rival_company": "GCMMF",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit|instamart",
+     "rival_price_by_app": "blinkit:363|instamart:369",
+     "rival_min_price": "363.0",
+     "rival_mrp": "385.0",
+     "price_ratio": 4.96,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000537",
+     "rival_name": "Milky Mist Cow Ghee (Hasuvina Tuppa)",
+     "rival_brand": "milky mist",
+     "rival_company": "Milky Mist Dairy Food",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:367",
+     "rival_min_price": "367.0",
+     "rival_mrp": "480.0",
+     "price_ratio": 4.9,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000392",
+     "rival_name": "Heritage Cow Ghee (Hasuvina Tuppa)",
+     "rival_brand": "heritage",
+     "rival_company": "Heritage Foods",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:373",
+     "rival_min_price": "373.0",
+     "rival_mrp": "405.0",
+     "price_ratio": 4.83,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000502",
+     "rival_name": "Gowardhan Cow Ghee",
+     "rival_brand": "gowardhan",
+     "rival_company": "Parag Milk Foods",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit|instamart",
+     "rival_price_by_app": "blinkit:374|instamart:400",
+     "rival_min_price": "374.0",
+     "rival_mrp": "460.0",
+     "price_ratio": 4.81,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000535",
+     "rival_name": "Aashirvaad Svasti Low Cholesterol Cow Ghee (Hasuvina Tuppa)",
+     "rival_brand": "aashirvaad svasti",
+     "rival_company": "ITC",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:395",
+     "rival_min_price": "395.0",
+     "rival_mrp": "799.0",
+     "price_ratio": 4.56,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000490",
+     "rival_name": "Garh Ganga Farmers Desi Cow Ghee",
+     "rival_brand": "garh ganga farmers",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:400",
+     "rival_min_price": "400.0",
+     "rival_mrp": "500.0",
+     "price_ratio": 4.5,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000399",
+     "rival_name": "Shreem Vrindavan Pure Cow Ghee",
+     "rival_brand": "shreem vrindavan",
+     "rival_company": "Shree Ashtalakshmi Enterprises",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:405",
+     "rival_min_price": "405.0",
+     "rival_mrp": "550.0",
+     "price_ratio": 4.44,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000531",
+     "rival_name": "GRB Cow Ghee (Hasuvina Tuppa)",
+     "rival_brand": "grb",
+     "rival_company": "GRB Dairy Foods",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit|instamart",
+     "rival_price_by_app": "blinkit:412|instamart:443",
+     "rival_min_price": "412.0",
+     "rival_mrp": "475.0",
+     "price_ratio": 4.37,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000450",
+     "rival_name": "Himalayan Natives Cow Ghee Original",
+     "rival_brand": "himalayan natives",
+     "rival_company": "Khanal Foods",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit|instamart",
+     "rival_price_by_app": "blinkit:677|instamart:441",
+     "rival_min_price": "441.0",
+     "rival_mrp": "949.0",
+     "price_ratio": 4.08,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000405",
+     "rival_name": "Patanjali Pure Cow Ghee (Hasuvina Tuppa)",
+     "rival_brand": "patanjali",
+     "rival_company": "Patanjali Ayurved",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "450",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:443",
+     "rival_min_price": "443.0",
+     "rival_mrp": "492.0",
+     "price_ratio": 4.06,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000430",
+     "rival_name": "SKC Pure Cow Ghee",
+     "rival_brand": "skc",
+     "rival_company": "A1 SKC Food Products Pvt. Ltd.",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:449",
+     "rival_min_price": "449.0",
+     "rival_mrp": "514.0",
+     "price_ratio": 4.01,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000435",
+     "rival_name": "AAREE Authentic Cow Ghee",
+     "rival_brand": "aaree",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:460",
+     "rival_min_price": "460.0",
+     "rival_mrp": "496.0",
+     "price_ratio": 3.91,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000406",
+     "rival_name": "Kapiva Organic Cow Ghee",
+     "rival_brand": "kapiva",
+     "rival_company": "Kapiva Ayurveda",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:474",
+     "rival_min_price": "474.0",
+     "rival_mrp": "749.0",
+     "price_ratio": 3.8,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000447",
+     "rival_name": "Xtract Organic Desi Organic Cow Ghee",
+     "rival_brand": "xtract organic",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:500",
+     "rival_min_price": "500.0",
+     "rival_mrp": "850.0",
+     "price_ratio": 3.6,
+     "tier": "cheaper"
+    },
+    {
+     "rival_id": "CLY-RIV-000480",
+     "rival_name": "MAHARISHI ayurveda Organic Cow Ghee",
+     "rival_brand": "maharishi ayurveda",
+     "rival_company": "Maharishi Ayurveda Products",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:599",
+     "rival_min_price": "599.0",
+     "rival_mrp": "797.0",
+     "price_ratio": 3.01,
+     "tier": "cheaper"
+    }
    ]
   },
   {
@@ -8418,7 +8563,9 @@
      "rival_min_price": "825.0",
      "rival_mrp": "840.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000489",
@@ -8436,7 +8583,9 @@
    "min_price": "98.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000469",
@@ -8454,7 +8603,9 @@
    "min_price": "193.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000427",
@@ -8898,7 +9049,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000525",
@@ -8914,7 +9067,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:539",
    "min_price": "539.0",
-   "n_rivals": 16,
+   "n_rivals": 13,
    "bucket": "matched",
    "rivals": [
     {
@@ -8950,57 +9103,6 @@
      "rival_price_by_app": "blinkit:1251",
      "rival_min_price": "1251.0",
      "rival_mrp": "1650.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000515",
-     "rival_name": "Akshayakalpa Organic Cow Ghee",
-     "rival_brand": "akshayakalpa",
-     "rival_company": "Akshayakalpa Farms & Foods",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "1000",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:1692",
-     "rival_min_price": "1692.0",
-     "rival_mrp": "2509.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000520",
-     "rival_name": "Pride Of Cows Pure Cow Ghee | Single Origin Jar",
-     "rival_brand": "pride of cows ghee",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "1000",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:1896",
-     "rival_min_price": "1896.0",
-     "rival_mrp": "2500.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000425",
-     "rival_name": "Pride of Cows Pure Cow Ghee - Single Origin (1 ltr) (Tuppa)",
-     "rival_brand": "pride of cows",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "1000",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1966",
-     "rival_min_price": "1966.0",
-     "rival_mrp": "2500.0"
     },
     {
      "rival_id": "CLY-RIV-000541",
@@ -9188,6 +9290,66 @@
      "rival_price_by_app": "blinkit:999",
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
+    }
+   ],
+   "n_cross_tier": 3,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000515",
+     "rival_name": "Akshayakalpa Organic Cow Ghee",
+     "rival_brand": "akshayakalpa",
+     "rival_company": "Akshayakalpa Farms & Foods",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "1000",
+     "rival_pack_count": "1",
+     "rival_platforms": "zepto",
+     "rival_price_by_app": "zepto:1692",
+     "rival_min_price": "1692.0",
+     "rival_mrp": "2509.0",
+     "price_ratio": 3.14,
+     "tier": "pricier"
+    },
+    {
+     "rival_id": "CLY-RIV-000520",
+     "rival_name": "Pride Of Cows Pure Cow Ghee | Single Origin Jar",
+     "rival_brand": "pride of cows ghee",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "1000",
+     "rival_pack_count": "1",
+     "rival_platforms": "zepto",
+     "rival_price_by_app": "zepto:1896",
+     "rival_min_price": "1896.0",
+     "rival_mrp": "2500.0",
+     "price_ratio": 3.52,
+     "tier": "pricier"
+    },
+    {
+     "rival_id": "CLY-RIV-000425",
+     "rival_name": "Pride of Cows Pure Cow Ghee - Single Origin (1 ltr) (Tuppa)",
+     "rival_brand": "pride of cows",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "1000",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1966",
+     "rival_min_price": "1966.0",
+     "rival_mrp": "2500.0",
+     "price_ratio": 3.65,
+     "tier": "pricier"
     }
    ]
   },
@@ -9480,7 +9642,9 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000439",
@@ -9924,7 +10088,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000478",
@@ -10011,7 +10177,9 @@
      "rival_min_price": "888.0",
      "rival_mrp": "935.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000479",
@@ -10455,7 +10623,9 @@
      "rival_min_price": "975.0",
      "rival_mrp": "1450.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000422",
@@ -10678,7 +10848,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1319.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000440",
@@ -11122,7 +11294,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000470",
@@ -11413,7 +11587,9 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000490",
@@ -11429,26 +11605,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:400",
    "min_price": "400.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -11822,6 +11981,28 @@
      "rival_price_by_app": "blinkit:828",
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
+    }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 4.5,
+     "tier": "pricier"
     }
    ]
   },
@@ -12267,7 +12448,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000548",
@@ -12303,7 +12486,9 @@
      "rival_min_price": "672.0",
      "rival_mrp": "850.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000541",
@@ -12594,7 +12779,9 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000415",
@@ -12766,7 +12953,9 @@
      "rival_min_price": "791.0",
      "rival_mrp": "885.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000396",
@@ -12870,7 +13059,9 @@
      "rival_min_price": "409.0",
      "rival_mrp": "470.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000542",
@@ -12886,26 +13077,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:334",
    "min_price": "334.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -13280,6 +13454,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 5.39,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -13298,7 +13494,9 @@
    "min_price": "82.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000523",
@@ -13589,7 +13787,9 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000369",
@@ -13761,7 +13961,9 @@
      "rival_min_price": "791.0",
      "rival_mrp": "885.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000503",
@@ -13933,7 +14135,9 @@
      "rival_min_price": "455.0",
      "rival_mrp": "550.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000502",
@@ -13949,26 +14153,9 @@
    "platforms": "blinkit|instamart",
    "price_by_app": "blinkit:374|instamart:400",
    "min_price": "374.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -14342,6 +14529,28 @@
      "rival_price_by_app": "blinkit:828",
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
+    }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 4.81,
+     "tier": "pricier"
     }
    ]
   },
@@ -14787,7 +14996,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000472",
@@ -14805,7 +15016,9 @@
    "min_price": "191.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000356",
@@ -14823,7 +15036,9 @@
    "min_price": "10.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000357",
@@ -14841,7 +15056,9 @@
    "min_price": "49.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000358",
@@ -14859,7 +15076,9 @@
    "min_price": "99.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000360",
@@ -15031,7 +15250,9 @@
      "rival_min_price": "750.0",
      "rival_mrp": "1050.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000402",
@@ -15067,7 +15288,9 @@
      "rival_min_price": "729.0",
      "rival_mrp": "765.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000350",
@@ -15239,7 +15462,9 @@
      "rival_min_price": "455.0",
      "rival_mrp": "550.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000531",
@@ -15255,26 +15480,9 @@
    "platforms": "blinkit|instamart",
    "price_by_app": "blinkit:412|instamart:443",
    "min_price": "412.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -15649,6 +15857,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 4.37,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -15753,7 +15983,9 @@
      "rival_min_price": "362.0",
      "rival_mrp": "380.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000514",
@@ -15806,7 +16038,9 @@
      "rival_min_price": "649.0",
      "rival_mrp": "700.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000518",
@@ -15893,7 +16127,9 @@
      "rival_min_price": "991.0",
      "rival_mrp": "1499.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000462",
@@ -15929,7 +16165,9 @@
      "rival_min_price": "153.0",
      "rival_mrp": "155.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000555",
@@ -16016,7 +16254,9 @@
      "rival_min_price": "834.0",
      "rival_mrp": "875.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000459",
@@ -16239,7 +16479,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1319.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000543",
@@ -16326,7 +16568,9 @@
      "rival_min_price": "888.0",
      "rival_mrp": "935.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000421",
@@ -16770,7 +17014,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000477",
@@ -16788,7 +17034,9 @@
    "min_price": "705.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000465",
@@ -16806,7 +17054,9 @@
    "min_price": "363.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000401",
@@ -16978,7 +17228,9 @@
      "rival_min_price": "791.0",
      "rival_mrp": "885.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000391",
@@ -17150,7 +17402,9 @@
      "rival_min_price": "455.0",
      "rival_mrp": "550.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000551",
@@ -17168,7 +17422,9 @@
    "min_price": "47.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000371",
@@ -17272,7 +17528,9 @@
      "rival_min_price": "409.0",
      "rival_mrp": "470.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000392",
@@ -17288,26 +17546,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:373",
    "min_price": "373.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -17682,6 +17923,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 4.83,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -17700,7 +17963,9 @@
    "min_price": "88.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000408",
@@ -17787,7 +18052,9 @@
      "rival_min_price": "834.0",
      "rival_mrp": "875.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000413",
@@ -18010,7 +18277,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1319.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000412",
@@ -18454,7 +18723,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000505",
@@ -18898,7 +19169,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000451",
@@ -19189,7 +19462,9 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000450",
@@ -19205,26 +19480,9 @@
    "platforms": "blinkit|instamart",
    "price_by_app": "blinkit:677|instamart:441",
    "min_price": "441.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -19599,6 +19857,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 4.08,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -19686,7 +19966,9 @@
      "rival_min_price": "991.0",
      "rival_mrp": "1499.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000510",
@@ -19704,7 +19986,9 @@
    "min_price": "335.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000428",
@@ -20148,7 +20432,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000461",
@@ -20371,7 +20657,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1319.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000420",
@@ -20815,7 +21103,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000482",
@@ -20833,7 +21123,9 @@
    "min_price": "979.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000467",
@@ -20851,7 +21143,9 @@
    "min_price": "93.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000471",
@@ -20869,7 +21163,9 @@
    "min_price": "215.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000476",
@@ -20887,7 +21183,9 @@
    "min_price": "415.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000549",
@@ -21110,7 +21408,9 @@
      "rival_min_price": "2145.0",
      "rival_mrp": "2380.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000426",
@@ -21146,7 +21446,9 @@
      "rival_min_price": "409.0",
      "rival_mrp": "496.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000388",
@@ -21590,7 +21892,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000406",
@@ -21606,26 +21910,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:474",
    "min_price": "474.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -22000,6 +22287,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 3.8,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -22016,26 +22325,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:599",
    "min_price": "599.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -22409,6 +22701,28 @@
      "rival_price_by_app": "blinkit:828",
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
+    }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 3.01,
+     "tier": "pricier"
     }
    ]
   },
@@ -22701,7 +23015,9 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000403",
@@ -22873,7 +23189,9 @@
      "rival_min_price": "791.0",
      "rival_mrp": "885.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000536",
@@ -23045,7 +23363,9 @@
      "rival_min_price": "455.0",
      "rival_mrp": "550.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000537",
@@ -23061,26 +23381,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:367",
    "min_price": "367.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -23455,6 +23758,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 4.9,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -23627,7 +23952,9 @@
      "rival_min_price": "791.0",
      "rival_mrp": "885.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000393",
@@ -23918,7 +24245,9 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000349",
@@ -23936,7 +24265,9 @@
    "min_price": "153.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000370",
@@ -24108,7 +24439,9 @@
      "rival_min_price": "455.0",
      "rival_mrp": "550.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000348",
@@ -24212,7 +24545,9 @@
      "rival_min_price": "409.0",
      "rival_mrp": "470.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000359",
@@ -24228,26 +24563,9 @@
    "platforms": "blinkit|instamart",
    "price_by_app": "blinkit:325|instamart:358",
    "min_price": "325.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000542",
      "rival_name": "Godrej Jersey Cow Ghee (Hasuvina Tuppa)",
@@ -24622,6 +24940,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 5.54,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -24675,7 +25015,9 @@
      "rival_min_price": "790.0",
      "rival_mrp": "885.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000516",
@@ -24762,7 +25104,9 @@
      "rival_min_price": "991.0",
      "rival_mrp": "1499.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000522",
@@ -24798,7 +25142,9 @@
      "rival_min_price": "183.0",
      "rival_mrp": "193.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000513",
@@ -24834,7 +25180,9 @@
      "rival_min_price": "306.0",
      "rival_mrp": "335.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000386",
@@ -24938,7 +25286,9 @@
      "rival_min_price": "409.0",
      "rival_mrp": "470.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000547",
@@ -25382,7 +25732,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000442",
@@ -25826,7 +26178,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000410",
@@ -26270,7 +26624,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000453",
@@ -26357,7 +26713,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1099.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000364",
@@ -26648,7 +27006,9 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000363",
@@ -27058,7 +27418,9 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000418",
@@ -27468,7 +27830,9 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000443",
@@ -27912,7 +28276,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000563",
@@ -27999,7 +28365,9 @@
      "rival_min_price": "825.0",
      "rival_mrp": "840.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000561",
@@ -28017,7 +28385,9 @@
    "min_price": "178.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000405",
@@ -28033,26 +28403,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:443",
    "min_price": "443.0",
-   "n_rivals": 24,
+   "n_rivals": 23,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -28444,6 +28797,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 4.06,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -28462,7 +28837,9 @@
    "min_price": "425.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000404",
@@ -28753,7 +29130,9 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000458",
@@ -29197,7 +29576,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000497",
@@ -29488,7 +29869,9 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000530",
@@ -29575,7 +29958,9 @@
      "rival_min_price": "948.0",
      "rival_mrp": "963.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000425",
@@ -29591,7 +29976,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:1966",
    "min_price": "1966.0",
-   "n_rivals": 16,
+   "n_rivals": 15,
    "bucket": "matched",
    "rivals": [
     {
@@ -29661,23 +30046,6 @@
      "rival_price_by_app": "zepto:1896",
      "rival_min_price": "1896.0",
      "rival_mrp": "2500.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000525",
-     "rival_name": "Desi Farms Cow Ghee",
-     "rival_brand": "desi farms ghee",
-     "rival_company": "SNA Milk & Milk Products",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "1000",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:539",
-     "rival_min_price": "539.0",
-     "rival_mrp": "830.0"
     },
     {
      "rival_id": "CLY-RIV-000541",
@@ -29865,6 +30233,28 @@
      "rival_price_by_app": "blinkit:999",
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
+    }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000525",
+     "rival_name": "Desi Farms Cow Ghee",
+     "rival_brand": "desi farms ghee",
+     "rival_company": "SNA Milk & Milk Products",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "1000",
+     "rival_pack_count": "1",
+     "rival_platforms": "zepto",
+     "rival_price_by_app": "zepto:539",
+     "rival_min_price": "539.0",
+     "rival_mrp": "830.0",
+     "price_ratio": 3.65,
+     "tier": "cheaper"
     }
    ]
   },
@@ -30038,7 +30428,9 @@
      "rival_min_price": "362.0",
      "rival_mrp": ""
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000520",
@@ -30054,7 +30446,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:1896",
    "min_price": "1896.0",
-   "n_rivals": 16,
+   "n_rivals": 15,
    "bucket": "matched",
    "rivals": [
     {
@@ -30124,23 +30516,6 @@
      "rival_price_by_app": "blinkit:1966",
      "rival_min_price": "1966.0",
      "rival_mrp": "2500.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000525",
-     "rival_name": "Desi Farms Cow Ghee",
-     "rival_brand": "desi farms ghee",
-     "rival_company": "SNA Milk & Milk Products",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "1000",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:539",
-     "rival_min_price": "539.0",
-     "rival_mrp": "830.0"
     },
     {
      "rival_id": "CLY-RIV-000541",
@@ -30329,6 +30704,28 @@
      "rival_min_price": "999.0",
      "rival_mrp": "1500.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000525",
+     "rival_name": "Desi Farms Cow Ghee",
+     "rival_brand": "desi farms ghee",
+     "rival_company": "SNA Milk & Milk Products",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "1000",
+     "rival_pack_count": "1",
+     "rival_platforms": "zepto",
+     "rival_price_by_app": "zepto:539",
+     "rival_min_price": "539.0",
+     "rival_mrp": "830.0",
+     "price_ratio": 3.52,
+     "tier": "cheaper"
+    }
    ]
   },
   {
@@ -30347,7 +30744,9 @@
    "min_price": "1709.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000423",
@@ -30383,7 +30782,9 @@
      "rival_min_price": "389.0",
      "rival_mrp": "495.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000409",
@@ -30470,7 +30871,9 @@
      "rival_min_price": "888.0",
      "rival_mrp": "935.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000545",
@@ -30914,7 +31317,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000526",
@@ -31001,7 +31406,9 @@
      "rival_min_price": "991.0",
      "rival_mrp": "1499.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000473",
@@ -31019,7 +31426,9 @@
    "min_price": "190.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000474",
@@ -31106,7 +31515,9 @@
      "rival_min_price": "834.0",
      "rival_mrp": "875.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000538",
@@ -31329,7 +31740,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1319.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000379",
@@ -31773,7 +32186,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000454",
@@ -31809,7 +32224,9 @@
      "rival_min_price": "352.0",
      "rival_mrp": "370.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000434",
@@ -32032,7 +32449,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1319.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000433",
@@ -32476,7 +32895,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000399",
@@ -32492,26 +32913,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:405",
    "min_price": "405.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -32886,6 +33290,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 4.44,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -32904,7 +33330,9 @@
    "min_price": "1395.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000492",
@@ -32922,7 +33350,9 @@
    "min_price": "918.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000493",
@@ -32938,7 +33368,7 @@
    "platforms": "instamart",
    "price_by_app": "instamart:465",
    "min_price": "465.0",
-   "n_rivals": 3,
+   "n_rivals": 1,
    "bucket": "matched",
    "rivals": [
     {
@@ -32957,42 +33387,10 @@
      "rival_price_by_app": "blinkit:423",
      "rival_min_price": "423.0",
      "rival_mrp": "1099.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000453",
-     "rival_name": "Natureland Organics Premium Desi Organic Cow Ghee",
-     "rival_brand": "natureland organics",
-     "rival_company": "Natureland Organic Foods",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "400",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:479",
-     "rival_min_price": "479.0",
-     "rival_mrp": "615.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000449",
-     "rival_name": "Akshayakalpa Organic Desi Organic Cow Ghee",
-     "rival_brand": "akshayakalpa organic",
-     "rival_company": "Akshayakalpa Farms & Foods",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "300",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:741",
-     "rival_min_price": "741.0",
-     "rival_mrp": "756.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000475",
@@ -33010,7 +33408,9 @@
    "min_price": "329.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000372",
@@ -33026,7 +33426,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:423",
    "min_price": "423.0",
-   "n_rivals": 3,
+   "n_rivals": 1,
    "bucket": "matched",
    "rivals": [
     {
@@ -33045,42 +33445,10 @@
      "rival_price_by_app": "instamart:465",
      "rival_min_price": "465.0",
      "rival_mrp": "1099.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000453",
-     "rival_name": "Natureland Organics Premium Desi Organic Cow Ghee",
-     "rival_brand": "natureland organics",
-     "rival_company": "Natureland Organic Foods",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "400",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:479",
-     "rival_min_price": "479.0",
-     "rival_mrp": "615.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000449",
-     "rival_name": "Akshayakalpa Organic Desi Organic Cow Ghee",
-     "rival_brand": "akshayakalpa organic",
-     "rival_company": "Akshayakalpa Farms & Foods",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "300",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:741",
-     "rival_min_price": "741.0",
-     "rival_mrp": "756.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000417",
@@ -33167,7 +33535,9 @@
      "rival_min_price": "888.0",
      "rival_mrp": "935.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000414",
@@ -33577,7 +33947,9 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000430",
@@ -33593,26 +33965,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:449",
    "min_price": "449.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -33987,6 +34342,28 @@
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
     }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 4.01,
+     "tier": "pricier"
+    }
    ]
   },
   {
@@ -34074,7 +34451,9 @@
      "rival_min_price": "834.0",
      "rival_mrp": "875.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000484",
@@ -34092,7 +34471,9 @@
    "min_price": "750.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000429",
@@ -34264,7 +34645,9 @@
      "rival_min_price": "791.0",
      "rival_mrp": "885.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000445",
@@ -34708,7 +35091,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000389",
@@ -34744,7 +35129,9 @@
      "rival_min_price": "199.0",
      "rival_mrp": "299.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000374",
@@ -34967,7 +35354,9 @@
      "rival_min_price": "799.0",
      "rival_mrp": "1319.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000361",
@@ -35054,7 +35443,9 @@
      "rival_min_price": "550.0",
      "rival_mrp": "650.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000373",
@@ -35498,7 +35889,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000544",
@@ -35789,7 +36182,9 @@
      "rival_min_price": "949.0",
      "rival_mrp": "1399.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000500",
@@ -36233,7 +36628,9 @@
      "rival_min_price": "980.0",
      "rival_mrp": "1200.0"
     }
-   ]
+   ],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000499",
@@ -36251,7 +36648,9 @@
    "min_price": "1285.0",
    "n_rivals": 0,
    "bucket": "uncontested",
-   "rivals": []
+   "rivals": [],
+   "n_cross_tier": 0,
+   "cross_tier": []
   },
   {
    "cly_riv_id": "CLY-RIV-000447",
@@ -36267,26 +36666,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:500",
    "min_price": "500.0",
-   "n_rivals": 23,
+   "n_rivals": 22,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000438",
-     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-     "rival_brand": "curio lifestyle",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1800",
-     "rival_min_price": "1800.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-000359",
      "rival_name": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
@@ -36660,6 +37042,28 @@
      "rival_price_by_app": "blinkit:828",
      "rival_min_price": "828.0",
      "rival_mrp": "876.0"
+    }
+   ],
+   "n_cross_tier": 1,
+   "cross_tier": [
+    {
+     "rival_id": "CLY-RIV-000438",
+     "rival_name": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+     "rival_brand": "curio lifestyle",
+     "rival_company": "",
+     "same_company": false,
+     "rival_type": "cow_ghee",
+     "rival_flavour": "plain",
+     "rival_sugar": "regular",
+     "rival_form": "jar",
+     "rival_size_ml_g": "500",
+     "rival_pack_count": "1",
+     "rival_platforms": "blinkit",
+     "rival_price_by_app": "blinkit:1800",
+     "rival_min_price": "1800.0",
+     "rival_mrp": "",
+     "price_ratio": 3.6,
+     "tier": "pricier"
     }
    ]
   }

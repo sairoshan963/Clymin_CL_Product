@@ -1,0 +1,43 @@
+{
+ "subcategory": "ghee",
+ "size_delta": 0.1278,
+ "price_ratio": 3.005,
+ "_derivation": {
+  "size_rungs": [
+   10,
+   100,
+   195,
+   200,
+   250,
+   300,
+   350,
+   450,
+   490,
+   500,
+   700,
+   750,
+   1000
+  ],
+  "size_gaps_pct": [
+   2,
+   3,
+   7,
+   9,
+   17,
+   20,
+   25,
+   29,
+   33,
+   40,
+   95,
+   900
+  ],
+  "n_candidate_pairs": 975,
+  "price_ratio_p50": 1.235,
+  "price_ratio_p95": 2.448,
+  "price_ratio_p98": 3.005,
+  "price_ratio_max": 5.538,
+  "price_border_drops": 4
+ },
+ "_note": "DATA-DERIVED per shelf by stage3_5_bandsetter. size_delta = natural break in the size ladder; price_ratio = conservative TIER cutoff (rivals must have max/min price <= this, floored at 2x so moderate gaps stay). Deterministic \u2014 Yash sanity-checks these values."
+}

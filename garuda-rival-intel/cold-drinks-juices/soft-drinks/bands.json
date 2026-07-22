@@ -1,0 +1,49 @@
+{
+ "subcategory": "soft-drinks",
+ "size_delta": 0.1625,
+ "price_ratio": 3.5,
+ "_derivation": {
+  "size_rungs": [
+   160,
+   180,
+   200,
+   225,
+   250,
+   300,
+   320,
+   330,
+   400,
+   500,
+   600,
+   750,
+   1000,
+   1250,
+   2000,
+   2250
+  ],
+  "size_gaps_pct": [
+   3,
+   7,
+   11,
+   11,
+   12,
+   12,
+   12,
+   20,
+   20,
+   21,
+   25,
+   25,
+   25,
+   33,
+   60
+  ],
+  "n_candidate_pairs": 83,
+  "price_ratio_p50": 1.067,
+  "price_ratio_p95": 4.975,
+  "price_ratio_p98": 5.103,
+  "price_ratio_max": 5.237,
+  "price_border_drops": 1
+ },
+ "_note": "DATA-DERIVED per shelf by stage3_5_bandsetter. size_delta = natural break in the size ladder; price_ratio = conservative TIER cutoff (rivals must have max/min price <= this, floored at 2x so moderate gaps stay). Deterministic \u2014 Yash sanity-checks these values."
+}

@@ -18,8 +18,9 @@ THE LOCKED RULES (decided with Roshan one at a time):
   FLAVOUR  must match               (cola != orange)
   SUGAR    same TIER                (zero/diet/light = one 'no_sugar' tier; regular separate)
                                      -> garuda-rival-veda/segment_rules.json (6-web-check settled)
-  SIZE     within +/- delta of the PER-UNIT size (qty_ml_or_g)
-                                     -> per-subcategory delta in garuda-rival-veda/rival_config.json
+  SIZE     within +/- BAND of the PER-UNIT size (qty_ml_or_g)
+                                     -> DATA-DERIVED per shelf by stage 3.5 (bands.json), from the
+                                        natural break in that shelf's size ladder
   PACK     EXACT match              (single<->single, 2<->2, 6<->6; a single never rivals a multipack)
   FORM     STRICT gate              (pair ONLY when BOTH forms known AND equal — 2026-07-22, Roshan)
                                      A blank form is UNCONFIRMED; we never mix it in. "A wrong rival
@@ -27,7 +28,11 @@ THE LOCKED RULES (decided with Roshan one at a time):
                                      blank that is really a POUCH/CARTON already cost us trust. So an
                                      unconfirmed-form product is HELD in its own bucket, shown SEPARATELY,
                                      never anyone's rival and never claimed 'uncontested'.
-  PRICE    carried as a fact, NEVER used to filter
+  PRICE    TIER cutoff              (rivals must be same price tier: max/min price <= ratio — kills the
+                                     "₹100 vs ₹300" cross-tier wrong rival. DATA-DERIVED per shelf by
+                                     stage 3.5, conservative: floored at 2x so MODERATE gaps stay — a
+                                     30%-cheaper rival is the INSIGHT, never hidden. Unknown price =
+                                     don't filter. Cross-tier drops are COUNTED, never silent.)
   no rivals -> KEPT (a real finding); but the reason is split three ways:
     matched         product has >=1 CONFIRMED same-form rival
     uncontested     form KNOWN, and no counterpart at all (a true 'only you' claim)
@@ -47,7 +52,9 @@ pcsv = os.path.join(outdir, "rival_products.csv")
 if not os.path.exists(pcsv):
     sys.exit(f"no rival_products.csv for {SUB!r} — run stage3_group.py first")
 
-DELTA = RP.size_delta(SUB)
+DELTA = RP.size_delta(SUB)            # SIZE band — data-derived per shelf (stage 3.5 band setter)
+PRICE_RATIO = RP.price_ratio(SUB)     # PRICE tier cutoff — max/min price ratio (kills ₹100-vs-₹300)
+FORM_MATTERS = RP.form_matters(SUB)   # does form separate products on this shelf? (per-shelf toggle)
 
 # sugar TIER map (segment_rules.json) — settled by 6 web checks: zero/diet/light compete, regular apart
 _seg_path = os.path.join(RP.RIVAL_VEDA, "segment_rules.json")
@@ -63,11 +70,15 @@ prods = list(csv.DictReader(open(pcsv)))
 for p in prods:
     p["_size"] = float(p["qty_ml_or_g"]) if p["qty_ml_or_g"] else 0.0
     p["_tier"] = tier(p["sugar"])
+    try:
+        p["_price"] = float(p["min_price"])
+    except (TypeError, ValueError):
+        p["_price"] = 0.0
 
 
-def _core_match(me, o):
-    """Every rival rule EXCEPT form. Shared by CONFIRMED-rival and UNCONFIRMED-counterpart detection,
-    so both ask the same 'is this the same competitive slot?' question and differ only on form."""
+def _slot_size(me, o):
+    """Same competitive SLOT — every rule EXCEPT form and price: different brand, same type/flavour/
+    sugar-tier/pack, size within the derived band."""
     if o is me:
         return False
     if (me["norm_brand"] or "").strip().lower() == (o["norm_brand"] or "").strip().lower():
@@ -83,23 +94,57 @@ def _core_match(me, o):
     if not me["_size"] or not o["_size"]:
         return False
     if not (1 - DELTA <= o["_size"] / me["_size"] <= 1 + DELTA):
-        return False                                             # SIZE +/- delta (per-unit)
+        return False                                             # SIZE +/- band (data-derived)
     return True
 
 
+def _price_ok(a, b):
+    """Same PRICE tier — max/min price within the shelf's derived ratio. Kills the ₹100-vs-₹300
+    cross-tier wrong rival. Unknown price on either side = DON'T filter (blank beats wrong)."""
+    pa, pb = a["_price"], b["_price"]
+    if pa <= 0 or pb <= 0:
+        return True
+    return max(pa, pb) / min(pa, pb) <= PRICE_RATIO
+
+
+def _core_match(me, o):
+    """Same competitive slot AND same price tier. Shared by CONFIRMED-rival and UNCONFIRMED-counterpart
+    detection, so both differ only on form."""
+    return _slot_size(me, o) and _price_ok(me, o)
+
+
 def is_rival(me, o):
-    """A CONFIRMED rival: same competitive slot AND both forms KNOWN and EQUAL (strict form gate)."""
+    """A CONFIRMED rival: same competitive slot AND (if form matters on this shelf) both forms KNOWN
+    and EQUAL. On a shelf where form does NOT separate products (form_matters=False), the form gate is
+    OFF — a same-slot pair is a rival regardless of form."""
     if not _core_match(me, o):
         return False
+    if not FORM_MATTERS:
+        return True
     return bool((me["form"] or "").strip()) and (me["form"] or "").strip() == (o["form"] or "").strip()
 
 
 def unconfirmed_counterpart(me, o):
     """Same competitive slot on everything else, but a form is BLANK — we CANNOT confirm same form,
-    so it is neither a rival nor proof of 'only you'. It puts a product into the held bucket."""
+    so it is neither a rival nor proof of 'only you' (the held bucket). Only when form MATTERS: if form
+    is irrelevant on this shelf, nothing is ever held for form."""
+    if not FORM_MATTERS:
+        return False
     if not _core_match(me, o):
         return False
     return not (me["form"] or "").strip() or not (o["form"] or "").strip()
+
+
+def is_cross_tier(me, o):
+    """Would be a CONFIRMED rival (same slot + same KNOWN form, when form matters) but the PRICE is a
+    different TIER. Kept VISIBLE (never silently dropped) so we see the premium/budget landscape."""
+    if not _slot_size(me, o):
+        return False
+    if FORM_MATTERS:
+        mf, of = (me["form"] or "").strip(), (o["form"] or "").strip()
+        if not (mf and mf == of):
+            return False
+    return not _price_ok(me, o)
 
 
 def rival_view(me, o):
@@ -114,6 +159,15 @@ def rival_view(me, o):
     }
 
 
+def cross_tier_view(me, o):
+    """A rival_view + WHY it was split off: the price ratio and whether o is the pricier/cheaper tier."""
+    v = rival_view(me, o)
+    mp, op = me["_price"], o["_price"]
+    v["price_ratio"] = round(max(mp, op) / min(mp, op), 2) if mp > 0 and op > 0 else ""
+    v["tier"] = "pricier" if op > mp else "cheaper"     # o relative to me
+    return v
+
+
 results = []
 for me in prods:
     riv = sorted((rival_view(me, o) for o in prods if is_rival(me, o)),
@@ -123,6 +177,9 @@ for me in prods:
     #   form-unconfirmed -> its own form is blank, OR a same-slot counterpart's form we could not read
     #   uncontested     -> form KNOWN and NOT a single same-slot counterpart exists (a true 'only you')
     has_unconf = (not (me["form"] or "").strip()) or any(unconfirmed_counterpart(me, o) for o in prods)
+    # cross-tier: same product + form, DIFFERENT price tier (the band dropped these — kept VISIBLE)
+    ct = sorted((cross_tier_view(me, o) for o in prods if is_cross_tier(me, o)),
+                key=lambda r: (r["rival_min_price"] in ("", None), r["rival_min_price"]))
     if riv:
         bucket = "matched"
     elif has_unconf:
@@ -136,6 +193,7 @@ for me in prods:
         "qty_ml_or_g": me["qty_ml_or_g"], "pack_count": me["pack_count"],
         "platforms": me["platforms"], "price_by_app": me["price_by_app"], "min_price": me["min_price"],
         "n_rivals": len(riv), "bucket": bucket, "rivals": riv,
+        "n_cross_tier": len(ct), "cross_tier": ct,
     })
 
 # ---- rivals.json (nested: product -> its rival list) ----
@@ -159,6 +217,21 @@ UNC_COLS = ["cly_riv_id", "product_name", "norm_brand", "company", "type", "flav
 HELD_COLS = ["cly_riv_id", "product_name", "norm_brand", "company", "type", "flavour", "form", "sugar",
              "qty_ml_or_g", "pack_count", "platforms", "price_by_app", "held_reason",
              "pincode", "city", "snapshot_date"]
+CT_COLS = ["cly_riv_id", "product_name", "norm_brand", "form", "qty_ml_or_g", "pack_count", "price_by_app",
+           "rival_id", "rival_name", "rival_brand", "rival_form", "rival_size_ml_g", "rival_pack_count",
+           "rival_price_by_app", "price_ratio", "tier", "pincode", "city", "snapshot_date"]
+
+# CROSS-TIER file: pairs the PRICE band dropped (same product + form, different price tier). VISIBLE, not
+# silent — the premium/budget landscape around each product. Not rivals (a shopper won't cross tiers),
+# but shown so nothing the band removed disappears without a trace.
+ct_rows = []
+for r in results:
+    ctbase = {"cly_riv_id": r["cly_riv_id"], "product_name": r["product_name"], "norm_brand": r["norm_brand"],
+              "form": r["form"], "qty_ml_or_g": r["qty_ml_or_g"], "pack_count": r["pack_count"],
+              "price_by_app": r["price_by_app"], "pincode": RP.PINCODE, "city": RP.CITY,
+              "snapshot_date": RP.SNAPSHOT_DATE}
+    for v in r["cross_tier"]:
+        row = dict(ctbase); row.update(v); ct_rows.append(row)
 
 matched_rows, uncontested_rows, held_rows = [], [], []
 for r in results:
@@ -185,6 +258,13 @@ with open(os.path.join(outdir, "rivals_uncontested.csv"), "w", newline="") as f:
 with open(os.path.join(outdir, "rivals_form_unconfirmed.csv"), "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=HELD_COLS, extrasaction="ignore")
     w.writeheader(); w.writerows(held_rows)
+with open(os.path.join(outdir, "rivals_cross_tier.csv"), "w", newline="") as f:
+    w = csv.DictWriter(f, fieldnames=CT_COLS, extrasaction="ignore")
+    w.writeheader(); w.writerows(ct_rows)
+
+# no silent drops: the cross-tier pairs the PRICE band removed are SAVED (rivals_cross_tier.csv), not lost
+price_dropped = sum(r["n_cross_tier"] for r in results)
+n_ct_prods = sum(1 for r in results if r["n_cross_tier"] > 0)
 
 nr = sorted(r["n_rivals"] for r in results)
 pairs = sum(r["n_rivals"] for r in results)
@@ -192,10 +272,12 @@ n_unc = sum(1 for r in results if r["bucket"] == "uncontested")
 n_held = sum(1 for r in results if r["bucket"] == "form-unconfirmed")
 sib = sum(1 for r in results for v in r["rivals"] if v["same_company"])
 print(f"RIVAL STAGE 4 · MAP · {SUB}")
-print(f"  {len(results)} products · size delta ±{int(DELTA*100)}% · STRICT form gate (confirmed-same only)")
+print(f"  {len(results)} products · size band ±{int(DELTA*100)}% · price tier <= {PRICE_RATIO:.2f}x · form gate {'STRICT' if FORM_MATTERS else 'OFF (form-irrelevant shelf)'}")
 print(f"  rivals per product: min {nr[0]} · median {nr[len(nr)//2]} · max {nr[-1]}")
-print(f"  {pairs} rival pairs · {n_unc} truly uncontested · {n_held} HELD (form unconfirmed) · {sib} sibling pairs")
+print(f"  {pairs} rival pairs · {n_unc} truly uncontested · {n_held} HELD (form) · {sib} sibling")
+print(f"  {price_dropped} cross-tier pairs across {n_ct_prods} products (different price tier — kept VISIBLE)")
 print(f"  → rivals_matched.csv          ({len(matched_rows)} pair rows — CONFIRMED same-form rivals)")
 print(f"  → rivals_uncontested.csv      ({len(uncontested_rows)} rows — true 'only you')")
 print(f"  → rivals_form_unconfirmed.csv ({len(held_rows)} rows — HELD, form not confirmed)")
+print(f"  → rivals_cross_tier.csv       ({len(ct_rows)} rows — different price tier, VISIBLE)")
 print(f"  → rivals.json                 (nested, for the review page)")

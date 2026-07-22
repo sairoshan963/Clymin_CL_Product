@@ -1,0 +1,251 @@
+cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,pincode,city,snapshot_date
+CLY-RIV-000016,7UP Nimbooz with Lemon Juice,7up,PepsiCo,carbonated_soft_drink,lemon,bottle,regular,350,1,blinkit,blinkit:20,560001,Bangalore,2026-06-29
+CLY-RIV-000233,7UP Zero Lime Soft Drink,7up,PepsiCo,carbonated_soft_drink,lemon-lime,bottle,zero,2250,1,blinkit|zepto,blinkit:100|zepto:95,560001,Bangalore,2026-06-29
+CLY-RIV-000234,7UP Zero Lime Soft Drink - Pack of 2,7up,PepsiCo,carbonated_soft_drink,lemon-lime,bottle,zero,2250,2,blinkit,blinkit:198,560001,Bangalore,2026-06-29
+CLY-RIV-000264,7UP Lime Soft Drink - Pack of 2,7up,PepsiCo,carbonated_soft_drink,lemon-lime,can,regular,300,2,blinkit,blinkit:79,560001,Bangalore,2026-06-29
+CLY-RIV-000232,7UP Zero Lime Soft Drink - Pack of 2,7up,PepsiCo,carbonated_soft_drink,lemon-lime,bottle,zero,750,2,blinkit,blinkit:76,560001,Bangalore,2026-06-29
+CLY-RIV-000094,Aloha! Peach Flavoured Soft Drink,aloha!,Karmic Beverage Pvt Ltd,flavoured_sparkling_drink,peach,bottle,regular,300,1,blinkit,blinkit:30,560001,Bangalore,2026-06-29
+CLY-RIV-000095,Aloha! Strawberry Lime Soft Drink,aloha!,Karmic Beverage Pvt Ltd,flavoured_sparkling_drink,strawberry-lime,bottle,regular,300,1,blinkit,blinkit:30,560001,Bangalore,2026-06-29
+CLY-RIV-000254,Aloha! Watermelon Lime Soft Drink,aloha!,Karmic Beverage Pvt Ltd,flavoured_sparkling_drink,watermelon-lime,bottle,regular,300,1,blinkit,blinkit:30,560001,Bangalore,2026-06-29
+CLY-RIV-000266,Anothr Prebiotic Cold Drink (Lemon),anothr,,flavoured_sparkling_drink,lemon,can,regular,330,1,blinkit,blinkit:99,560001,Bangalore,2026-06-29
+CLY-RIV-000112,Anothr Prebiotic Soft Drink (Litchi Mango),anothr,,flavoured_sparkling_drink,litchi-mango,can,regular,330,1,blinkit,blinkit:99,560001,Bangalore,2026-06-29
+CLY-RIV-000150,Appy Fizz Sparkling Drink (Apple Flavoured),appy fizz,Parle Agro,flavoured_sparkling_drink,apple,bottle,regular,1000,1,blinkit,blinkit:56,560001,Bangalore,2026-06-29
+CLY-RIV-000149,Appy Fizz Sparkling Drink (Apple Flavoured),appy fizz,Parle Agro,flavoured_sparkling_drink,apple,bottle,regular,600,1,blinkit,blinkit:38,560001,Bangalore,2026-06-29
+CLY-RIV-000236,B Fizz Malt Flavoured Sparkling Drink,b fizz,,flavoured_sparkling_drink,malt,can,regular,250,1,blinkit,blinkit:40,560001,Bangalore,2026-06-29
+CLY-RIV-000275,B Natural Coco Nut Cola,b natural,Dabur,carbonated_soft_drink,coconut cola,can,regular,250,1,blinkit|zepto,blinkit:60|zepto:57,560001,Bangalore,2026-06-29
+CLY-RIV-000318,Bacardi Mixr Mojito Premium Cocktail Mix,bacardi,Bacardi Limited,mixer,mojito,bottle,regular,500,1,blinkit,blinkit:165,560001,Bangalore,2026-06-29
+CLY-RIV-000087,Barbican Lemon Flavoured Non-Alcoholic Beer,barbican,Aujan Coca-Cola Beverages Company,non_alcoholic_beer_wine,lemon,can,regular,330,1,blinkit,blinkit:135,560001,Bangalore,2026-06-29
+CLY-RIV-000269,Bindu Fizz Jeera Carbonated Masala Soda - 1 ltr,bindu,,masala_soda,jeera masala,bottle,regular,1000,1,blinkit|instamart,blinkit:60|instamart:60,560001,Bangalore,2026-06-29
+CLY-RIV-000054,Bindu Jeera Masala Soda,bindu,,masala_soda,jeera masala,bottle,regular,160,10,blinkit,blinkit:100,560001,Bangalore,2026-06-29
+CLY-RIV-000198,Bindu Fizz Jeera Carbonated Masala Soda - 2 ltr,bindu,,masala_soda,jeera masala,bottle,regular,2000,1,blinkit,blinkit:89,560001,Bangalore,2026-06-29
+CLY-RIV-000181,Bindu Fizz Jeera Carbonated Masala Soda,bindu,,masala_soda,jeera masala,bottle,regular,300,1,blinkit,blinkit:20,560001,Bangalore,2026-06-29
+CLY-RIV-000052,Bindu Salt Soda,bindu,,masala_soda,salt,bottle,regular,200,10,blinkit,blinkit:100,560001,Bangalore,2026-06-29
+CLY-RIV-000276,Bisleri Limonata Limey Minty Cooler Soft Drink,bisleri,Bisleri International,carbonated_soft_drink,lime-mint,bottle,regular,160,24,blinkit,blinkit:208,560001,Bangalore,2026-06-29
+CLY-RIV-000092,Bisleri Limonata Limey Minty Cooler Lime Soft Drink,bisleri,Bisleri International,carbonated_soft_drink,lime-mint,bottle,regular,600,1,blinkit,blinkit:37,560001,Bangalore,2026-06-29
+CLY-RIV-000063,Bisleri Pop Orange Flavour Orange Soft Drink,bisleri,Bisleri International,carbonated_soft_drink,orange,bottle,regular,600,1,blinkit,blinkit:37,560001,Bangalore,2026-06-29
+CLY-RIV-000085,Bombay Banta Black Jeera Masala Soda,bombay banta,,masala_soda,black jeera masala,bottle,regular,250,12,blinkit,blinkit:188,560001,Bangalore,2026-06-29
+CLY-RIV-000064,Bombay Banta Cola Masala Soda,bombay banta,,masala_soda,cola masala,bottle,regular,250,12,blinkit,blinkit:206,560001,Bangalore,2026-06-29
+CLY-RIV-000066,Bombay Banta Kala Khatta Masala Soda,bombay banta,,masala_soda,kala khatta,bottle,regular,250,12,blinkit,blinkit:206,560001,Bangalore,2026-06-29
+CLY-RIV-000078,Bombay Banta Lemon Soda Pack of 12,bombay banta,,masala_soda,lemon,bottle,regular,250,12,blinkit,blinkit:206,560001,Bangalore,2026-06-29
+CLY-RIV-000061,Bombay Banta Masala Soda,bombay banta,,masala_soda,masala,bottle,regular,250,12,blinkit,blinkit:188,560001,Bangalore,2026-06-29
+CLY-RIV-000295,Bombay Banta Masala Shikanji,bombay banta,,masala_soda,masala shikanji,bottle,regular,250,1,blinkit,blinkit:27,560001,Bangalore,2026-06-29
+CLY-RIV-000277,Bombay Banta Nimbu Shikanji,bombay banta,,masala_soda,nimbu,bottle,regular,250,1,blinkit,blinkit:27,560001,Bangalore,2026-06-29
+CLY-RIV-000267,BOOHZ 100% Buzz Non-Alcoholic Beer,boohz,Booch Beverages,non_alcoholic_beer_wine,regular,can,regular,250,1,blinkit,blinkit:115,560001,Bangalore,2026-06-29
+CLY-RIV-000268,BOOHZ 100% Buzz Non-Alcoholic Beer,boohz,Booch Beverages,non_alcoholic_beer_wine,regular,can,regular,250,2,blinkit,blinkit:220,560001,Bangalore,2026-06-29
+CLY-RIV-000069,Borecha Masala Cola Probiotics & Prebiotics,borecha,Latambarcem Brewers,flavoured_sparkling_drink,masala cola,can,regular,250,1,blinkit,blinkit:80,560001,Bangalore,2026-06-29
+CLY-RIV-000221,Coca-Cola Cherry Float Zero Cola Soft Drink,coca-cola,Coca-Cola,carbonated_soft_drink,cherry cola,can,zero,330,1,blinkit|zepto,blinkit:196|zepto:229,560001,Bangalore,2026-06-29
+CLY-RIV-000222,Coca-Cola Cherry Float Cola Soft Drink,coca-cola,Coca-Cola,carbonated_soft_drink,cherry cola,can,regular,330,1,blinkit,blinkit:196,560001,Bangalore,2026-06-29
+CLY-RIV-000003,Coca-Cola Diet Coke Diets & Lights - Pack of 6,coca-cola,Coca-Cola,carbonated_soft_drink,cola,can,diet,180,6,blinkit,blinkit:179,560001,Bangalore,2026-06-29
+CLY-RIV-000006,Coca-Cola Diet Coke Diets & Lights,coca-cola,Coca-Cola,carbonated_soft_drink,cola,can,diet,180,1,blinkit,blinkit:30,560001,Bangalore,2026-06-29
+CLY-RIV-000336,Coke Zero Pet*8 Mp,coca-cola,Coca-Cola,carbonated_soft_drink,cola,bottle,zero,2000,1,instamart,instamart:144,560001,Bangalore,2026-06-29
+CLY-RIV-000037,Coca-Cola No Sugar Soft Drink - Pack of 8,coca-cola,Coca-Cola,carbonated_soft_drink,cola,bottle,zero,250,8,blinkit|zepto,blinkit:160|zepto:160,560001,Bangalore,2026-06-29
+CLY-RIV-000038,Coca-Cola No Sugar Soft Drink - Pack of 8,coca-cola,Coca-Cola,carbonated_soft_drink,cola,can,zero,250,16,blinkit,blinkit:317,560001,Bangalore,2026-06-29
+CLY-RIV-000109,Coca-Cola Light Soft Drink,coca-cola,Coca-Cola,carbonated_soft_drink,cola,can,light,320,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000117,Coca-Cola Plus Soft Drink,coca-cola,Coca-Cola,carbonated_soft_drink,cola,can,regular,320,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000028,Coca-Cola Zero Soft drink Pet Bottle,coca-cola,Coca-Cola,carbonated_soft_drink,cola,bottle,zero,750,1,blinkit|instamart|zepto,blinkit:38|instamart:37|zepto:38,560001,Bangalore,2026-06-29
+CLY-RIV-000029,Coca-Cola Zero Soft drink Pet Bottle,coca-cola,Coca-Cola,carbonated_soft_drink,cola,bottle,zero,750,4,blinkit|instamart,blinkit:151|instamart:148,560001,Bangalore,2026-06-29
+CLY-RIV-000030,Coca-Cola Zero Sugar Soft Drink - Pack of 2,coca-cola,Coca-Cola,carbonated_soft_drink,cola,bottle,zero,750,2,blinkit,blinkit:75,560001,Bangalore,2026-06-29
+CLY-RIV-000125,Coca-Cola Lemon Soft Drink,coca-cola,Coca-Cola,carbonated_soft_drink,lemon cola,can,regular,330,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000241,Coca-Cola Vanilla Soft Drink (320 ml),coca-cola,Coca-Cola,carbonated_soft_drink,vanilla cola,can,regular,320,1,blinkit,blinkit:179,560001,Bangalore,2026-06-29
+CLY-RIV-000237,Coca-Cola Vanilla Soft Drink (Zero Sugar),coca-cola,Coca-Cola,carbonated_soft_drink,vanilla cola,can,zero,330,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000235,Coca-Cola Vanilla Soft Drink,coca-cola,Coca-Cola,carbonated_soft_drink,vanilla cola,bottle,regular,500,1,blinkit,blinkit:179,560001,Bangalore,2026-06-29
+CLY-RIV-000135,Coolberg Non Alcoholic Non-Alcoholic Beer (Assorted),coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,assorted,can,regular,330,6,blinkit,blinkit:589,560001,Bangalore,2026-06-29
+CLY-RIV-000223,Coolberg Cranberry Non-Alcoholic Beer,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,cranberry,bottle,regular,330,1,blinkit,blinkit:109,560001,Bangalore,2026-06-29
+CLY-RIV-000224,Coolberg Cranberry Non-Alcoholic Beer - Pack of 2,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,cranberry,bottle,regular,330,2,blinkit,blinkit:201,560001,Bangalore,2026-06-29
+CLY-RIV-000279,Coolberg Ginger Non-Alcoholic Beer - Pack of 2,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,ginger,bottle,regular,330,2,blinkit,blinkit:201,560001,Bangalore,2026-06-29
+CLY-RIV-000280,Coolberg Ginger-Lemon Non-Alcoholic Beer,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,ginger-lemon,can,regular,330,1,blinkit,blinkit:109,560001,Bangalore,2026-06-29
+CLY-RIV-000281,Coolberg Ginger-Lemon Non-Alcoholic Beer - Pack of 2,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,ginger-lemon,bottle,regular,330,2,blinkit,blinkit:201,560001,Bangalore,2026-06-29
+CLY-RIV-000296,Coolberg Malt Non-Alcoholic Beer,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,malt,can,regular,330,1,blinkit,blinkit:109,560001,Bangalore,2026-06-29
+CLY-RIV-000297,Coolberg Malt Non-Alcoholic Beer - Pack of 2,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,malt,bottle,regular,330,2,blinkit,blinkit:201,560001,Bangalore,2026-06-29
+CLY-RIV-000282,Coolberg Mint Non-Alcoholic Beer,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,mint,bottle,regular,330,1,blinkit,blinkit:109,560001,Bangalore,2026-06-29
+CLY-RIV-000283,Coolberg Mint Non-Alcoholic Beer - Pack of 2,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,mint,bottle,regular,330,2,blinkit,blinkit:201,560001,Bangalore,2026-06-29
+CLY-RIV-000118,Coolberg Peach Non-Alcoholic Beer,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,peach,bottle,regular,330,1,blinkit,blinkit:109,560001,Bangalore,2026-06-29
+CLY-RIV-000119,Coolberg Peach Non-Alcoholic Beer - Pack of 2,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,peach,bottle,regular,330,2,blinkit,blinkit:201,560001,Bangalore,2026-06-29
+CLY-RIV-000133,Coolberg Diet Peach Non-Alcoholic Beer,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,peach,can,diet,330,1,blinkit,blinkit:109,560001,Bangalore,2026-06-29
+CLY-RIV-000134,Coolberg Diet Peach Non-Alcoholic Beer - Pack of 2,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,peach,can,diet,330,2,blinkit,blinkit:201,560001,Bangalore,2026-06-29
+CLY-RIV-000053,Coolberg Diet Non-Alcoholic Beer,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,regular,can,diet,300,1,blinkit,blinkit:70,560001,Bangalore,2026-06-29
+CLY-RIV-000091,Coolberg Diet Non-Alcoholic Beer - Pack of 2,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,regular,can,diet,300,2,blinkit,blinkit:135,560001,Bangalore,2026-06-29
+CLY-RIV-000270,Coolberg Diet Strawberry Non-Alcoholic Beer,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,strawberry,can,diet,330,1,blinkit,blinkit:109,560001,Bangalore,2026-06-29
+CLY-RIV-000271,Coolberg Diet Strawberry Non-Alcoholic Beer - Pack of 2,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,strawberry,can,diet,330,2,blinkit,blinkit:201,560001,Bangalore,2026-06-29
+CLY-RIV-000284,Coolberg Strawberry Non-Alcoholic Beer,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,strawberry,can,regular,330,1,blinkit,blinkit:109,560001,Bangalore,2026-06-29
+CLY-RIV-000285,Coolberg Strawberry Non-Alcoholic Beer - Pack of 2,coolberg,Ghodawat Consumer,non_alcoholic_beer_wine,strawberry,bottle,regular,330,2,blinkit,blinkit:201,560001,Bangalore,2026-06-29
+CLY-RIV-000309,Dead Honest Fermented Probiotic Beverage - Mango Chilli,dead honest,Dead Honest,flavoured_sparkling_drink,mango chilli,can,regular,250,2,blinkit,blinkit:250,560001,Bangalore,2026-06-29
+CLY-RIV-000081,DEAD HONEST Fermented Probiotic Drink - Pina Colada,dead honest,Dead Honest,flavoured_sparkling_drink,pina colada,can,regular,250,2,blinkit,blinkit:250,560001,Bangalore,2026-06-29
+CLY-RIV-000060,Dobra Pop Goli Soda - Nimbu Masala +  Pop Goli Soda - Kokum Jeera +  Pop Goli Soda - Apple Mojito Combo,dobra,Dobra,masala_soda,apple mojito+kokum jeera+nimbu masala,bottle,regular,225,1,blinkit,blinkit:200,560001,Bangalore,2026-06-29
+CLY-RIV-000243,Dobra Blueberry Goli Soda,dobra,Dobra,masala_soda,blueberry,bottle,regular,225,1,blinkit,blinkit:75,560001,Bangalore,2026-06-29
+CLY-RIV-000055,Dobra Pop Goli Soda - Grape +  Mango Goli Soda +  Blueberry Goli Soda Combo,dobra,Dobra,masala_soda,blueberry+grape+mango,bottle,regular,225,1,blinkit,blinkit:189,560001,Bangalore,2026-06-29
+CLY-RIV-000214,Dobra Pop Goli Soda - Nimbu Masala,dobra,Dobra,masala_soda,nimbu masala,bottle,regular,225,1,blinkit,blinkit:75,560001,Bangalore,2026-06-29
+CLY-RIV-000051,Dobra Rose Apple Soda,dobra,Dobra,masala_soda,rose apple,bottle,regular,225,1,blinkit,blinkit:80,560001,Bangalore,2026-06-29
+CLY-RIV-000093,Dr Pepper Sparkling Fruit Flavour Soft Drink,dr pepper,Keurig Dr Pepper,carbonated_soft_drink,dr pepper,can,regular,330,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000129,DRIX Better Soda Prebiotic Soda - Cola,drix better soda,,flavoured_sparkling_drink,cola,can,regular,250,6,blinkit,blinkit:420,560001,Bangalore,2026-06-29
+CLY-RIV-000084,Fanta Berry Soft Drink,fanta,Coca-Cola,carbonated_soft_drink,berry,can,regular,320,1,blinkit,blinkit:179,560001,Bangalore,2026-06-29
+CLY-RIV-000083,Fanta Fruit Soda Flavour Soft Drink,fanta,Coca-Cola,carbonated_soft_drink,fruit,can,regular,320,1,blinkit,blinkit:179,560001,Bangalore,2026-06-29
+CLY-RIV-000130,Fanta Fruit Twist Soft Drink,fanta,Coca-Cola,carbonated_soft_drink,fruit twist,can,regular,330,1,blinkit,blinkit:179,560001,Bangalore,2026-06-29
+CLY-RIV-000286,Fanta Anggur Grape Soft Drink,fanta,Coca-Cola,carbonated_soft_drink,grape,can,regular,320,1,blinkit,blinkit:189,560001,Bangalore,2026-06-29
+CLY-RIV-000310,Fanta Lemon Flavour Soft Drink,fanta,Coca-Cola,carbonated_soft_drink,lemon,can,regular,330,1,blinkit,blinkit:179,560001,Bangalore,2026-06-29
+CLY-RIV-000128,Fanta Premium Lemon Lime Soft Drink,fanta,Coca-Cola,carbonated_soft_drink,lemon-lime,can,regular,330,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000238,Fanta - Orange Soft Drink,fanta,Coca-Cola,carbonated_soft_drink,orange,bottle,regular,250,8,blinkit,blinkit:160,560001,Bangalore,2026-06-29
+CLY-RIV-000242,Fanta Orange Zero Sugar Soft Drink,fanta,Coca-Cola,carbonated_soft_drink,orange,can,zero,330,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000298,Fanta Strawberry Soft Drink,fanta,Coca-Cola,carbonated_soft_drink,strawberry,can,regular,320,1,blinkit,blinkit:189,560001,Bangalore,2026-06-29
+CLY-RIV-000080,Fanta Strawberry Soft Drink,fanta,Coca-Cola,carbonated_soft_drink,strawberry,bottle,regular,500,1,blinkit,blinkit:209,560001,Bangalore,2026-06-29
+CLY-RIV-000074,Fanta Tutti Frutti Soft Drink Zero Sugar,fanta,Coca-Cola,carbonated_soft_drink,tutti frutti,can,zero,250,1,blinkit|zepto,blinkit:220|zepto:220,560001,Bangalore,2026-06-29
+CLY-RIV-000228,Gunsberg Ginger Non-Alcoholic Beer - Pack of 2,gunsberg,Libation Crafts Private Limited,non_alcoholic_beer_wine,ginger,can,regular,330,2,blinkit,blinkit:177,560001,Bangalore,2026-06-29
+CLY-RIV-000089,Guppy Mom's Sugar Free Masala Iced Lemonade,guppy mom's,,flavoured_sparkling_drink,masala lemonade,can,zero,200,1,blinkit,blinkit:299,560001,Bangalore,2026-06-29
+CLY-RIV-000338,"Haki Probiotic Soda, Zero Sugar, Zero Junk, Lemon Mint Fizz Cold Drink 250ml",haki,,flavoured_sparkling_drink,lemon mint,can,zero,250,2,instamart,instamart:194,560001,Bangalore,2026-06-29
+CLY-RIV-000319,Jacob's Creek Unvined Riesling Non-Alcoholic Wine (187 ml),jacob's creek,Pernod Ricard,non_alcoholic_beer_wine,riesling,bottle,regular,187,1,blinkit,blinkit:258,560001,Bangalore,2026-06-29
+CLY-RIV-000096,Jacob's Creek Unvined Riesling Non-Alcoholic Wine,jacob's creek,Pernod Ricard,non_alcoholic_beer_wine,riesling,bottle,regular,750,1,blinkit,blinkit:844,560001,Bangalore,2026-06-29
+CLY-RIV-000287,Jade Forest Berry Blush Iced Tea,jade forest,Jade Forest,iced_tea_coffee,berry blush,bottle,regular,300,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000288,Jade Forest Berry Blush Iced Tea - Pack of 2,jade forest,Jade Forest,iced_tea_coffee,berry blush,bottle,regular,300,2,blinkit,blinkit:117,560001,Bangalore,2026-06-29
+CLY-RIV-000244,Jimmy's Zero Sugar Cranberry Lime Sparkling Drink,jimmy's,Radiohead Brands,flavoured_sparkling_drink,cranberry lime,bottle,zero,600,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000245,Jimmy's Zero Sugar Cranberry Lime Sparkling Drink - Pack of 2,jimmy's,Radiohead Brands,flavoured_sparkling_drink,cranberry lime,bottle,zero,600,2,blinkit,blinkit:117,560001,Bangalore,2026-06-29
+CLY-RIV-000246,Jimmy's Zero Sugar Cranberry Lime Sparkling Drink - Pack of 4,jimmy's,Radiohead Brands,flavoured_sparkling_drink,cranberry lime,bottle,zero,600,4,blinkit,blinkit:226,560001,Bangalore,2026-06-29
+CLY-RIV-000257,Jimmy's Zero Sugar Sparkling Water (Green Apple) - Pack of 4,jimmy's,Radiohead Brands,flavoured_sparkling_drink,green apple,bottle,zero,600,4,blinkit,blinkit:226,560001,Bangalore,2026-06-29
+CLY-RIV-000251,Jimmy's Zero Sugar Sparkling Water (Lime & Lemon),jimmy's,Radiohead Brands,flavoured_sparkling_drink,lemon-lime,can,zero,600,1,blinkit,blinkit:59,560001,Bangalore,2026-06-29
+CLY-RIV-000252,Jimmy's Zero Sugar Sparkling Water (Lime & Lemon) - Pack of 4,jimmy's,Radiohead Brands,flavoured_sparkling_drink,lemon-lime,bottle,zero,600,4,blinkit,blinkit:226,560001,Bangalore,2026-06-29
+CLY-RIV-000333,Jimmy's Zero Sugar Mango Passion Sparkling Water 600ml,jimmy's,Radiohead Brands,flavoured_sparkling_drink,mango passion,bottle,zero,600,3,instamart,instamart:177,560001,Bangalore,2026-06-29
+CLY-RIV-000324,Jimmy's Zero Sugar Sparkling Water (Peach) - Pack of 4,jimmy's,Radiohead Brands,flavoured_sparkling_drink,peach,bottle,zero,600,4,blinkit,blinkit:226,560001,Bangalore,2026-06-29
+CLY-RIV-000272,Jimmy's Zero Sugar Sparkling Water (Smoked Cinnamon Apple),jimmy's,Radiohead Brands,flavoured_sparkling_drink,smoked cinnamon apple,bottle,zero,600,1,blinkit,blinkit:59,560001,Bangalore,2026-06-29
+CLY-RIV-000273,Jimmy's Zero Sugar Sparkling Water (Smoked Cinnamon Apple) - Pack of 4,jimmy's,Radiohead Brands,flavoured_sparkling_drink,smoked cinnamon apple,bottle,zero,600,4,blinkit,blinkit:226,560001,Bangalore,2026-06-29
+CLY-RIV-000302,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Ginger & Apricot),jimmy's,Radiohead Brands,mixer,ginger apricot,bottle,zero,250,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000303,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Ginger & Apricot) - Pack of 2,jimmy's,Radiohead Brands,mixer,ginger apricot,can,zero,250,2,blinkit,blinkit:117,560001,Bangalore,2026-06-29
+CLY-RIV-000304,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Ginger & Apricot) - Pack of 4,jimmy's,Radiohead Brands,mixer,ginger apricot,bottle,zero,250,4,blinkit,blinkit:226,560001,Bangalore,2026-06-29
+CLY-RIV-000187,Jimmy's Zero Sugar Cocktail Mix (Mango Passion),jimmy's,Radiohead Brands,mixer,mango passion,bottle,zero,600,1,blinkit,blinkit:59,560001,Bangalore,2026-06-29
+CLY-RIV-000188,Jimmy's Zero Sugar Cocktail Mix (Mango Passion) - Pack of 4,jimmy's,Radiohead Brands,mixer,mango passion,bottle,zero,600,4,blinkit,blinkit:226,560001,Bangalore,2026-06-29
+CLY-RIV-000320,Jimmy's Mint Mojito Cocktail Mix,jimmy's,Radiohead Brands,mixer,mint mojito,can,regular,250,1,blinkit,blinkit:59,560001,Bangalore,2026-06-29
+CLY-RIV-000321,Jimmy's Mint Mojito Cocktail Mix - Pack of 2,jimmy's,Radiohead Brands,mixer,mint mojito,can,regular,250,2,blinkit,blinkit:117,560001,Bangalore,2026-06-29
+CLY-RIV-000322,Jimmy's Mint Mojito Cocktail Mix - Pack of 4,jimmy's,Radiohead Brands,mixer,mint mojito,bottle,regular,250,4,blinkit,blinkit:226,560001,Bangalore,2026-06-29
+CLY-RIV-000345,Jimmy's Zero Sugar Tonic Water ,jimmy's,Radiohead Brands,mixer,regular,can,zero,250,1,zepto,zepto:59,560001,Bangalore,2026-06-29
+CLY-RIV-000097,Jimmy's Cranberry Non-Alcoholic Beer,jimmy's,Radiohead Brands,non_alcoholic_beer_wine,cranberry,can,regular,250,1,blinkit,blinkit:68,560001,Bangalore,2026-06-29
+CLY-RIV-000098,Jimmy's Cranberry Non-Alcoholic Beer - Pack of 2,jimmy's,Radiohead Brands,non_alcoholic_beer_wine,cranberry,bottle,regular,250,2,blinkit,blinkit:134,560001,Bangalore,2026-06-29
+CLY-RIV-000099,Jimmy's Cranberry Non-Alcoholic Beer - Pack of 4,jimmy's,Radiohead Brands,non_alcoholic_beer_wine,cranberry,can,regular,250,4,blinkit,blinkit:260,560001,Bangalore,2026-06-29
+CLY-RIV-000289,Jimmy's Malt Non-Alcoholic Beer,jimmy's,Radiohead Brands,non_alcoholic_beer_wine,malt,can,regular,250,1,blinkit,blinkit:68,560001,Bangalore,2026-06-29
+CLY-RIV-000290,Jimmy's Malt Non-Alcoholic Beer - Pack of 4,jimmy's,Radiohead Brands,non_alcoholic_beer_wine,malt,can,regular,250,4,blinkit,blinkit:260,560001,Bangalore,2026-06-29
+CLY-RIV-000311,Jimmy's Peach Non-Alcoholic Beer,jimmy's,Radiohead Brands,non_alcoholic_beer_wine,peach,can,regular,250,1,blinkit,blinkit:68,560001,Bangalore,2026-06-29
+CLY-RIV-000312,Jimmy's Peach Non-Alcoholic Beer - Pack of 4,jimmy's,Radiohead Brands,non_alcoholic_beer_wine,peach,can,regular,250,4,blinkit,blinkit:260,560001,Bangalore,2026-06-29
+CLY-RIV-000035,Limca Lemon 'N' Lime Soft Drink 750 ml - Pack of 2,limca,Coca-Cola,carbonated_soft_drink,lemon-lime,bottle,regular,750,2,blinkit,blinkit:77,560001,Bangalore,2026-06-29
+CLY-RIV-000291,Local All Natural Soda Orange Soda,local all natural soda,,carbonated_soft_drink,orange,bottle,regular,250,1,blinkit,blinkit:99,560001,Bangalore,2026-06-29
+CLY-RIV-000258,Local All Natural Soda Ginger Ale Soda,local all natural soda,,mixer,ginger ale,bottle,regular,250,1,blinkit,blinkit:95,560001,Bangalore,2026-06-29
+CLY-RIV-000136,Malaki Pop Zero Ice Cream Soda,malaki,,flavoured_sparkling_drink,ice cream soda,can,zero,250,4,blinkit,blinkit:299,560001,Bangalore,2026-06-29
+CLY-RIV-000041,Milaf Dates Cola Limited Edition Zero Sugar Soft Drink,milaf cola,,carbonated_soft_drink,dates cola,can,zero,240,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000211,Mirinda Soft Drink,mirinda,PepsiCo,carbonated_soft_drink,orange,can,regular,300,1,blinkit,blinkit:40,560001,Bangalore,2026-06-29
+CLY-RIV-000212,Mirinda Orange Soft Drink - Pack of 2,mirinda,PepsiCo,carbonated_soft_drink,orange,can,regular,300,2,blinkit,blinkit:79,560001,Bangalore,2026-06-29
+CLY-RIV-000213,Mirinda Soft Drink,mirinda,PepsiCo,carbonated_soft_drink,orange,can,regular,300,6,blinkit,blinkit:231,560001,Bangalore,2026-06-29
+CLY-RIV-000086,Mirinda Soda Kem Soft Drink,mirinda,PepsiCo,carbonated_soft_drink,orange,can,regular,320,1,blinkit,blinkit:179,560001,Bangalore,2026-06-29
+CLY-RIV-000110,Mirinda Soft Drink,mirinda,PepsiCo,carbonated_soft_drink,orange,bottle,regular,400,1,blinkit,blinkit:20,560001,Bangalore,2026-06-29
+CLY-RIV-000082,Mountain Dew Black Soft Drink,mountain dew,PepsiCo,carbonated_soft_drink,black,bottle,regular,400,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000065,Mountain Dew Blue Shock Soft Drink,mountain dew,PepsiCo,carbonated_soft_drink,blue shock,bottle,regular,400,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000113,Mountain Dew Lime Soft Drink (2.25 l),mountain dew,PepsiCo,carbonated_soft_drink,lime,bottle,regular,2250,1,blinkit,blinkit:96,560001,Bangalore,2026-06-29
+CLY-RIV-000114,Mountain Dew Lime Soft Drink (2.25 l) - Pack of 2,mountain dew,PepsiCo,carbonated_soft_drink,lime,bottle,regular,2250,2,blinkit,blinkit:190,560001,Bangalore,2026-06-29
+CLY-RIV-000208,Mountain Dew Soft Drink,mountain dew,PepsiCo,carbonated_soft_drink,lime,can,regular,300,1,blinkit,blinkit:40,560001,Bangalore,2026-06-29
+CLY-RIV-000140,Mountain Dew Grip Soft Drink,mountain dew,PepsiCo,carbonated_soft_drink,lime,bottle,regular,750,1,blinkit,blinkit:40,560001,Bangalore,2026-06-29
+CLY-RIV-000141,Mountain Dew Grip Lime Soft Drink - Pack of 2,mountain dew,PepsiCo,carbonated_soft_drink,lime,bottle,regular,750,2,blinkit,blinkit:75,560001,Bangalore,2026-06-29
+CLY-RIV-000182,Paper Boat Zero Prebiotic Soda (Cranberry Lime),paper boat,Hector Beverages,flavoured_sparkling_drink,cranberry-lime,can,zero,300,1,blinkit,blinkit:54,560001,Bangalore,2026-06-29
+CLY-RIV-000183,Paper Boat Cranberry Lime Prebiotics Soda,paper boat,Hector Beverages,flavoured_sparkling_drink,cranberry-lime,can,regular,300,2,blinkit,blinkit:107,560001,Bangalore,2026-06-29
+CLY-RIV-000159,Paper Boat Zero Cranberry Lime Sparkling Drink,paper boat,Hector Beverages,flavoured_sparkling_drink,cranberry-lime,bottle,zero,600,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000160,Paper Boat Zero Cranberry Lime Sparkling Drink - Pack of 2,paper boat,Hector Beverages,flavoured_sparkling_drink,cranberry-lime,bottle,zero,600,2,blinkit,blinkit:118,560001,Bangalore,2026-06-29
+CLY-RIV-000185,Paper Boat Zero Sugar Ginger Lemon Sparkling Drink,paper boat,Hector Beverages,flavoured_sparkling_drink,ginger-lemon,bottle,zero,600,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000186,Paper Boat Zero Sugar Ginger Lemon Sparkling Drink - Pack of 2,paper boat,Hector Beverages,flavoured_sparkling_drink,ginger-lemon,bottle,zero,600,2,blinkit,blinkit:118,560001,Bangalore,2026-06-29
+CLY-RIV-000152,Paper Boat Zero Sugar Green Apple Sparkling Drink - Pack of 2,paper boat,Hector Beverages,flavoured_sparkling_drink,green apple,bottle,zero,600,2,blinkit,blinkit:118,560001,Bangalore,2026-06-29
+CLY-RIV-000201,Paper Boat Zero Prebiotic Soda (Lemon Lime),paper boat,Hector Beverages,flavoured_sparkling_drink,lemon-lime,can,zero,300,1,blinkit,blinkit:54,560001,Bangalore,2026-06-29
+CLY-RIV-000202,Paper Boat Lemon Lime Prebiotics Soda,paper boat,Hector Beverages,flavoured_sparkling_drink,lemon-lime,can,regular,300,2,blinkit,blinkit:107,560001,Bangalore,2026-06-29
+CLY-RIV-000169,Paper Boat Zero Sugar Lemon Lime Sparkling Drink,paper boat,Hector Beverages,flavoured_sparkling_drink,lemon-lime,bottle,zero,600,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000170,Paper Boat Zero Sugar Lemon Lime Sparkling Drink - Pack of 2,paper boat,Hector Beverages,flavoured_sparkling_drink,lemon-lime,bottle,zero,600,2,blinkit,blinkit:118,560001,Bangalore,2026-06-29
+CLY-RIV-000179,Paper Boat Mango Passion Sparkling Water,paper boat,Hector Beverages,flavoured_sparkling_drink,mango-passion,bottle,regular,600,1,blinkit,blinkit:54,560001,Bangalore,2026-06-29
+CLY-RIV-000180,Paper Boat Mango Passion Sparkling Water - Pack of 2,paper boat,Hector Beverages,flavoured_sparkling_drink,mango-passion,bottle,regular,600,2,blinkit,blinkit:106,560001,Bangalore,2026-06-29
+CLY-RIV-000191,Paper Boat Zero Prebiotic Soda (Mint Mojito),paper boat,Hector Beverages,flavoured_sparkling_drink,mint mojito,can,zero,300,1,blinkit,blinkit:54,560001,Bangalore,2026-06-29
+CLY-RIV-000192,Paper Boat Zero Prebiotic Prebiotic Soda (Mint Mojito) - Pack of 2,paper boat,Hector Beverages,flavoured_sparkling_drink,mint mojito,can,zero,300,2,blinkit,blinkit:107,560001,Bangalore,2026-06-29
+CLY-RIV-000193,Paper Boat Zero Prebiotic Prebiotic Soda (Mint Mojito) - Pack of 4,paper boat,Hector Beverages,flavoured_sparkling_drink,mint mojito,can,zero,300,4,blinkit,blinkit:214,560001,Bangalore,2026-06-29
+CLY-RIV-000165,Paper Boat Zero Sugar Mint Mojito Sparkling Drink,paper boat,Hector Beverages,flavoured_sparkling_drink,mint mojito,bottle,zero,600,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000166,Paper Boat Zero Sugar Mint Mojito Sparkling Drink - Pack of 2,paper boat,Hector Beverages,flavoured_sparkling_drink,mint mojito,bottle,zero,600,2,blinkit,blinkit:118,560001,Bangalore,2026-06-29
+CLY-RIV-000204,Paper Boat Prebiotics Soda,paper boat,Hector Beverages,flavoured_sparkling_drink,regular,can,regular,300,2,blinkit,blinkit:107,560001,Bangalore,2026-06-29
+CLY-RIV-000203,Paper Boat Zero Prebiotic Soda (Yuzu Orange),paper boat,Hector Beverages,flavoured_sparkling_drink,yuzu orange,can,zero,300,1,blinkit|instamart,blinkit:54|instamart:54,560001,Bangalore,2026-06-29
+CLY-RIV-000199,Paper Boat Zero Sugar Yuzu Orange Sparkling Drink,paper boat,Hector Beverages,flavoured_sparkling_drink,yuzu orange,bottle,zero,600,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000200,Paper Boat Zero Sugar Yuzu Orange Sparkling Drink - Pack of 2,paper boat,Hector Beverages,flavoured_sparkling_drink,yuzu orange,bottle,zero,600,2,blinkit,blinkit:118,560001,Bangalore,2026-06-29
+CLY-RIV-000184,Paper Boat Zero Sugar Sparkling Coffee (Dark Roast),paper boat,Hector Beverages,iced_tea_coffee,dark roast coffee,can,zero,300,1,blinkit,blinkit:40,560001,Bangalore,2026-06-29
+CLY-RIV-000146,Paper Boat Zero Dark Roast Coffee Sparkling Drink (Sugar Free),paper boat,Hector Beverages,iced_tea_coffee,dark roast coffee,bottle,zero,600,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000147,Paper Boat Zero Dark Roast Coffee Sparkling Drink (Sugar Free) - Pack of 2,paper boat,Hector Beverages,iced_tea_coffee,dark roast coffee,bottle,zero,600,2,blinkit,blinkit:118,560001,Bangalore,2026-06-29
+CLY-RIV-000325,"Paper Boat Zero Sugar Sparkling Coffee Dark Roast, Sugar Free Coffee Drink",paper boat,Hector Beverages,iced_tea_coffee,dark roast coffee,bottle,zero,600,4,instamart,instamart:222,560001,Bangalore,2026-06-29
+CLY-RIV-000314,Paper Boat Swing Jeera Masala Soda - Pack of 2,paper boat,Hector Beverages,masala_soda,jeera masala,bottle,regular,600,2,blinkit,blinkit:96,560001,Bangalore,2026-06-29
+CLY-RIV-000331,Peping Watermelon Zing | Prebiotic Digestive Drink(250ml),peping,,flavoured_sparkling_drink,watermelon,can,regular,250,2,instamart,instamart:98,560001,Bangalore,2026-06-29
+CLY-RIV-000195,Pepsi Cola Soft Drink - Pack of 2,pepsi,PepsiCo,carbonated_soft_drink,cola,can,regular,300,2,blinkit,blinkit:79,560001,Bangalore,2026-06-29
+CLY-RIV-000334,Pepsi Zero Sugar Soft Drink,pepsi,PepsiCo,carbonated_soft_drink,cola,bottle,zero,400,3,instamart,instamart:51,560001,Bangalore,2026-06-29
+CLY-RIV-000335,Pepsi Zero Sugar Soft Drink,pepsi,PepsiCo,carbonated_soft_drink,cola,bottle,zero,400,1,instamart,instamart:18,560001,Bangalore,2026-06-29
+CLY-RIV-000315,Pepsi Cream Soda Flavoured Soft Drink,pepsi,PepsiCo,carbonated_soft_drink,cream soda,can,regular,330,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000343,Pepsi UK Zero Sugar Cream Soda | Cold Drink,pepsi,PepsiCo,carbonated_soft_drink,cream soda,can,zero,330,1,zepto,zepto:215,560001,Bangalore,2026-06-29
+CLY-RIV-000121,Pepsi Zero Lemon Soft Drink,pepsi,PepsiCo,carbonated_soft_drink,lemon,can,zero,320,1,blinkit,blinkit:179,560001,Bangalore,2026-06-29
+CLY-RIV-000316,Pepsi Lime Zero Sugar Soft Drink,pepsi,PepsiCo,carbonated_soft_drink,lime,can,zero,330,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000042,Pepsi Max Mango No Sugar Soft Drink,pepsi,PepsiCo,carbonated_soft_drink,mango,can,zero,330,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-000346,Pepsi Vietnam Raspberry Zero Sugar | Soft Drink,pepsi,PepsiCo,carbonated_soft_drink,raspberry,can,zero,320,1,zepto,zepto:196,560001,Bangalore,2026-06-29
+CLY-RIV-000344,Pepsi UK Zero Sugar Strawberries and Cream Flavored Cold Drink Can,pepsi,PepsiCo,carbonated_soft_drink,strawberries and cream,can,zero,330,1,zepto,zepto:199,560001,Bangalore,2026-06-29
+CLY-RIV-000144,Perrier Sparkling Water (Sparkling Water) - Pack of 4,perrier,Nestle,sparkling_water,regular,can,regular,330,4,blinkit,blinkit:780,560001,Bangalore,2026-06-29
+CLY-RIV-000260,Plix Apple Aura Fizzy Prebiotic Soda - Pack of 2,plix,Satiya Nutraceuticals,flavoured_sparkling_drink,apple,can,regular,250,2,blinkit,blinkit:119,560001,Bangalore,2026-06-29
+CLY-RIV-000339,Plix Apple Aura Fizzy Soft Drink Can | Low Calorie & Zero Sugar | Prebiotics with 6g Fibre | Soda,plix,Satiya Nutraceuticals,flavoured_sparkling_drink,apple,can,zero,250,1,zepto,zepto:54,560001,Bangalore,2026-06-29
+CLY-RIV-000219,Plix Grape Fizzy Prebiotic Soda,plix,Satiya Nutraceuticals,flavoured_sparkling_drink,grape,can,regular,250,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000220,Plix Grape Fizzy Prebiotic Soda - Pack of 2,plix,Satiya Nutraceuticals,flavoured_sparkling_drink,grape,can,regular,250,2,blinkit,blinkit:119,560001,Bangalore,2026-06-29
+CLY-RIV-000342,Plix Grape G.O.A.T Fizzy Soft Drink Can | Low Calorie & Zero Sugar | Prebiotics with 6g Fibre | Soda,plix,Satiya Nutraceuticals,flavoured_sparkling_drink,grape,can,zero,250,1,zepto,zepto:54,560001,Bangalore,2026-06-29
+CLY-RIV-000205,Plix Strawberry Lime Bomb Prebiotic Soda,plix,Satiya Nutraceuticals,flavoured_sparkling_drink,strawberry-lime,can,regular,250,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000206,Plix Strawberry Lime Bomb Prebiotic Soda - Pack of 2,plix,Satiya Nutraceuticals,flavoured_sparkling_drink,strawberry-lime,can,regular,250,2,blinkit,blinkit:119,560001,Bangalore,2026-06-29
+CLY-RIV-000340,Plix Strawberry Lime Bomb Fizzy Soft Drink Can|Low Calorie & Zero Sugar|Prebiotics with 6g Fibre | Soda,plix,Satiya Nutraceuticals,flavoured_sparkling_drink,strawberry-lime,can,zero,250,1,zepto,zepto:54,560001,Bangalore,2026-06-29
+CLY-RIV-000261,Plix Watermelon Lime Rizz Prebiotic Soda,plix,Satiya Nutraceuticals,flavoured_sparkling_drink,watermelon-lime,can,regular,250,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000262,Plix Watermelon Lime Rizz Prebiotic Soda - Pack of 2,plix,Satiya Nutraceuticals,flavoured_sparkling_drink,watermelon-lime,can,regular,250,2,blinkit,blinkit:119,560001,Bangalore,2026-06-29
+CLY-RIV-000341,Plix Watermelon Lime Rizz Fizzy Soft Drink Can|Low Calorie & Zero Sugar|Prebiotics with 6g Fibre | Soda,plix,Satiya Nutraceuticals,flavoured_sparkling_drink,watermelon-lime,can,zero,250,1,zepto,zepto:54,560001,Bangalore,2026-06-29
+CLY-RIV-000215,Raw Pressery Aam Panna,raw pressery,Rakyan Beverages,juice,aam panna (raw mango),bottle,regular,750,1,blinkit,blinkit:55,560001,Bangalore,2026-06-29
+CLY-RIV-000274,Raw Pressery Refreshing Jal Jeera Drink,raw pressery,Rakyan Beverages,juice,jal jeera,bottle,regular,750,1,blinkit,blinkit:55,560001,Bangalore,2026-06-29
+CLY-RIV-000043,Raw Pressery Masala Shikanji,raw pressery,Rakyan Beverages,juice,masala shikanji,bottle,regular,200,6,blinkit,blinkit:106,560001,Bangalore,2026-06-29
+CLY-RIV-000062,Raw Pressery Nimbu Pani/ Lemonade,raw pressery,Rakyan Beverages,juice,nimbu pani (lemonade),bottle,regular,200,6,blinkit,blinkit:106,560001,Bangalore,2026-06-29
+CLY-RIV-000189,Raw Pressery Nimbu Paani Lemonade,raw pressery,Rakyan Beverages,juice,nimbu pani (lemonade),bottle,regular,750,1,blinkit,blinkit:55,560001,Bangalore,2026-06-29
+CLY-RIV-000127,Raw Pressery Turmeric Twist Health Drink +  Berry Healthy Anti-Inflammatory Juice Combo,raw pressery,Rakyan Beverages,juice,turmeric-berry,bottle,regular,250,1,blinkit,blinkit:123,560001,Bangalore,2026-06-29
+CLY-RIV-000115,Schweppes Zero Calories Flavoured Sparkling Water - Cranberry,schweppes,Coca-Cola,flavoured_sparkling_drink,cranberry,bottle,zero,600,1,blinkit|instamart,blinkit:60|instamart:47,560001,Bangalore,2026-06-29
+CLY-RIV-000207,Schweppes Zero Calories Flavoured Sparkling Water (Zesty Lime),schweppes,Coca-Cola,flavoured_sparkling_drink,lime,bottle,zero,600,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000173,Schweppes Ginger Ale,schweppes,Coca-Cola,mixer,ginger ale,can,regular,300,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000174,Schweppes Ginger Ale - Pack of 4,schweppes,Coca-Cola,mixer,ginger ale,can,regular,300,4,blinkit,blinkit:238,560001,Bangalore,2026-06-29
+CLY-RIV-000175,Schweppes Ginger Ale - Pack of 6,schweppes,Coca-Cola,mixer,ginger ale,can,regular,300,6,blinkit,blinkit:355,560001,Bangalore,2026-06-29
+CLY-RIV-000126,Schweppes Ginger Ale,schweppes,Coca-Cola,mixer,ginger ale,can,regular,320,1,blinkit,blinkit:130,560001,Bangalore,2026-06-29
+CLY-RIV-000248,Sepoy & Co. Classic Lemonade,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,lemonade,bottle,regular,200,1,blinkit,blinkit:101,560001,Bangalore,2026-06-29
+CLY-RIV-000249,Sepoy & Co. Classic Lemonade - Pack of 2,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,lemonade,bottle,regular,200,2,blinkit,blinkit:198,560001,Bangalore,2026-06-29
+CLY-RIV-000250,Sepoy & Co. Classic Lemonade - Pack of 3,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,lemonade,bottle,regular,200,3,blinkit,blinkit:291,560001,Bangalore,2026-06-29
+CLY-RIV-000305,Sepoy & Co. Classic Lemonade + Sepoy & Co. Original Ginger Ale Combo,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,lemonade-ginger ale combo,can,regular,200,2,blinkit,blinkit:388,560001,Bangalore,2026-06-29
+CLY-RIV-000306,Sepoy & Co. Mixed Berry Lemonade Sparkling Drink,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,mixed berry lemonade,bottle,regular,200,1,blinkit,blinkit:101,560001,Bangalore,2026-06-29
+CLY-RIV-000307,Sepoy & Co. Mixed Berry Lemonade Sparkling Drink - Pack of 2,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,mixed berry lemonade,bottle,regular,200,2,blinkit,blinkit:198,560001,Bangalore,2026-06-29
+CLY-RIV-000308,Sepoy & Co. Mixed Berry Lemonade Sparkling Drink - Pack of 3,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,mixed berry lemonade,bottle,regular,200,3,blinkit,blinkit:291,560001,Bangalore,2026-06-29
+CLY-RIV-000292,Sepoy & Co. Peach Lemonade Sparkling Drink,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,peach lemonade,bottle,regular,200,1,blinkit,blinkit:101,560001,Bangalore,2026-06-29
+CLY-RIV-000293,Sepoy & Co. Peach Lemonade Sparkling Drink - Pack of 3,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,peach lemonade,bottle,regular,200,3,blinkit,blinkit:291,560001,Bangalore,2026-06-29
+CLY-RIV-000294,Sepoy & Co. Peach Lemonade Sparkling Drink - Pack of 2,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,peach lemonade,bottle,regular,200,2,blinkit,blinkit:198,560001,Bangalore,2026-06-29
+CLY-RIV-000044,Sepoy & Co. Pink Rose Lemonade Sparkling Drink,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,pink rose lemonade,bottle,regular,200,1,blinkit,blinkit:101,560001,Bangalore,2026-06-29
+CLY-RIV-000045,Sepoy & Co. Pink Rose Lemonade Sparkling Drink - Pack of 2,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,pink rose lemonade,can,regular,200,2,blinkit,blinkit:198,560001,Bangalore,2026-06-29
+CLY-RIV-000046,Sepoy & Co. Pink Rose Lemonade Sparkling Drink - Pack of 3,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,pink rose lemonade,bottle,regular,200,3,blinkit,blinkit:291,560001,Bangalore,2026-06-29
+CLY-RIV-000090,Sepoy & Co. Pink Rose Lemonade + Sepoy & Co. Mixed Berry Lemonade Combo,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,pink rose-mixed berry lemonade combo,bottle,regular,200,2,blinkit,blinkit:388,560001,Bangalore,2026-06-29
+CLY-RIV-000047,Sepoy & Co. Tropical Lemonade Sparkling Drink,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,tropical lemonade,can,regular,200,1,blinkit,blinkit:101,560001,Bangalore,2026-06-29
+CLY-RIV-000048,Sepoy & Co. Tropical Lemonade Sparkling Drink - Pack of 3,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,tropical lemonade,bottle,regular,200,3,blinkit,blinkit:291,560001,Bangalore,2026-06-29
+CLY-RIV-000049,Sepoy & Co. Tropical Lemonade Sparkling Drink - Pack of 2,sepoy & co.,Sepoy Beverages LLP,flavoured_sparkling_drink,tropical lemonade,can,regular,200,2,blinkit,blinkit:198,560001,Bangalore,2026-06-29
+CLY-RIV-000071,Sepoy & Co. Premium Ginger Non-Alcoholic Beer,sepoy & co.,Sepoy Beverages LLP,non_alcoholic_beer_wine,ginger,bottle,regular,200,1,blinkit,blinkit:101,560001,Bangalore,2026-06-29
+CLY-RIV-000072,Sepoy & Co. Premium Ginger Non-Alcoholic Beer - Pack of 2,sepoy & co.,Sepoy Beverages LLP,non_alcoholic_beer_wine,ginger,bottle,regular,200,2,blinkit,blinkit:198,560001,Bangalore,2026-06-29
+CLY-RIV-000073,Sepoy & Co. Premium Ginger Non-Alcoholic Beer - Pack of 3,sepoy & co.,Sepoy Beverages LLP,non_alcoholic_beer_wine,ginger,can,regular,200,3,blinkit,blinkit:291,560001,Bangalore,2026-06-29
+CLY-RIV-000190,Sober & Co Zero Calorie Ginger Ale,sober & co,,mixer,ginger ale,can,zero,250,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
+CLY-RIV-000137,Sprite Lime Soft Drink (1.25 l),sprite,Coca-Cola,carbonated_soft_drink,lemon-lime,bottle,regular,1250,1,blinkit,blinkit:67,560001,Bangalore,2026-06-29
+CLY-RIV-000337,Sprite Soft Drink Bottle,sprite,Coca-Cola,carbonated_soft_drink,lemon-lime,bottle,regular,1250,2,instamart,instamart:132,560001,Bangalore,2026-06-29
+CLY-RIV-000138,Sprite Soft Drink,sprite,Coca-Cola,carbonated_soft_drink,lemon-lime,bottle,regular,2250,1,blinkit|instamart|zepto,blinkit:96|instamart:85|zepto:95,560001,Bangalore,2026-06-29
+CLY-RIV-000139,Sprite Soft Drink,sprite,Coca-Cola,carbonated_soft_drink,lemon-lime,bottle,regular,2250,2,blinkit|instamart,blinkit:190|instamart:170,560001,Bangalore,2026-06-29
+CLY-RIV-000326,Sprite Soft Drink,sprite,Coca-Cola,carbonated_soft_drink,lemon-lime,bottle,regular,2250,4,instamart,instamart:340,560001,Bangalore,2026-06-29
+CLY-RIV-000011,Sprite Lime Soft Drink,sprite,Coca-Cola,carbonated_soft_drink,lemon-lime,bottle,regular,250,8,blinkit,blinkit:160,560001,Bangalore,2026-06-29
+CLY-RIV-000012,Sprite Lime Soft Drink,sprite,Coca-Cola,carbonated_soft_drink,lemon-lime,bottle,regular,250,1,blinkit,blinkit:20,560001,Bangalore,2026-06-29
+CLY-RIV-000101,Sprite Zero Lemon Diet Soft Drink Can | Crisp & Light,sprite,Coca-Cola,carbonated_soft_drink,lemon-lime,can,zero,300,1,blinkit|zepto,blinkit:40|zepto:38,560001,Bangalore,2026-06-29
+CLY-RIV-000102,Sprite Zero Soft Drink - Pack of 2,sprite,Coca-Cola,carbonated_soft_drink,lemon-lime,can,zero,300,2,blinkit,blinkit:78,560001,Bangalore,2026-06-29
+CLY-RIV-000103,Sprite Zero Soft Drink - Pack of 4,sprite,Coca-Cola,carbonated_soft_drink,lemon-lime,can,zero,300,4,blinkit,blinkit:154,560001,Bangalore,2026-06-29
+CLY-RIV-000104,Sprite Zero Soft Drink - Pack of 6,sprite,Coca-Cola,carbonated_soft_drink,lemon-lime,can,zero,300,6,blinkit,blinkit:225,560001,Bangalore,2026-06-29
+CLY-RIV-000108,Sprite Lime Soft Drink - Pack of 6,sprite,Coca-Cola,carbonated_soft_drink,lemon-lime,can,regular,300,6,blinkit,blinkit:237,560001,Bangalore,2026-06-29
+CLY-RIV-000025,Thums Up Cola Soft Drink,thums up,Coca-Cola,carbonated_soft_drink,cola,bottle,regular,250,1,blinkit,blinkit:20,560001,Bangalore,2026-06-29
+CLY-RIV-000026,Thums Up Cola Soft Drink - Pack of 2,thums up,Coca-Cola,carbonated_soft_drink,cola,bottle,regular,250,2,blinkit,blinkit:39,560001,Bangalore,2026-06-29
+CLY-RIV-000027,Thums Up Cola Soft Drink - Pack of 8 - Pack of 16,thums up,Coca-Cola,carbonated_soft_drink,cola,bottle,regular,250,16,blinkit,blinkit:317,560001,Bangalore,2026-06-29
+CLY-RIV-000057,Tipsy Tiger Fresh Lime Soda Sparkling Lemonade,tipsy tiger,,flavoured_sparkling_drink,lime lemonade,can,regular,250,1,blinkit,blinkit:84,560001,Bangalore,2026-06-29
+CLY-RIV-000058,Tipsy Tiger Fresh Lime Soda Sparkling Lemonade - Pack of 6,tipsy tiger,,flavoured_sparkling_drink,lime lemonade,bottle,regular,250,6,blinkit,blinkit:460,560001,Bangalore,2026-06-29
+CLY-RIV-000059,Tipsy Tiger Fresh Lime Soda Sparkling Lemonade - Pack of 2,tipsy tiger,,flavoured_sparkling_drink,lime lemonade,can,regular,250,2,blinkit,blinkit:167,560001,Bangalore,2026-06-29
+CLY-RIV-000070,Tipsy Tiger Zero Sugar Fresh Lime Soda Sparkling Lemonade,tipsy tiger,,flavoured_sparkling_drink,lime lemonade,can,zero,250,1,blinkit,blinkit:89,560001,Bangalore,2026-06-29
+CLY-RIV-000067,Tipsy Tiger Zero Sugar Orange Sparkling Lemonade,tipsy tiger,,flavoured_sparkling_drink,orange lemonade,can,zero,250,1,blinkit,blinkit:95,560001,Bangalore,2026-06-29
+CLY-RIV-000068,Tipsy Tiger Zero Sugar Orange Sparkling Lemonade - Pack of 2,tipsy tiger,,flavoured_sparkling_drink,orange lemonade,can,zero,250,2,blinkit,blinkit:183,560001,Bangalore,2026-06-29
+CLY-RIV-000123,Tipsy Tiger Ginger Ale (Real Ginger) Pack of 2,tipsy tiger,,mixer,ginger,can,regular,250,2,blinkit,blinkit:164,560001,Bangalore,2026-06-29
+CLY-RIV-000124,Tipsy Tiger Ginger Ale (Real Ginger) Pack of 6,tipsy tiger,,mixer,ginger,can,regular,250,6,blinkit,blinkit:449,560001,Bangalore,2026-06-29
+CLY-RIV-000050,Tribe Kombucha OG Classic & Zesty Gingerade Probiotic Sparkling Drink,tribe kombucha,Mountaintribe Foods Private Limited,iced_tea_coffee,ginger,can,regular,250,4,blinkit,blinkit:349,560001,Bangalore,2026-06-29
+CLY-RIV-000056,Umami Brew Pineapple Spice Kombucha,umami brew,,iced_tea_coffee,pineapple spice,can,regular,250,1,blinkit,blinkit:149,560001,Bangalore,2026-06-29
+CLY-RIV-000088,William's Wine Red Violet Wine,william's wine,,non_alcoholic_beer_wine,red violet grape,bottle,regular,750,1,blinkit,blinkit:1250,560001,Bangalore,2026-06-29
+CLY-RIV-000120,Zyro by Karan Aujla Zero Sugar Masala Cola Soft Drink,zyro,VRB Consumer Products,carbonated_soft_drink,masala cola,can,zero,250,1,blinkit,blinkit:53,560001,Bangalore,2026-06-29

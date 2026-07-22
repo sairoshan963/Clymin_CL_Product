@@ -1,0 +1,398 @@
+platform,source_id,name,size,text_form,vision_form,margin,final_form,source
+blinkit,206598,Coca-Cola Diet Coke Diets & Lights,330,,can,0.0488,can,vision
+blinkit,15288,Coca-Cola Diet Coke Soft Drink,300,,can,0.0414,can,vision
+blinkit,723667,Coca-Cola Diet Coke Diets & Lights - Pack of 6,180,,can,0.015,can,vision
+blinkit,331830,Coca-Cola Diet Coke Diets & Lights - Pack of 6,300,,can,0.025,can,vision
+blinkit,331831,Coca-Cola Diet Coke Diets & Lights - Pack of 6,330,,can,0.0367,can,vision
+blinkit,647403,Coca-Cola Diet Coke Diets & Lights,180,,can,0.0258,can,vision
+blinkit,283,Coca-Cola Soft Drink,750,,bottle,0.0128,bottle,vision
+blinkit,396483,Coca-Cola Soft Drink (750 ml) - Pack of 2,750,,,0.0093,,
+blinkit,536182,Coca-Cola Soft Drink (750 ml) - Pack of 4,750,,bottle,0.0259,bottle,vision
+blinkit,312,Sprite Lime Flavored Soft Drink,750,,bottle,0.0128,bottle,vision
+blinkit,560089,Sprite Lime Soft Drink,250,,,0.0014,,
+blinkit,757908,Sprite Lime Soft Drink,250,,bottle,0.0378,bottle,vision
+blinkit,17678,Coca-Cola Soft Drink,300,,can,0.0272,can,vision
+blinkit,536179,Coca-Cola Cola Soft Drink (300 ml) - Pack of 4,300,,can,0.0274,can,vision
+blinkit,331827,Coca-Cola Cola Soft Drink (300 ml) - Pack of 6,300,,can,0.0181,can,vision
+blinkit,280,7UP Nimbooz with Lemon Juice,350,,bottle,0.0391,bottle,vision
+blinkit,15286,Coca-Cola Zero Sugar Soft Drink,300,,,0.0045,,
+blinkit,389624,Coca-Cola Zero Sugar Soft Drink - Pack of 4,300,,can,0.0137,can,vision
+blinkit,360951,Coca-Cola Zero Sugar Soft Drink - Pack of 6,300,,,0.0001,,
+blinkit,314,Thums Up Soft Drink,750,,,0.0075,,
+blinkit,482428,Thums Up Cola Soft Drink (750 ml) - Pack of 4,750,,,0.0079,,
+blinkit,396515,Thums Up Cola Soft Drink (750 ml) - Pack of 2,750,,,0.0038,,
+blinkit,718330,Sprite Zero Lime Soft Drink,750,,bottle,0.0226,bottle,vision
+blinkit,439694,Thums Up Soft Drink - Pack of 8,250,,bottle,0.0298,bottle,vision
+blinkit,549895,Thums Up Cola Soft Drink,250,,bottle,0.0226,bottle,vision
+blinkit,566892,Thums Up Cola Soft Drink - Pack of 2,250,,bottle,0.0292,bottle,vision
+blinkit,487860,Thums Up Cola Soft Drink - Pack of 8 - Pack of 16,250,,bottle,0.0299,bottle,vision
+blinkit,484783,Coca-Cola Zero Sugar Soft Drink,750,,,0.0012,,
+blinkit,536190,Coca-Cola Zero Sugar Soft Drink - Pack of 4,750,,bottle,0.0117,bottle,vision
+blinkit,522837,Coca-Cola Zero Sugar Soft Drink - Pack of 2,750,,,0.0063,,
+blinkit,315,Thums Up Soft Drink,300,,can,0.0379,can,vision
+blinkit,536181,Thums Up Cola Soft Drink (300 ml) - Pack of 4,300,,can,0.0215,can,vision
+blinkit,360977,Thums Up Cola Soft Drink (300 ml) - Pack of 6,300,,can,0.0225,can,vision
+blinkit,9483,Limca Lemon 'N' Lime Soft Drink 750 ml,750,,bottle,0.0273,bottle,vision
+blinkit,396486,Limca Lemon 'N' Lime Soft Drink 750 ml - Pack of 2,750,,,0.0081,,
+blinkit,482427,Limca Lemon 'N' Lime Soft Drink 750 ml - Pack of 4,750,,bottle,0.0143,bottle,vision
+blinkit,439692,Coca-Cola No Sugar Soft Drink - Pack of 8,250,,bottle,0.0229,bottle,vision
+blinkit,487858,Coca-Cola No Sugar Soft Drink - Pack of 8,250,,,0.0001,,
+blinkit,18314,Coca-Cola Cola Soft Drink,2250,,bottle,0.0153,bottle,vision
+blinkit,483918,Coca-Cola Cola Soft Drink - Pack of 2,2250,,bottle,0.0231,bottle,vision
+blinkit,657826,Milaf Dates Cola Limited Edition Zero Sugar Soft Drink,240,,,0.0048,,
+blinkit,555270,Pepsi Max Mango No Sugar Soft Drink,330,,can,0.0168,can,vision
+blinkit,657309,Raw Pressery Masala Shikanji,200,,bottle,0.0188,bottle,vision
+blinkit,490657,Sepoy & Co. Pink Rose Lemonade Sparkling Drink,200,,,0.0058,,
+blinkit,527948,Sepoy & Co. Pink Rose Lemonade Sparkling Drink - Pack of 2,200,,can,0.0245,can,vision
+blinkit,529246,Sepoy & Co. Pink Rose Lemonade Sparkling Drink - Pack of 3,200,,,0.0032,,
+blinkit,490656,Sepoy & Co. Tropical Lemonade Sparkling Drink,200,,can,0.0218,can,vision
+blinkit,529248,Sepoy & Co. Tropical Lemonade Sparkling Drink - Pack of 3,200,,,0.0023,,
+blinkit,527950,Sepoy & Co. Tropical Lemonade Sparkling Drink - Pack of 2,200,,can,0.0214,can,vision
+blinkit,741646,Tribe Kombucha OG Classic & Zesty Gingerade Probiotic Sparkling Drink,250,,can,0.0446,can,vision
+blinkit,693070,Dobra Rose Apple Soda,225,,bottle,0.0191,bottle,vision
+blinkit,778212,Bindu Salt Soda,200,,bottle,0.0105,bottle,vision
+blinkit,787034,Coolberg Diet Non-Alcoholic Beer,300,,can,0.0197,can,vision
+blinkit,793501,Bindu Jeera Masala Soda,160,,bottle,0.0116,bottle,vision
+blinkit,775150,Dobra Pop Goli Soda - Grape +  Mango Goli Soda +  Blueberry Goli Soda ,225,,bottle,0.0236,bottle,vision
+blinkit,761220,Umami Brew Pineapple Spice Kombucha,250,,can,0.0119,can,vision
+blinkit,540282,Tipsy Tiger Fresh Lime Soda Sparkling Lemonade,250,,,0.0093,,
+blinkit,694233,Tipsy Tiger Fresh Lime Soda Sparkling Lemonade - Pack of 6,250,,bottle,0.0196,bottle,vision
+blinkit,549408,Tipsy Tiger Fresh Lime Soda Sparkling Lemonade - Pack of 2,250,,can,0.0541,can,vision
+blinkit,775149,Dobra Pop Goli Soda - Nimbu Masala +  Pop Goli Soda - Kokum Jeera +  P,225,,bottle,0.0288,bottle,vision
+blinkit,627974,Bombay Banta Masala Soda,250,,bottle,0.0434,bottle,vision
+blinkit,657312,Raw Pressery Nimbu Pani/ Lemonade,200,,bottle,0.0299,bottle,vision
+blinkit,523799,Bisleri Pop Orange Flavour Orange Soft Drink,600,,bottle,0.0277,bottle,vision
+blinkit,679237,Bombay Banta Cola Masala Soda,250,,bottle,0.0164,bottle,vision
+blinkit,608479,Mountain Dew Blue Shock Soft Drink,400,,,0.0034,,
+blinkit,628012,Bombay Banta Kala Khatta Masala Soda,250,,bottle,0.0467,bottle,vision
+blinkit,775489,Tipsy Tiger Zero Sugar Orange Sparkling Lemonade,250,,can,0.017,can,vision
+blinkit,778973,Tipsy Tiger Zero Sugar Orange Sparkling Lemonade - Pack of 2,250,,can,0.0534,can,vision
+blinkit,764688,Borecha Masala Cola Probiotics & Prebiotics,250,,can,0.0519,can,vision
+blinkit,775486,Tipsy Tiger Zero Sugar Fresh Lime Soda Sparkling Lemonade,250,,can,0.0307,can,vision
+blinkit,537315,Sepoy & Co. Premium Ginger Non-Alcoholic Beer,200,,,0.0011,,
+blinkit,589321,Sepoy & Co. Premium Ginger Non-Alcoholic Beer - Pack of 2,200,,,0.0089,,
+blinkit,589325,Sepoy & Co. Premium Ginger Non-Alcoholic Beer - Pack of 3,200,,can,0.013,can,vision
+blinkit,680546,Fanta Tutti Frutti Soft Drink Zero Sugar,250,,can,0.0285,can,vision
+blinkit,688991,Real Cheers Ginger Ale Cocktail Mix,250,,,0.0078,,
+blinkit,694217,Real Cheers Ginger Ale Cocktail Mix - Pack of 2,250,,can,0.0357,can,vision
+blinkit,694225,Real Cheers Ginger Ale Cocktail Mix - Pack of 4,250,,can,0.0501,can,vision
+blinkit,627977,Bombay Banta Lemon Soda Pack of 12,250,,bottle,0.0431,bottle,vision
+blinkit,641569,Evian Sparkling Carbonated Mineral Water,330,,bottle,0.0417,bottle,vision
+blinkit,608473,Fanta Strawberry Soft Drink,500,,,0.0007,,
+blinkit,744360,DEAD HONEST Fermented Probiotic Drink - Pina Colada,250,,can,0.0384,can,vision
+blinkit,608471,Mountain Dew Black Soft Drink,400,,,0.0024,,
+blinkit,660119,Fanta Fruit Soda Flavour Soft Drink,320,,can,0.0253,can,vision
+blinkit,661343,Fanta Berry Soft Drink,320,,can,0.0279,can,vision
+blinkit,757340,Bombay Banta Black Jeera Masala Soda,250,,bottle,0.0375,bottle,vision
+blinkit,661357,Mirinda Soda Kem Soft Drink,320,,can,0.0429,can,vision
+blinkit,508274,Barbican Lemon Flavoured Non-Alcoholic Beer,330,,can,0.0231,can,vision
+blinkit,700267,William's Wine Red Violet Non Alcoholic Wine,750,,bottle,0.0246,bottle,vision
+blinkit,720585,Guppy Mom's Sugar Free Masala Iced Lemonade,200,,can,0.0286,can,vision
+blinkit,536373,Sepoy & Co. Pink Rose Lemonade + Sepoy & Co. Mixed Berry Lemonade Comb,200,,,0.0051,,
+blinkit,798854,Coolberg Diet Non-Alcoholic Beer - Pack of 2,300,,can,0.0388,can,vision
+blinkit,436777,Bisleri Limonata Limey Minty Cooler Lime Soft Drink,600,,bottle,0.0198,bottle,vision
+blinkit,485446,Dr Pepper Sparkling Fruit Flavour Soft Drink,330,,,0.0049,,
+blinkit,604527,Aloha! Peach Flavoured Soft Drink,300,,bottle,0.0153,bottle,vision
+blinkit,604548,Aloha! Strawberry Lime Soft Drink,300,,bottle,0.0184,bottle,vision
+blinkit,500312,Jacob's Creek Unvined Riesling Non-Alcoholic Wine,750,,bottle,0.011,bottle,vision
+blinkit,585899,Jimmy's Cranberry Non-Alcoholic Beer,250,,can,0.0148,can,vision
+blinkit,625009,Jimmy's Cranberry Non-Alcoholic Beer - Pack of 2,250,,,0.0022,,
+blinkit,625022,Jimmy's Cranberry Non-Alcoholic Beer - Pack of 4,250,,can,0.0229,can,vision
+blinkit,113048,Coca-Cola Zero Sugar Diets & Lights Soft Drink Can,330,can,can,0.0205,can,text
+blinkit,168001,Sprite Zero Soft Drink,300,,can,0.0331,can,vision
+blinkit,421685,Sprite Zero Soft Drink - Pack of 2,300,,can,0.042,can,vision
+blinkit,558507,Sprite Zero Soft Drink - Pack of 4,300,,can,0.0102,can,vision
+blinkit,360949,Sprite Zero Soft Drink - Pack of 6,300,,can,0.0244,can,vision
+blinkit,455656,Heineken 0.0 Non-Alcoholic Beer,330,,can,0.0392,can,vision
+blinkit,120200,Sprite Lime Soft Drink,300,,can,0.049,can,vision
+blinkit,389622,Sprite Lime Soft Drink - Pack of 4,300,,can,0.0396,can,vision
+blinkit,421359,Sprite Lime Soft Drink - Pack of 6,300,,can,0.0103,can,vision
+blinkit,689999,Coca-Cola Light Soft Drink,320,,can,0.0322,can,vision
+blinkit,60697,Mirinda Soft Drink,400,,bottle,0.0316,bottle,vision
+blinkit,743709,Corona Cero 0.0 Non-Alcoholic Beer,330,,can,0.0489,can,vision
+blinkit,715512,Anothr Prebiotic Soft Drink (Litchi Mango),330,,can,0.0712,can,vision
+blinkit,111562,Mountain Dew Lime Soft Drink (2.25 l),2250,,,0.008,,
+blinkit,326234,Mountain Dew Lime Soft Drink (2.25 l) - Pack of 2,2250,,,0.003,,
+blinkit,720643,Schweppes Zero Calorie Sparkling Water (Cranberry),600,,,0.0046,,
+blinkit,552845,Bombay 99 Ginger Ale,250,,can,0.0229,can,vision
+blinkit,689998,Coca-Cola Plus Soft Drink,320,,can,0.0308,can,vision
+blinkit,456319,Coolberg Peach Non-Alcoholic Beer,330,,,0.01,,
+blinkit,483949,Coolberg Peach Non-Alcoholic Beer - Pack of 2,330,,,0.004,,
+blinkit,752092,Zyro by Karan Aujla Zero Sugar Masala Cola Soft Drink,250,,can,0.0286,can,vision
+blinkit,549576,Pepsi Zero Lemon Soft Drink,320,,,0.0044,,
+blinkit,540281,Tipsy Tiger Ginger Ale (Real Ginger),250,,can,0.0571,can,vision
+blinkit,549407,Tipsy Tiger Ginger Ale (Real Ginger) Pack of 2,250,,can,0.058,can,vision
+blinkit,694253,Tipsy Tiger Ginger Ale (Real Ginger) Pack of 6,250,,can,0.0674,can,vision
+blinkit,601621,Coca-Cola Lemon Soft Drink,330,,,0.0044,,
+blinkit,479625,Schweppes Ginger Ale,320,,can,0.0625,can,vision
+blinkit,710410,Coca-Cola Classic Imported Cola Soft Drink,320,,can,0.038,can,vision
+blinkit,780452,Raw Pressery Turmeric Twist Health Drink +  Berry Healthy Anti-Inflamm,250,,,0.001,,
+blinkit,657836,Fanta Premium Lemon Lime Soft Drink,330,,can,0.0283,can,vision
+blinkit,731400,DRIX Better Soda Prebiotic Soda - Cola,250,,can,0.0427,can,vision
+blinkit,479229,Fanta Fruit Twist Soft Drink,330,,can,0.0148,can,vision
+blinkit,646388,William's Wine Red Violet Wine,750,,bottle,0.0207,bottle,vision
+blinkit,776676,Zyro by Karan Aujla Vita Cola Soft Drink,250,,,0.0063,,
+blinkit,402639,Budweiser Non-Alcoholic Beer,330,,can,0.0536,can,vision
+blinkit,721259,Coolberg Diet Peach Non-Alcoholic Beer,330,,can,0.0266,can,vision
+blinkit,737556,Coolberg Diet Peach Non-Alcoholic Beer - Pack of 2,330,,can,0.0279,can,vision
+blinkit,495697,Coolberg Non Alcoholic Non-Alcoholic Beer (Assorted),330,,can,0.0293,can,vision
+blinkit,741418,Malaki Pop Zero Ice Cream Soda,250,,can,0.0141,can,vision
+blinkit,16724,Sprite Lime Soft Drink (1.25 l),1250,,bottle,0.016,bottle,vision
+blinkit,21485,Sprite Lime Soft Drink (2.25 l),2250,,bottle,0.0178,bottle,vision
+blinkit,483915,Sprite Lime Soft Drink (2.25 l) - Pack of 2,2250,,,0.0071,,
+blinkit,366178,Mountain Dew Grip Soft Drink,750,,,0.0072,,
+blinkit,375378,Mountain Dew Grip Lime Soft Drink - Pack of 2,750,,,0.0028,,
+blinkit,307,Pepsi Soft Drink,750,,bottle,0.0257,bottle,vision
+blinkit,225784,Pepsi Cola Soft Drink - Pack of 2,750,,bottle,0.022,bottle,vision
+blinkit,485228,Perrier Sparkling Water (Sparkling Water) - Pack of 4,330,,can,0.0256,can,vision
+blinkit,10556,Coca-Cola Soft Drink,1250,,bottle,0.0161,bottle,vision
+blinkit,519101,Paper Boat Zero Dark Roast Coffee Sparkling Drink (Sugar Free),600,,bottle,0.0211,bottle,vision
+blinkit,532877,Paper Boat Zero Dark Roast Coffee Sparkling Drink (Sugar Free) - Pack ,600,,bottle,0.0109,bottle,vision
+blinkit,439693,Coca-Cola Original Taste Soft Drink - Pack of 8,250,,bottle,0.0254,bottle,vision
+blinkit,499695,Appy Fizz Sparkling Drink (Apple Flavoured),600,,bottle,0.0237,bottle,vision
+blinkit,18313,Appy Fizz Sparkling Drink (Apple Flavoured),1000,,bottle,0.0191,bottle,vision
+blinkit,492255,Paper Boat Zero Sugar Green Apple Sparkling Drink,600,,bottle,0.0362,bottle,vision
+blinkit,532876,Paper Boat Zero Sugar Green Apple Sparkling Drink - Pack of 2,600,,bottle,0.0189,bottle,vision
+blinkit,492258,Paper Boat Zero Sugar Peach Sparkling Drink,600,,bottle,0.0159,bottle,vision
+blinkit,532875,Paper Boat Zero Sugar Peach Sparkling Drink - Pack of 2,600,,bottle,0.0239,bottle,vision
+blinkit,555222,Pepsi Zero Sugar Soft Drink,300,,,0.0042,,
+blinkit,562364,Pepsi Zero Sugar Soft Drink - Pack of 2,300,,,0.0034,,
+blinkit,562371,Pepsi Zero Sugar Soft Drink - Pack of 4,300,,can,0.0253,can,vision
+blinkit,628651,Pepsi Zero Sugar Soft Drink,300,,,0.0014,,
+blinkit,582163,Paper Boat Zero Cranberry Lime Sparkling Drink,600,,bottle,0.016,bottle,vision
+blinkit,612514,Paper Boat Zero Cranberry Lime Sparkling Drink - Pack of 2,600,,bottle,0.0173,bottle,vision
+blinkit,641467,Thums Up X Force Zero Sugar Cola Soft Drink,300,,can,0.0119,can,vision
+blinkit,708948,Thums Up X Force Zero Sugar Cola Soft Drink - Pack of 4,300,,can,0.0276,can,vision
+blinkit,708949,Thums Up X Force Zero Sugar Cola Soft Drink - Pack of 6,300,,,0.0024,,
+blinkit,708947,Thums Up X Force Zero Sugar Cola Soft Drink - Pack of 2,300,,can,0.0404,can,vision
+blinkit,587320,Paper Boat Zero Sugar Mint Mojito Sparkling Drink,600,,bottle,0.0297,bottle,vision
+blinkit,612519,Paper Boat Zero Sugar Mint Mojito Sparkling Drink - Pack of 2,600,,bottle,0.017,bottle,vision
+blinkit,86521,Fanta Orange Soft Drink,750,,,0.0029,,
+blinkit,396489,Fanta Orange Soft Drink - Pack of 2,750,,,0.0077,,
+blinkit,520019,Paper Boat Zero Sugar Lemon Lime Sparkling Drink,600,,bottle,0.0203,bottle,vision
+blinkit,532874,Paper Boat Zero Sugar Lemon Lime Sparkling Drink - Pack of 2,600,,bottle,0.0268,bottle,vision
+blinkit,24547,Pepsi Cola Soft Drink,1250,,bottle,0.0358,bottle,vision
+blinkit,19136,Appy Fizz Sparkling Drink - Apple Flavoured (Can),250,can,can,0.0465,can,text
+blinkit,108932,Schweppes Ginger Ale,300,,can,0.0128,can,vision
+blinkit,533652,Schweppes Ginger Ale - Pack of 4,300,,can,0.0185,can,vision
+blinkit,453614,Schweppes Ginger Ale - Pack of 6,300,,can,0.0184,can,vision
+blinkit,108316,Thums Up Cola Soft Drink (2.25 l),2250,,bottle,0.0132,bottle,vision
+blinkit,483905,Thums Up Cola Soft Drink (2.25 l) - Pack of 2,2250,,,0.0035,,
+blinkit,33291,Bindu Fizz Jeera Carbonated Masala Soda (600 ml),600,,bottle,0.0183,bottle,vision
+blinkit,755302,Paper Boat Mango Passion Sparkling Water,600,,bottle,0.0107,bottle,vision
+blinkit,768814,Paper Boat Mango Passion Sparkling Water - Pack of 2,600,,bottle,0.0187,bottle,vision
+blinkit,206442,Bindu Fizz Jeera Carbonated Masala Soda,300,,bottle,0.0291,bottle,vision
+blinkit,755120,Paper Boat Zero Prebiotic Soda (Cranberry Lime),300,,can,0.0417,can,vision
+blinkit,775176,Paper Boat Cranberry Lime Prebiotics Soda,300,,can,0.0359,can,vision
+blinkit,782524,Paper Boat Zero Sugar Sparkling Coffee (Dark Roast),300,,can,0.0654,can,vision
+blinkit,545710,Paper Boat Zero Sugar Ginger Lemon Sparkling Drink,600,,bottle,0.0323,bottle,vision
+blinkit,549482,Paper Boat Zero Sugar Ginger Lemon Sparkling Drink - Pack of 2,600,,bottle,0.0278,bottle,vision
+blinkit,712435,Jimmy's Zero Sugar Cocktail Mix (Mango Passion),600,,bottle,0.025,bottle,vision
+blinkit,722218,Jimmy's Zero Sugar Cocktail Mix (Mango Passion) - Pack of 4,600,,,0.0031,,
+blinkit,598361,Pepsi Zero Sugar Carbonated Diets & Lights,300,,can,0.0279,can,vision
+blinkit,639225,Raw Pressery Nimbu Paani Lemonade,750,,,0.0016,,
+blinkit,596747,Sober & Co Zero Calorie Ginger Ale,250,,can,0.0357,can,vision
+blinkit,768176,Paper Boat Zero Prebiotic Soda (Mint Mojito),300,,can,0.0197,can,vision
+blinkit,775175,Paper Boat Zero Prebiotic Prebiotic Soda (Mint Mojito) - Pack of 2,300,,can,0.023,can,vision
+blinkit,775179,Paper Boat Zero Prebiotic Prebiotic Soda (Mint Mojito) - Pack of 4,300,,can,0.0281,can,vision
+blinkit,555223,Pepsi Soft Drink,300,,can,0.0163,can,vision
+blinkit,562366,Pepsi Cola Soft Drink - Pack of 2,300,,can,0.0218,can,vision
+blinkit,562355,Pepsi Cola Soft Drink - Pack of 4,300,,can,0.0185,can,vision
+blinkit,628648,Pepsi Soft Drink,300,,,0.007,,
+blinkit,33290,Bindu Fizz Jeera Carbonated Masala Soda - 2 ltr,2000,,bottle,0.0178,bottle,vision
+blinkit,596137,Paper Boat Zero Sugar Yuzu Orange Sparkling Drink,600,,bottle,0.019,bottle,vision
+blinkit,612521,Paper Boat Zero Sugar Yuzu Orange Sparkling Drink - Pack of 2,600,,,0.0075,,
+blinkit,755118,Paper Boat Zero Prebiotic Soda (Lemon Lime),300,,can,0.043,can,vision
+blinkit,775177,Paper Boat Lemon Lime Prebiotics Soda,300,,can,0.0437,can,vision
+blinkit,755116,Paper Boat Zero Prebiotic Soda (Yuzu Orange),300,,can,0.0314,can,vision
+blinkit,775178,Paper Boat Prebiotics Soda,300,,can,0.0212,can,vision
+blinkit,776434,Plix Strawberry Lime Bomb Prebiotic Soda,250,,can,0.0513,can,vision
+blinkit,798170,Plix Strawberry Lime Bomb Prebiotic Soda - Pack of 2,250,,can,0.04,can,vision
+blinkit,732859,Schweppes Zero Calories Flavoured Sparkling Water (Zesty Lime),600,,bottle,0.0218,bottle,vision
+blinkit,746124,Coca-Cola Diet Coke Soft Drink No Caffeine,330,,can,0.0193,can,vision
+blinkit,555226,Mountain Dew Soft Drink,300,,can,0.0404,can,vision
+blinkit,95025,Mirinda Orange Soft Drink (2.25 l),2250,,,0.0052,,
+blinkit,326197,Mirinda Orange Soft Drink (2.25 l) - Pack of 2,2250,,bottle,0.0114,bottle,vision
+blinkit,555225,Mirinda Soft Drink,300,,can,0.0407,can,vision
+blinkit,562370,Mirinda Orange Soft Drink - Pack of 2,300,,can,0.0407,can,vision
+blinkit,694457,Mirinda Soft Drink,300,,can,0.031,can,vision
+blinkit,554784,Dobra Pop Goli Soda - Nimbu Masala,225,,,0.0085,,
+blinkit,639229,Raw Pressery Aam Panna,750,,bottle,0.0174,bottle,vision
+blinkit,62184,Fanta Orange Soft Drink (2.25 l),2250,,,0.0046,,
+blinkit,483919,Fanta Orange Soft Drink (2.25 l) - Pack of 2,2250,,,0.0034,,
+blinkit,120190,Perrier Sparkling Water,330,,bottle,0.0204,bottle,vision
+blinkit,776346,Plix Grape Fizzy Prebiotic Soda,250,,can,0.06,can,vision
+blinkit,798171,Plix Grape Fizzy Prebiotic Soda - Pack of 2,250,,can,0.0443,can,vision
+blinkit,665849,Coca-Cola Cherry (Zero Sugar) Soft Drink,330,,,0.0098,,
+blinkit,479531,Coca-Cola Cherry Flavoured Soft Drink,330,,can,0.0157,can,vision
+blinkit,456321,Coolberg Cranberry Non-Alcoholic Beer,330,,,0.0043,,
+blinkit,483952,Coolberg Cranberry Non-Alcoholic Beer - Pack of 2,330,,,0.0069,,
+blinkit,679137,Perrier Carbonated Sparkling Water,330,,,0.0013,,
+blinkit,18318,Fanta Orange Soft Drink,1250,,bottle,0.0155,bottle,vision
+blinkit,689138,Fanta Orange Soft Drink - Pack of 2,2500,,,0.0023,,
+blinkit,475678,Gunsberg Ginger Non-Alcoholic Beer,330,,can,0.0241,can,vision
+blinkit,483920,Gunsberg Ginger Non-Alcoholic Beer - Pack of 2,330,,can,0.0234,can,vision
+blinkit,300,Mirinda Soft Drink,750,,bottle,0.0176,bottle,vision
+blinkit,225783,Mirinda Orange Soft Drink - Pack of 2,750,,bottle,0.0237,bottle,vision
+blinkit,770289,7UP Zero Lime Soft Drink,750,,bottle,0.014,bottle,vision
+blinkit,780390,7UP Zero Lime Soft Drink - Pack of 2,750,,bottle,0.0288,bottle,vision
+blinkit,770292,7UP Zero Lime Soft Drink,2250,,bottle,0.0207,bottle,vision
+blinkit,780389,7UP Zero Lime Soft Drink - Pack of 2,2250,,bottle,0.0372,bottle,vision
+blinkit,660776,Coca-Cola Vanilla Soft Drink,500,,bottle,0.0385,bottle,vision
+blinkit,438491,B Fizz Malt Flavoured Sparkling Drink,250,,can,0.0417,can,vision
+blinkit,495377,Coca-Cola Vanilla Soft Drink (Zero Sugar),330,,,0.0006,,
+blinkit,697802,Fanta - Orange Soft Drink,250,,bottle,0.0344,bottle,vision
+blinkit,721246,Schweppes Zero Calories Flavoured Sparkling Drink (Peach),600,,,0.0062,,
+blinkit,676596,Sprite Lemon Plus + Zero Sugar Soft Drink,320,,can,0.0397,can,vision
+blinkit,519552,Coca-Cola Vanilla Soft Drink (320 ml),320,,can,0.035,can,vision
+blinkit,495376,Fanta Orange Soft Drink (Zero Sugar),330,,can,0.0738,can,vision
+blinkit,620124,Dobra Blueberry Goli Soda,225,,bottle,0.0177,bottle,vision
+blinkit,712932,Jimmy's Zero Sugar Cranberry Lime Sparkling Drink,600,,,0.0071,,
+blinkit,722210,Jimmy's Zero Sugar Cranberry Lime Sparkling Drink - Pack of 2,600,,,0.0056,,
+blinkit,722209,Jimmy's Zero Sugar Cranberry Lime Sparkling Drink - Pack of 4,600,,,0.01,,
+blinkit,77493,Pepsi Cola Soft Drink (2.25 l),2250,,bottle,0.0181,bottle,vision
+blinkit,587172,Pepsi Cola Soft Drink - Pack of 6,300,,,0.0026,,
+blinkit,490655,Sepoy & Co. Classic Lemonade,200,,,0.0089,,
+blinkit,527941,Sepoy & Co. Classic Lemonade - Pack of 2,200,,,0.0011,,
+blinkit,529238,Sepoy & Co. Classic Lemonade - Pack of 3,200,,,0.0055,,
+blinkit,587324,Jimmy's Zero Sugar Sparkling Water (Lime & Lemon),600,,can,0.0146,can,vision
+blinkit,625012,Jimmy's Zero Sugar Sparkling Water (Lime & Lemon) - Pack of 4,600,,,0.0055,,
+blinkit,24320,Mirinda Orange Soft Drink,1250,,bottle,0.0263,bottle,vision
+blinkit,604567,Aloha! Watermelon Lime Soft Drink,300,,,0.0061,,
+blinkit,545880,Bisleri Vedica Sparkling Water,300,,bottle,0.0262,bottle,vision
+blinkit,587323,Jimmy's Zero Sugar Sparkling Water (Green Apple),600,,bottle,0.0159,bottle,vision
+blinkit,625010,Jimmy's Zero Sugar Sparkling Water (Green Apple) - Pack of 4,600,,bottle,0.0172,bottle,vision
+blinkit,756003,Local All Natural Soda Ginger Ale Soda,250,,,0.0001,,
+blinkit,776145,Plix Apple Aura Fizzy Prebiotic Soda,250,,can,0.04,can,vision
+blinkit,798172,Plix Apple Aura Fizzy Prebiotic Soda - Pack of 2,250,,can,0.044,can,vision
+blinkit,776441,Plix Watermelon Lime Rizz Prebiotic Soda,250,,can,0.0153,can,vision
+blinkit,798173,Plix Watermelon Lime Rizz Prebiotic Soda - Pack of 2,250,,can,0.042,can,vision
+blinkit,657573,7UP Lime Soft Drink,300,,can,0.0425,can,vision
+blinkit,677237,7UP Lime Soft Drink - Pack of 2,300,,can,0.0492,can,vision
+blinkit,677239,7UP Lime Soft Drink - Pack of 4,300,,can,0.0535,can,vision
+blinkit,714233,Anothr Prebiotic Cold Drink (Lemon),330,,can,0.045,can,vision
+blinkit,661022,BOOHZ 100% Buzz Non-Alcoholic Beer,250,,can,0.0512,can,vision
+blinkit,690961,BOOHZ 100% Buzz Non-Alcoholic Beer,250,,can,0.0676,can,vision
+blinkit,181801,Bindu Fizz Jeera Carbonated Masala Soda - 1 ltr,1000,,bottle,0.0237,bottle,vision
+blinkit,721265,Coolberg Diet Strawberry Non-Alcoholic Beer,330,,can,0.0145,can,vision
+blinkit,737557,Coolberg Diet Strawberry Non-Alcoholic Beer - Pack of 2,330,,can,0.0168,can,vision
+blinkit,712695,Jimmy's Zero Sugar Sparkling Water (Smoked Cinnamon Apple),600,,,0.0001,,
+blinkit,722215,Jimmy's Zero Sugar Sparkling Water (Smoked Cinnamon Apple) - Pack of 4,600,,bottle,0.0285,bottle,vision
+blinkit,639224,Raw Pressery Refreshing Jal Jeera Drink,750,,,0.0042,,
+blinkit,785553,B Natural Coconut Cola Soft Drink,250,,can,0.026,can,vision
+blinkit,534859,Bisleri Limonata Limey Minty Cooler Soft Drink,160,,,0.0049,,
+blinkit,750556,Bombay Banta Nimbu Shikanji,250,,,0.0027,,
+blinkit,456317,Coolberg Ginger Non-Alcoholic Beer,330,,can,0.0158,can,vision
+blinkit,483937,Coolberg Ginger Non-Alcoholic Beer - Pack of 2,330,,,0.0012,,
+blinkit,701809,Coolberg Ginger-Lemon Non-Alcoholic Beer,330,,can,0.0156,can,vision
+blinkit,723669,Coolberg Ginger-Lemon Non-Alcoholic Beer - Pack of 2,330,,,0.0032,,
+blinkit,456318,Coolberg Mint Non-Alcoholic Beer,330,,,0.0071,,
+blinkit,483938,Coolberg Mint Non-Alcoholic Beer - Pack of 2,330,,bottle,0.01,bottle,vision
+blinkit,456320,Coolberg Strawberry Non-Alcoholic Beer,330,,can,0.0132,can,vision
+blinkit,483942,Coolberg Strawberry Non-Alcoholic Beer - Pack of 2,330,,,0.0029,,
+blinkit,642657,Fanta Anggur Grape Soft Drink,320,,can,0.0387,can,vision
+blinkit,482804,Jade Forest Berry Blush Iced Tea,300,,bottle,0.0157,bottle,vision
+blinkit,493315,Jade Forest Berry Blush Iced Tea - Pack of 2,300,,,0.0084,,
+blinkit,585902,Jimmy's Malt Non-Alcoholic Beer,250,,can,0.0179,can,vision
+blinkit,625024,Jimmy's Malt Non-Alcoholic Beer - Pack of 4,250,,can,0.0128,can,vision
+blinkit,756006,Local All Natural Soda Orange Soda,250,,bottle,0.0245,bottle,vision
+blinkit,499838,Sepoy & Co. Peach Lemonade Sparkling Drink,200,,,0.0013,,
+blinkit,529245,Sepoy & Co. Peach Lemonade Sparkling Drink - Pack of 3,200,,,0.0046,,
+blinkit,527947,Sepoy & Co. Peach Lemonade Sparkling Drink - Pack of 2,200,,,0.0026,,
+blinkit,750555,Bombay Banta Masala Shikanji,250,,bottle,0.0319,bottle,vision
+blinkit,782120,Coca-Cola Cherry Float Zero Cola Soft Drink,330,,,0.0099,,
+blinkit,456322,Coolberg Malt Non-Alcoholic Beer,330,,can,0.0375,can,vision
+blinkit,483950,Coolberg Malt Non-Alcoholic Beer - Pack of 2,330,,,0.003,,
+blinkit,480002,Fanta Orange Zero Sugar Soft Drink,330,,,0.0065,,
+blinkit,642663,Fanta Strawberry Soft Drink,320,,,0.0075,,
+blinkit,531548,Jameson Ginger Ale,250,,can,0.0598,can,vision
+blinkit,539729,Jameson Ginger Ale - Pack of 2,250,,can,0.0674,can,vision
+blinkit,552573,Jameson Ginger Ale - Pack of 4,250,,can,0.0304,can,vision
+blinkit,722116,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Ginger & Apricot),250,,,0.0078,,
+blinkit,738096,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Ginger & Apricot) -,250,,can,0.0138,can,vision
+blinkit,738102,Jimmy's Barcraft Zero Sugar Sparkling Drink Mixer (Ginger & Apricot) -,250,,bottle,0.018,bottle,vision
+blinkit,536351,Sepoy & Co. Classic Lemonade + Sepoy & Co. Original Ginger Ale Combo,200,,can,0.014,can,vision
+blinkit,499839,Sepoy & Co. Mixed Berry Lemonade Sparkling Drink,200,,bottle,0.0106,bottle,vision
+blinkit,527945,Sepoy & Co. Mixed Berry Lemonade Sparkling Drink - Pack of 2,200,,bottle,0.0111,bottle,vision
+blinkit,529243,Sepoy & Co. Mixed Berry Lemonade Sparkling Drink - Pack of 3,200,,bottle,0.013,bottle,vision
+blinkit,676423,Sprite Zero Sugar Soft Drink,320,,can,0.0259,can,vision
+blinkit,782121,Coca-Cola Cherry Float Cola Soft Drink,330,,can,0.0121,can,vision
+blinkit,787036,Coolberg Diet Non-Alcoholic Beer,300,,can,0.027,can,vision
+blinkit,710686,Dead Honest Fermented Probiotic Beverage - Mango Chilli,250,,can,0.0954,can,vision
+blinkit,492493,Fanta Lemon Flavour Soft Drink,330,,can,0.0265,can,vision
+blinkit,638419,Jimmy's Peach Non-Alcoholic Beer,250,,can,0.017,can,vision
+blinkit,656248,Jimmy's Peach Non-Alcoholic Beer - Pack of 4,250,,can,0.0295,can,vision
+blinkit,631246,Paper Boat Swing Jeera Masala Soda,600,,,0.0073,,
+blinkit,636127,Paper Boat Swing Jeera Masala Soda - Pack of 2,600,,bottle,0.0219,bottle,vision
+blinkit,664329,Pepsi Cream Soda Flavoured Soft Drink,330,,can,0.0305,can,vision
+blinkit,555358,Pepsi Lime Zero Sugar Soft Drink,330,,can,0.0155,can,vision
+blinkit,657859,Fanta Fruit Twist Soft Drink,330,,,0.009,,
+blinkit,95422,7UP Zero Sugar Soft Drink,330,,can,0.0244,can,vision
+blinkit,492050,Bacardi Mixr Mojito Premium Cocktail Mix,500,,bottle,0.0321,bottle,vision
+blinkit,525990,Jacob's Creek Unvined Riesling Non-Alcoholic Wine (187 ml),187,,,0.0003,,
+blinkit,576161,Jimmy's Mint Mojito Cocktail Mix,250,,can,0.0134,can,vision
+blinkit,577612,Jimmy's Mint Mojito Cocktail Mix - Pack of 2,250,,can,0.0102,can,vision
+blinkit,577614,Jimmy's Mint Mojito Cocktail Mix - Pack of 4,250,,,0.0008,,
+blinkit,587322,Jimmy's Zero Sugar Sparkling Water (Peach),600,,bottle,0.0134,bottle,vision
+blinkit,625006,Jimmy's Zero Sugar Sparkling Water (Peach) - Pack of 4,600,,,0.004,,
+instamart,G6VL6CIRD3,Coca-Cola Zero Soft drink Pet Bottle,750,bottle,bottle,0.0344,bottle,text
+instamart,B6MKYXG3AX,Coca-Cola Zero Soft drink Pet Bottle,750,bottle,bottle,0.0294,bottle,text
+instamart,T8IYBCXHAK,Coca-Cola Zero Soft Drink Can,300,can,can,0.0196,can,text
+instamart,COYMS08AIR,"Paper Boat Zero Sugar Sparkling Coffee Dark Roast, Sugar Free Coffee D",600,,bottle,0.0234,bottle,vision
+instamart,9NUSG9T0KK,Coca-Cola Soft Drink Can,300,can,can,0.0221,can,text
+instamart,BZQ7182VLB,Sprite Soft Drink,2250,,bottle,0.0352,bottle,vision
+instamart,D9SKBOQMPG,Sprite Soft Drink,2250,,bottle,0.0352,bottle,vision
+instamart,CQ7JWPP0QY,Sprite Soft Drink,2250,,bottle,0.0328,bottle,vision
+instamart,ZR8KG6HZZI,Coca-Cola Soft Drink Bottle,750,bottle,bottle,0.0402,bottle,text
+instamart,JFIRVVJ0YI,Thums Up Soft Drink Bottle,750,bottle,bottle,0.0303,bottle,text
+instamart,AK4YGFZPH7,Sprite Soft Drink Bottle,750,bottle,bottle,0.0271,bottle,text
+instamart,NJFH6P781Z,Sprite Soft Drink Bottle,750,bottle,bottle,0.0315,bottle,text
+instamart,ATFGMN181N,Bindu Fizz Jeera Masala Soda | Refreshing Summer Carbonated Soft Drink,1000,,bottle,0.043,bottle,vision
+instamart,ZRLIHU16V3,Fanta Soft Drink Bottle,750,bottle,bottle,0.0223,bottle,text
+instamart,4NC91FKURF,Thums Up Soft Drink Bottle,2250,bottle,bottle,0.0472,bottle,text
+instamart,RWFGIZR18Q,"Paper Boat Zero Prebiotic Soda Yuzu Orange, 5g Fibre, Caffeinated Suga",300,,can,0.0159,can,vision
+instamart,8UD5M4V1U4,Pepsi Soft Drink Bottle,750,bottle,bottle,0.0393,bottle,text
+instamart,U1NXBHQYX6,Peping Watermelon Zing | Prebiotic Digestive Drink(250ml),250,,can,0.035,can,vision
+instamart,PAATRB1HG2,Schweppes Zero Calories Flavoured Sparkling Water - Cranberry,600,,,0.0083,,
+instamart,60FW88SP92,Schweppes Zero Calories Flavoured Sparkling Water - Peach 600ml,600,,bottle,0.0186,bottle,vision
+instamart,9CV4601PV4,Jimmy's Zero Sugar Mango Passion Sparkling Water 600ml,600,,,0.0074,,
+instamart,ARQO2Z1126,Pepsi Zero Sugar Soft Drink,400,,bottle,0.0184,bottle,vision
+instamart,MJD0MDDULM,Pepsi Zero Sugar Soft Drink,400,,bottle,0.0144,bottle,vision
+instamart,RHAN1YJO0Z,Coca-Cola Soft Drink bottle,250,bottle,bottle,0.0388,bottle,text
+instamart,L4VOQJ1SVW,Coke Zero Pet*8 Mp,2000,bottle,bottle,0.0245,bottle,text
+instamart,2RHGYYP38N,Pepsi Zero Sugar Soft Drink,300,,,0.0001,,
+instamart,CM678FTN70,Sprite Soft Drink Bottle,1250,bottle,bottle,0.0332,bottle,text
+instamart,5FLD7SUY6I,Thums Up X Force | Zero Sugar,300,,can,0.0423,can,vision
+instamart,9BWH0LS9I3,"Haki Probiotic Soda, Zero Sugar, Zero Junk, Lemon Mint Fizz Cold Drink",250,,can,0.0305,can,vision
+zepto,291e6fde-99fb-5320-a441-d5b7d3149de2,Coca-Cola Zero Sugar Soft Drink | Low-Calorie Refreshment,750,,bottle,0.0314,bottle,vision
+zepto,5036586c-8710-5476-90bd-dac9c5cd92a6,Coca-Cola Zero Sugar Soft Drink Can | Fizzy & Refreshing,300,can,can,0.0307,can,text
+zepto,0909d9b0-d0e4-5f7b-8a0b-196b1c85fd98,Coca-Cola Zero Sugar Soft Drink | Low-Calorie Refreshment,250,,bottle,0.0372,bottle,vision
+zepto,bcd49448-3806-5870-9dc2-d176dd4ddab5,Sprite Lemon Plus Zero Sugar,320,,can,0.0516,can,vision
+zepto,7505342d-85f0-506b-a2be-8c7c8024cf07,Sprite Zero Lemon Diet Soft Drink | Zero Sugar ,750,,bottle,0.0231,bottle,vision
+zepto,5bde6ad8-9155-5e68-8984-ece63935fc52,Thums Up Soft Drink | Carbonated Beverage,250,,bottle,0.0283,bottle,vision
+zepto,a9fe0205-e33e-55c5-bae2-6462c98b074b,Sprite Zero Lemon Diet Soft Drink Can | Crisp & Light,300,can,can,0.0467,can,text
+zepto,9825725c-e31b-51d6-ab9c-7a14a035a861,Coca-Cola Soft Drink | Carbonated Beverage,750,,bottle,0.0192,bottle,vision
+zepto,8c832906-9c7e-59f3-8d4e-a8f380b2c709,Coca-Cola Soft Drink Can | Carbonated Beverage,300,can,can,0.0106,can,text
+zepto,d4b1f4c5-07da-5330-bcb3-41800b79afbd,Thums Up Soft Drink | Carbonated Beverage,750,,bottle,0.0149,bottle,vision
+zepto,805285c1-7309-5b7a-aab5-874b13163881,Thums Up X Force Zero Sugar Soft Drink Can | Zero Calories | Carbonate,300,can,can,0.0261,can,text
+zepto,338f5789-543a-5c83-9752-b55168ea006a,Thums Up Soft Drink Can | Carbonated Beverage,300,can,can,0.0668,can,text
+zepto,0d8d57f2-30b2-5264-a1b5-c2af04a5783a,Sprite Lemon Soft Drink | Carbonated Beverage,750,,bottle,0.0324,bottle,vision
+zepto,55bf54d1-4161-5ae5-93f5-deb6b3ca143a,Pepsi Zero Sugar Soft Drink | Zero Calories,300,,can,0.0139,can,vision
+zepto,99433c15-9d3b-515a-ac87-8886a8bff177,Fanta Tutti Frutti Zero Sugar,250,,can,0.0178,can,vision
+zepto,55dd94f0-8a6e-586d-81c6-fbd63c3c28d4,Pepsi Zero Sugar Soft Drink | Carbonated Beverage,300,,can,0.0211,can,vision
+zepto,a6b2d50a-7130-5668-91b4-4f65d8661ca6,Coca-Cola Cherry Zero Sugar Soft Drink Can,330,can,can,0.0178,can,text
+zepto,b73d6e65-6349-5d64-8d01-70c4dbc91a00,Plix Apple Aura Fizzy Soft Drink Can | Low Calorie & Zero Sugar | Preb,250,can,can,0.0392,can,text
+zepto,c4786db0-bfc4-5143-bb86-f939c67382f6,Plix Strawberry Lime Bomb Fizzy Soft Drink Can|Low Calorie & Zero Suga,250,can,can,0.0551,can,text
+zepto,db359082-c19e-59b2-8cc2-485a1e95120f,Plix Watermelon Lime Rizz Fizzy Soft Drink Can|Low Calorie & Zero Suga,250,can,,0.0017,can,text
+zepto,cd6aadc6-e6f7-5496-94a3-b29781ed44da,Plix Grape G.O.A.T Fizzy Soft Drink Can | Low Calorie & Zero Sugar | P,250,can,can,0.0295,can,text
+zepto,907e08da-358c-52f1-909a-d6e681b2a5da,Pepsi UK Zero Sugar Cream Soda | Cold Drink,330,,can,0.0157,can,vision
+zepto,08e6950e-ca47-526f-9ee6-24fe5e61b6b5,Pepsi UK Zero Sugar Strawberries and Cream Flavored Cold Drink Can,330,can,can,0.0147,can,text
+zepto,bd56117c-bda1-5b52-aa9f-b7bf43561d44,Jimmy's Zero Sugar Tonic Water ,250,,can,0.0116,can,vision
+zepto,8f4dd000-02e1-52cf-9d49-793ac5e7a4af,Coca-Cola Soft Drink | Carbonated Beverage,2250,,bottle,0.0359,bottle,vision
+zepto,75c5165b-05e5-5551-9347-594232d32de7,Thums Up Soft Drink | Carbonated Beverage,2250,,bottle,0.0395,bottle,vision
+zepto,bf926da7-4d8b-549d-9f6f-9798a4992ea2,Sprite Lemon Soft Drink | Carbonated Beverage,2250,,bottle,0.0279,bottle,vision
+zepto,3ccdacde-da5f-5a9d-8bc0-883f45f0679d,Pepsi Vietnam Raspberry Zero Sugar | Soft Drink,320,,can,0.0184,can,vision
+zepto,f225d065-16a9-521a-8d3d-a3dc433ebc55,7 Up Zero Sugar soft Drink PET,2250,bottle,bottle,0.0227,bottle,text
+zepto,78cde765-d843-5350-a793-ed32e37bf4d8,7UP Zero Sugar Soft Drink Can,330,can,can,0.0424,can,text
+zepto,48e3a944-d250-5b60-ac0b-ffb1a5a83cff,3 Sisters Super Cola | Powered by Dates,250,,,0.0045,,
+zepto,03903b7c-90fa-5acd-a665-8e575a5690ae,B Natural Coco Nut Cola,250,,can,0.0449,can,vision

@@ -45,8 +45,12 @@ PINCODE_CITY = {"560001": "Bangalore"}
 CITY = PINCODE_CITY.get(PINCODE, "Unknown")
 SNAPSHOT_DATE = os.environ.get("GARUDA_SNAPSHOT_DATE", "2026-06-29")
 
-# ---- the ONLY three things rival reads from the mapping engine (its OUTPUTS, never its code) ----
-CATALOG = os.path.join(INTEL, "products_global.json")          # stage 3.5 deduped catalog
+# ---- what rival reads from the mapping engine (its OUTPUTS, never its code) ----
+# REQUIRED: normalized.json per shelf (cheap stage-2 output).  OPTIONAL: CATALOG below.
+CATALOG = os.path.join(INTEL, "products_global.json")          # stage 3.5 deduped catalog — OPTIONAL
+#   (2026-07-22) rival no longer DEPENDS on the catalog: category is resolved from the folder structure
+#   and rival does its own grouping. The catalog is used only for the OPTIONAL stage-3 cross-check and
+#   the production path (inherit the engine's verified grouping). Rival runs on the cheap path without it.
 BRAND_REGISTRY = os.path.join(VEDA, "brand_registry.json")     # shared knowledge, one copy
 
 
@@ -85,11 +89,37 @@ def _cfg(sub):
     return (cfg.get("subcategories") or {}).get(sub, {}), (cfg.get("default") or {})
 
 
+def bands(sub):
+    """Where stage 3.5 (band setter) writes the DATA-DERIVED size + price bands for this shelf."""
+    d = rivals_dir(sub)
+    return os.path.join(d, "bands.json") if d else None
+
+
+def _bands(sub):
+    p = bands(sub)
+    return json.load(open(p)) if p and os.path.exists(p) else {}
+
+
 def size_delta(sub):
-    """Per-subcategory size-band tolerance (garuda-rival-veda/rival_config.json). Each shelf has its
-    own size ladder, so the delta is config-per-shelf, not a hardcoded magic number."""
+    """Per-subcategory size-band tolerance. Precedence: the DATA-DERIVED value from stage 3.5
+    (bands.json) > a hand-set rival_config.json entry > default 0.15. Each shelf has its own size
+    ladder, so the delta is per-shelf and (once the band setter runs) derived from the data itself."""
+    b = _bands(sub)
+    if "size_delta" in b:
+        return b["size_delta"]
     s, d = _cfg(sub)
     return s.get("size_delta", d.get("size_delta", 0.15))
+
+
+def price_ratio(sub):
+    """Max allowed max/min PRICE ratio between two rivals (the tier cutoff — kills the ₹100-vs-₹300
+    cross-tier wrong rival). DATA-DERIVED per shelf by stage 3.5 (bands.json). Default 999 = no price
+    filter until the band setter has run, so existing behaviour is unchanged for un-banded shelves."""
+    b = _bands(sub)
+    if "price_ratio" in b:
+        return b["price_ratio"]
+    s, d = _cfg(sub)
+    return s.get("price_ratio", d.get("price_ratio", 999.0))
 
 
 def trust_clip_form(sub):
@@ -98,6 +128,16 @@ def trust_clip_form(sub):
     CLIP) -> skip CLIP, use text -> Claude vision -> blank instead."""
     s, d = _cfg(sub)
     return s.get("trust_clip_form", d.get("trust_clip_form", True))
+
+
+def form_matters(sub):
+    """Does FORM separate products on this shelf? Default True (ghee jar≠tin, drinks can≠bottle).
+    Set False for shelves where the container form is NOT a competitive distinction (e.g. a shelf where
+    a shopper picks the same product regardless of pack shape) -> the strict form gate is switched OFF
+    for that shelf, so a blank form never HOLDS a product and rivals pair regardless of form. Per-shelf
+    because form-relevance differs by category (Roshan 2026-07-22)."""
+    s, d = _cfg(sub)
+    return s.get("form_matters", d.get("form_matters", True))
 
 
 def forms(sub):
@@ -110,29 +150,38 @@ _CAT_CACHE = {}
 
 
 def _cat_of(sub):
+    """Map a subcategory -> its category. Resolved from the FOLDER structure
+    (garuda-intel/<cat>/<sub>/normalized.json), NOT from products_global.json (2026-07-22, decouple).
+    WHY: rival only needs the CHEAP mapping half (stages 1-2 = extract + normalize+embed). The deduped
+    catalog (products_global.json, stage 3.5) requires the COSTLY AI matching/judge stages — which rival
+    does not need for POC (it does its own grouping). Resolving the category from the folder lets rival
+    run on any shelf that has normalized.json, whether or not the full engine ran. The catalog stays
+    available (CATALOG) for the OPTIONAL stage-3 cross-check and the production path."""
     if not _CAT_CACHE:
-        for p in json.load(open(CATALOG))["products"]:
-            _CAT_CACHE.setdefault(p.get("sub"), p.get("cat"))
+        import glob
+        for nf in glob.glob(os.path.join(INTEL, "*", "*", "normalized.json")):
+            parts = nf.split(os.sep)
+            _CAT_CACHE.setdefault(parts[-2], parts[-3])   # <cat>/<sub>/normalized.json
     return _CAT_CACHE.get(sub)
 
 
 def subcategories():
-    """Every shelf present in the catalog (rival can run on any of them)."""
+    """Every shelf that has normalized.json (rival can run on any of them — cheap path)."""
     if not _CAT_CACHE:
         _cat_of(None)
     return sorted(k for k in _CAT_CACHE if k)
 
 
 def paths_ok(sub):
-    """Used by rival_gate R6: the copied paths must still resolve. If the engine moves its layout,
-    this fails LOUDLY rather than rival silently reading nothing."""
+    """The paths rival needs must resolve — fails LOUDLY rather than silently reading nothing.
+    Only normalized.json is REQUIRED (the cheap stage-2 output); products_global.json is NOT required
+    (rival runs on the cheap path), so it is not checked here."""
     problems = []
-    if not os.path.exists(CATALOG):
-        problems.append(f"catalog missing: {CATALOG}")
     d = subcat_dir(sub)
     if not d or not os.path.isdir(d):
         problems.append(f"subcategory folder missing for {sub!r}")
     n = normalized(sub)
     if not n or not os.path.exists(n):
-        problems.append(f"normalized.json missing for {sub!r}")
+        problems.append(f"normalized.json missing for {sub!r} — run the engine's stages 1-2 "
+                        f"(extract + normalize+embed) for this shelf first")
     return problems

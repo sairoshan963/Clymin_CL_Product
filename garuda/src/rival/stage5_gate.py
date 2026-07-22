@@ -32,7 +32,20 @@ import rival_paths as RP
 
 SUB = os.environ.get("GARUDA_SUBCAT", "soft-drinks")
 outdir = RP.rivals_dir(SUB)
-DELTA = RP.size_delta(SUB)
+DELTA = RP.size_delta(SUB)             # data-derived size band (bands.json)
+PRICE_RATIO = RP.price_ratio(SUB)      # data-derived price tier cutoff (bands.json)
+FORM_MATTERS = RP.form_matters(SUB)    # does form separate products on this shelf? (per-shelf toggle)
+
+
+def _price_tier_ok(a_price, b_price):
+    try:
+        pa, pb = float(a_price or 0), float(b_price or 0)
+    except (TypeError, ValueError):
+        return True
+    if pa <= 0 or pb <= 0:
+        return True
+    return max(pa, pb) / min(pa, pb) <= PRICE_RATIO
+
 
 fails = []
 def check(name, ok, detail=""):
@@ -77,7 +90,8 @@ for p in rj["products"]:
             a = float(p["qty_ml_or_g"] or 0); b = float(o["qty_ml_or_g"] or 0)
             pf = (p["form"] or "").strip(); of = (o["form"] or "").strip()
             if not a or not b or not (1 - DELTA <= b / a <= 1 + DELTA):       why = "size"
-            elif not pf or not of or pf != of:                               why = "form not confirmed same"
+            elif FORM_MATTERS and (not pf or not of or pf != of):            why = "form not confirmed same"
+            elif not _price_tier_ok(p.get("min_price"), o.get("min_price")):  why = "price tier (cross-tier)"
         if why:
             broken.append(f"{p['product_name'][:22]} -> {v['rival_name'][:22]} ({why})")
 check("G2. rules hold (re-derived independently)", not broken,
@@ -121,9 +135,11 @@ def _core(a, b):
     if tier(a["sugar"]) != tier(b["sugar"]): return False
     if a["pack_count"] != b["pack_count"]: return False
     x = float(a["qty_ml_or_g"] or 0); y = float(b["qty_ml_or_g"] or 0)
-    return bool(x) and bool(y) and (1 - DELTA <= y / x <= 1 + DELTA)
+    if not (x and y and (1 - DELTA <= y / x <= 1 + DELTA)): return False
+    return _price_tier_ok(a.get("min_price"), b.get("min_price"))     # same price tier too
+# when form matters, no rival pair may carry a blank form; when it doesn't, blank form is fine
 blank_pairs = sum(1 for p in plist for v in p["rivals"]
-                  if not (p["form"] or "").strip() or not (v["rival_form"] or "").strip())
+                  if not (p["form"] or "").strip() or not (v["rival_form"] or "").strip()) if FORM_MATTERS else 0
 bad_unc = []
 for p in plist:
     if p.get("bucket") != "uncontested":
@@ -137,10 +153,22 @@ check("G7. form confirmed (no blank mixed; uncontested earned)", blank_pairs == 
       f"{blank_pairs} rival pair(s) with a blank form; {len(bad_unc)} over-claimed uncontested: "
       + " | ".join(bad_unc[:3]))
 
+# ---- SURFACE the PRICE BAND (GREEN != CLEAN) ----
+# The price cutoff is a JUDGMENT, and the gate cannot INDEPENDENTLY verify it (G2 reads the SAME
+# bands.json PRICE_RATIO that stage 4 used — GREEN only proves it was applied consistently, not that
+# the value is right). So we do NOT pretend to verify it — we SHOW it for a human/Yash sanity-check,
+# and flag when the cutoff sits in a dense region (many borderline drops = likely too aggressive).
+ct_ratios = [float(v["price_ratio"]) for p in rj["products"] for v in p.get("cross_tier", [])
+             if str(v.get("price_ratio") or "").strip()]
+n_ct = len(ct_ratios)
+border = sum(1 for r in ct_ratios if PRICE_RATIO <= r < PRICE_RATIO * 1.2)
+
 print("=" * 46)
 pairs = sum(p["n_rivals"] for p in rj["products"])
 zero = sum(1 for p in rj["products"] if p["n_rivals"] == 0)
-print(f"   {len(rj['products'])} products · {pairs} rival pairs · {zero} with no rival · delta ±{int(DELTA*100)}%")
+print(f"   {len(rj['products'])} products · {pairs} rival pairs · {zero} with no rival · size ±{int(DELTA*100)}%")
+_flag = f"  ⚠ {border} borderline — cutoff may be too aggressive, review" if n_ct and border > 0.3 * n_ct else ""
+print(f"   PRICE band {PRICE_RATIO:.2f}x (not gate-verified — a judgment) · {n_ct} cross-tier held out{_flag}")
 if fails:
     print(f"❌ RED — do NOT show ({len(fails)} check(s) failed):")
     for f in fails: print("   -", f)
