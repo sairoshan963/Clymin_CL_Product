@@ -22,8 +22,22 @@ since after this file rival crosses the line only via DATA, never via code.
 import json, os
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
-INTEL = os.path.join(ROOT, "garuda-intel")
-VEDA = os.path.join(ROOT, "garuda-veda")
+INTEL = os.path.join(ROOT, "garuda-intel")            # the ENGINE's tree — we only READ from it
+VEDA = os.path.join(ROOT, "garuda-veda")              # SHARED knowledge (brand registry) — read only
+# RIVAL's OWN knowledge (2026-07-21). Type/flavour vocabularies and container-form vocabularies are
+# RIVAL knowledge, not engine knowledge — the engine never reads them. They were sitting in the
+# shared garuda-veda/ folder, which was the wrong house. Rival now owns its code, config, data AND
+# knowledge; garuda-veda keeps only what BOTH engines genuinely share (brand_registry.json).
+RIVAL_VEDA = os.path.join(ROOT, "garuda-rival-veda")
+# RIVAL's OWN output tree (2026-07-21, Roshan). Rival used to write into
+# garuda-intel/<cat>/<sub>/rivals/ — inside the engine's house. That was a leftover from before
+# rival was isolated. Now that rival owns its code and its config, it owns its data too:
+#   * an engine run can never touch or wipe our output
+#   * a future repo split is "move one folder", nothing else
+#   * the two trees can be gitignored differently
+# We still READ garuda-intel (catalog + normalised listings). Reading engine OUTPUT is allowed;
+# writing into the engine's TREE is what this stops.
+RIVAL_INTEL = os.path.join(ROOT, "garuda-rival-intel")
 
 # location stamp — every rival output row carries these (standing rule: tag location on every output)
 PINCODE = "560001"
@@ -50,17 +64,35 @@ def normalized(sub):
 
 
 def rivals_dir(sub):
-    """Where rival writes. Rival owns everything under here and nothing outside it."""
-    d = subcat_dir(sub)
-    p = os.path.join(d, "rivals") if d else None
-    if p:
-        os.makedirs(p, exist_ok=True)
+    """Where rival WRITES: garuda-rival-intel/<cat>/<sub>/. Rival owns everything under here and
+    nothing outside it. Mirrors the engine's cat/sub shape so paths stay predictable."""
+    cat = _cat_of(sub)
+    if not cat:
+        return None
+    p = os.path.join(RIVAL_INTEL, cat, sub)
+    os.makedirs(p, exist_ok=True)
     return p
 
 
 def labels(sub):
     """Our own type/flavour vocabulary for this shelf — rival knowledge, not engine knowledge."""
-    return os.path.join(VEDA, f"product_types_{sub.replace('-', '')}.json")
+    return os.path.join(RIVAL_VEDA, f"product_types_{sub.replace('-', '')}.json")
+
+
+def size_delta(sub):
+    """Per-subcategory size-band tolerance (garuda-rival-veda/rival_config.json). Each shelf has its
+    own size ladder, so the delta is config-per-shelf, not a hardcoded magic number. Falls back to
+    the default if the shelf isn't listed."""
+    cfg_path = os.path.join(RIVAL_VEDA, "rival_config.json")
+    cfg = json.load(open(cfg_path)) if os.path.exists(cfg_path) else {}
+    sub_cfg = (cfg.get("subcategories") or {}).get(sub, {})
+    return sub_cfg.get("size_delta", (cfg.get("default") or {}).get("size_delta", 0.15))
+
+
+def forms(sub):
+    """Which container forms exist on this shelf + the photo phrases that read them.
+    Per-shelf because a bucket that does not exist cannot be wrongly assigned."""
+    return os.path.join(RIVAL_VEDA, f"forms_{sub.replace('-', '')}.json")
 
 
 _CAT_CACHE = {}

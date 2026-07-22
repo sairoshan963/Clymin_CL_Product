@@ -1,0 +1,23 @@
+{
+  "_what": "Container forms that exist on the ENERGY-DRINKS shelf + photo phrases to read them.",
+  "_why": "CLIP must pick one offered bucket. Energy drinks in India are mostly cans, with some PET bottles and a few glucose-powder tins/sachets. Powder mixes (Glucon-D, Dabur, Centrum) are a real form here, unlike soft-drinks. Offering only real forms stops box/bundle shots being forced into a wrong bucket.",
+  "_rule": "One entry per subcategory. List ONLY forms a shopper could actually buy on this shelf.",
+  "subcategory": "energy-drinks",
+  "forms": {
+    "can": [
+      "a photo of an aluminium energy drink can",
+      "a slim metal energy drink can",
+      "a tall metallic beverage can"
+    ],
+    "bottle": [
+      "a photo of a plastic PET energy drink bottle",
+      "a plastic sports drink bottle",
+      "a glass energy drink bottle"
+    ],
+    "powder": [
+      "a photo of a tin or jar of energy drink powder",
+      "a sachet of glucose energy powder",
+      "a container of powdered drink mix"
+    ]
+  }
+}

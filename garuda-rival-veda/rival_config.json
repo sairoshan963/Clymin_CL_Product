@@ -1,0 +1,17 @@
+{
+  "_what": "Per-subcategory RIVAL tunables. The knobs that differ shelf-to-shelf live here, not hardcoded — so each category gets its own value (Roshan's 'each category has its own style').",
+  "_why": "A single delta for every category is a brittle magic number. A soft-drinks size ladder (250/300/750...) is not a cookies ladder. Config per shelf, measured per shelf.",
+
+  "_size_delta": "size-band tolerance: a rival's size must be within ±delta of the product's size. MEASURED on soft-drinks 2026-07-22: 10% and 15% give near-identical results (513 vs 515 pairs) because of natural gaps in the size ladder; 20% is a cliff (+175 pairs, merges genuinely different sizes). Safe anywhere 10-15%.",
+
+  "default": {
+    "size_delta": 0.15
+  },
+
+  "subcategories": {
+    "soft-drinks": {
+      "size_delta": 0.15,
+      "_note": "measured; 15% chosen (upper end of 10-15%, a little tolerance, well below the 20% danger)"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_what": "Which CONTAINER FORMS actually exist on this shelf, and the phrases used to read them from a product photo.",
+  "_why": "CLIP must pick ONE of the buckets it is offered — it has no 'none of these' option. When soft-drinks were offered tetra and pouch, bundle and box photos got forced into those buckets: a 300ml Sprite was labelled 'tetra' and Schweppes 'pouch'. 77 such labels were produced and NONE were validated, because the text answer key only ever states 'can' or 'bottle'. Offering only the forms that genuinely exist on a shelf removes the wrong answer entirely.",
+  "_rule": "One entry per subcategory. List ONLY forms a shopper could actually buy on that shelf. Soft drinks in India are cans and bottles; tetra and pouch belong to juices and dairy drinks.",
+  "_prompts": "Several phrasings per form — CLIP is sensitive to wording, so the best-scoring phrase per form wins rather than betting on one sentence.",
+
+  "subcategory": "soft-drinks",
+  "forms": {
+    "can": [
+      "a photo of an aluminium soft drink can",
+      "a metal beverage can",
+      "a cold drink in a tin can"
+    ],
+    "bottle": [
+      "a photo of a plastic PET soft drink bottle",
+      "a large plastic bottle of soda",
+      "a glass soft drink bottle"
+    ]
+  }
+}

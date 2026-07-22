@@ -1,0 +1,1367 @@
+{
+ "ActivHippy Ginger Lemon Daily Energy Drink Shots": {
+  "type": "energy_shot",
+  "flavour": "ginger lemon",
+  "confidence": "high"
+ },
+ "Adrenaline Rush Energy Drink - Gold 300ml": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Adrenaline Rush Energy Drink - Ultimate Focus": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Adrenaline Rush Energy Drink - Ultimate Focus - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Adrenaline Rush Energy Drink - Ultimate Focus - Pack of 4": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Adrenaline Rush Energy Drink - Ultimate Performance": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Adrenaline Rush Energy Drink - Ultimate Performance - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Adrenaline Rush Energy Drink - Ultimate Performance - Pack of 4": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Aqua Mist Hydrogen Rich Alkaline Water": {
+  "type": "flavoured_water",
+  "flavour": "original",
+  "confidence": "low"
+ },
+ "Arth By Emcure Electrolyte (Lemon Ice Tea)": {
+  "type": "electrolyte_mix",
+  "flavour": "lemon ice tea",
+  "confidence": "high"
+ },
+ "Atmosphere Studio Hydrating Electrolyte Drink (Zero Sugar)": {
+  "type": "electrolyte_mix",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Budweiser Hurricane Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Centrum Recharge Kids Powder Energy Drink Mix": {
+  "type": "multivitamin_mix",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Centrum Recharge Kids Powder Energy Drink Mix - Pack of 3": {
+  "type": "multivitamin_mix",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Centrum Recharge Multivitamin Powder Energy Drink Mix": {
+  "type": "multivitamin_mix",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Centrum Recharge Multivitamin Powder Energy Drink Mix - Pack of 6": {
+  "type": "multivitamin_mix",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Dabur Orange Instant Energy Glucose Drink Mix": {
+  "type": "glucose_powder",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Delulu Activate Classic | Thermogenic Energy Drink Zero Sugar Zero Calorie Refreshing Beverage": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Delulu Manifest Mint Mojito | Adaptogenic Energy Drink Zero Sugar Zero Calorie Carbonated Beverage": {
+  "type": "energy_drink",
+  "flavour": "mint mojito",
+  "confidence": "high"
+ },
+ "Enerzal Energy & Electrolyte Drink": {
+  "type": "sports_electrolyte",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Fast&Up Instant Hydration Electrolyte Drink Mix": {
+  "type": "electrolyte_mix",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Fast&Up Nightout Instant Hangover Solution (Lemon Effervescent Tablets)": {
+  "type": "hangover_solution",
+  "flavour": "lemon",
+  "confidence": "high"
+ },
+ "Fast&Up Nightout Instant Hangover Solution (Lemon)": {
+  "type": "hangover_solution",
+  "flavour": "lemon",
+  "confidence": "high"
+ },
+ "Fast&Up Reload Energy & Electrolyte (Lime Lemon)": {
+  "type": "electrolyte_mix",
+  "flavour": "lime lemon",
+  "confidence": "high"
+ },
+ "Fast&Up Reload Energy & Electrolyte Drink (Blueberry)": {
+  "type": "electrolyte_mix",
+  "flavour": "blueberry",
+  "confidence": "high"
+ },
+ "Fast&Up Reload Energy & Electrolyte Drink (Cola)": {
+  "type": "electrolyte_mix",
+  "flavour": "cola",
+  "confidence": "high"
+ },
+ "Fast&Up Reload Energy & Electrolyte Drink (Orange)": {
+  "type": "electrolyte_mix",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Fast&Up Reload Energy Drink Low Sugar Electrolyte - Lime Lemon Flavour": {
+  "type": "electrolyte_mix",
+  "flavour": "lime lemon",
+  "confidence": "high"
+ },
+ "Fast&Up Reload Energy Drink Low Sugar Electrolyte - Orange Flavour": {
+  "type": "electrolyte_mix",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Fast&Up Reload Energy Sports Drink (Lemon Blast)": {
+  "type": "electrolyte_mix",
+  "flavour": "lemon",
+  "confidence": "high"
+ },
+ "Fast&Up Reload Instant Energy & Electrolyte (Berry)": {
+  "type": "electrolyte_mix",
+  "flavour": "berry",
+  "confidence": "high"
+ },
+ "Fast&Up Reload Mango Crush Sports Drink": {
+  "type": "electrolyte_mix",
+  "flavour": "mango",
+  "confidence": "high"
+ },
+ "Fast&Up Reload Zero Sugar Electrolyte Drink Mix (Orange)": {
+  "type": "electrolyte_mix",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Fast&Up Reload Zero Sugar Energy Sports Drink (Orange)": {
+  "type": "electrolyte_mix",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Fast&Up Vitamin Dryp Zero Sugar Apple Water Energy Drink": {
+  "type": "electrolyte_mix",
+  "flavour": "apple",
+  "confidence": "medium"
+ },
+ "Gatorade - Blue Bolt Flavour 250ml (Packaging May Vary)": {
+  "type": "sports_electrolyte",
+  "flavour": "blue bolt",
+  "confidence": "high"
+ },
+ "Gatorade Blue Bolt Zero Sugar": {
+  "type": "sports_electrolyte",
+  "flavour": "blue bolt",
+  "confidence": "high"
+ },
+ "Gatorade Blue Bolt Zero Sugar Energy Drink": {
+  "type": "sports_electrolyte",
+  "flavour": "blue bolt",
+  "confidence": "high"
+ },
+ "Gatorade Lemon Zero Sugar": {
+  "type": "sports_electrolyte",
+  "flavour": "lemon",
+  "confidence": "high"
+ },
+ "Gatorade Orange Zero Sugar": {
+  "type": "sports_electrolyte",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Gatorade Orange Zero Sugar Energy Drink": {
+  "type": "sports_electrolyte",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Gatorade Orange Zero Sugar Energy Drink | Refreshing & Convenient": {
+  "type": "sports_electrolyte",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Glucon-D Activon Apple Ready to Drink Electrolyte": {
+  "type": "sports_electrolyte",
+  "flavour": "apple",
+  "confidence": "high"
+ },
+ "Glucon-D Activon Orange Ready to Drink Electrolyte": {
+  "type": "sports_electrolyte",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Glucon-D Lime Instant Energy Drink Mix": {
+  "type": "glucose_powder",
+  "flavour": "lime",
+  "confidence": "high"
+ },
+ "Glucon-D Mango Blast Instant Energy Drink Mix": {
+  "type": "glucose_powder",
+  "flavour": "mango",
+  "confidence": "high"
+ },
+ "Glucon-D Mango Punch Energy Drink Mix": {
+  "type": "glucose_powder",
+  "flavour": "mango",
+  "confidence": "high"
+ },
+ "Glucon-D Nimbu Pani Instant Energy Drink Mix": {
+  "type": "glucose_powder",
+  "flavour": "lemon",
+  "confidence": "high"
+ },
+ "Glucon-D Nimbu Pani Instant Energy Drink Mix - Pack of 2": {
+  "type": "glucose_powder",
+  "flavour": "lemon",
+  "confidence": "high"
+ },
+ "Glucon-D Orange Energy Drink Mix": {
+  "type": "glucose_powder",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Glucon-D Orange Energy Drink Mix - Pack of 2": {
+  "type": "glucose_powder",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Glucon-D Original Energy Drink Mix": {
+  "type": "glucose_powder",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Glucon-D Original Energy Drink Mix - Pack of 2": {
+  "type": "glucose_powder",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Glucon-D Recharge Instant Energy Drink Mix": {
+  "type": "glucose_powder",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Glucon-D Regular Instant Energy Drink Mix": {
+  "type": "glucose_powder",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Glucon-D Regular Instant Energy Drink Mix - Pack of 2": {
+  "type": "glucose_powder",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Glucon-D Tangy Orange Instant Energy Drink Mix": {
+  "type": "glucose_powder",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Glucon-D Tangy Orange Instant Energy Drink Mix - Pack of 2": {
+  "type": "glucose_powder",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Glucon-D Tangy Orange Instant Energy Drink Mix Refill": {
+  "type": "glucose_powder",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Glucon-D Tangy Orange Instant Energy Drink Mix Refill - Pack of 2": {
+  "type": "glucose_powder",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Glucose-D Energy Drink Mix": {
+  "type": "glucose_powder",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Glucose-D Energy Drink Mix - Free 50 g": {
+  "type": "glucose_powder",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "HELL ENERGY Drink Lemon Pink Grapefruit": {
+  "type": "energy_drink",
+  "flavour": "grapefruit",
+  "confidence": "high"
+ },
+ "HELL Energy Drink Apple Flavoured Drink | Bold & Enjoyable": {
+  "type": "energy_drink",
+  "flavour": "apple",
+  "confidence": "high"
+ },
+ "HELL Energy Drink | Classic | Canned Beverage": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Headshot Classic Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Hell Energy Apple Energy Drink - 250 ml": {
+  "type": "energy_drink",
+  "flavour": "apple",
+  "confidence": "high"
+ },
+ "Hell Energy Black Cherry Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "cherry",
+  "confidence": "high"
+ },
+ "Hell Energy Classic Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Hell Energy Classic Energy Drink - 250ml": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Hell Energy Classic Zero Sugar Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Hell Energy Lemon Pink Grapefruit Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "grapefruit",
+  "confidence": "high"
+ },
+ "Hell Energy Watermelon Energy Drink - 250ml": {
+  "type": "energy_drink",
+  "flavour": "watermelon",
+  "confidence": "high"
+ },
+ "Hell Energy Zero White Peach Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "peach",
+  "confidence": "high"
+ },
+ "Liquid IV Hydration Multiplier Acai Berry Electrolyte Drink Mix": {
+  "type": "electrolyte_mix",
+  "flavour": "berry",
+  "confidence": "high"
+ },
+ "Liquid IV Hydration Multiplier Brazilian Orange Electrolyte": {
+  "type": "electrolyte_mix",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Liquid IV Hydration Multiplier Electrolyte Drink Mix - Acai Berry": {
+  "type": "electrolyte_mix",
+  "flavour": "berry",
+  "confidence": "high"
+ },
+ "Liquid IV Hydration Multiplier Electrolyte Drink Mix - Brazilian Orange": {
+  "type": "electrolyte_mix",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Liquid IV Hydration Multiplier Electrolyte Drink Mix - Lemon Lime": {
+  "type": "electrolyte_mix",
+  "flavour": "lemon lime",
+  "confidence": "high"
+ },
+ "Liquid IV Hydration Multiplier Lemon Lime Electrolyte Drink Mix": {
+  "type": "electrolyte_mix",
+  "flavour": "lemon lime",
+  "confidence": "high"
+ },
+ "Liquid IV Minis Hydration Multiplier Electrolyte - Lemon Lime": {
+  "type": "electrolyte_mix",
+  "flavour": "lemon lime",
+  "confidence": "high"
+ },
+ "Liquid IV Sugar Free Juicy Peach Electrolyte Drink Mix": {
+  "type": "electrolyte_mix",
+  "flavour": "peach",
+  "confidence": "high"
+ },
+ "Liquid IV Sugar Free Mango Pineapple Electrolyte Drink Mix": {
+  "type": "electrolyte_mix",
+  "flavour": "mango pineapple",
+  "confidence": "high"
+ },
+ "Liquid IV Sugar Free Raspberry Melon Electrolyte Drink Mix": {
+  "type": "electrolyte_mix",
+  "flavour": "raspberry melon",
+  "confidence": "high"
+ },
+ "Monster Aussie Lemonade Style Juiced Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "lemonade",
+  "confidence": "high"
+ },
+ "Monster Bad Apple Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "apple",
+  "confidence": "high"
+ },
+ "Monster Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Monster Energy Drink (Ultra Golden Pineapple)": {
+  "type": "energy_drink",
+  "flavour": "pineapple",
+  "confidence": "high"
+ },
+ "Monster Energy Drink - Pack of 4": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Monster Energy Drink - Pack of 6": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Monster Energy Drink | Ready to Drink Beverage": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Monster Energy Ultra": {
+  "type": "energy_drink",
+  "flavour": "ultra_citrus",
+  "confidence": "high"
+ },
+ "Monster Energy Ultra Zero Sugar": {
+  "type": "energy_drink",
+  "flavour": "ultra_citrus",
+  "confidence": "high"
+ },
+ "Monster Energy Ultra Zero Sugar | Carbonated Caffeinated Beverage": {
+  "type": "energy_drink",
+  "flavour": "ultra_citrus",
+  "confidence": "high"
+ },
+ "Monster Energy Zero Sugar Ultra Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "ultra_citrus",
+  "confidence": "high"
+ },
+ "Monster Full Throttle Energy Drink Zero Sugar": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Monster Juiced Ripper Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "ripper",
+  "confidence": "medium"
+ },
+ "Monster Khaotic Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "khaotic",
+  "confidence": "medium"
+ },
+ "Monster Lemonade-Style Juiced Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "lemonade",
+  "confidence": "high"
+ },
+ "Monster Lewis Hamilton Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Monster Mango Mucho Loco Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "mango",
+  "confidence": "high"
+ },
+ "Monster Nitro Cosmic Peach Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "peach",
+  "confidence": "high"
+ },
+ "Monster Nitro Super Dry Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Monster Orange Dreamsicle Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Monster Pacific Punch Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "pacific punch",
+  "confidence": "medium"
+ },
+ "Monster Pipeline Punch": {
+  "type": "energy_drink",
+  "flavour": "pipeline punch",
+  "confidence": "medium"
+ },
+ "Monster Pipeline Punch Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "pipeline punch",
+  "confidence": "medium"
+ },
+ "Monster Pipeline Punch Energy Drink - 350 ml": {
+  "type": "energy_drink",
+  "flavour": "pipeline punch",
+  "confidence": "medium"
+ },
+ "Monster Pipeline Punch Energy Drink - 350 ml - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "pipeline punch",
+  "confidence": "medium"
+ },
+ "Monster Rio Punch Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "rio punch",
+  "confidence": "medium"
+ },
+ "Monster The Doctor VR46 Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "low"
+ },
+ "Monster Ultra Fiesta Mango Energy Drink (Zero Sugar)": {
+  "type": "energy_drink",
+  "flavour": "mango",
+  "confidence": "high"
+ },
+ "Monster Ultra Peachy Keen Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "peach",
+  "confidence": "high"
+ },
+ "Monster Ultra Strawberry Dreams Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "strawberry",
+  "confidence": "high"
+ },
+ "Monster Ultra Zero Sugar Lando Norris Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "ultra_citrus",
+  "confidence": "medium"
+ },
+ "Monster Zero Sugar Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Monster Zero Sugar Ultra Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "ultra_citrus",
+  "confidence": "high"
+ },
+ "Monster Zero Sugar Ultra Energy Drink - Pack of 4": {
+  "type": "energy_drink",
+  "flavour": "ultra_citrus",
+  "confidence": "high"
+ },
+ "Monster Zero Sugar Ultra Energy Drink - Pack of 6": {
+  "type": "energy_drink",
+  "flavour": "ultra_citrus",
+  "confidence": "high"
+ },
+ "Monster Zero Sugar Ultra Rosa Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "rose",
+  "confidence": "high"
+ },
+ "Monster Zero Sugar Ultra Watermelon Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "watermelon",
+  "confidence": "high"
+ },
+ "Morning Fresh Hangover Solution (Assorted) - Pack of 4": {
+  "type": "hangover_solution",
+  "flavour": "assorted",
+  "confidence": "medium"
+ },
+ "Morning Fresh Hangover Solution (Cola)": {
+  "type": "hangover_solution",
+  "flavour": "cola",
+  "confidence": "high"
+ },
+ "Morning Fresh POP Hangover Solution (Orange)": {
+  "type": "hangover_solution",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Morning Fresh Strawberry Hangover Solution": {
+  "type": "hangover_solution",
+  "flavour": "strawberry",
+  "confidence": "high"
+ },
+ "MuscleBlaze WrathX Zero Sugar Energy Drink Frostbyte": {
+  "type": "energy_drink",
+  "flavour": "frostbyte",
+  "confidence": "high"
+ },
+ "Nighthawk Classic Energy Drink (Tropical)": {
+  "type": "energy_drink",
+  "flavour": "tropical",
+  "confidence": "high"
+ },
+ "Nighthawk-Energy Drink Ultra (Berry Burst)": {
+  "type": "energy_drink",
+  "flavour": "berry burst",
+  "confidence": "high"
+ },
+ "Nooky Muzze Aphrodisiac Mood Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "low"
+ },
+ "O'cean Energy Drink with Green Tea Extract": {
+  "type": "energy_drink",
+  "flavour": "green tea",
+  "confidence": "medium"
+ },
+ "O'cean Flavoured Water (Lively Lychee) - Pack of 2": {
+  "type": "flavoured_water",
+  "flavour": "lychee",
+  "confidence": "high"
+ },
+ "O'cean Flavoured Water (Lively Lychee) - Pack of 4": {
+  "type": "flavoured_water",
+  "flavour": "lychee",
+  "confidence": "high"
+ },
+ "O'cean Fruit Drink Strawberry & Lime Flavoured Water": {
+  "type": "flavoured_water",
+  "flavour": "strawberry & lime",
+  "confidence": "high"
+ },
+ "O'cean Fruit Drink Tropic Pineapple Flavoured Water": {
+  "type": "flavoured_water",
+  "flavour": "pineapple",
+  "confidence": "high"
+ },
+ "O'cean Natural Energy Drink": {
+  "type": "sports_electrolyte",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "O'cean Natural Energy Drink - Pack of 2": {
+  "type": "sports_electrolyte",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "O'cean Peach & Passion Fruit Flavoured Water - Pack of 2": {
+  "type": "flavoured_water",
+  "flavour": "peach & passion fruit",
+  "confidence": "high"
+ },
+ "O'cean Peach & Passion Fruit Flavoured Water - Pack of 4": {
+  "type": "flavoured_water",
+  "flavour": "peach & passion fruit",
+  "confidence": "high"
+ },
+ "O'cean Pink Guava Flavoured Water - Pack of 2": {
+  "type": "flavoured_water",
+  "flavour": "pink guava",
+  "confidence": "high"
+ },
+ "O'cean Pink Guava Flavoured Water - Pack of 4": {
+  "type": "flavoured_water",
+  "flavour": "pink guava",
+  "confidence": "high"
+ },
+ "O'cean Strawberry & Lime Flavoured Water - Pack of 4": {
+  "type": "flavoured_water",
+  "flavour": "strawberry & lime",
+  "confidence": "high"
+ },
+ "O'cean Wellness Flavoured Water (Lemon Cactus)": {
+  "type": "flavoured_water",
+  "flavour": "lemon cactus",
+  "confidence": "high"
+ },
+ "O'cean Wellness Flavoured Water (Strawberry & Rhubarb)": {
+  "type": "flavoured_water",
+  "flavour": "strawberry & rhubarb",
+  "confidence": "high"
+ },
+ "O'cean Zero Edition Mango & Passion Fruit Flavoured Water": {
+  "type": "flavoured_water",
+  "flavour": "mango & passion fruit",
+  "confidence": "high"
+ },
+ "O'cean Zero Edition Mango & Passion Fruit Flavoured Water - Pack of 2": {
+  "type": "flavoured_water",
+  "flavour": "mango & passion fruit",
+  "confidence": "high"
+ },
+ "O'cean Zero Edition Peach & Passion Fruit Flavoured Water": {
+  "type": "flavoured_water",
+  "flavour": "peach & passion fruit",
+  "confidence": "high"
+ },
+ "O'cean Zero Edition Peach & Passion Fruit Flavoured Water - Pack of 2": {
+  "type": "flavoured_water",
+  "flavour": "peach & passion fruit",
+  "confidence": "high"
+ },
+ "Powerade Fruit Punch Energy Drink": {
+  "type": "sports_electrolyte",
+  "flavour": "fruit punch",
+  "confidence": "high"
+ },
+ "Powerade Fruit Punch Pet": {
+  "type": "sports_electrolyte",
+  "flavour": "fruit punch",
+  "confidence": "high"
+ },
+ "Powerade Mountain Berry Blast Hydration Energy Drink ": {
+  "type": "sports_electrolyte",
+  "flavour": "mountain berry blast",
+  "confidence": "high"
+ },
+ "Powerade Mountain Blast Energy Drink": {
+  "type": "sports_electrolyte",
+  "flavour": "mountain blast",
+  "confidence": "high"
+ },
+ "Powerade Mountain Blast Pet": {
+  "type": "sports_electrolyte",
+  "flavour": "mountain blast",
+  "confidence": "high"
+ },
+ "Predator Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Predator Energy Drink Can": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Predator Energy Drink Can | Instant Energy Boost": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Prime Hydration Energy Drink - Strawberry Watermelon": {
+  "type": "sports_electrolyte",
+  "flavour": "strawberry watermelon",
+  "confidence": "high"
+ },
+ "Prime Hydration Ice Pop Flavoured Energy Drink": {
+  "type": "sports_electrolyte",
+  "flavour": "ice pop",
+  "confidence": "high"
+ },
+ "Prime Ice Hydration Energy Drink (Orange)": {
+  "type": "sports_electrolyte",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Prime Red Chill Hydration Energy Drink": {
+  "type": "sports_electrolyte",
+  "flavour": "red chill",
+  "confidence": "high"
+ },
+ "Prime Sournova Hydration Energy Drink": {
+  "type": "sports_electrolyte",
+  "flavour": "sournova",
+  "confidence": "high"
+ },
+ "Prolyte Apple Liquid ORS - Pack of 10": {
+  "type": "ors_rehydration",
+  "flavour": "apple",
+  "confidence": "high"
+ },
+ "Prolyte Apple Liquid ORS - Pack of 3": {
+  "type": "ors_rehydration",
+  "flavour": "apple",
+  "confidence": "high"
+ },
+ "Prolyte Apple Liquid ORS - Pack of 6": {
+  "type": "ors_rehydration",
+  "flavour": "apple",
+  "confidence": "high"
+ },
+ "Prolyte Liquid ORS (Orange) - Pack of 10": {
+  "type": "ors_rehydration",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Prolyte Liquid ORS (Orange) - Pack of 3": {
+  "type": "ors_rehydration",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Prolyte Liquid ORS (Orange) - Pack of 6": {
+  "type": "ors_rehydration",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Prolyte Mixed Fruit ORS - Pack of 10": {
+  "type": "ors_rehydration",
+  "flavour": "mixed fruit",
+  "confidence": "high"
+ },
+ "Prolyte Mixed Fruit ORS - Pack of 3": {
+  "type": "ors_rehydration",
+  "flavour": "mixed fruit",
+  "confidence": "high"
+ },
+ "Prolyte Mixed Fruit ORS - Pack of 6": {
+  "type": "ors_rehydration",
+  "flavour": "mixed fruit",
+  "confidence": "high"
+ },
+ "Prolyte Nimbu Paani ORS - Pack of 10": {
+  "type": "ors_rehydration",
+  "flavour": "nimbu paani",
+  "confidence": "high"
+ },
+ "Prolyte Nimbu Paani ORS - Pack of 3": {
+  "type": "ors_rehydration",
+  "flavour": "nimbu paani",
+  "confidence": "high"
+ },
+ "Prolyte Nimbu Paani ORS - Pack of 6": {
+  "type": "ors_rehydration",
+  "flavour": "nimbu paani",
+  "confidence": "high"
+ },
+ "Prolyte ORS (Orange)": {
+  "type": "ors_rehydration",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Prolyte ORS (Orange) - Pack of 3": {
+  "type": "ors_rehydration",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Prolyte ORS (Orange) - Pack of 6": {
+  "type": "ors_rehydration",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "Prolyte Pineapple ORS": {
+  "type": "ors_rehydration",
+  "flavour": "pineapple",
+  "confidence": "high"
+ },
+ "Raw Pressery Beer Buzz Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "beer",
+  "confidence": "high"
+ },
+ "Raw Pressery Beer Buzz Energy Drink - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "beer",
+  "confidence": "high"
+ },
+ "Raw Pressery Crazy Cola Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "cola",
+  "confidence": "high"
+ },
+ "Raw Pressery Crazy Cola Energy Drink - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "cola",
+  "confidence": "high"
+ },
+ "Raw Pressery Red Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Raw Pressery Red Energy Drink +  Crazy Cola Energy Drink Combo": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "low"
+ },
+ "Raw Pressery Red Energy Drink - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Apple & Muscat Grape Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "apple grape",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (250 ml)": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (250 ml) +  Energy Drink (Sugar Free) - 250 ml Combo": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "low"
+ },
+ "Red Bull Energy Drink (250 ml) - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (250 ml) - Pack of 6": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (355 ml)": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (355 ml) - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (355 ml) - Pack of 4": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (4 x 250 ml)": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (4 x 250 ml) - Pack of 16": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (4 x 250 ml) - Pack of 8": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (6 x 250ml)": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (Blueberry & Blackcurrant)": {
+  "type": "energy_drink",
+  "flavour": "blueberry",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (Sugar Free) - 250 ml": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (Sugar Free) - 250 ml - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (Sugar Free) - 250 ml - Pack of 4": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink (Sugar Free) - 250 ml - Pack of 6": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink - Sugar Free, 250 ml": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink - The Red Edition (250 ml)": {
+  "type": "energy_drink",
+  "flavour": "watermelon",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink - The Red Edition (250 ml) +  Energy Drink - The Yellow Edition (250 ml) Combo": {
+  "type": "energy_drink",
+  "flavour": "watermelon",
+  "confidence": "low"
+ },
+ "Red Bull Energy Drink - The Red Edition (250 ml) - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "watermelon",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink - The Red Edition (250 ml) - Pack of 4": {
+  "type": "energy_drink",
+  "flavour": "watermelon",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink - The Yellow Edition (250 ml)": {
+  "type": "energy_drink",
+  "flavour": "tropical",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink - The Yellow Edition (250 ml) - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "tropical",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink - The Yellow Edition (250 ml) - Pack of 4": {
+  "type": "energy_drink",
+  "flavour": "tropical",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink - Yellow Edition, 250 ml": {
+  "type": "energy_drink",
+  "flavour": "tropical",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink Combo": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "low"
+ },
+ "Red Bull Energy Drink Multipack 250ml": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink | Ready to Drink Beverage": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink | Ready to Drink Beverage | Combo": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "low"
+ },
+ "Red Bull Energy Drink | Sugar Free | Energizing & Fizzy": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink, 250 ml": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink, 250 ml (Pack of 4)": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink, 355 ml": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink, The Pink Edition": {
+  "type": "energy_drink",
+  "flavour": "wildberry",
+  "confidence": "high"
+ },
+ "Red Bull Energy Drink, The Pink Edition 250ml (pack of 4)": {
+  "type": "energy_drink",
+  "flavour": "wildberry",
+  "confidence": "high"
+ },
+ "Red Bull Extra Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Mixed Berry Flavor Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "berry",
+  "confidence": "high"
+ },
+ "Red Bull Original Kratingdaeng Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull Plus Zero Sugar Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Red Bull The Pink Edition Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "wildberry",
+  "confidence": "high"
+ },
+ "Red Bull The Pink Edition Energy Drink - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "wildberry",
+  "confidence": "high"
+ },
+ "Red Bull The Pink Edition Energy Drink - Pack of 4": {
+  "type": "energy_drink",
+  "flavour": "wildberry",
+  "confidence": "high"
+ },
+ "Red Bull The Yellow Edition Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "tropical",
+  "confidence": "high"
+ },
+ "Red Bull The Yellow Edition Energy Drink 250ml": {
+  "type": "energy_drink",
+  "flavour": "tropical",
+  "confidence": "high"
+ },
+ "Red Bull Watermelon Energy Drink | Energizing & Refreshing": {
+  "type": "energy_drink",
+  "flavour": "watermelon",
+  "confidence": "high"
+ },
+ "Red Bull Yellow Edition Energy Drink | Energising & Bold": {
+  "type": "energy_drink",
+  "flavour": "tropical",
+  "confidence": "high"
+ },
+ "Star Imported Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "medium"
+ },
+ "Sting Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Sting Energy Drink 250 ml": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Sting Energy Drink Pack of 8": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Sting Energy Drink | Ready to Drink Beverage": {
+  "type": "energy_drink",
+  "flavour": "original",
+  "confidence": "high"
+ },
+ "Sting Gold Night Fuel Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "gold",
+  "confidence": "high"
+ },
+ "Super Streak Coconut Sparkling Drink": {
+  "type": "energy_drink",
+  "flavour": "coconut",
+  "confidence": "medium"
+ },
+ "Supply6 Electrolyte (Watermelon)": {
+  "type": "electrolyte_mix",
+  "flavour": "watermelon",
+  "confidence": "high"
+ },
+ "Supply6 Salts Electrolyte Mix (Blue Raspberry)": {
+  "type": "electrolyte_mix",
+  "flavour": "blue raspberry",
+  "confidence": "high"
+ },
+ "Supply6 Salts Electrolyte Mix (Lime & Blue Raspberry)": {
+  "type": "electrolyte_mix",
+  "flavour": "lime & blue raspberry",
+  "confidence": "high"
+ },
+ "Supply6 Salts Lime Electrolyte Mix": {
+  "type": "electrolyte_mix",
+  "flavour": "lime",
+  "confidence": "high"
+ },
+ "TWITCH Jamaican Energy Drink (Mixed fruit with Ginger flavoured)": {
+  "type": "energy_drink",
+  "flavour": "mixed fruit ginger",
+  "confidence": "high"
+ },
+ "Tang Instant Drink Mix (Orange Flavour)": {
+  "type": "other",
+  "flavour": "orange",
+  "confidence": "medium"
+ },
+ "Tang Instant Drink Mix (Orange Flavour) - Pack of 2": {
+  "type": "other",
+  "flavour": "orange",
+  "confidence": "medium"
+ },
+ "Tang Instant Drink Mix - Lemon (500 g)": {
+  "type": "other",
+  "flavour": "lemon",
+  "confidence": "medium"
+ },
+ "Tang Instant Drink Mix - Lemon (500 g) - Pack of 2": {
+  "type": "other",
+  "flavour": "lemon",
+  "confidence": "medium"
+ },
+ "Tang Instant Drink Mix - Mango": {
+  "type": "other",
+  "flavour": "mango",
+  "confidence": "medium"
+ },
+ "Tang Instant Drink Mix - Mango - Pack of 2": {
+  "type": "other",
+  "flavour": "mango",
+  "confidence": "medium"
+ },
+ "Tang Instant Drink Mix - Orange Flavour": {
+  "type": "other",
+  "flavour": "orange",
+  "confidence": "medium"
+ },
+ "Tang Instant Drink Mix - Orange Flavour - Pack of 2": {
+  "type": "other",
+  "flavour": "orange",
+  "confidence": "medium"
+ },
+ "The Func. Lab Assorted Electrolyte Hydration Mix (Salty)": {
+  "type": "electrolyte_mix",
+  "flavour": "salty",
+  "confidence": "medium"
+ },
+ "Total Routine Co Lemon Electrolyte Drink": {
+  "type": "electrolyte_mix",
+  "flavour": "lemon",
+  "confidence": "high"
+ },
+ "XTCY Grape Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "grape",
+  "confidence": "high"
+ },
+ "XTCY Grape Energy Drink - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "grape",
+  "confidence": "high"
+ },
+ "XTCY Mango Bango Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "mango",
+  "confidence": "high"
+ },
+ "XTCY Mango Bango Energy Drink - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "mango",
+  "confidence": "high"
+ },
+ "XTCY Mango Bango Energy Drink - Pack of 4": {
+  "type": "energy_drink",
+  "flavour": "mango",
+  "confidence": "high"
+ },
+ "XTCY Orange u a lil qt Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "XTCY Orange u a lil qt Energy Drink - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "XTCY Orange u a lil qt Energy Drink - Pack of 4": {
+  "type": "energy_drink",
+  "flavour": "orange",
+  "confidence": "high"
+ },
+ "XTCY Suck My Lemon Energy Drink": {
+  "type": "energy_drink",
+  "flavour": "lemon",
+  "confidence": "high"
+ },
+ "XTCY Suck My Lemon Energy Drink - Pack of 2": {
+  "type": "energy_drink",
+  "flavour": "lemon",
+  "confidence": "high"
+ },
+ "XTCY Suck My Lemon Energy Drink - Pack of 4": {
+  "type": "energy_drink",
+  "flavour": "lemon",
+  "confidence": "high"
+ },
+ "Zapp Energy Shot - Berry": {
+  "type": "energy_shot",
+  "flavour": "berry",
+  "confidence": "high"
+ },
+ "Zapp Energy Shot – Lime": {
+  "type": "energy_shot",
+  "flavour": "lime",
+  "confidence": "high"
+ },
+ "Zyro by Karan Aujla Zero Sugar Energy Drink - Berry Blast": {
+  "type": "energy_drink",
+  "flavour": "berry blast",
+  "confidence": "high"
+ },
+ "Zyro by Karan Aujla Zero Sugar Energy Drink - Blue Bolt": {
+  "type": "energy_drink",
+  "flavour": "blue bolt",
+  "confidence": "high"
+ },
+ "Zyro by Karan Aujla Zero Sugar Hydration Drink - Green Apple": {
+  "type": "sports_electrolyte",
+  "flavour": "green apple",
+  "confidence": "high"
+ },
+ "Zyro by Karan Aujla Zero Sugar Hydration Drink - Lime & Lemon": {
+  "type": "sports_electrolyte",
+  "flavour": "lime & lemon",
+  "confidence": "high"
+ },
+ "Zyro by Karan Aujla Zero Sugar Hydration Drink - Strawberry & Watermelon": {
+  "type": "sports_electrolyte",
+  "flavour": "strawberry & watermelon",
+  "confidence": "high"
+ },
+ "Zyro by Karan Aujla Zero Sugar Jeera Masala Soda": {
+  "type": "energy_drink",
+  "flavour": "jeera masala",
+  "confidence": "high"
+ },
+ "hydRo 365 Hydration Electrolyte Drink Mix (Orange)": {
+  "type": "electrolyte_mix",
+  "flavour": "orange",
+  "confidence": "high"
+ }
+}

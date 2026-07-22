@@ -1,0 +1,48 @@
+{
+  "_what": "SETTLED rival-segmentation rules — how the SUGAR and FLAVOUR axes group products into competitive segments. Encoded so we NEVER re-spend web tokens re-researching (Roshan 2026-07-22).",
+  "_why": "A rival lives inside a segment. Getting the segment lines right (which products compete) is the whole rival decision. These lines were settled by 6 independent web checks + industry practice; the conclusions and sources are stored here so future runs / new categories reuse them instead of re-searching.",
+
+  "sugar_tiers": {
+    "_rule": "SUGAR TIER IS A HARD PARTITION. A full-sugar drink NEVER rivals a no-sugar drink — different purchase intent (health/diet-driven), and in some markets different sugar-tax bands. Map each product's sugar value to a TIER; rivals must share a tier.",
+    "map": {
+      "regular": "full_sugar",
+      "zero": "no_sugar",
+      "diet": "no_sugar",
+      "light": "no_sugar"
+    },
+    "tiers": {
+      "full_sugar": "regular / classic — has sugar",
+      "no_sugar": "zero-sugar / zero-calorie — includes zero, diet, light",
+      "reduced_sugar": "SOME sugar but less than regular (e.g. 'less sugar', 'Coca-Cola Life'). A THIRD tier IF it appears — keep separate from both. Not present in soft-drinks data as of 2026-07-22."
+    },
+    "notes": [
+      "zero == diet: SETTLED. Both are zero-sugar, zero-calorie; same 'no-sugar cola' shopper consideration set; ~55% of Coke Zero's early volume cannibalised Diet Coke drinkers. They are DIFFERENT PRODUCTS (different flavour base + sweetener: Diet Coke=aspartame, Coke Zero=aspartame+Ace-K) but the SAME competitive segment — so they are sibling RIVALS, never merged into one product.",
+      "'Coca-Cola Light' is literally Diet Coke rebranded for markets where 'diet' isn't the local term -> no_sugar tier.",
+      "'light' CAVEAT: usually means zero-sugar (Coke Light) -> no_sugar. But if a specific product's 'light' means genuinely REDUCED sugar (has some), it belongs in reduced_sugar. In soft-drinks only 1 'light' product exists (negligible), so mapped to no_sugar for POC.",
+      "Industry standard (Coca-Cola investor reporting, Euromonitor 'sugar reduction' lens, market reports) groups diet/zero/light as ONE low/no-sugar segment. We follow it, but KEEP the raw sugar value (zero/diet/light) so we can drill into sub-variants later."
+    ]
+  },
+
+  "flavour": {
+    "_rule": "FLAVOUR IS A HARD PARTITION. diet cola != diet lemon != diet orange. Never pool two flavours just because they share a sugar tier. This is the clearest naive-grouping failure to avoid."
+  },
+
+  "caffeine": {
+    "_rule": "caffeine-free = a SUB-segment, not a tier. Caffeine-Free Diet Coke is still fundamentally a diet cola — a closer neighbour than the sugar tier. Treat as an optional sub-split, not a hard partition (POC: ignore unless a client asks)."
+  },
+
+  "soft_drinks_sugar_distribution_2026_06_29": {"regular": 258, "zero": 124, "diet": 14, "light": 1},
+
+  "_verified": {
+    "date": "2026-07-22",
+    "method": "6 independent web-search agents (sweeteners, taste, shopper consideration set, analyst practice, when-grouping-is-wrong, product-identity)",
+    "conclusion": "For RIVALS: segment line = SUGAR TIER x FLAVOUR (both hard partitions); caffeine-free = sub-segment; keep Diet Coke and Coke Zero as distinct sibling SKUs within one no-sugar segment, never merged.",
+    "sources": [
+      "https://www.healthline.com/nutrition/coke-zero-vs-diet-coke",
+      "https://www.coca-cola.com/gb/en/about-us/faq/what-s-the-difference-between-cocacola-zero-sugar-and-diet-coke",
+      "https://www.euromonitor.com/sugar-reduction-and-soft-drinks-in-2023/report",
+      "https://www.stites.com/resources/trademarkology/coca-cola-light-a-lesson-in-international-branding/",
+      "https://www.marketingweek.com/coca-cola-diet-coke-portfolio/"
+    ]
+  }
+}
