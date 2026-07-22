@@ -13,7 +13,12 @@
   "ghee": {
    "trust_clip_form": false,
    "_form_note": "CLIP is only ~84% on ghee (jar/tin/pouch look alike in a photo); blind re-verify found 4/17 CLIP mislabels. So SKIP CLIP here: form = text -> Claude vision -> blank. Claude vision passed 15/15 controls."
+  },
+  "cooking-oil": {
+   "form_matters": false,
+   "_form_note": "form is a WEAK competitive separator for oil (a 1L sunflower competes bottle-or-pouch) AND stated on only 28/482 listings — so form does NOT gate rivals here; the competitive dimension is VARIETY (sunflower != olive) + size + brand. form_matters=false switches the strict form gate OFF for this shelf."
   }
  },
- "_trust_clip_form": "per-shelf: trust CLIP for form? default true (obvious forms like can/bottle). Set false for form-critical shelves where forms are visually subtle (ghee) -> use Claude vision instead."
+ "_trust_clip_form": "per-shelf: trust CLIP for form? default true (obvious forms like can/bottle). Set false for form-critical shelves where forms are visually subtle (ghee) -> use Claude vision instead.",
+ "_form_matters": "per-shelf: does form separate products? default true. Set false where pack shape is not a competitive distinction (cooking-oil) -> strict form gate OFF, blank form never holds a product."
 }

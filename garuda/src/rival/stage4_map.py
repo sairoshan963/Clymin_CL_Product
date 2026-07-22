@@ -176,7 +176,9 @@ for me in prods:
     #   matched         -> has a CONFIRMED same-form rival
     #   form-unconfirmed -> its own form is blank, OR a same-slot counterpart's form we could not read
     #   uncontested     -> form KNOWN and NOT a single same-slot counterpart exists (a true 'only you')
-    has_unconf = (not (me["form"] or "").strip()) or any(unconfirmed_counterpart(me, o) for o in prods)
+    # a blank/unread form only HOLDS a product when form MATTERS on this shelf; if form is irrelevant
+    # (form_matters=false), a blank form is fine and never holds — the product is matched or uncontested.
+    has_unconf = FORM_MATTERS and ((not (me["form"] or "").strip()) or any(unconfirmed_counterpart(me, o) for o in prods))
     # cross-tier: same product + form, DIFFERENT price tier (the band dropped these — kept VISIBLE)
     ct = sorted((cross_tier_view(me, o) for o in prods if is_cross_tier(me, o)),
                 key=lambda r: (r["rival_min_price"] in ("", None), r["rival_min_price"]))

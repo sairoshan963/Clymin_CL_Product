@@ -1,0 +1,1792 @@
+{
+  "24 Mantra Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "24 Mantra Organic Cold Pressed Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "24 Mantra Organic Expeller Pressed Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "24 Mantra Organic Sunflower Oil, Cold Pressed": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "24 Mantra Organic Unrefined Mustard Oil Sarson Oil Avanune": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "24 Mantra's Sunflower Cold Pressed Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Aadhar Refined Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Aadhyam Gingelly Sesame Oil/Til Oil (Ellu Enne)": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Akshayakalpa Organic Cold Pressed Virgin Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Amrove Cold Pressed Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anjali Gold Yellow Cold Pressed Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Black Mustard Oil (Wood Pressed)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Coconut Oil (Wood Pressed)": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Cold Pressed Black Sesame Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Cold Pressed Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Cold Pressed Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Cold Pressed Groundnut Oil (Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Cold Pressed Groundnut Oil - Pack of 2 (Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Cold Pressed Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Cold Pressed Sunflower Oil - Pack of 2": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Cold Pressed Virgin Coconut Oil (Thengina Enne)": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Extra Virgin Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Extra Virgin Olive Oil (Extra Virgin Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Extra Virgin Olive Oil | PET Bottle | Cold Pressed Extraction": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Groundnut (Peanut) Wood Pressed Oil | Healthy Cooking Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Groundnut Oil (Wood Pressed)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Mustard (Sarson) Wood Cold Pressed Oil | Bottle": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Sunflower Oil (Wood Pressed)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Sunflower Wood Cold Pressed Oil | Healthy Cooking Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Wood Cold Pressed Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Anveshan Yellow Mustard Oil (Wood Pressed)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Aroga Foods Mustard (Sarson) Cold Pressed Oil | Healthy Cooking Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Atharva Wooden Cold Pressed Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Atharva Wooden Cold Pressed Seasame Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Bertolli Dress & Drizz Extra Virgin Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Bertolli Extra Light Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Bertolli Indian Cooking Extra Light Olive Oil (Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Borges Classic Pure Olive Oil (Shuddha Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Borges Cold Pressed Extra Virgin Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Borges Cold Pressed Extra Virgin Olive Oil (Extra Virgin Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Borges Cold Pressed Extra Virgin Olive Oil 250 ml (Extra Virgin Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Borges Cold-Pressed Extra Virgin Olive Oil 1 l (Extra Virgin Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Borges Extra Light Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Borges Extra Light Olive Oil for Indian Cooking (Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Borges Extra Virgin Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Borges Extra Virgin Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Borges Olive Oil for Indian Cooking - 1 L Glass": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Borges Olive Oil for Indian Cooking - 2 L": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Chekko Virgin Wooden Cold Pressed Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Coco Soul Cold Pressed Virgin Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Conscious Food  Cold Pressed Sunflower Oil | Healthy Cooking Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Conscious Food Cold Pressed Sesame Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Conscious Food Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Conscious Food Natural Sesame Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dabur Cold Pressed Groundnut Oil (Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dabur Cold Pressed Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dabur Cold Pressed Mustard Oil (Cold Pressed Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dabur Heart Care Blended Cooking Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Daily Good Refined Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dalda Kachi Ghani Mustard Oil (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Del Monte Extra Light": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Del Monte Extra Light Olive Oil (Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Del Monte Extra Virgin Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Del Monte Extra Virgin Olive Oil (Extra Virgin Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Del Monte Extra Virgin Olive Oil | Cold Pressed | Zero Cholesterol & Trans-Fat | 75% Mufa": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Del Monte Multipurpose Cold Pressed Virgin Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Del Monte Pomace Olive Oil (Pomace Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dhara Filtered Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dhara Filtered Groundnut Oil (0% Trans Fat) (Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dhara Health Refined Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dhara Health Refined Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dhara Kachi Ghani Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dhara Kachi Ghani Mustard Oil (0% Trans Fat) (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dhara Life Refined Rice Bran Oil (Akki Enne)": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dhara Refined Rice Bran Oil": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dhara Refined Sunflower Oil | Pouch": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "DiSano Extra Virgin Olive Oil , Cold Pressed, First Extraction, Ideal for Sauteing, Grilling & Dressing": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Disano Extra Light Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Disano Extra Virgin Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Emami Healthy & Tasty 100% Physically Refined Rice Bran Oil": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Emami Healthy & Tasty Kachchi Ghani Strong Mustard Oil (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Emami Healthy & Tasty Kachi Ghani Mustard Oil (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Emami Healthy & Tasty Refined Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Emami Healthy & Tasty Super Strong Kachchi Ghani Mustard Oil (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Emami Regular Kachchi Ghani Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Emami Strong Kachchi Ghani Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Emami Healthy & Tasty Kachchi Ghani Mustard Oil Regular": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Emami Healthy & Tasty Kachchi Ghani Mustard Oil Strong": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Emami Healthy & Tasty Physically Refined Rice Bran Oil": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Emami Healthy & Tasty Ultra Lite Refined Soyabean Oil": {
+    "type": "soybean_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Energy Max Rice Bran Oil": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Figaro Extra Light Olive Oil (Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Figaro Extra Virgin Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Figaro Extra Virgin Olive Oil (Extra Virgin Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Figaro Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Figaro Pure Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Figaro Pure Olive Oil (Shuddha Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fiona Refined Sunflower Oil (Pouch)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fiona Refined Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Filtered Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Filtered Groundnut Oil (Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Health Rice Bran Refined Oil Pouch": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Health Rice Bran Refined Oil Pouch & Fortune Rozana Super 1 Kg": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Fortune Kachi Ghani Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Kachi Ghani Mustard Oil | Bottle": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Kachi Ghani Pure Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Pehli Dhar Kachi Ghani Cold Pressed Mustard Oil (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Premio Cold Pressed Mustard Oil  pet": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Premio Pomace Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Premium Kachi Ghani Pure Mustard Oil (910 g) (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Premium Kachi Ghani Pure Mustard Oil (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune REF Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Refined Soybean Oil": {
+    "type": "soybean_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Refined Sunflower Oil | Pouch": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Rice Bran 1L & Mustard Oil 1L Pet": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "low"
+  },
+  "Fortune Rice Bran 870g & Mustard Oil 1L Pouch": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "low"
+  },
+  "Fortune Rice Bran Health Oil": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Rice Bran Oil (Akki Enne)": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Soya Health Refined Soybean Oil": {
+    "type": "soybean_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Soya Health Refined Soybean Oil & Fortune Besan Flour & Aashirvaad Iodised Salt": {
+    "type": "soybean_oil",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Fortune Sun Lite Refined sunflower oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Sunlight Refined Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Sunlite Refined Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Sunlite Refined Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Xpert Active Rice Bran & Soyabean Blended Cooking Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Xpert Pro Immunity Blended Cooking Oil (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Xpert Pro Immunity Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Fortune Xpert Pro Immunity Oil Blend of Rice Bran & Sunflower Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Xpert Pro Sugar Conscious Blended Cooking Oil (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Xpert Pro Sugar Conscious Edible Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Fortune Xpert Total Balance Blended Cooking Oil (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Fortune Xpert Total Balance Oil Blend Of Rice Bran Soyabean & Flaxseed Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Freedom Kachi Ghani Mustard Oil (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Freedom Refined Rice Bran Oil (Akki Enne)": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Freedom Refined Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Freedom Refined Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Freedom Refined Sunflower Oil 2 l (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Freedom Refined Sunflower Oil Bottle": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Freedom Rice Bran Oil Physically Refined": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "GEM'S GOLD Cold Pressed Groundnut oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "GEMINI SMART HEALTH RICE BRAN OIL": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gemini Pureit Refind Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gemini Pureit Refined Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gemini Refined Soyabean Oil (Soyabean Enne)": {
+    "type": "soybean_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gemini Soyabean Pouch": {
+    "type": "soybean_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gold Winner Gingelly Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gold Winner Refined Groundnut Oil (Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gold Winner Refined Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gold Winner Refined Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gold Winner Refined Sunflower Oil - Jar": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gold Winner Refined Sunflower Oil - Pouch": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gold Winner Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gold Winner Sunflower Refined Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gold Winner Vita D3+ Refined Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gramiyaa Cold Pressed Virgin Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gramiyaa Extra Virgin Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gramiyaa Olive Oil - Extra Virgin | First Cold Pressed": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gramiyaa Wood Cold Pressed Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gramiyaa Wood Cold Pressed Coconut Oil - ltr (Thengina Enne)": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gramiyaa Wood Cold Pressed Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gramiyaa Wood Cold Pressed Sesame Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gramiyaa Wood Cold Pressed Sesame Oil (Thampina Ellu Enne)": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gramiyaa Wood Cold Pressed Sesame Oil - Pack of 2 (Thampina Ellu Enne)": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gulab Cold Pressed Virgin Coconut Oil (Thengina Enne)": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gulab Filtered Groundnut Oil (Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gulab Kachi Ghani Cold Pressed Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gulab Premium Cold Pressed Groundnut Oil (Cold Pressed Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Gulab Premium Cold Pressed Mustard Oil (Cold Pressed Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "HARI:BOL Cold Pressed Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Hayyan Extra Virgin Cold Pressed Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Hayyan Unrefined Cold Pressed Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Hesthetic Cold Pressed Black Seed Oil (Kalonji)": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "INDICWISDOM Cold Pressed Mustard Oil , Pure & Unrefined Sarson Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "INDICWISDOM Wood Cold Pressed Groundnut Oil (Extracted on Wooden Churner)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "INDICWISDOM Wood Cold Pressed White Sesame Oil (Extracted on Wooden Churner)": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Idhayam Gingelly Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Idhayam Gingelly Oil | Pouch": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Idhayam Sesame Oil /Gingelly Oil (Ellu Enne)": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "India Gate Uplife Go Less Gut Pro Blended Cooking Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "India Gate Uplife Go Less Weight Watchers Blended Cooking Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "India Gate Uplife Lite -Weight Management Blended Cooking Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Indic Wisdom Cold Pressed Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Indic Wisdom Groundnut (Peanut) Wood Cold Pressed - Extracted on Wooden Churner": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Indic Wisdom Groundnut (Peanut) Wood Cold Pressed Oil | Extracted on Wooden Churner": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Indic Wisdom Wood Cold Pressed Sesame Oil /Til Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Indic Wisdom Wood Cold Pressed Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Indic Wisdom Wood Cold Pressed Virgin Coconut Oil (Thengina Enne)": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivika Cold Pressed Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivika Natural Sesame (Til-Gingelly) Cold Pressed Oil | Healthy Cooking Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Cold Press Kachi Ghani Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Cold Pressed Canola Oil (Canola Enne)": {
+    "type": "canola_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Cold Pressed Chemical Free Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Cold Pressed Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Cold Pressed oil Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Extra Light Daily Cooking Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Extra Light Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Extra Light Olive Oil (Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Extra Virgin Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo First Pressed Sesame Oil | Gingelly Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo First Pressed Yellow Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Gold Refined Oil - Blend of Rice Bran oil & Sunflower oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Pomace Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Pomace Olive Oil (Pomace Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo SO OLive Oil 1L": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Jivo Sunflower Cold Pressed Oil | Healthy Cooking Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "KARIKKU Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "KLF Coconad 100 % Edible Coconut Oil (Thengina Enne)": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "KLF Coconad 100% Pure Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "KLF Coconad Coconut Oil (Thengina Enne)": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "KLF Nirmal 100% Pure Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "KLF Nirmal Cold Pressed Virgin Coconut Oil (Thampina Thengina Enne)": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "KLF Tilnad Gingelly/ Sesame Oil (Ellu Enne)": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Kapiva Kerala Cold Pressed Virgin Coconut Oil (Thengina Enne)": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Karikku Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Karikku Natural Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Karikku Pure Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Kazima Extra Virgin Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Klf Nirmal Virgin Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Leonardo Pomace Olive Oil (Pomace Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "MR.GOLD Refined Sunflower": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Max Care Cold Pressed Virgin Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Mr.Gold Refined Rice Bran Oil Pouch": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Mr.Gold Refined Sunflower Pouch": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "MustaPure Cold Pressed Sesame - Gingelly Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "MustaPure Cold Pressed Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "NATUREWAY Agmark Wood Cold Pressed Unrefined Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "NATUREWAY Agmark Wood Cold Pressed Unrefined Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Native Origin Cold Pressed Virgin Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Natural 9 Refined Rice Bran Oil": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Natural 9 Refined Sunflower & Rice Bran Blended Cooking Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Nature Fresh Acti Lite Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Natureland Organics Cold Pressed Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Natureland Organics Cold Pressed Organic Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Natureland Organics Organic Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Natureland Organics Organic Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Natureland Organics Sunflower Cold Pressed Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Natureland Organics Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Neateveryday Cold Pressed Sesame Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Neateveryday Extra Cold Pressed Virgin Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Nutndiet Cold Pressed Virgin Coconut Oil (Kobbari Enne)": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Oleev Active - Goodness Of Olive Oil Jar": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Oleev Active Cooking Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Oleev Active Olive & Rice Bran Multi-Source Blended Cooking Oil (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Oleev Extra Light Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Oleev Kitchen Pomace Olive Oil (Pomace Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Oleev Olivana Natural Olive Oil (Bottle)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Oleev Pomace Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Oleev Smart Multi-Source Blended Cooking Oil (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Oleev Smart Vitafit Edibale Vegetable Oil": {
+    "type": "vegetable_oil",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Organic - Organic Extra Virgin Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Organic India Cold Pressed Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Organic Tattva Organic Cold Pressed Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Organic Tattva Sunflower Cold Pressed Oil | Healthy Cooking Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Pansari Kacchi Ghani Mustard Oil (Sarso Ka Tel)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Pansari Kacchi Ghani Mustard Oil (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Patanjali Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Patanjali Fortified Rice Bran Oil (Akki Enne)": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Patanjali Fortified Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Patanjali Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Patanjali Kachi Ghani Pure Mustard Oil (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Patanjali Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Patanjali Mustard Oil (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Patanjali Rice Bran Oil": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Patanjali Virgin Sesame Oil (Gingelly/Til Oil) (Ellu Enne)": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Phalada Pure & Sure Organic Cold Pressed Castor Oil": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Praakritik Organic Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Pro Nature Organic Sesame Oil Black": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Pro Nature Virgin Organic Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Purenut Filtered Groundnut Oil (Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Raag Gold Palmolein Oil (Palmolein Enne)": {
+    "type": "palm_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Raag Gold Refined Palmolein Oil": {
+    "type": "palm_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Rice Bran Oil 3Ltr Jar & Besan 500g": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Rice Bran Oil 3Ltr Jar & Maida 500g": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Ruchi Gold Refined Palmolein Oil (Palmolein Enne)": {
+    "type": "palm_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Safal Filtered Groundnut Oil (Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Safal Refined Groundnut Oil (Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Safal Refined Rice Bran Oil (Akki Enne)": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Active Refined Cooking Oil Blend Of Rice Bran & Soyabean Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Active Rice Bran & Soyabean Blended Cooking Oil (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Active Rice Bran & Soyabean Blended Cooking Oil - Pack of 2 (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Active Rice Bran & Soyabean Cooking Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Cold Pressed Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Cold Pressed Groundnut & Blended Cooking Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Saffola Cold Pressed Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Cold Pressed Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Cold Pressed Mustard Oil | 100% Cold Pressed Mustard Seed Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Cold Pressed Mustard Oil | Cold Pressed Mustard Seed Oil | Helps Manage Cholesterol Combo": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Cold Pressed Sesame Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Gold Pro Healthy Lifestyle Edible Oil Jar": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Saffola Gold Refined Cooking Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Saffola Gold Refined Cooking Oil Blend Of Rice Bran & Sunflower Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Gold Sunflower & Rice Bran Refined Blended Cooking Oil (1 ltr) (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Gold Sunflower & Rice Bran Refined Blended Cooking Oil (1 ltr) - Pack of 2 (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Gold Sunflower & Rice Bran Refined Blended Cooking Oil (1 ltr) - Pack of 3 (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Gold Sunflower & Rice Bran Refined Blended Cooking Oil (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Mustard (Sarson) Seed Cold Pressed Oil | Helps Manage Cholesterol": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Sunflower and Rice Bran Blended Cooking Oil - Free 1 l Pouch (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Tasty + Refined Rice bran & Corn Blended Cooking Oil (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Tasty Refined Cooking Oil Blend Of Corn & Rice Bran Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Total Heart Pro Rice Bran & Sunflower Blended Cooking Oil (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Total Refined Cooking Oil Blend Of Rice Bran & Safflower Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sooprlife Refined Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sundrop Heart Blended Cooking Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sundrop Heart Blended Cooking Oil (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sundrop Heart Blended Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sundrop Heart Rice Bran & Sunflower Blended Cooking Oil (1 ltr) (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sundrop Heart+ Rice Bran & Corn Refined Cooking Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sundrop Lite Blended Cooking Oil": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sundrop Lite Blended Cooking Oil (Aduge Enne)": {
+    "type": "blended_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sundrop Refined Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sundrop Super Lite Advanced | Sunflower Oil | Bottle": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sundrop Superlite Advanced Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sundrop Superlite Advanced Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sundrop Superlite Advanced Sunflower Oil Saver Pack": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Groundnut Oil (Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Health Rice Bran Oil (Akki Enne)": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Kachi Ghani Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Kachi Ghani Mustard Oil (Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Physically Refined Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Refined Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Refined Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Refined Sunflower Oil - Pouch": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Rice Bran Health Oil | Pouch": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Rice Bran Oil": {
+    "type": "rice_bran_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Sunflower Cooking Oil Hdpe Can": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Sunflower Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sunpure Sunflower Oil (Suryakanthi Enne)": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Supreme Harvest Kachi Ghani Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Suvisudh Cold Pressed Yellow Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better 100% Pure Cold Pressed Groundnut Oil / Peanut Oil (Cold Pressed Kadale Enne)": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better 100% Pure Cold Pressed Mustard Oil /Sarso Oil (Cold Pressed Sasive Enne)": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better 100% Pure Cold Pressed Virgin Coconut Oil (Thampina Thengina Enne)": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Cold Pressed Avocado Oil": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Tata Simply Better Cold Pressed Groundnut Oil / Peanut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Cold Pressed Groundnut Oil, Pure and Unrefined": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Cold Pressed Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Cold Pressed Mustard Oil, Pure and Unrefined": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Cold Pressed Sesame Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Cold Pressed Sesame Oil, Pure and Unrefined": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Cold Pressed Sunflower Oil, Pure and Unrefined": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Cold Pressed Virgin Coconut Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Extra Virgin Olive Oil": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Extra Virgin Olive Oil (Extra Virgin Olive Enne)": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Extra Virgin Olive Oil, Pure and Unrefined": {
+    "type": "olive_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Groundnut (Peanut) Cold Pressed Oil | Pure & Unrefined Healthy Cooking Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Mustard (Sarson) Cold Pressed Oil | Unrefined & Healthy Cooking Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Sesame-Gingelly (Til) Cold Pressed Oil | Pure & Unrefined Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Sunflower Cold Pressed Oil | Healthy Cooking Oil": {
+    "type": "sunflower_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Virgin Coconut Cold Pressed Oil | Pure & Unrefined Oil": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Simply Better Virgin Coconut Cold Pressed Oil, Pure and Unrefined": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Two Brothers Black Cold Pressed Mustard Oil": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Two Brothers Organic Farms Wood Pressed Mustard Single-Filtered Oil Kachi Ghani": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Two Brothers Woodpressed Single-Filtered Groundnut Oil": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "VVD Piriyam Gingelly Oil": {
+    "type": "sesame_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "nutndiet Premium Edible Coconut Oil For Cooking, Pouch": {
+    "type": "coconut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "organic tattva Mustard Oil Bottle": {
+    "type": "mustard_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "organic tattva Peanut Oil Bottle": {
+    "type": "groundnut_oil",
+    "flavour": "plain",
+    "confidence": "high"
+  }
+}

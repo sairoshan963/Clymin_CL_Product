@@ -38,26 +38,50 @@ It is independent of the mapping engine (reads its OUTPUTS, never its code; writ
   (`garuda-rival-intel/rival_catalog.json` — assign-once, reuse-forever, globally unique)
 - The engine's `cly_id` is NOT used (its label collides); rival uses its OWN grouping.
 
-## Onboarding a NEW subcategory = CONFIG + run
+## Onboarding a NEW subcategory = CONFIG + run (the repeatable recipe)
 
-Only TWO config files per shelf; then the 5 stages run unchanged:
+The engine code never changes — a new shelf is CONFIG + run. Size/price bands are now DATA-DERIVED
+(stage 3.5), so there are no numbers to hand-tune. The repeatable recipe (as used to onboard cooking-oil):
 
-1. `garuda-rival-veda/product_types_<sub>.json` — type + flavour labels (AI-built once, cached)
-2. `garuda-rival-veda/forms_<sub>.json` — **EVERY** container form that exists on THIS shelf + photo
-   phrases. List them ALL — a form you forget (e.g. carton on ghee) leaves those products BLANK, and
-   a blank form is held out of rivals. When unsure, scan the names/photos for container words first.
-3. (optional) a `rival_config.json` entry: non-default size delta, and `trust_clip_form: false` for
-   FORM-CRITICAL shelves (forms look alike in a photo — ghee jar/tin/pouch/carton) → text→vision→blank.
-
-Then:
+**1. Extract + read the shelf.**
 ```bash
 GARUDA_SUBCAT=<sub> python3 garuda/src/rival/stage1_extract.py
-GARUDA_SUBCAT=<sub> python3 garuda/src/rival/stage2_enrich.py     # form: run stage2_vision prep→agents→ingest for the CLIP-blanks
+```
+Scan `rival_clean.csv` for the TYPE signals (what varieties/kinds) and FORM signals (what containers,
+and how OFTEN form is even stated) in the names. This decides the two config files + the toggles.
+
+**2. `garuda-rival-veda/forms_<sub>.json`** — EVERY container form on this shelf + photo phrases. List
+them ALL (a forgotten form = silent blanks). If form is rarely stated OR pack shape is not a
+competitive distinction, you'll turn form off in step 4 (it's captured for display, not gated).
+
+**3. `garuda-rival-veda/rival_config.json`** entry (only the toggles that differ from default):
+   - `form_matters: false` — if pack shape does NOT separate products on this shelf (e.g. cooking-oil:
+     a 1L sunflower competes bottle-or-pouch; the variety + size decide). Switches the strict form gate OFF.
+   - `trust_clip_form: false` — for FORM-CRITICAL shelves where forms look alike in a photo (ghee).
+   - (size_delta / price_ratio are auto-derived by stage 3.5 — leave them unless overriding.)
+
+**4. Label the types (AI pass, once).** Run stage 2; it flags the distinct unlabelled names to
+`_stage2_unlabelled.txt`. Spawn ONE labelling agent over that list → write
+`garuda-rival-veda/product_types_<sub>.json` (`{name: {type, flavour, confidence}}`), with type from a
+CONTROLLED vocabulary for the shelf (never invented). Cached forever — day-1 learn / day-100 lookup.
+```bash
+GARUDA_SUBCAT=<sub> python3 garuda/src/rival/stage2_enrich.py     # 1st run: flags unlabelled
+#   -> spawn the labelling agent -> product_types_<sub>.json
+#   (form: if CLIP is weak on this shelf, run stage2_vision prep→agents→ingest for the blanks)
+```
+
+**5. Run the rest to GREEN.**
+```bash
+GARUDA_SUBCAT=<sub> python3 garuda/src/rival/stage2_enrich.py        # 2nd run: labels applied
 GARUDA_SUBCAT=<sub> python3 garuda/src/rival/stage3_group.py
+GARUDA_SUBCAT=<sub> python3 garuda/src/rival/stage3_5_bandsetter.py  # derives size + price bands
 GARUDA_SUBCAT=<sub> python3 garuda/src/rival/stage4_map.py
-GARUDA_SUBCAT=<sub> python3 garuda/src/rival/stage5_gate.py       # must be GREEN
+GARUDA_SUBCAT=<sub> python3 garuda/src/rival/stage5_gate.py          # must be GREEN
 GARUDA_SUBCAT=<sub> python3 garuda/src/rival/stage5_review.py
 ```
+
+**Per-shelf human work = ~2 decisions (form_matters? trust_clip?) + 1 labelling-agent pass.** Everything
+else (bands, grouping, pairing, gate) is automatic. That is what makes bulk onboarding tractable.
 
 ## What is AI vs rules
 

@@ -141,14 +141,15 @@ def _core(a, b):
 blank_pairs = sum(1 for p in plist for v in p["rivals"]
                   if not (p["form"] or "").strip() or not (v["rival_form"] or "").strip()) if FORM_MATTERS else 0
 bad_unc = []
-for p in plist:
-    if p.get("bucket") != "uncontested":
-        continue
-    if not (p["form"] or "").strip():
-        bad_unc.append(f"{p['product_name'][:24]} (own form blank)")
-        continue
-    if any(_core(p, o) and not (o["form"] or "").strip() for o in plist):
-        bad_unc.append(f"{p['product_name'][:24]} (blank-form counterpart)")
+if FORM_MATTERS:   # a blank form only compromises 'uncontested' when form is a competitive distinction
+    for p in plist:
+        if p.get("bucket") != "uncontested":
+            continue
+        if not (p["form"] or "").strip():
+            bad_unc.append(f"{p['product_name'][:24]} (own form blank)")
+            continue
+        if any(_core(p, o) and not (o["form"] or "").strip() for o in plist):
+            bad_unc.append(f"{p['product_name'][:24]} (blank-form counterpart)")
 check("G7. form confirmed (no blank mixed; uncontested earned)", blank_pairs == 0 and not bad_unc,
       f"{blank_pairs} rival pair(s) with a blank form; {len(bad_unc)} over-claimed uncontested: "
       + " | ".join(bad_unc[:3]))
