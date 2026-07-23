@@ -101,6 +101,14 @@ note("OK", "'only you' (uncontested) is a claim — review the count",
      f"{n_unc} products claimed uncontested ({round(100*n_unc/len(prods))}% of shelf)",
      "if this % looks high, spot-check a few — an 'only you' shown to a client must be true" if n_unc > 0.5 * len(prods) else "")
 
+# --- E2. NO FALSE 'only you' — reconcile uncontested against cross-tier (encoded from a review-agent
+#         catch 2026-07-23: Leonardo Pomace was 'uncontested' yet was Del Monte's cross-tier peer).
+ct_peer_ids = {v["rival_id"] for p in prods for v in p.get("cross_tier", [])}
+false_singles = [p["product_name"] for p in prods if p.get("bucket") == "uncontested" and p["cly_riv_id"] in ct_peer_ids]
+note("OK" if not false_singles else "HIGH", "no false 'only you' (uncontested reconciled vs cross-tier)",
+     f"{len(false_singles)} products claimed uncontested yet appear as someone's cross-tier peer (must be 0)",
+     "" if not false_singles else "a product can't be 'only you' AND a cross-tier rival at once — e.g. " + ", ".join(false_singles[:3]))
+
 # --- F. LABEL confidence (GREEN != CLEAN — labels are AI, not verified) ---
 conf = collections.Counter((r.get("label_confidence") or "?") for r in enr)
 low = conf.get("low", 0) + conf.get("medium", 0)

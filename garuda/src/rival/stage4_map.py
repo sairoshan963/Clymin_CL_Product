@@ -186,6 +186,8 @@ for me in prods:
         bucket = "matched"
     elif has_unconf:
         bucket = "form-unconfirmed"
+    elif ct:
+        bucket = "cross-tier-only"     # has a DIFFERENT-tier peer → NOT 'only you' (single must be earned)
     else:
         bucket = "uncontested"
     results.append({
