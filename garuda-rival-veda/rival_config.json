@@ -1,7 +1,7 @@
 {
- "_what": "Per-subcategory RIVAL tunables. The knobs that differ shelf-to-shelf live here, not hardcoded — so each category gets its own value (Roshan's 'each category has its own style').",
+ "_what": "Per-subcategory RIVAL tunables. The knobs that differ shelf-to-shelf live here, not hardcoded \u2014 so each category gets its own value (Roshan's 'each category has its own style').",
  "_why": "A single delta for every category is a brittle magic number. A soft-drinks size ladder (250/300/750...) is not a cookies ladder. Config per shelf, measured per shelf.",
- "_size_delta": "size-band tolerance: a rival's size must be within ±delta of the product's size. MEASURED on soft-drinks 2026-07-22: 10% and 15% give near-identical results (513 vs 515 pairs) because of natural gaps in the size ladder; 20% is a cliff (+175 pairs, merges genuinely different sizes). Safe anywhere 10-15%.",
+ "_size_delta": "size-band tolerance: a rival's size must be within \u00b1delta of the product's size. MEASURED on soft-drinks 2026-07-22: 10% and 15% give near-identical results (513 vs 515 pairs) because of natural gaps in the size ladder; 20% is a cliff (+175 pairs, merges genuinely different sizes). Safe anywhere 10-15%.",
  "default": {
   "size_delta": 0.15
  },
@@ -15,7 +15,7 @@
    "_form_note": "CLIP is only ~84% on ghee (jar/tin/pouch look alike in a photo); blind re-verify found 4/17 CLIP mislabels. So SKIP CLIP here: form = text -> Claude vision -> blank. Claude vision passed 15/15 controls."
   },
   "cooking-oil": {
-   "_form_note": "FORM DOES MATTER here (corrected 2026-07-23, Roshan): a bottle and a pouch of the same oil are different SKUs at different prices — same as ghee jar/tin/pouch. Do NOT turn form off just because it's mostly blank in text; RESOLVE it instead. CLIP is 96% reliable on oil forms (bottle/pouch/tin look distinct), so trust_clip_form stays default true and we run vision on the CLIP-blanks. form_matters stays default TRUE (strict gate)."
+   "_form_note": "FORM DOES MATTER here (corrected 2026-07-23, Roshan): a bottle and a pouch of the same oil are different SKUs at different prices \u2014 same as ghee jar/tin/pouch. Do NOT turn form off just because it's mostly blank in text; RESOLVE it instead. CLIP is 96% reliable on oil forms (bottle/pouch/tin look distinct), so trust_clip_form stays default true and we run vision on the CLIP-blanks. form_matters stays default TRUE (strict gate)."
   }
  },
  "_trust_clip_form": "per-shelf: trust CLIP for form? default true (obvious forms like can/bottle). Set false for form-critical shelves where forms are visually subtle (ghee) -> use Claude vision instead.",
