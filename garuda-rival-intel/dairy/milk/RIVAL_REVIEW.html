@@ -57,7 +57,7 @@ main{padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fill,minma
     <select id="fm"><option value="">all formats</option><option value="bottle">bottle (3)</option><option value="pouch">pouch (42)</option><option value="tetra">tetra (43)</option></select>
     <select id="pk"><option value="">all packs</option><option value="single">single (60)</option><option value="2-pack">2-pack (10)</option><option value="3-pack">3-pack (3)</option><option value="4-pack">4-pack (10)</option><option value="5-pack">5-pack (2)</option><option value="12-pack">12-pack (3)</option></select>
     <select id="rc"><option value="">any rival count</option><option value="1">has rivals</option><option value="0">no rivals</option></select>
-    <select id="st"><option value="">all statuses</option><option value="matched">has rivals</option><option value="uncontested">only you (uncontested)</option><option value="held">form unconfirmed (held)</option><option value="crosstier">has different price tier</option></select>
+    <select id="st"><option value="">all statuses</option><option value="matched">has rivals</option><option value="uncontested">no rival found (provisional)</option><option value="held">form unconfirmed (held)</option><option value="crosstier">has different price tier</option></select>
     <span class="rng">rivals ≥ <b id="rval">0</b> <input type="range" id="rbar" min="0" max="6" value="0" step="1"></span>
     <select id="sc"><option value="">siblings + outside</option><option value="out">has an OUTSIDE rival</option><option value="sib">siblings only</option></select>
     <select id="ap"><option value="">any platform</option><option>blinkit</option><option>instamart</option><option>zepto</option></select>
@@ -92,7 +92,7 @@ function card(r){
       </div></div>`).join('')
     : (r.bk==='form-unconfirmed'
         ? `<div class="none held">⚠ Form not confirmed — HELD. We could not read this pack's form (jar / tin / pouch / carton) from its name or photo, so we will NOT guess a rival. Shown separately until the form is confirmed — never mixed, never claimed "only you".</div>`
-        : `<div class="none">No rival — nobody competes with this product on this shelf.</div>`);
+        : `<div class="none held">⚠ No rival found — but NOT yet verified as "only you". Two normalizations are still being finalized — multipack pricing (per-pack vs per-unit) and this shelf's form rule — and either can hide a real competitor. Treat as provisional, not a confirmed unique position.</div>`);
   const ct = r.ct && r.ct.length ? `<div class="lbl ctlbl">⚖ ${r.nct} in a DIFFERENT price tier (not a direct rival — kept visible)</div>` + r.ct.map(v=>`
     <div class="rv ctrow">${img(v.img)}
       <div style="min-width:0;flex:1">
@@ -154,7 +154,7 @@ function render(){
   const held=vis.filter(r=>r.bk==='form-unconfirmed').length;
   const ctp=vis.reduce((a,r)=>a+(r.nct||0),0);
   const unc=vis.filter(r=>r.bk==='uncontested').length;
-  $('#stats').innerHTML=`showing <b>${vis.length}</b> of <b>${DATA.length}</b> products · <b>${pairs}</b> rival pairs · <b>${unc}</b> uncontested · <b>${held}</b> held (form) · <b>${ctp}</b> cross-tier (diff price)`;
+  $('#stats').innerHTML=`showing <b>${vis.length}</b> of <b>${DATA.length}</b> products · <b>${pairs}</b> rival pairs · <b>${unc}</b> no-rival (provisional) ·<b>${held}</b> held (form) · <b>${ctp}</b> cross-tier (diff price)`;
 }
 $('#rbar').addEventListener('input',()=>{$('#rval').textContent=$('#rbar').value;});
 document.querySelectorAll('select,input').forEach(e=>e.addEventListener('input',render));

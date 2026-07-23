@@ -1,50 +1,50 @@
 [
   {
     "severity": "HIGH",
-    "issue": "Dairy whitener (milk powder) classified as liquid milk and rivalled against liquid milks",
-    "detail": "Amulya Dairy Whitener (Pouch) drives ALL 4 cross-tier pairs: as product vs Nandini N Pro High Protein Milk (ratio 9.44), and as rival to Heritage Special Milk (8.23), Heritage Nourish+ Fresh Milk (8.79) and Nandini N Pro High Protein Milk (9.44). Dairy whitener is a shelf-stable powder for tea/coffee that yields many litres per pouch - it is NOT drinkable liquid dairy milk. The 8-9x 'price ratio' is a symptom of comparing powder-per-pouch against liquid-per-500ml, not a real price tier.",
-    "recommendation": "Exclude dairy whitener from the liquid-milk subcategory upstream (extract/type classifier); it belongs on a milk-powder/whitener shelf. Never let per-pouch powder prices enter the milk price_ratio logic. Fix the root in the classifier, not by widening the cross-tier band."
+    "issue": "Same product shown as both 'has a rival' and 'only you' (Heritage Special Milk)",
+    "detail": "Heritage Special Milk appears as a rival pair (product -> rival 'Nandini N Pro High Protein Milk', pouch 450ml) AND in sample_uncontested as a strong 'only you' claim. As presented to a client (names only, no size to distinguish the two rows) this reads as a flat contradiction: the same product is simultaneously contested and uncontested. That single visible inconsistency is enough to make a client distrust the whole sheet. Verified by cross-referencing the packet: 'Heritage Special Milk' is the one name that appears in both sample_rival_pairs and sample_uncontested.",
+    "recommendation": "Reconcile before publishing. If these are two different SKUs, the client-facing rows MUST carry size/pack so they are visibly distinct. If it is one SKU, one state is wrong - pick contested or uncontested, never show both."
   },
   {
     "severity": "HIGH",
-    "issue": "Non-milk probiotic drink present in the milk subcategory",
-    "detail": "'Yakult Light Probiotic Drink' is listed among milk products and shown as an uncontested 'only you'. Yakult is a fermented probiotic shot, not liquid dairy milk. It reads as 'uncontested' only because nothing else in the shelf is a probiotic - the actual defect is that it was mis-shelved into milk at all.",
-    "recommendation": "Reclassify Yakult out of liquid-milk into probiotic/health-drinks upstream. An 'only you' that exists purely because a product was put on the wrong shelf is a false differentiation signal, not a genuine one."
+    "issue": "Likely false 'only you' on a flagship full-cream SKU (Amul Gold)",
+    "detail": "Amul Gold Homogenised Standardised Full Cream Milk is listed as uncontested (TWICE) - the strong 'only you' claim - yet the same shelf contains competing full-cream pouch milks the engine DID rival against each other: Godrej Jersey Full Cream pouch (Rs 35) and Heritage Full Cream pouch (Rs 35), both matched to Arokya Standardized pouch (Rs 32). A brand manager will immediately ask 'why does Amul Gold full cream have NO competitor when Godrej / Heritage full cream do?'. A wrong 'only you' on a market-leader SKU is the most expensive error we can ship. The packet does not give Amul Gold's form/size, so this must be verified, not assumed - it is legitimate only if its form/size (e.g. a lone 1L tetra) genuinely has no full-cream counterpart.",
+    "recommendation": "Check each uncontested Amul Gold instance's form + size against the full-cream cohort (Godrej Jersey, Heritage). If any is a pouch in the ~500ml band, a rival exists and the 'only you' must be revoked and the product HELD until resolved."
   },
   {
-    "severity": "HIGH",
-    "issue": "Same product paired as its own rival (mapping/dedup recall miss surfacing in rivals)",
-    "detail": "'Nestle a+ Toned Milk' (tetra, 1000ml, Rs 103.0) is rivalled with 'Nestle a+ Toned Milk' (tetra, Rs 104.0) - identical brand + identical product name + same form + near-identical price. This is the same SKU across two platforms that the mapping engine failed to unify, now surfacing as a competitor of itself. A shopper never cross-shops a product against itself (the Sprite-vs-Sprite absurdity).",
-    "recommendation": "Fix at the mapping stage: unify identical brand+normalized-name+form+size listings across platforms before rival mapping runs. Add a rival guard that blocks any pair where brand + normalized name + form + size all match."
+    "severity": "MED",
+    "issue": "'Standardised' milk mislabelled as type full_cream_milk",
+    "detail": "Arokya Standardized Fresh Milk is tagged type=full_cream_milk in both pairs it appears in (rival to Godrej Jersey Full Cream and to Heritage Full Cream). Standardised milk (~4.5% fat) and Full Cream (~6% fat) are legally distinct grades in India - a dairy brand manager spots this instantly. The full-cream pairs therefore passed the type gate on a mislabel, not a true type match. The same confusion shows in the name 'Amul Gold Homogenised Standardised Full Cream Milk', which mixes both grades.",
+    "recommendation": "Give 'standardised' its own type in the classifier. Decide deliberately whether standardised and full-cream are adjacent-tier rivals; if yes, allow it by rule so the fat-tier gap is visible to the client rather than hidden inside 'full_cream_milk'."
   },
   {
-    "severity": "MEDIUM",
-    "issue": "Standardised milk mislabelled as type 'full_cream_milk', so full-cream shows a rival on a wrong type match",
-    "detail": "'Arokya Standardized Fresh Milk | Pouch' is the rival to both 'Godrej Jersey Full Cream Fresh Milk | Pouch' and 'Heritage Full Cream Milk', all tagged type=full_cream_milk. Standardised milk (~4.5% fat) is a distinct fat tier from full cream (~6%). These pairs passed the gate on a type mislabel, not a true type match. Note the same confusion in 'Amul Gold Homogenised Standardised Full Cream Milk', whose own name mixes 'Standardised' and 'Full Cream'.",
-    "recommendation": "Give 'standardised' its own type in the classifier. Full-cream buyers may accept standardised as an adjacent tier, but it must be labelled correctly so the fat-tier gap is visible to the client rather than hidden inside 'full_cream_milk'."
+    "severity": "MED",
+    "issue": "'other' catch-all lumps functional protein milk with premium plain milk -> need-mismatch rival",
+    "detail": "Heritage Special Milk (a rich/premium plain milk, type=other) is matched to Nandini N Pro High Protein Milk (type=other) only because both fell into the 'other' bucket. High-protein milk serves a protein/functional need; special milk serves a taste/richness need - different NEED, not substitutable. Contrast the correct pair in the same packet: Heritage Nourish+ 18g Protein <-> Nandini N Pro High Protein (both genuinely protein milks). So matching WITHIN 'other' did no real type work and produced one bad rival.",
+    "recommendation": "Split 'other' into real facets (high_protein / lactose_free / skimmed / special-premium). Suppress or HOLD rival matching between two 'other' products until a real type is assigned - blank/held beats a wrong rival. This also removes the false rival feeding the Heritage Special contradiction above."
   },
   {
-    "severity": "MEDIUM",
-    "issue": "Two unrelated functional milks matched only because both fell into the 'other' catch-all type",
-    "detail": "'Heritage Special Milk' (pouch, 450ml, type=other) is rivalled with 'Nandini N Pro High Protein Milk' (pouch, type=other). 'other' is a catch-all, not a real type; a premium standardised-style milk and a protein-fortified functional milk are different products lumped together. Matching WITHIN 'other' means the type gate did no real work here.",
-    "recommendation": "Audit everything the classifier dumps into 'other' and suppress (or HOLD) rival matching between two 'other' products until a real type is assigned. Blank/held beats a wrong rival."
+    "severity": "MED",
+    "issue": "price_ratio 2.5 too loose for milk -> organic premium rivaled with mass milk as same-tier",
+    "detail": "Amul Cow Milk 1L tetra (Rs 78) is paired both ways with Akshayakalpa Organic Cow Milk 1L tetra (Rs 135), ratio 1.73 - inside the 2.5 band, so treated as same-tier. Both are plain 1L tetra cow milk so the pair is not absurd, but that is a 73% price gap in a category where real within-shelf competition happens within a few rupees. A Rs 78 mass-milk shopper does not routinely cross-shop a Rs 135 organic; an Amul manager would not list Akshayakalpa as a direct competitor to mass Amul Cow Milk. The 2.5 ratio only caught the extreme whitener cases (8-9x) and let this real tier gap through.",
+    "recommendation": "Add an 'organic'/premium segment flag so organic<->regular surfaces as cross-segment (held), even under a 2.5 ratio, and/or tighten the milk price band toward the narrow real spread of the shelf. Anchor the band to this milk shelf, not a generic default."
   },
   {
-    "severity": "MEDIUM",
-    "issue": "Possible false 'only you' - full-cream milk marked uncontested while other full-cream brands found rivals",
-    "detail": "'Amul Gold Homogenised Standardised Full Cream Milk' appears twice in sample_uncontested (strong 'only you'), yet Godrej Jersey Full Cream and Heritage Full Cream both found rivals on the same shelf. If Amul Gold is a comparable pouch and size, 'only you' is a recall miss; it is legitimate only if its form/size (e.g. a 1L tetra) genuinely has no full-cream counterpart in the set. The packet does not give Amul Gold's form/size, so this must be verified, not assumed.",
-    "recommendation": "Check Amul Gold's form + size against the full-cream cohort (Godrej Jersey, Heritage). If a same-form, same-size-band full-cream rival exists, the 'only you' is false and must be revoked - telling a client 'no competitor' when one exists is worse than showing none."
-  },
-  {
-    "severity": "LOW",
-    "issue": "Organic premium milk rivalled with regular milk as same-tier",
-    "detail": "'Amul Cow Milk' (1L tetra, Rs 78.0) is paired both ways with 'Akshayakalpa Organic Cow Milk' (1L tetra, Rs 135.0), ratio 1.73 - inside the 2.5 price band, so treated as same-tier. Both are plain 1L tetra cow milk so the pair is defensible, but organic is a distinct premium segment and a Rs 78 regular-milk shopper may not cross-shop a Rs 135 organic.",
-    "recommendation": "Add an 'organic' segment flag so organic<->regular surfaces as a cross-segment rival rather than same-tier, even when the price ratio is under 2.5."
+    "severity": "MED",
+    "issue": "Non-liquid-milk items mis-shelved into the milk subcategory (whitener + probiotic shot)",
+    "detail": "Amulya Dairy Whitener (a shelf-stable milk powder) drives ALL 4 cross_tier holds (vs Nandini N Pro 9.44, Heritage Special 8.23, Heritage Nourish+ 8.79, Nandini N Pro 9.44), and Yakult Light Probiotic Drink (a fermented probiotic shot) sits in sample_uncontested. Neither is drinkable liquid dairy milk. Yakult lands as 'only you' only because nothing else on the shelf is a probiotic - a false differentiation signal caused by wrong shelving. The whitener is kept out of rivals only by a price-ratio coincidence (8-9x powder-per-pouch vs liquid-per-500ml), not because the engine knows it is a different product - a closer-priced whitener would slip in as a milk rival.",
+    "recommendation": "Filter dairy whitener/milk-powder and probiotic shots out of the liquid-milk subcategory upstream at classification, so exclusion never depends on a fragile price ratio. Fix the root at extract/normalize, not in the rival step."
   },
   {
     "severity": "LOW",
-    "issue": "Same product name lands in three different buckets (rival, uncontested, cross-tier)",
-    "detail": "'Heritage Special Milk' appears as a rival (pouch, 450ml vs Nandini N Pro), in sample_uncontested ('only you'), and in sample_cross_tier (vs Amulya Dairy Whitener). This is likely different SKUs/sizes, but a single listing being both 'uncontested' and 'has a rival' would be contradictory.",
-    "recommendation": "Confirm these are distinct SKUs (by size/form). If the same listing is simultaneously 'uncontested' and rivalled, reconcile the state before publishing."
+    "issue": "form_matters=true: pouch/tetra split is sound; verify bottle isn't over-segmenting",
+    "detail": "For milk, pouch (fresh, daily, refrigerated) vs tetra (UHT, long-life, stock-up) is a genuine occasion/segment split, so form_matters=true is defensible and the shown pouch-only and tetra-only pairs look correct (e.g. Amul Taaza pouch<->Nandini pouch, and Amul Taaza tetra<->Nandini GoodLife tetra). The open risk is 'bottle': a bottle of the SAME fresh milk as a pouch may be just packaging, not a different occasion, and segmenting those apart could hide real rivals.",
+    "recommendation": "Spot-check the bottle pairs. If bottle and pouch of the same fresh milk are kept apart only by pack, consider treating fresh-milk bottle+pouch as one form while keeping tetra/UHT separate."
+  },
+  {
+    "severity": "LOW",
+    "issue": "Duplicate name rows lack size/pack; rival size absent from packet, limiting size-band audit",
+    "detail": "sample_uncontested lists Amul Lactose Free Milk x2 and Amul Gold x2, and rival pairs give rival PRICE but no rival size/type - so a pair like Nestle a+ 1L Rs 103 vs Nandini GoodLife tetra Rs 70 can't be fully size-verified from the packet (Rs 70 implies 1L, but that is inferred). Repeated identical names read as duplicates to a client.",
+    "recommendation": "Carry size/pack on every client-facing row and include rival size/type in the review packet so size-band compliance is auditable at a glance."
   }
 ]

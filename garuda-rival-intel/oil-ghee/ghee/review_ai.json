@@ -1,0 +1,38 @@
+[
+  {
+    "severity": "HIGH",
+    "issue": "False 'only you' on category leader Amul Pure Ghee",
+    "detail": "sample_uncontested lists 'Amul Pure Ghee (Tuppa)' as having NO rival, yet the same dataset clearly contains plain-ghee competitors: 'Amul Pure Ghee Pouch' (500) itself matched 'Nandini Pure Ghee | Pouch', and Nandini/Gowardhan/Heritage plain-and-cow ghees appear as rivals throughout the pairs list. Amul is the #1 ghee brand in India; telling a client Amul Pure Ghee is uncontested will make them distrust the entire sheet. A wrong 'only you' on the market leader is the most expensive error possible. Root cause is almost certainly the form gate (form_matters=true) with untrusted form data (trust_clip_form=false) isolating this SKU by pack form/size.",
+    "recommendation": "Never publish an 'only you' claim for a top-share brand without a manual cross-form check. Re-run this SKU allowing cross-form same-type/size/tier matches; it will find Nandini/Gowardhan/Heritage. Add a guard: flag any uncontested product whose brand+type has a contested peer elsewhere in the set."
+  },
+  {
+    "severity": "HIGH",
+    "issue": "Akshayakalpa shown as both 'only you' and having a rival (self-contradiction)",
+    "detail": "'Akshayakalpa Organic Cow Ghee' appears in sample_uncontested (no rival) AND in sample_rival_pairs as competing with 'Organic India Pure Cow Ghee' (jar 1000, 1692 vs 1060) AND twice in sample_cross_tier. Same brand-product placed in mutually exclusive buckets. Even if these are different SKUs (e.g. 500 vs 1000 ml), the output identifies products by name only with no size, so a client reads it as a flat contradiction. It is also a genuinely wrong 'only you': a 500 ml Akshayakalpa has an obvious peer in 'Organic Tattva Organic Cow Ghee' (jar 500, 821) and a 1000 ml one has Organic India — both premium organic cow ghee in-band.",
+    "recommendation": "Carry size+pack on every rival and uncontested row so a name can never sit in two buckets unqualified. Add an integrity check: a (brand, product, size) key must be EITHER contested OR uncontested, never both. Re-verify Akshayakalpa before any 'only you' is shown."
+  },
+  {
+    "severity": "MED",
+    "issue": "Super-premium outlier (Curio) leaks in as a rival to a mid-tier product",
+    "detail": "sample_rival_pairs calls 'Organic Tattva Organic Cow Ghee' (jar 500, 821) a competitor of 'Curio Lifestyle Cow Ghee (Himalayan Badri)' (jar, 1800) — a 2.19x gap that slips just under the price_ratio=2.5 bar. But Curio is the dataset's known premium outlier: it is correctly HELD OUT as a pricier tier against Amul High Aroma (4.96), Aashirvaad (4.56), AAREE (3.91), and Barosi Cultured (2.72). So the engine treats Curio as a different tier everywhere except this one pair. A client sees an 821 ghee 'competing' with an 1800 Himalayan-Badri ghee and calls it absurd. Classic GREEN-not-CLEAN: the arithmetic passes the 2.5 rule but the pairing fails common sense.",
+    "recommendation": "Tighten price_ratio (~2.0) for ghee, or add an absolute per-unit-price tier check so a product flagged as a premium outlier against several peers cannot simultaneously be a same-tier rival to a mid-priced one. At minimum, route Organic Tattva vs Curio to HELD/cross-tier."
+  },
+  {
+    "severity": "MED",
+    "issue": "form_matters=true is questionable for ghee and manufactures false 'only you' claims",
+    "detail": "Ghee is the SAME product across pack forms — Amul sells identical ghee in pouch, jar/bottle and tin, and a shopper substitutes on brand/type/size/price, not packaging. Combined with trust_clip_form=false (form is not reliably known), a STRICT form gate isolates SKUs whose form is blank or mislabelled and turns them into false uncontested rows. This is the visible mechanism behind the Amul 'only you' above, and likely 'Barosi Desi Cow A2 Ghee' being uncontested despite Haribol/Garh Ganga/Praakritik A2 peers existing. (Note: if Barosi's form is genuinely blank it is a correct HELD, so verify before acting.)",
+    "recommendation": "For ghee, demote form to a SOFT signal (or only block extreme mismatches like sachet-vs-tin) rather than a hard gate, and re-check every uncontested product for a cross-form same-type/size/tier rival before publishing 'only you'. Surface this decision to Roshan/Yash rather than shipping the strict gate for ghee."
+  },
+  {
+    "severity": "MED",
+    "issue": "Duplicate + wrong-category 'only you': Dalda Vanaspati",
+    "detail": "'Dalda Vanaspati' appears TWICE in an 8-item uncontested sample, pointing to un-deduped SKUs. It is also VANASPATI (hydrogenated oil), not ghee — presenting it as a proud uncontested GHEE is misleading; it is the cheap ghee substitute, a different category. If the client filters the ghee shelf they should not see a vanaspati crowned 'only you'.",
+    "recommendation": "Dedupe uncontested by (brand, product, size). Decide whether vanaspati belongs on the ghee shelf at all; if kept, label it as a substitute category, not an uncontested ghee."
+  },
+  {
+    "severity": "MED",
+    "issue": "Client-facing display names polluted by scraped regional aliases and repeated tokens",
+    "detail": "Many shown names carry Kannada scraper artifacts: '(Hasuvina Tuppa)' (= cow ghee) on Gowardhan Premium, Nandini Pure Cow Ghee, Aashirvaad Svasti, Amul High Aroma, Pride of Cows; and '(Tuppa)' (= ghee) on 'GRB Buffalo Ghee (Tuppa)' and 'Amul Pure Ghee (Tuppa)'. Also 'Suruchi Ghee Brown Ghee' repeats 'Ghee'. These read as unprofessional/confusing to a brand-manager audience and undermine confidence in data hygiene.",
+    "recommendation": "Strip regional aliases and de-duplicate repeated tokens in the DISPLAY name (keep aliases as hidden metadata). This is cosmetic to the matching but material to client trust."
+  }
+]

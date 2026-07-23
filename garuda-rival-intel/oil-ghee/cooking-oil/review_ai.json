@@ -1,56 +1,32 @@
 [
   {
-    "issue": "False 'single' — Leonardo Pomace is uncontested AND a cross-tier rival at once",
-    "detail": "sample_uncontested lists 'Leonardo Pomace Olive Oil' as only-you, but sample_cross_tier pairs 'Del Monte Pomace Olive Oil' -> 'Leonardo Pomace Olive Oil' (ratio 2.76, tier pricier). Both are POMACE olive oil (same variety AND grade), so they are genuine same-tier rivals. They only landed in cross-tier because 2.76 just exceeds the price_ratio=2.5 same-tier ceiling, which then stamped Leonardo as 'single'. A client selling Leonardo would be told 'nobody competes with you' while the report itself shows Del Monte does.",
     "severity": "HIGH",
-    "recommendation": "Reconcile the uncontested list against cross-tier before publishing: any product that appears as anyone's cross-tier counterpart cannot be labelled 'single'. Root-cause: the 2.5 same-tier ceiling is too tight for olive oil where legit brand-price gaps run ~2.5-3x; raise/soften it or treat 'has cross-tier peer of same variety+grade' as contested."
+    "issue": "Non-believable \"only you\" in the two most commoditized oil segments",
+    "detail": "sample_uncontested marks 'KLF Nirmal 100% Pure Coconut Oil' and 'Fortune Sunlight Refined Sunflower Oil' as having NO rival. But near-identical products in the SAME segment DID get rivals in this very packet: 'KLF Coconad 100% Pure Coconut Oil' (same brand, same '100% Pure Coconut Oil' descriptor) rivals Karikku in pair 12, and 'Fortune Refined Sunflower Oil' rivals Gold Winner and Sooprlife in pairs 8 & 10. Refined sunflower and pure coconut are the most crowded, cross-shopped oil shelves in India; a client told 'KLF Nirmal / Fortune Sunlight has no competitor' will distrust the entire output. ('Natureland Organics Organic Coconut Oil' is also uncontested on a shelf carrying 8+ coconut oils — weaker case since 'organic' could be a genuine one-of tier, but confirm it.)",
+    "recommendation": "Before showing, verify WHY each is uncontested. Most likely an over-strict form/size gate is isolating them from an obvious same-type competitor. If a substitutable same-type product exists at a comparable size/tier, this is a false 'only you' (the most expensive error) — fix at the gate, don't publish these as uncontested."
   },
   {
-    "issue": "Mainstream products mislabelled uncontested (blended-oil under-grouping)",
-    "detail": "sample_uncontested contains 'Saffola Gold Refined Cooking Oil Blend Of Rice Bran & Sunflower Oil' AND 'Saffola Gold Sunflower & Rice Bran Refined Blended Cooking Oil (Aduge Enne)' (two Saffola Gold listings), plus 'Sundrop Lite Blended Cooking Oil' — all 'single'. Yet blended_oil is clearly a contested variety in the same packet: pair 5 rivals 'Oleev Smart Blended' with 'Sundrop Heart+ Rice Bran & Corn'. Mass blended oils from top brands being 'only you' is not credible — these are almost certainly under-grouped/over-split.",
-    "severity": "HIGH",
-    "recommendation": "Re-check blended_oil grouping; Saffola Gold, Sundrop Lite, Oleev Smart and Sundrop Heart+ are all rice-bran/sunflower/multi-source blends and should cross-shop. Verify the two Saffola Gold listings are also deduped against each other (same product across apps). Do not ship 'single' for these until re-grouped."
-  },
-  {
-    "issue": "Suspicious uncontested: Natureland Organic Coconut Oil among many coconut oils",
-    "detail": "'Natureland Organics Organic Coconut Oil' is flagged uncontested, but the packet is full of coconut oils (Anveshan, Max Care, NATUREWAY, Karikku, KLF, Gramiyaa). A plain coconut oil being 'only you' looks like the 'organic'/premium wording caused under-grouping rather than a true no-competitor situation.",
     "severity": "MED",
-    "recommendation": "Confirm whether size/form genuinely isolates it; otherwise it should rival another coconut oil (likely a cold-pressed/premium one). If it stays single, log the reason (size outlier / form) so the claim is auditable."
+    "issue": "form_matters=true over-segments commodity oils (likely root cause of the false 'only you')",
+    "detail": "For mass refined oils (sunflower, blended, mustard) pouch vs bottle vs can is packaging, not a substitution barrier — the same Fortune/Sundrop oil ships in a pouch AND a bottle, and a budget shopper cross-shops a 1L pouch against a 1L bottle of another brand freely. A hard form split manufactures false 'only you' claims exactly in the biggest segments. Two extra smells: (a) forms_present lists BOTH 'can' and 'tin', which for edible oil are the same metal pack — with form_matters=true an identical oil labelled 'can' (e.g. Gulab Groundnut, pair 1) would be blocked from rivalling one labelled 'tin'; (b) form only genuinely signals tier for small premium formats (100ml olive glass, tins), where SIZE and TYPE already separate them.",
+    "recommendation": "Normalize can<->tin to one form before the gate. Relax the form gate for mass/commodity oils (sunflower/soybean/blended/mustard) so pouch and bottle of the same type/size/tier compete; keep form as a signal only where it actually marks tier. This is the likely ROOT of the HIGH finding — fix here rather than hand-patching products."
   },
   {
-    "issue": "Olive-oil variety granularity too coarse — grades cross-paired",
-    "detail": "Type 'olive_oil' lumps Extra Virgin, Extra Light, Pomace and 'Natural/Olivana' together. Result: cross_tier pairs 'Fortune Premio POMACE Olive Oil' with 'Anveshan EXTRA VIRGIN Olive Oil' (grade mismatch — cheapest frying grade vs premium finishing oil), and pair 2 rivals 'Oleev Olivana Natural Olive Oil' with 'Figaro EXTRA VIRGIN'. A pomace/cooking-olive buyer does not cross-shop premium EVOO. The good pairs (Figaro vs Bertolli Extra Light; Del Monte vs Leonardo Pomace) work precisely because grade matched.",
     "severity": "MED",
-    "recommendation": "Add an olive-oil grade sub-gate (extra_virgin / extra_light / pomace / cooking-blend) so rivals only pair within grade. This will also fix some of the olive cross-tier noise."
+    "issue": "Tier inferred from price ratio alone merges cold-pressed/premium with mass refined",
+    "detail": "Extraction method (cold-pressed/wood-pressed/virgin/organic/filtered) is a real tier and occasion signal for oil, but tier is only inferred from the 2.3x price cutoff. So pair 11 shows 'Jivika Cold Pressed Sunflower' (Rs.339/L) as a direct rival to 'Sunpure' refined sunflower (Rs.173/L, ratio 1.96, under cutoff), and pair 1 shows 'Gulab Filtered Groundnut' (bulk) rivalling 'Indic Wisdom Wood Cold Pressed Groundnut'. Yet the near-identical relationship '24 Mantra Cold Pressed Sunflower vs Sunpure' (ratio 2.4) IS correctly held cross-tier. Same real-world pairing, opposite verdict, decided only by whether price happened to cross 2.3. A brand manager knows cold-pressed is not head-to-head with a mass refined pouch. (Pairs 6 & 7 — Max Care/Anveshan cold-pressed coconut at ~2.0x vs NATUREWAY/Indic Wisdom — are borderline for the same reason.)",
+    "recommendation": "Add an extraction/tier facet (cold-pressed | wood-pressed | virgin | organic vs refined | filtered) so tier isn't guessed from price alone; cold-pressed/premium should surface refined ones as cross-tier, not direct rivals. The cross-tier holds themselves are all correctly conservative — the gap is only on the accept side."
   },
   {
-    "issue": "Rival size omitted — 0.20 size_band is unverifiable on risky SKUs",
-    "detail": "Every pair shows p_size but no r_size, so I cannot confirm the size_band=0.1997 principle for any pair. Risk is highest where product size is unusual: Gulab Groundnut 'can' 4350 ml (odd size) paired with a cold-pressed Indic Wisdom (a ~1L cold-pressed at Rs.1377 would be a severe size mismatch and would also make Rs/L absurd); Oleev Olivana 100 ml bottle (Rs.199 = Rs.1990/L) paired with Figaro at Rs.146 — if Figaro is a standard larger bottle the sizes are far apart; Borges Extra Light 2000 ml vs Jivo Extra Light at Rs.1152.",
-    "severity": "MED",
-    "recommendation": "Add r_size (and Rs/L) to the review packet and spot-check these three. Also sanity-check the 4350 ml size on the Gulab can — it looks like a possible parse/multipack error."
+    "severity": "LOW",
+    "issue": "Olive-oil grade not treated as a facet",
+    "detail": "All olive is one type 'olive_oil' with no grade distinction. Pair 2 shows 'Oleev Olivana NATURAL Olive Oil' (100ml, Rs.199) as a rival to 'Figaro EXTRA VIRGIN Olive Oil' (Rs.146) — different grades used for different purposes (extra virgin for finishing/salads vs pure/light for cooking) and often different tiers. Pair 3 correctly kept two 'Extra Light' grades together, so the inconsistency is visible.",
+    "recommendation": "Add an olive grade sub-facet (extra virgin | pomace | pure/classic | extra light) so grades rival like-for-like. Low priority for the POC but a client familiar with olive oil will notice."
   },
   {
-    "issue": "'can' and 'tin' listed as separate forms with form_matters=true",
-    "detail": "forms_present includes BOTH 'can' and 'tin'. For edible oil these are the same physical pack (e.g. 5L/15L tin=can). With form_matters=true, a groundnut oil labelled 'can' would be blocked from rivalling an identical one labelled 'tin', wrongly splitting real competitors. (Coconut oil pouch-vs-bottle is a similar softer case — often the same oil, different pack.)",
-    "severity": "MED",
-    "recommendation": "Normalize can<->tin to one form before the form gate. Consider whether coconut/liquid oils should allow pouch<->bottle cross-shop rather than a hard split."
-  },
-  {
-    "issue": "Combo/bundle SKU polluting the oil set",
-    "detail": "sample_uncontested contains 'Rice Bran Oil 3Ltr Jar & Maida 500g' — an oil+flour BUNDLE, not a clean cooking-oil SKU. It is correctly 'uncontested' (no other bundle), but it should not be treated as a comparable single-oil product, and its price/size would corrupt any Rs/L or size-band math.",
-    "severity": "MED",
-    "recommendation": "Detect and quarantine combo/bundle listings ('X & Y', multiple net weights) out of the rival set (or flag them), rather than surfacing them as oil singles."
-  },
-  {
-    "issue": "Same-tier price ceiling 2.5 admits premium-vs-budget as 'direct' rivals",
-    "detail": "Pairs treated as direct rivals span a process/tier gap: 'Max Care Cold Pressed Virgin Coconut' Rs.444 vs 'NATUREWAY Unrefined Coconut' Rs.188 (2.36x), and 'Jivika Cold Pressed Sunflower' Rs.339 vs 'Sunpure' refined sunflower Rs.173 (1.96x). Same variety, yes, but cold-pressed/virgin vs refined is a different shopper segment; calling them head-to-head rivals may overstate competition. Note NATUREWAY Rs.188 is acting as the cheap anchor rival to multiple premium coconut oils (pairs 6 and 7).",
-    "severity": "MED",
-    "recommendation": "Consider a cold-pressed/virgin vs refined process gate (or a tighter same-tier ceiling for oils), so cold-pressed premium products rival other cold-pressed and surface refined ones as cross-tier instead of direct."
-  },
-  {
-    "issue": "Core same-variety/same-form matches and variety labels are solid",
-    "detail": "The backbone pairs are textbook substitutes: Figaro vs Bertolli Extra Light olive (1.03x), Gold Winner vs Daily Good refined sunflower (1.22x), Sooprlife vs Daily Good sunflower, Fortune vs Jivo Kachi Ghani mustard (1.25x), Karikku vs KLF coconut (1.06x), Anveshan vs NATUREWAY cold-pressed coconut. Kannada variety tags all map correctly to type labels (Kadale Enne=groundnut, Sasive Enne=mustard, Suryakanthi Enne=sunflower, Olive Enne=olive, Aduge Enne=cooking). form_matters=true and the different-brand rule are the right defaults for oil.",
-    "severity": "OK",
-    "recommendation": "Keep these; use the grade/process refinements above so the olive and premium-coconut pairs reach the same quality as this backbone."
+    "severity": "LOW",
+    "issue": "Data/packet quality — bundle SKU, possible dedup twin, and r_size not shown",
+    "detail": "(1) sample_uncontested contains 'Rice Bran Oil 3Ltr Jar & Maida 500g' — an oil+flour BUNDLE, not a clean oil SKU; its 'no rival' is trivially true but it should not sit in the oil rival set and its price/size would corrupt any Rs/L math. (2) 'Saffola Gold Refined Cooking Oil Blend Of Rice Bran & Sunflower Oil' and 'Saffola Gold Sunflower & Rice Bran Refined Blended Cooking Oil (Aduge Enne)' both appear as uncontested and look like the SAME product from two apps — if so, stage-3.5 dedup missed them (a rival consumer surfacing an upstream recall miss). (3) The packet gives p_size but no r_size, so the size_band=0.2 rule can't be verified on any pair — risky where a size is odd (Gulab can 4350ml; Oleev Olivana 100ml; Borges 2000ml).",
+    "recommendation": "Filter/tag combo-bundle SKUs out of the rival set; check whether the two Saffola Gold blends are one global product (fix upstream in dedup, not in rival output); add r_size and Rs/L to the review packet so size_band is auditable."
   }
 ]

@@ -1,44 +1,44 @@
 [
   {
     "severity": "HIGH",
-    "issue": "Brand shown competing with itself (self-rival / possible mapping recall miss)",
-    "detail": "Pair: 'Bingo Original Style Salt Potato Chips' (pouch, 43g, Rs19) vs rival 'Bingo! Yumitos Original Style | Salted | Crunchy & Classic' (pouch, Rs18). Both are ITC's 'Bingo!' brand (Yumitos was ITC's earlier chips line folded into Bingo) - same brand, same 'Original Style Salted' potato chip, near-identical price. This is the Sprite-vs-Sprite absurdity: a client sees their own product listed as their competitor. It is either a self-competition bug, OR the mapping engine failed to unify two listings of the SAME product and the rival engine is now treating one product as its own rival.",
-    "recommendation": "Gate out same-brand pairs (normalize Bingo == Bingo Yumitos in the brand registry). Also send this pair back to the MAPPING engine as a possible recall miss - if they are the same SKU they should have merged in stage 3, not surfaced as rivals. Fix the root upstream, do not patch in the rival consumer."
-  },
-  {
-    "severity": "HIGH",
-    "issue": "False 'only you' on a commodity salted potato wafer (most expensive error type)",
-    "detail": "Uncontested: 'Chheda's Golden Rock Salt Potato Wafers'. A plain salted potato wafer is the single MOST contested segment on this shelf - the same dataset clearly holds Lay's, Bingo Original Salted, Bingo Yumitos Salted, Uncle Chipps-type salted potato chips. It is not believable that this has zero rival. The likely cause is a label split: 'wafers' was typed as a different type than 'potato_chips', and/or 'rock salt' was not folded into the 'salted' flavour bucket. Client would see a false 'only you' claim on a commodity product.",
-    "recommendation": "Treat 'wafers' as a synonym of 'potato_chips' and 'rock salt' as 'salted' in the type/flavour vocab, then re-run. Verify Chheda's salted wafer then matches Lay's/Bingo salted before publishing. Add a guard: a plain-salted potato chip/wafer should never land uncontested."
+    "issue": "Two salted-potato products both claim 'only you', and salt finds no rival while chilli does",
+    "detail": "sample_uncontested lists BOTH 'Bingo Original Style Salt Potato Chips' AND 'Chheda's Golden Rock Salt Potato Wafers' (wafers = chips). These are salted potato pouches - they are each other's rival, yet each is shown to the client as having NO competitor. It is also internally backwards: 'Bingo Original Style CHILLI Potato Chips' DID get a rival (pair 12, Too Yumm Bhoot), but the SALT version of the same Bingo line found nobody - even though plain salted potato is the single most crowded flavour on this shelf (Lay's Classic Salted, Uncle Chipps, Too Yumm salted, etc.). A wrong 'only you' is the most expensive error; a brand manager will catch this immediately.",
+    "recommendation": "Do not ship these as uncontested. Likely root causes: (a) label split - 'wafers' typed as a different type from 'potato_chips' and 'rock salt' not folded into the 'salted' flavour bucket; (b) the tight 0.15 size band excluding a peer that is just a different pack size. Fold wafers->potato_chips and rock-salt->salted in the vocab, re-run, and add guards: a plain-salted potato chip/wafer may never be uncontested, and two same-type+same-flavour+same-form products may not both be uncontested (quarantine to HELD)."
   },
   {
     "severity": "MED",
-    "issue": "'other' catch-all type lumps different base products into weak/absurd rivals",
-    "detail": "Several rival pairs match only because both fall in type='other' and share a flavour word: (a) 'Sweet Karam Coffee Tapioca Chips - Indian Masala' (Rs59) vs 'Britannia 5050 Potazos Masti Masala Potato Biscuit' (Rs29) - a BISCUIT is not a chip, different form/aisle; (b) 'Protein Chef Crunchy Coated Peanuts (Indian Masala)' vs 'The Baker's Dozen Multigrain Protein Chips' - coated PEANUTS is a nut/namkeen, not a chip; (c) 'DOKi Sea Salt Chicken Chips' (30g, Rs100) vs 'Akunka Salt & Pepper Broccoli & Cauliflower Crisps' (Rs150) - a meat crisp vs a vegetable crisp; (d) 'Tbh Mixed Sweet Potato' (75g single) vs 'Sweet Karam Tapioca Chips - Pack of 2' - different root veg AND single-vs-multipack. A shopper would not cross-shop a biscuit or coated peanuts for a chip.",
-    "recommendation": "Sub-type the 'other' bucket (tapioca, sweet-potato, veg-crisp, protein/nut, biscuit) instead of a single catch-all, and never let 'biscuit' or 'coated peanut/namkeen' rival a 'chip'. Encode as a rule + regression test."
+    "issue": "size_band 0.15 is too tight for chips - inflates false 'only you' and breaks on multipacks",
+    "detail": "+/-15% is very tight for a shelf that spans 30g-150g. A 48g pack won't even match a 58g pack (48*1.15=55.2 < 58) - the SAME Lay's West Indies flavour at 48g vs 58g would fail to pair with itself. This is a likely driver of the salted-potato 'only you' contradiction above. The multipack variant of the same problem is visible too: uncontested 'Bingo Popped Salt n Pepper Potato Chips - Pack of 2' almost certainly has a popped/baked rival (Too Yumm's whole line), and on the rival side a small single is matched against 'Beyond Snack Nendran Banana Chips PARTY PACK' (pair 7) and a 'Pack of 3' (pair 2) - party/multipacks that breach a 15% band.",
+    "recommendation": "Widen the chips size band and/or normalise to per-unit size so a Pack-of-2 of X matches a single X. Run a size-relaxed validation pass over every uncontested item: any product that then finds a same-type/same-flavour peer must lose its 'only you' label."
   },
   {
     "severity": "MED",
-    "issue": "Cross-tier pairs with implausible price gaps and type mismatches",
-    "detail": "Cross_tier: 'Bikano Crunchy Munchy Sweet Chilli Namkeen' vs 'Natch Thai Rice Crisps (Sweet Chilli)' at ratio 10.04x - a 10x price gap is not a 'tier', it is a different market, and a cheap namkeen shopper will not cross-shop a premium rice crisp. Also 'A2B Butter Murukku Namkeen' vs 'The Baker's Dozen High Protein Ragi Chips' (ratio 2.58) - murukku is a traditional fried NAMKEEN, ragi chips is a health chip; namkeen<->chip is a type mismatch (and these namkeen items may be miscategorised into the chips shelf).",
-    "recommendation": "Cap the cross-tier price ratio (10x is beyond any real tier - flag/drop it) and add a namkeen-vs-chip type gate. Surface the namkeen products sitting in the chips-wafers shelf to Roshan for possible re-shelving."
+    "issue": "price_ratio 2.5 lets ~2x premium-vs-mass pairs count as same-tier rivals",
+    "detail": "A 2.5x tier ceiling is wide. Two shown rivals sit at ~2x: 'Sweet Karam Coffee Tapioca Chips' Rs59 vs 'Britannia 5050 Potazos' Rs29 (2.03x) and 'Protein Chef Crunchy Coated Peanuts' Rs69 vs 'The Baker's Dozen Multigrain Protein Chips' Rs35 (1.97x). A ~2x gap is a different-budget shopper - the premium buyer and the mass buyer are not the same person. The band is meant to proxy 'same-budget shopper'; 2.5x dilutes that and mixes premium with mass on the rival side.",
+    "recommendation": "Tighten the same-tier ratio (e.g. ~1.8x) or add a middle 'adjacent-tier / watch' bucket so ~2x pairs are flagged rather than asserted as direct rivals. Always show the price delta on the rival row so the client can judge."
   },
   {
     "severity": "MED",
-    "issue": "Multipack isolation likely producing false 'only you' and size-band breaches",
-    "detail": "Three of the eight uncontested items are multipacks: '4700BC Himalayan Salt Pretzels - Pack of 3', 'Bingo Popped Salt n Pepper Potato Chips - Pack of 2', 'SuperYou Multigrain Cheese & Tomato Chips - Pack of 2'. Bingo Popped salt-n-pepper in particular almost certainly has a rival (Too Yumm's whole line is popped/baked chips), so 'only you' looks like a Pack-of-2 not matching singles. The same pattern shows up on the rival side as size breaches: 'Veerabhadra Banana Chips' 100g matched to 'Beyond Snack Nendran Banana Chips PARTY PACK', and a 75g single matched to 'Sweet Karam Tapioca Chips - Pack of 2' - a small single vs a party/multipack breaks the 0.15 size band.",
-    "recommendation": "Normalise to per-unit size and allow a multipack to match the equivalent single (Pack-of-2 of X <-> single X). Re-check the three multipack 'only you' claims - they are probably false. Watch the pairs-vs-products / multipack trap noted previously."
+    "issue": "'other' catch-all type produces cross-base and veg/non-veg rivals",
+    "detail": "Pairs match only because both land in type='other' with a shared flavour word: (a) 'Sweet Karam Tapioca Chips - Masala' vs 'Britannia 5050 Potazos Masti Masala Potato BISCUIT' (pair 5) - a baked biscuit is not a chip; (b) 'Protein Chef Crunchy Coated PEANUTS' vs 'The Baker's Dozen Multigrain Protein Chips' (pair 10) - coated peanuts is a nut/namkeen, not a chip; (c) 'DOKi Sea Salt CHICKEN Chips' (non-veg meat snack) vs 'Akunka Salt & Pepper BROCCOLI & CAULIFLOWER Crisps' (veg) (pair 3) - veg/non-veg is a hard divider in India; a vegetarian will never cross-shop a chicken chip. None of these are substitutes a real shopper cross-buys.",
+    "recommendation": "Sub-type the 'other' bucket (tapioca, sweet-potato, veg-crisp, protein/nut, biscuit) instead of one catch-all; add a veg/non-veg attribute and never pair across it; gate 'biscuit' and 'coated peanut/namkeen' out of the chip rival pool. Encode as rule + regression test."
   },
   {
     "severity": "MED",
-    "issue": "Suspicious 'only you' in well-populated categories - likely flavour/label splits",
-    "detail": "'4700BC Tangy Guacamole Nachos' - nachos is a contested category (Cornitos, Doritos); a guacamole nacho being uncontested suggests the flavour label is too narrow. 'Flavours Of Calicut Ripe Banana Chips' - banana chips is well populated on this very shelf (Veerabhadra, Beyond Snack, Chheda's, Garden all matched as rivals), so a RIPE (sweet) banana chip landing uncontested looks like ripe/sweet being isolated from the 'salted' banana-chip cluster. 'BRB Pudina Punch Rice Popped Chips' - rice/popped chips have peers (Too Yumm, Natch Thai Rice Crisps, SuperYou multigrain).",
-    "recommendation": "Verify these three are genuinely uncontested vs a flavour/label split before showing 'only you'. If banana-chip 'ripe' vs 'salted' is the split, decide whether ripe (sweet) and salted banana chips are one competitive set or two, and encode it."
+    "issue": "Suspicious 'only you' in well-populated categories - probable flavour/label splits",
+    "detail": "'Flavours Of Calicut Ripe Banana Chips' is uncontested, yet four banana chips are matched as rivals elsewhere in this same sample (Veerabhadra, Beyond Snack, Garden, Chheda's) - so 'ripe' (sweet) banana chip looks isolated from the 'salted' banana-chip cluster rather than genuinely alone. 'BRB Pudina Punch Rice Popped Chips' is uncontested although rice/popped peers exist (Too Yumm, and BRB's own Classic Salted Rice Popped appears in pair 2). '4700BC Tangy Guacamole Nachos' uncontested may be a too-narrow flavour label. These read as 'only you' but are likely label splits.",
+    "recommendation": "Verify each is genuinely uncontested vs a flavour/label split before showing 'only you'. Decide explicitly whether ripe (sweet) and salted banana chips are one competitive set or two, and encode that decision."
   },
   {
     "severity": "LOW",
-    "issue": "Combo pack marked 'only you' - defensible but note the caveat",
-    "detail": "'Lay'S Magic Masala & Chilli Potato Combo' is a two-flavour bundle. Combos are genuinely hard to rival 1:1, so uncontested is plausible - but Lay's Magic Masala on its own has many rivals, so the 'only you' is a property of the bundle, not the product.",
-    "recommendation": "Acceptable to leave uncontested, but label it as a combo/bundle so the 'only you' is not read as 'Lay's Magic Masala has no competitor'."
+    "issue": "Namkeen products sitting on the chips-wafers shelf (data note, not a rival error)",
+    "detail": "The cross_tier holds themselves look correct-by-design (e.g. Adukale Malnad Magic Masala vs Yellow Diamond Magic Masala at 3.29x, and premium Kettle Studio vs mass Bingo at 3.0x are genuine tier gaps rightly held out). Two entries, however, are NAMKEEN, not chips: 'A2B Butter Murukku Namkeen' and 'Bikano Crunchy Munchy Sweet Chilli Namkeen' (the latter held vs a rice crisp at 10.04x - which is a non-rival, not a 'tier'). This is a shelf/categorisation observation, not a rival-mapping fault.",
+    "recommendation": "Surface the namkeen items sitting in the chips-wafers shelf to Roshan for possible re-shelving; leave the cross_tier holds as-is (they are correctly excluded)."
+  },
+  {
+    "severity": "LOW",
+    "issue": "form_matters=true walls can/box from pouch chips; combo 'only you' needs a caveat",
+    "detail": "forms_present = box, can, pouch with form_matters=true. Shoppers do cross-shop a stackable can (Pringles-type) against a pouch of the same potato-chip need, so a strict form gate can wall these apart and make a lone can/box product falsely uncontested. Separately, 'Lay'S Magic Masala & Chilli Potato Combo' is uncontested - defensible because a two-flavour bundle is hard to rival 1:1, but Lay's Magic Masala on its own has many rivals, so the 'only you' is a property of the bundle, not the product.",
+    "recommendation": "Confirm no can/box product is uncontested purely for being the only item in its form (consider can<->pouch as a soft signal for potato chips). Label combo/bundle SKUs so 'only you' is not misread as 'this flavour has no competitor'."
   }
 ]

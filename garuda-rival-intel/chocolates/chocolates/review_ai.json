@@ -1,44 +1,38 @@
 [
   {
     "severity": "HIGH",
-    "issue": "Same-brand, same-product multipack matched as its own rival (multipack self-rival)",
-    "detail": "Half the sample rival pairs pit a 'Pack of N' SKU against the single unit of the IDENTICAL product: 'Cadbury Dairy Milk Silk Oreo ... Bar - Pack of 2' (Rs189) vs 'Cadbury Dairy Milk Silk Oreo Chocolate' (Rs164); 'Cadbury 5 Star Chocolate Filled Bar - Pack of 2' (Rs39) vs 'Cadbury 5 Star' (Rs33) AND the reverse pair; 'Cadbury Dairy Milk Roast Almond ... Bar - Pack of 3' (Rs139) vs 'Cadbury Dairy Milk Roast Almond Chocolate Bar' (Rs129); 'Cadbury Dairy Milk Crackle ... Bar - Pack of 3' (Rs139) vs 'Cadbury Dairy Milk Crackle Chocolate' (Rs144). A Pack-of-N of a product IS the client's own product, not a competitor. Root cause is almost certainly per-unit size normalization: pack-of-2/3 sizes (35/36/58) look identical to the single, so they pass the 0.14 size band instead of being ~2-3x apart and getting rejected.",
-    "recommendation": "Collapse multipack variants to their base single SKU BEFORE rival mapping (dedup base product), or add a guard: same normalized brand+product name differing only by 'Pack of N' => never a rival. Verify size is stored as total pack weight, not per-unit, so multipacks fall outside the size band."
+    "issue": "Same-brand / same-product pairs shown as rivals (product competing with itself)",
+    "detail": "Two rival pairs in the sample are the SAME product/brand - the 'Sprite vs Sprite' absurdity a client spots instantly. (1) 'Cadbury Dairy Milk Crackle Milk Chocolate Bar - Pack of 3' (Rs139) is called a rival of 'Cadbury Dairy Milk Crackle Chocolate' (Rs144): identical brand AND product, only multipack vs single. (2) 'Nestle Munch Max Choco Coated Crunchy Wafer Bar' (Rs20) is called a rival of 'Munch Max Choco Coated Crunchy Wafer Bar' (Rs17): same product, differing only by the missing 'Nestle' prefix. The rival rule requires a DIFFERENT brand; both violate it.",
+    "recommendation": "Block pairs sharing the same normalized brand before they surface. Fix the brand-normalizer so 'Munch Max' resolves to Nestle (prefix-less variants map to the parent brand). Treat multipack-vs-single of the identical product as a MAPPING (same product) job, not a rival - it should never reach the rival layer."
   },
   {
     "severity": "HIGH",
-    "issue": "Identical product surfaced as its own rival (dedup / mapping miss)",
-    "detail": "'Nestle MUNCH MAX Choco Coated Crunchy Wafer Bar' (bar, 42g, Rs20) is matched as a rival to 'Munch Max Choco Coated Crunchy Wafer Bar' (bar, Rs17). Same brand, same product, same size, name differs only by the 'Nestle' prefix - this is one product listed twice (two platforms/prices), not two competitors. The mapping engine should have merged these upstream; rival then shows a product competing with itself.",
-    "recommendation": "Fix at the root: the mapping/dedup stage must merge these two listings into one product before rival mapping runs. Rival must never emit a product against a match of itself."
-  },
-  {
-    "severity": "HIGH",
-    "issue": "False 'only you' - a 70% dark bar cannot be uncontested when other 70% darks are in the same dataset",
-    "detail": "'Galaxy Fusions Dark Chocolate Bar with 70% Cocoa' is listed as uncontested ('only you'), but 'Cadbury Bournville Rich Cocoa 70% Dark Chocolate Bar' is present in this very dataset (it appears in sample_cross_tier), alongside Amul Dark, Lindt Dark, Manam and Fabelle dark bars. A mainstream 70% dark bar having zero competitors is not believable. Likely a tier/price-band or cocoa%-gating miss that isolated it. False 'only you' is the most expensive error - the client is told 'only you' when a direct rival exists.",
-    "recommendation": "Re-check the dark-chocolate grouping/tier gating for Galaxy Fusions 70%; Bournville 70% (and other ~70% darks) should surface as rivals. Add a guard that flags any single-origin/cocoa-% dark tagged uncontested when another dark of comparable cocoa% exists."
+    "issue": "Multipacks falsely claim 'only you' while their single form has an obvious rival",
+    "detail": "'Cadbury 5 Star Chocolate Filled Bar - Pack of 2' is listed as UNCONTESTED (strong 'only you'), yet the single 'Cadbury 5 Star Chocolate Filled Bar' IS matched to 'Milkybar Moosha Caramel Nougat Bar' in the rival sample. The same product competes when sold single but claims 'only you' when packed 2x - a provable, self-contradicting claim. Two more multipacks sit in the uncontested list ('Silk Oreo Pack of 2', 'Roast Almond Pack of 3'), so 3 of 8 'only you' items are multipacks. Root: the tight size_band (0.14) doubles/triples the size for multipacks and excludes their single-unit competitors. A wrong 'only you' is the most expensive error a CI client can be shown.",
+    "recommendation": "Normalize to per-unit size (or compare per-unit) for multipacks before declaring a product uncontested, so a Pack-of-2 inherits the single's rivals. At minimum, never emit 'only you' on a multipack whose single form has a rival."
   },
   {
     "severity": "MED",
-    "issue": "Probable missed competitors in the uncontested set (type/form over-split)",
-    "detail": "'Cadbury Fuse Chocolate Bar' (peanut-caramel-nougat filled bar - the direct Snickers-class product) is tagged uncontested, yet this shelf clearly carries filled caramel/peanut bars (Cadbury 5 Star, Milkybar Moosha appear as filled_chocolate rivals). 'Hershey's Cookies N Creme Chocolate' (cookies_cream) is tagged uncontested, but cookies_cream products exist here - the 'Cadbury Dairy Milk Silk Oreo' items are typed flavour cookies_cream. These 'only you' calls look like type/form gating (white vs milk, peanut-filled vs caramel-filled) over-splitting real competitors.",
-    "recommendation": "Verify Fuse against Snickers/5 Star Crunchy-class filled bars and Hershey's Cookies N Creme against Silk Oreo; if a genuine sub-type gap is intended, confirm with Yash, otherwise loosen the gate so these match. Do not ship as 'only you' until checked."
+    "issue": "Novelty 'Choc Coin' candy acts as a rival hub against premium Dairy Milk Silk",
+    "detail": "'Choc Coin Silver Milk Chocolate Candy' appears in 3 of the 12 sample rivals - matched to Dairy Milk Silk Ganache (Rs100), Silk Mousse (Rs100) and Silk Bubbly (Rs100). The name ('Coin', 'Silver', 'Candy') indicates silver-foil chocolate coins, a festive/gifting novelty, yet it is labelled form 'bar' and priced Rs150/50g. A Dairy Milk Silk brand manager would not accept chocolate coins as a competitor to a premium smooth chocolate - different product type and occasion. The recurring hub suggests a form/type mislabel is propagating (relevant given trust_clip_form=true).",
+    "recommendation": "Audit Choc Coin's form/type label - coins/candy should not be classified 'bar'. Re-check whether CLIP or text drove the 'bar' label and distrust it below confidence. Once re-typed, these premium-Silk pairs should drop."
   },
   {
     "severity": "MED",
-    "issue": "Form mislabel drives a weak cross-shop (novelty candy tagged 'bar')",
-    "detail": "'Choc Coin Silver Milk Chocolate Candy' is tagged form 'bar' and matched to 'Cadbury Dairy Milk Silk Bubbly Chocolate Bar' (Rs150 vs Rs100). Chocolate coins are a foil-wrapped novelty/gifting candy, not a bar; a shopper is unlikely to cross-shop coins against a premium aerated bar. The form label is wrong, which is what let it rival standard bars.",
-    "recommendation": "Correct the form taxonomy so coins/novelty/gifting are their own form (not 'bar'), preventing spurious bar rivals. Re-run to confirm the Silk Bubbly pair drops."
+    "issue": "Global price_ratio of 3.5 pairs very different budgets at the premium end",
+    "detail": "'Lindt Extra Creamy Smooth Dark Chocolate Bar' (Rs599) is called a rival of 'Didier & Frank Sweet 50% Dark Chocolate Bar' (Rs199) - a 3.0x ratio (just under the 3.5 cutoff) but a Rs400 absolute gap. A single global ratio across a shelf that runs from Rs20 impulse bars to Rs600+ premium is coarse: 3.5x is a defensible same-budget proxy at Rs150, but at Rs599 it lets in a near-triple-price product, and at Rs20 it would admit a Rs70 bar. The cross-tier holdouts (3.77-6.11) are correctly rejected, but the 3.5 cliff itself deserves a second look through a client's eyes.",
+    "recommendation": "Add an absolute-gap cap or a tier-relative band on top of the ratio (verify with a price anchor per tier). Confirm 3.5 is right for chocolates specifically - premium bars may warrant a tighter band than impulse bars."
+  },
+  {
+    "severity": "MED",
+    "issue": "Questionable 'only you' on Galaxy Fusions 70% Dark",
+    "detail": "'Galaxy Fusions Dark Chocolate Bar with 70% Cocoa' is claimed uncontested, but this dataset visibly carries other dark bars from different brands - 'Cadbury Bournville Rich Cocoa 70% Dark Chocolate Bar' and 'Manam Chocolate Origin Tablet No. 5 Dark Chocolate Bar' both appear in sample_cross_tier, plus Amul/Lindt dark bars. If those were held out only on price tier, the 'only you' is defensible but needs a qualifier; if a same-cocoa-percent same-tier dark exists and was missed, this is a recall miss on a direct competitor.",
+    "recommendation": "Verify whether same-cocoa-percent / same-tier 70% dark rivals exist and were dropped purely on price. If yes, qualify the claim (e.g. 'only you in this price tier'); if no holdout explains it, treat as a recall miss and re-run."
   },
   {
     "severity": "LOW",
-    "issue": "Same-brand intra-range variants surfaced as rivals (portfolio, not competition)",
-    "detail": "'Cadbury Dairy Milk Silk Ganache' vs 'Cadbury Dairy Milk Silk Mousse' (Rs100 vs Rs100), and cross_tier 'Cadbury Shots' vs 'Cadbury Gems Surprise ... Ball'. These are different products so not strictly self-rivals, but both sides are Cadbury - if the client is Cadbury these read as 'competing with myself.' Judgment call, not a mechanical bug.",
-    "recommendation": "Confirm with Yash whether intra-brand variants should count as rivals or be grouped as own-portfolio; encode the chosen policy as a rule."
-  },
-  {
-    "severity": "LOW",
-    "issue": "Flavour label flattening reduces discriminative power",
-    "detail": "'Silk Ganache' and 'Silk Mousse' are both tagged flavour 'plain' despite distinct fillings/textures; several filled bars are collapsed to 'plain'. Not wrong per se (both are milk-chocolate base), but flattening filling types into 'plain' weakens the flavour gate and can pass unlike products.",
-    "recommendation": "Consider a filling/texture facet (ganache/mousse/bubbly/crackle) separate from base flavour so the flavour gate stays meaningful; low priority."
+    "issue": "Value/sharing family pack matched to premium single-origin bar (occasion mismatch)",
+    "detail": "'Cadbury Dairy Milk Chocolate Bar Cricket Pack Family Pack' (112g, Rs110, value/sharing occasion) is matched to 'Amul India Twilight Tryst Single Origin Milk Chocolate Bar' (Rs111, premium bean-to-bar self-treat). Same price, same type, different brand - so it passes the rules - but the shopper occasion differs (share vs premium indulgence). Minor and arguably within the POC's strict-rules scope.",
+    "recommendation": "Note for later: an occasion/positioning facet would separate value-sharing packs from premium single-origin bars. Safe to defer under the POC strict-rules-only stance."
   }
 ]

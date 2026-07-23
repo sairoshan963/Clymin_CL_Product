@@ -3094,27 +3094,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:28",
    "min_price": "28.0",
-   "n_rivals": 3,
+   "n_rivals": 2,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-001535",
-     "rival_name": "Parle Hide & Seek Choco Chip Cookies",
-     "rival_brand": "parle",
-     "rival_company": "Parle Products",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "choco_chip",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "100",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:28",
-     "rival_min_price": "28.0",
-     "rival_mrp": "30.0"
-    },
     {
      "rival_id": "CLY-RIV-001508",
      "rival_name": "Cadbury Choco Chip Cookies",
@@ -4921,7 +4903,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:309",
    "min_price": "309.0",
-   "n_rivals": 2,
+   "n_rivals": 1,
    "bucket": "matched",
    "rivals": [
     {
@@ -4941,24 +4923,6 @@
      "rival_price_by_app": "blinkit:169",
      "rival_min_price": "169.0",
      "rival_mrp": "178.0"
-    },
-    {
-     "rival_id": "CLY-RIV-003035",
-     "rival_name": "Lotus Biscoff & Go",
-     "rival_brand": "lotus-s imported",
-     "rival_company": "Lotus Bakeries",
-     "same_company": true,
-     "rival_type": "other",
-     "rival_flavour": "other",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "45",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:357",
-     "rival_min_price": "357.0",
-     "rival_mrp": "357.0"
     }
    ],
    "n_cross_tier": 0,
@@ -4979,28 +4943,9 @@
    "platforms": "zepto",
    "price_by_app": "zepto:357",
    "min_price": "357.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-003034",
-     "rival_name": "Lotus Biscoff & GO Biscoff Spread and Breadsticks Snack",
-     "rival_brand": "lotus biscoff",
-     "rival_company": "Lotus Bakeries",
-     "same_company": true,
-     "rival_type": "other",
-     "rival_flavour": "other",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "45",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:309",
-     "rival_min_price": "309.0",
-     "rival_mrp": "349.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "cross-tier-only",
+   "rivals": [],
    "n_cross_tier": 1,
    "cross_tier": [
     {
@@ -6282,27 +6227,9 @@
    "platforms": "zepto",
    "price_by_app": "zepto:28",
    "min_price": "28.0",
-   "n_rivals": 3,
+   "n_rivals": 2,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-001085",
-     "rival_name": "Hide & Seek Choco Chip Cookies",
-     "rival_brand": "hide & seek",
-     "rival_company": "Parle Products",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "choco_chip",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "100",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:28",
-     "rival_min_price": "28.0",
-     "rival_mrp": "30.0"
-    },
     {
      "rival_id": "CLY-RIV-001508",
      "rival_name": "Cadbury Choco Chip Cookies",

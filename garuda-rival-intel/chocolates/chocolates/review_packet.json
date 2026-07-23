@@ -26,17 +26,6 @@
    "flavour": "caramel"
   },
   {
-   "product": "Cadbury Dairy Milk Crackle Milk Chocolate Bar - Pack of 3",
-   "p_form": "bar",
-   "p_size": "36",
-   "p_price": "139.0",
-   "rival": "Cadbury Dairy Milk Crackle Chocolate",
-   "r_form": "bar",
-   "r_price": "144.0",
-   "type": "milk_chocolate",
-   "flavour": "plain"
-  },
-  {
    "product": "Cadbury Dairy Milk Silk Ganache Milk Chocolate Bar",
    "p_form": "bar",
    "p_size": "54",
@@ -118,9 +107,9 @@
    "p_form": "bar",
    "p_size": "38",
    "p_price": "20.0",
-   "rival": "Munch Max Choco Coated Crunchy Wafer Bar",
+   "rival": "Cadbury Perk Plus Coated Wafer Chocolate Bar",
    "r_form": "bar",
-   "r_price": "17.0",
+   "r_price": "20.0",
    "type": "wafer_chocolate",
    "flavour": "plain"
   },
@@ -139,6 +128,17 @@
    "product": "Fabelle Kunafa Milk Chocolate Bar with Pistachio Creme",
    "p_form": "bar",
    "p_size": "128",
+   "p_price": "693.0",
+   "rival": "Cadbury Dairy Milk Silk Dubai Kunafa Chocolate Bar",
+   "r_form": "bar",
+   "r_price": "499.0",
+   "type": "filled_chocolate",
+   "flavour": "other"
+  },
+  {
+   "product": "Fabelle Kunafa Dark Chocolate Bar with Pistachio Creme",
+   "p_form": "bar",
+   "p_size": "126",
    "p_price": "693.0",
    "rival": "Cadbury Dairy Milk Silk Dubai Kunafa Chocolate Bar",
    "r_form": "bar",

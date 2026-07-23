@@ -1,44 +1,38 @@
 [
   {
     "severity": "HIGH",
-    "issue": "Product listed as its own rival (self-match / Sprite-vs-Sprite)",
-    "detail": "\"Maggi Chicken Instant Noodles\" (CLY-RIV-002224, maggi/Nestle, 304g, blinkit Rs.80) has as its ONLY rival \"Maggi Chicken Instant Noodles\" (CLY-RIV-002391, maggi/Nestle, 284g, instamart Rs.80), same_company=True, n_rivals=1. These are two q-commerce listings of the identical SKU, not competitors. This exact pair is also in the packet sample_rival_pairs (same name, Rs.80 vs Rs.80). A product cannot compete with itself.",
-    "recommendation": "Root-fix upstream: cross-platform listings of one SKU must be deduped to a single product BEFORE rival matching. As a guard, drop any pair where norm_brand + flavour match and the name is near-identical, and never emit same_company self-pairs."
+    "issue": "False 'only you': national masala/chicken pouch leaders shown as UNCONTESTED (inconsistent qty basis + tight band)",
+    "detail": "rivals_uncontested.csv (current 19:39 run) lists as having NO rival: MAGGI 2-Minute Masala family packs (qty=560 pk=1 Rs.108; qty=600; qty=840 Rs.648), Yippee Magic Masala multipacks (qty=60 pk=12 Rs.160; pk=8/16/24), Top Ramen Masala Noodles - Pack of 2 (qty=240 Rs.94), and BOTH Maggi Chicken (qty=284/304) AND Wai Wai Ready To Eat Chicken (qty=390/420). These are each other's #1 rivals - masala pouch is the most contested shelf in India - so 'only you' on any of them is absurd and directly damaging to a stakeholder. ROOT CAUSE (verified): qty_ml_or_g mixes PER-UNIT and PACK-TOTAL basis. Proof: the SAME brands DO match on their per-unit-basis SKUs (Yippee Magic Masala qty=70 pk=1 matches Maggi qty=70), while the pack-total / different-unit SKUs (Yippee 60, Maggi 560/600/840) never fall inside the +/-14% band and drop into uncontested. Maggi Chicken (284/304) vs Wai Wai Chicken (390/420) are ~30% apart so the tight band separates two genuine chicken-pouch rivals. Some price_by_app values also look per-unit (Yippee 'Rs.14') vs pack-total elsewhere - same basis inconsistency.",
+    "recommendation": "Normalize qty (and price) to ONE basis - per-unit grams = total / pack_count - before applying the size band; keep pack-total as a separate field. Re-run masala and chicken and assert that no Maggi 2-Minute / Yippee Magic Masala / Top Ramen Masala / Maggi Chicken / Wai Wai Chicken SKU remains in uncontested. Do NOT show this shelf until that holds - a false 'only you' is the most expensive error."
   },
   {
     "severity": "HIGH",
-    "issue": "Same-manufacturer SKUs emitted as rivals (brand-slot bug)",
-    "detail": "Nestle's own products are matched against each other. \"MAGGI 2-Minute ... Masala\" (CLY-RIV-002415) is given rivals \"Maggi Nutri-Licious Masala Veg Atta Noodles\" (CLY-RIV-002402) and \"MAGGI Nutri-licious Masala Oats & Millet\" (CLY-RIV-002306) - all Nestle, same_company=True. Packet sample_rival_pairs shows the same (\"MAGGI Nutri-licious Masala Veg Atta\" -> \"MAGGI 2-Minute\"). 8 maggi->maggi matched rows exist. The engine flags same_company=True but still keeps the row. A client tracking Maggi does not want Maggi listed as Maggi's competitor.",
-    "recommendation": "Exclude same_company pairs from rivals_matched (they are already flagged True - just filter them out). Encode as a rule + regression test so no future category emits same-company rivals."
-  },
-  {
-    "severity": "HIGH",
-    "issue": "False 'only you': India's three most crowded masala pouch leaders each shown as UNCONTESTED",
-    "detail": "\"MAGGI 2-Minute Instant Noodles, Made With Quality Spices\" (CLY-RIV-002417/002404/002116...), \"Yippee Magic Masala Instant Noodles\" (CLY-RIV-002272/002282/002283), and \"Top Ramen Masala Noodles\" (CLY-RIV-002267/002403) all appear in rivals_uncontested.csv. Masala instant pouch is the most contested shelf in the country and these three are each other's #1 rivals - calling any of them 'only you' is absurd and directly damaging to a stakeholder. ROOT CAUSE: the qty_ml_or_g field mixes UNIT weight with PACK-TOTAL - Yippee Magic Masala is stored as 60 (g/unit) x pack 12/24, while Maggi 2-Minute is stored as 140/280/600/840 (pack totals). The +/-14% size band therefore never lines them up. Proof: the one Maggi 2-Minute SKU stored as ~280 (total) DID match ~280-300g rivals, while the 140/600/840 SKUs fell into uncontested.",
-    "recommendation": "Normalize qty to a consistent basis before matching: derive per-UNIT grams (total / pack_count) and match on that, keeping total as a separate field. Re-run masala and verify Maggi 2-Minute, Yippee Magic Masala and Top Ramen Masala mutually rival before anything is shown."
+    "issue": "Same-company SKUs emitted as rivals (8 rows), incl. duplicate-SKU self-matches",
+    "detail": "rivals_matched.csv still contains 8 rows with same_company=True (company==rival_company). The engine FLAGS same_company=True but keeps the row. Concrete pairs: (a) Maggi Nutri-licious Veg Atta <-> Maggi Nutri-licious Oats & Millet <-> Maggi Nutri-Licious Masala Veg Atta - all Nestle, internal line extensions, not competitors; (b) Otoki Stir-Fry Cheesy <-> Ottogi Stir Fry Cheese Ramen - SAME Ottogi product, only a spelling difference (Otoki vs Ottogi), i.e. an effective self-match; (c) Yippee Magic Masala Noodles <-> Sunfeast Yippee Magic Masala Instant Noodles - SAME ITC product (norm_brand differs 'sunfeast' vs 'yippee' so the same-brand filter misses it). A client tracking Maggi does not want Maggi listed as Maggi's rival, and duplicate listings of one SKU are not competition.",
+    "recommendation": "Filter same_company=True out of rivals_matched (already computed - just drop them). Dedup near-identical cross-platform / misspelled listings (Otoki=Ottogi, Yippee=Sunfeast Yippee) at stage 3.5 BEFORE rival matching. Add a regression test asserting 0 same_company rivals ship."
   },
   {
     "severity": "MEDIUM",
-    "issue": "Segment cross-contamination: regular maida masala matched to ATTA / MILLET health variants",
-    "detail": "\"MAGGI 2-Minute ... Masala\" (regular maida) is matched to health-premium SKUs: \"Yippee Magic With Millets\" (CLY-RIV-002167), \"Yippee Power up Atta ... Made with Aashirvaad Atta\" (CLY-RIV-002199), \"MAGGI Nutri-licious Masala Oats & Millet\" (CLY-RIV-002306), \"Top Ramen Atta Masala\" (CLY-RIV-002363). Atta / millet / no-maida is a deliberate health sub-segment usually priced 1.5-2x; a shopper buying a mass maida Maggi is not cross-shopping a premium atta/millet noodle. The type label 'instant_noodles' does not capture the maida-vs-atta/millet distinction.",
-    "recommendation": "Add a maida vs atta/millet/health facet to the type label so regular and health noodles do not rival each other; alternatively gate these by price tier."
+    "issue": "Segment cross-contamination: regular maida masala matched to ATTA / MILLET / oats health variants",
+    "detail": "rivals_matched pairs regular maida masala with deliberate health sub-segment SKUs across brands: 'MAGGI 2-Minute Masala' (Rs.58) -> 'Yippee Magic With Millets' (Rs.120), -> 'Top Ramen Atta Masala' (Rs.93), -> 'Yippee Power up Atta ... Made with Aashirvaad Atta' (Rs.97); 'MAGGI Nutri-licious Masala Veg Atta' -> 'Wai Wai Masala Delight' (regular) and 'WickedGud Masala No Maida & No Oil'. Atta / millet / no-maida is a health positioning usually priced 1.5-2x; a shopper buying mass maida Maggi is not cross-shopping a premium atta/millet noodle (note the Rs.58 vs Rs.120 gap). The type label 'instant_noodles' does not capture maida-vs-atta/millet.",
+    "recommendation": "Add a maida vs atta/millet/health facet to the type so regular and health noodles do not rival each other, or gate these pairs by price tier."
   },
   {
     "severity": "MEDIUM",
-    "issue": "Flavour catch-all 'other' merges distinct flavours; kimchi rivals mismatched or missed",
-    "detail": "Packet pair: \"Ching's Secret Kimchi Korean Instant Noodles\" (flavour=other, Rs.49) rivalled to \"Indomie Vegitable Flavour Noodles\" (flavour=other, Rs.20) - kimchi (fermented-spicy Korean) and plain vegetable are different profiles both dumped into 'other', with a 2.45x price gap sitting right at the tier boundary. Meanwhile \"Nongshim Kimchi Shin Noodles\" sits in rivals_uncontested even though a genuine kimchi counterpart (Ching's Kimchi) exists in the data.",
-    "recommendation": "Give kimchi/korean-spicy its own flavour tag instead of 'other'; verify kimchi products rival each other rather than mismatching to plain vegetable."
+    "issue": "Flavour catch-all 'other' merges distinct profiles (kimchi vs mi-goreng)",
+    "detail": "Packet pair: 'Ching's Secret Kimchi Korean Instant Noodles' (flavour=other, Rs.49) rivalled to 'Indomie Mi Goreng Fried Instant Noodles' (flavour=other, Rs.23). Kimchi (fermented-spicy Korean) and mi goreng (sweet fried Indonesian) are different flavour experiences a shopper would not substitute one-for-one; both were dumped into the 'other' bucket so the flavour gate could not separate them (they also sit at a 2.13x price gap). Meanwhile a genuine kimchi peer exists in the data (Nongshim Kimchi Shin).",
+    "recommendation": "Give kimchi/korean-spicy and fried/mi-goreng their own flavour tags instead of 'other'; verify kimchi products rival each other, not plain/fried variants."
   },
   {
     "severity": "MEDIUM",
-    "issue": "Premium-import Korean noodle rivalled to cheap mass noodle just under the price-tier cutoff",
-    "detail": "Packet pairs: \"Nissin Geki Spicy Chicken Korean Ramen\" (Rs.55) vs \"Indomie Special Chicken\" (Rs.23) at 2.39x; \"Maggi Chilly Chow Cuppa\" (Rs.55) vs \"Nongshim Shin Cup\" (Rs.120) at 2.18x. Both sit just below the 2.5 cross-tier cutoff, so an imported premium Korean product is presented as a same-tier rival of a cheap mass Indian/Indonesian noodle inside the broad 'chicken'/'chilli' buckets.",
-    "recommendation": "Tighten price_ratio for noodles (2.5 is generous when unit prices span Rs.20-Rs.150) or add a premium-import vs mass-market facet."
+    "issue": "price_ratio 2.5 too loose: premium-import Korean/Japanese matched to cheap mass just under the cutoff",
+    "detail": "Packet pairs sitting just below the 2.5 cross-tier cutoff: 'Nissin Geki Spicy Chicken Korean Ramen' (Rs.55) vs 'Indomie Special Chicken' (Rs.23) = 2.39x; 'Maggi Chilly Chow Cuppa' (Rs.55) vs 'Nongshim Shin Cup' (Rs.120) = 2.18x; 'Ching's Kimchi' (Rs.49) vs 'Indomie Mi Goreng' (Rs.23) = 2.13x. An imported premium product is presented as a same-tier rival of a cheap mass noodle - different-budget shoppers. On a shelf whose unit prices span Rs.20-Rs.150, a flat 2.5 ratio is generous.",
+    "recommendation": "Tighten price_ratio for the noodles shelf (toward ~2.0), or add a premium-import vs mass-market brand-tier facet so premium ramen is not matched to Rs.23 Indomie/mass Maggi. Keep the existing cross-tier holdout logic that already correctly parked the >2.5x pairs."
   },
   {
     "severity": "LOW",
-    "issue": "Cross-tier flavour mismatches (exploratory bucket, lower stakes)",
-    "detail": "rivals_cross_tier: \"Indomie Vegitable Flavour Noodles\" <-> \"YiPPee! Tom Yum Tangy Thai Style Flat Noodles\" (vegetable vs tom-yum, 2.85-2.92x); \"Ah-ssa Carbonara Ramen\" <-> \"Gimi Gimi Soulful Umami Veg Korean Ramen\" (carbonara vs umami). Cross-tier is looser by design, but the flavour family still does not line up.",
-    "recommendation": "Even in the cross-tier bucket, keep the flavour family consistent - vegetable<->tom-yum and carbonara<->umami should not pair."
+    "issue": "Non-noodle SKUs sitting on the noodles shelf (data hygiene)",
+    "detail": "sample_uncontested contains 'Blue Dragon 3 Step Green Curry Mix' (a curry cooking sauce/mix) and 'Yopokki Hot & Spicy Topokki Rice Cake' (Korean rice cakes). They correctly show no rival, but neither is a noodle; a client scanning a noodles rival report would be confused to see a curry mix and rice cakes on it.",
+    "recommendation": "Reclassify/exclude non-noodle SKUs from the noodles subcategory upstream so they never appear on this shelf (data-hygiene fix, not a rival-logic fix)."
   }
 ]

@@ -263,7 +263,7 @@
    "platforms": "instamart|zepto",
    "price_by_app": "instamart:225|zepto:225",
    "min_price": "225.0",
-   "n_rivals": 16,
+   "n_rivals": 15,
    "bucket": "matched",
    "rivals": [
     {
@@ -483,24 +483,6 @@
      "rival_mrp": "225.0"
     },
     {
-     "rival_id": "CLY-RIV-002459",
-     "rival_name": "Brooke Bond 3 Roses Dust Tea",
-     "rival_brand": "brooke bond 3 roses",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "250",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:225",
-     "rival_min_price": "225.0",
-     "rival_mrp": ""
-    },
-    {
      "rival_id": "CLY-RIV-002523",
      "rival_name": "Bagicha By Jay Shree Tea Roasted Aromatic Darjeeling Black Tea",
      "rival_brand": "bagicha by jay shree tea",
@@ -573,7 +555,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:427",
    "min_price": "427.0",
-   "n_rivals": 13,
+   "n_rivals": 12,
    "bucket": "matched",
    "rivals": [
     {
@@ -791,24 +773,6 @@
      "rival_price_by_app": "blinkit:415",
      "rival_min_price": "415.0",
      "rival_mrp": "430.0"
-    },
-    {
-     "rival_id": "CLY-RIV-002468",
-     "rival_name": "Brooke Bond 3 Roses Dust Tea",
-     "rival_brand": "brooke bond 3 roses",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "500",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:427",
-     "rival_min_price": "427.0",
-     "rival_mrp": "470.0"
     }
    ],
    "n_cross_tier": 0,
@@ -2734,7 +2698,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:225",
    "min_price": "225.0",
-   "n_rivals": 16,
+   "n_rivals": 15,
    "bucket": "matched",
    "rivals": [
     {
@@ -2951,24 +2915,6 @@
      "rival_platforms": "blinkit",
      "rival_price_by_app": "blinkit:224",
      "rival_min_price": "224.0",
-     "rival_mrp": "225.0"
-    },
-    {
-     "rival_id": "CLY-RIV-002588",
-     "rival_name": "3 Roses Dust Tea",
-     "rival_brand": "3 roses",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "250",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart|zepto",
-     "rival_price_by_app": "instamart:225|zepto:225",
-     "rival_min_price": "225.0",
      "rival_mrp": "225.0"
     },
     {
@@ -3306,7 +3252,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:427",
    "min_price": "427.0",
-   "n_rivals": 13,
+   "n_rivals": 12,
    "bucket": "matched",
    "rivals": [
     {
@@ -3524,24 +3470,6 @@
      "rival_price_by_app": "blinkit:415",
      "rival_min_price": "415.0",
      "rival_mrp": "430.0"
-    },
-    {
-     "rival_id": "CLY-RIV-002612",
-     "rival_name": "3 Roses Dust Tea",
-     "rival_brand": "3 roses",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "500",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:427",
-     "rival_min_price": "427.0",
-     "rival_mrp": "440.0"
     }
    ],
    "n_cross_tier": 0,
@@ -3562,7 +3490,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:45",
    "min_price": "45.0",
-   "n_rivals": 7,
+   "n_rivals": 6,
    "bucket": "matched",
    "rivals": [
     {
@@ -3582,24 +3510,6 @@
      "rival_price_by_app": "blinkit:110",
      "rival_min_price": "110.0",
      "rival_mrp": ""
-    },
-    {
-     "rival_id": "CLY-RIV-002605",
-     "rival_name": "Brooke Bond Red Label Tea",
-     "rival_brand": "red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "100",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart|zepto",
-     "rival_price_by_app": "instamart:42|zepto:41",
-     "rival_min_price": "41.0",
-     "rival_mrp": "60.0"
     },
     {
      "rival_id": "CLY-RIV-002594",
@@ -3893,7 +3803,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:499",
    "min_price": "499.0",
-   "n_rivals": 11,
+   "n_rivals": 9,
    "bucket": "matched",
    "rivals": [
     {
@@ -3987,42 +3897,6 @@
      "rival_mrp": "590.0"
     },
     {
-     "rival_id": "CLY-RIV-002599",
-     "rival_name": "Brooke Bond Red Label Natural Care Tea",
-     "rival_brand": "red label natural care",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:459",
-     "rival_min_price": "459.0",
-     "rival_mrp": "630.0"
-    },
-    {
-     "rival_id": "CLY-RIV-002598",
-     "rival_name": "Brooke Bond Red Label Tea",
-     "rival_brand": "red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:473",
-     "rival_min_price": "473.0",
-     "rival_mrp": "560.0"
-    },
-    {
      "rival_id": "CLY-RIV-002504",
      "rival_name": "Tata Tea Premium Tea",
      "rival_brand": "tata tea premium",
@@ -4113,45 +3987,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:140",
    "min_price": "140.0",
-   "n_rivals": 15,
+   "n_rivals": 13,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-002583",
-     "rival_name": "Brooke Bond Red Label Tea",
-     "rival_brand": "red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "250",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart|zepto",
-     "rival_price_by_app": "instamart:139|zepto:131",
-     "rival_min_price": "131.0",
-     "rival_mrp": "165.0"
-    },
-    {
-     "rival_id": "CLY-RIV-003031",
-     "rival_name": "Brooke Bond Red Label Natural Care Tea",
-     "rival_brand": "red label natural care",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "250",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:148",
-     "rival_min_price": "148.0",
-     "rival_mrp": "165.0"
-    },
     {
      "rival_id": "CLY-RIV-002472",
      "rival_name": "Tata Tea Gold Care",
@@ -4426,27 +4264,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:278",
    "min_price": "278.0",
-   "n_rivals": 10,
+   "n_rivals": 9,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-002582",
-     "rival_name": "Red Label Brooke Bond Tea",
-     "rival_brand": "red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "250",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "2",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:278",
-     "rival_min_price": "278.0",
-     "rival_mrp": "330.0"
-    },
     {
      "rival_id": "CLY-RIV-002565",
      "rival_name": "Tata Tea Premium Purani Dilli Ki Mithai Tea - Pack of 2",
@@ -4649,27 +4469,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:275",
    "min_price": "275.0",
-   "n_rivals": 13,
+   "n_rivals": 11,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-002590",
-     "rival_name": "Brooke Bond Red Label Tea",
-     "rival_brand": "red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "500",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart|zepto",
-     "rival_price_by_app": "instamart:299|zepto:249",
-     "rival_min_price": "249.0",
-     "rival_mrp": "315.0"
-    },
     {
      "rival_id": "CLY-RIV-002549",
      "rival_name": "Tata Tea Gold Care Tea",
@@ -4687,24 +4489,6 @@
      "rival_price_by_app": "blinkit:275",
      "rival_min_price": "275.0",
      "rival_mrp": "305.0"
-    },
-    {
-     "rival_id": "CLY-RIV-003032",
-     "rival_name": "Brooke Bond Red Label Natural Care Tea",
-     "rival_brand": "red label natural care",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "500",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:277",
-     "rival_min_price": "277.0",
-     "rival_mrp": "315.0"
     },
     {
      "rival_id": "CLY-RIV-002614",
@@ -5468,28 +5252,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:672",
    "min_price": "672.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-003030",
-     "rival_name": "Taj Mahal Tea | Rich and Flavourful Chai",
-     "rival_brand": "taj mahal",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:611",
-     "rival_min_price": "611.0",
-     "rival_mrp": "730.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "uncontested",
+   "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
   },
@@ -6294,28 +6059,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:212",
    "min_price": "212.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-003033",
-     "rival_name": "Taj Mahal Deccan Rose Tea",
-     "rival_brand": "taj mahal",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "rose",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "250",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:212",
-     "rival_min_price": "212.0",
-     "rival_mrp": "235.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "uncontested",
+   "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
   },
@@ -10025,7 +9771,7 @@
    "platforms": "instamart|zepto",
    "price_by_app": "instamart:42|zepto:41",
    "min_price": "41.0",
-   "n_rivals": 7,
+   "n_rivals": 6,
    "bucket": "matched",
    "rivals": [
     {
@@ -10044,24 +9790,6 @@
      "rival_platforms": "blinkit",
      "rival_price_by_app": "blinkit:110",
      "rival_min_price": "110.0",
-     "rival_mrp": ""
-    },
-    {
-     "rival_id": "CLY-RIV-002432",
-     "rival_name": "Brooke Bond Red Label Tea",
-     "rival_brand": "brooke bond red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "100",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:45",
-     "rival_min_price": "45.0",
      "rival_mrp": ""
     },
     {
@@ -10214,7 +9942,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:473",
    "min_price": "473.0",
-   "n_rivals": 10,
+   "n_rivals": 9,
    "bucket": "matched",
    "rivals": [
     {
@@ -10344,24 +10072,6 @@
      "rival_mrp": "610.0"
     },
     {
-     "rival_id": "CLY-RIV-002446",
-     "rival_name": "Brooke Bond Red Label Tea",
-     "rival_brand": "brooke bond red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:499",
-     "rival_min_price": "499.0",
-     "rival_mrp": "630.0"
-    },
-    {
      "rival_id": "CLY-RIV-003023",
      "rival_name": "Morbagh Assam Black Tea",
      "rival_brand": "morbagh",
@@ -10416,27 +10126,9 @@
    "platforms": "instamart",
    "price_by_app": "instamart:278",
    "min_price": "278.0",
-   "n_rivals": 10,
+   "n_rivals": 9,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-002435",
-     "rival_name": "Brooke Bond Red Label Red Tea - Pack of 2",
-     "rival_brand": "brooke bond red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "250",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "2",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:278",
-     "rival_min_price": "278.0",
-     "rival_mrp": "350.0"
-    },
     {
      "rival_id": "CLY-RIV-002565",
      "rival_name": "Tata Tea Premium Purani Dilli Ki Mithai Tea - Pack of 2",
@@ -10639,27 +10331,9 @@
    "platforms": "instamart|zepto",
    "price_by_app": "instamart:139|zepto:131",
    "min_price": "131.0",
-   "n_rivals": 14,
+   "n_rivals": 13,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-002997",
-     "rival_name": "Brooke Bond Red Label Tea",
-     "rival_brand": "brooke bond red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "250",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:140",
-     "rival_min_price": "140.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-002472",
      "rival_name": "Tata Tea Gold Care",
@@ -10992,27 +10666,9 @@
    "platforms": "instamart|zepto",
    "price_by_app": "instamart:299|zepto:249",
    "min_price": "249.0",
-   "n_rivals": 12,
+   "n_rivals": 11,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-002440",
-     "rival_name": "Brooke Bond Red Label Tea - 500 g",
-     "rival_brand": "brooke bond red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "500",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:275",
-     "rival_min_price": "275.0",
-     "rival_mrp": "315.0"
-    },
     {
      "rival_id": "CLY-RIV-002549",
      "rival_name": "Tata Tea Gold Care Tea",
@@ -11230,7 +10886,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:459",
    "min_price": "459.0",
-   "n_rivals": 10,
+   "n_rivals": 9,
    "bucket": "matched",
    "rivals": [
     {
@@ -11360,24 +11016,6 @@
      "rival_mrp": "610.0"
     },
     {
-     "rival_id": "CLY-RIV-002446",
-     "rival_name": "Brooke Bond Red Label Tea",
-     "rival_brand": "brooke bond red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:499",
-     "rival_min_price": "499.0",
-     "rival_mrp": "630.0"
-    },
-    {
      "rival_id": "CLY-RIV-003023",
      "rival_name": "Morbagh Assam Black Tea",
      "rival_brand": "morbagh",
@@ -11432,27 +11070,9 @@
    "platforms": "zepto",
    "price_by_app": "zepto:148",
    "min_price": "148.0",
-   "n_rivals": 14,
+   "n_rivals": 13,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-002997",
-     "rival_name": "Brooke Bond Red Label Tea",
-     "rival_brand": "brooke bond red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "250",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:140",
-     "rival_min_price": "140.0",
-     "rival_mrp": ""
-    },
     {
      "rival_id": "CLY-RIV-002472",
      "rival_name": "Tata Tea Gold Care",
@@ -11727,27 +11347,9 @@
    "platforms": "zepto",
    "price_by_app": "zepto:277",
    "min_price": "277.0",
-   "n_rivals": 12,
+   "n_rivals": 11,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-002440",
-     "rival_name": "Brooke Bond Red Label Tea - 500 g",
-     "rival_brand": "brooke bond red label",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "500",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:275",
-     "rival_min_price": "275.0",
-     "rival_mrp": "315.0"
-    },
     {
      "rival_id": "CLY-RIV-002549",
      "rival_name": "Tata Tea Gold Care Tea",
@@ -13233,28 +12835,9 @@
    "platforms": "zepto",
    "price_by_app": "zepto:611",
    "min_price": "611.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-003000",
-     "rival_name": "Brooke Bond Taj Mahal Tea - Rich and Flavourful Chai",
-     "rival_brand": "brooke bond taj mahal",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:672",
-     "rival_min_price": "672.0",
-     "rival_mrp": "730.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "uncontested",
+   "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
   },
@@ -14062,28 +13645,9 @@
    "platforms": "zepto",
    "price_by_app": "zepto:212",
    "min_price": "212.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-002556",
-     "rival_name": "Brooke Bond Taj Mahal Tea (Deccan Rose)",
-     "rival_brand": "brooke bond taj mahal",
-     "rival_company": "Hindustan Unilever",
-     "same_company": true,
-     "rival_type": "black_tea",
-     "rival_flavour": "rose",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "250",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:212",
-     "rival_min_price": "212.0",
-     "rival_mrp": "235.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "uncontested",
+   "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
   },

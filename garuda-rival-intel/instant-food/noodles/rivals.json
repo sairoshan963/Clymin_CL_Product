@@ -5756,27 +5756,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:140",
    "min_price": "140.0",
-   "n_rivals": 5,
+   "n_rivals": 4,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-002402",
-     "rival_name": "Maggi Nutri-Licious Masala Veg Atta Noodles, Instant Noodles",
-     "rival_brand": "maggi veggie masala",
-     "rival_company": "Nestle",
-     "same_company": true,
-     "rival_type": "instant_noodles",
-     "rival_flavour": "masala",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "290",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:103",
-     "rival_min_price": "103.0",
-     "rival_mrp": "108.0"
-    },
     {
      "rival_id": "CLY-RIV-002167",
      "rival_name": "Yippee Magic With Millets Instant Noodles",
@@ -6167,7 +6149,7 @@
    "platforms": "instamart",
    "price_by_app": "instamart:103",
    "min_price": "103.0",
-   "n_rivals": 8,
+   "n_rivals": 7,
    "bucket": "matched",
    "rivals": [
     {
@@ -6204,24 +6186,6 @@
      "rival_platforms": "blinkit",
      "rival_price_by_app": "blinkit:120",
      "rival_min_price": "120.0",
-     "rival_mrp": ""
-    },
-    {
-     "rival_id": "CLY-RIV-002306",
-     "rival_name": "MAGGI Nutri-licious Masala Oats & Millet Noodles",
-     "rival_brand": "maggi nutrilicious",
-     "rival_company": "Nestle",
-     "same_company": true,
-     "rival_type": "instant_noodles",
-     "rival_flavour": "masala",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "298",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:140",
-     "rival_min_price": "140.0",
      "rival_mrp": ""
     },
     {
@@ -11675,7 +11639,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:14",
    "min_price": "14.0",
-   "n_rivals": 6,
+   "n_rivals": 5,
    "bucket": "matched",
    "rivals": [
     {
@@ -11694,24 +11658,6 @@
      "rival_platforms": "instamart|zepto",
      "rival_price_by_app": "instamart:13|zepto:14",
      "rival_min_price": "13.0",
-     "rival_mrp": "15.0"
-    },
-    {
-     "rival_id": "CLY-RIV-002385",
-     "rival_name": "Sunfeast Yippee Magic Masala Instant Noodles",
-     "rival_brand": "yippee",
-     "rival_company": "ITC",
-     "same_company": true,
-     "rival_type": "instant_noodles",
-     "rival_flavour": "masala",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "70",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:14",
-     "rival_min_price": "14.0",
      "rival_mrp": "15.0"
     },
     {
@@ -17194,7 +17140,7 @@
    "platforms": "instamart",
    "price_by_app": "instamart:14",
    "min_price": "14.0",
-   "n_rivals": 6,
+   "n_rivals": 5,
    "bucket": "matched",
    "rivals": [
     {
@@ -17213,24 +17159,6 @@
      "rival_platforms": "instamart|zepto",
      "rival_price_by_app": "instamart:13|zepto:14",
      "rival_min_price": "13.0",
-     "rival_mrp": "15.0"
-    },
-    {
-     "rival_id": "CLY-RIV-002416",
-     "rival_name": "Yippee Magic Masala Noodles",
-     "rival_brand": "sunfeast",
-     "rival_company": "ITC",
-     "same_company": true,
-     "rival_type": "instant_noodles",
-     "rival_flavour": "masala",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "70",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:14",
-     "rival_min_price": "14.0",
      "rival_mrp": "15.0"
     },
     {
