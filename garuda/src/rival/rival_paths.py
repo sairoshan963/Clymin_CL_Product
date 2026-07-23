@@ -19,7 +19,21 @@ since after this file rival crosses the line only via DATA, never via code.
 # on 2026-07-21 — resync if the original changes. stage5_gate fails if these paths stop
 # resolving, so drift turns the gate RED instead of failing silently.
 """
-import json, os
+import json, os, re
+
+
+def same_brand(a, b):
+    """SAME brand family — robust to the ENGINE's inconsistent norm_brand (IMP-8, 2026-07-23): the same
+    product line gets split brand-slots ('bingo' vs 'bingo mad angles' vs 'bingo!'), which made a product
+    rival ITSELF. Two brands are the same if equal OR one's tokens are a PREFIX of the other's
+    ('bingo' ⊂ 'bingo mad angles' = same sub-brand). Kills the self-rival WITHOUT over-blocking
+    (sunfeast dark fantasy ≠ sunfeast mom's magic — they diverge at token 2). Punctuation-insensitive."""
+    ta = re.sub(r"[^a-z0-9 ]", " ", (a or "").lower()).split()
+    tb = re.sub(r"[^a-z0-9 ]", " ", (b or "").lower()).split()
+    if not ta or not tb:
+        return (a or "").strip().lower() == (b or "").strip().lower()
+    n = min(len(ta), len(tb))
+    return ta[:n] == tb[:n]
 
 
 def size_label(qty, unit):

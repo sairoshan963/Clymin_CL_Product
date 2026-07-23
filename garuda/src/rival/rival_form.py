@@ -162,6 +162,27 @@ for _k, _v in _vis.items():
 if _n_vis:
     print(f"  CASCADE step 3 · Claude vision filled {_n_vis} blanks (cached in form_vision.json)")
 
+# --- CASCADE STEP 0 (the FORM BRAIN — highest, except the app's own TEXT) ----------------------------
+# The brain reasons with a per-shelf PRIOR + skepticism + the IMAGE and OVERRIDES CLIP/vision on the
+# look-alike errors it was run over (a flat foil bag CLIP called 'can' -> pouch). It runs only on the
+# DOUBTFUL subset, so CLIP still decides the confident majority for free (that IS the vote+verify).
+# TEXT (the app's literal word) still wins — the brain never overrides a stated fact. (form_brain.py)
+_brain_path = os.path.join(outdir, "form_brain.json")
+_brain = json.load(open(_brain_path)) if os.path.exists(_brain_path) else {}
+_n_brain = 0
+for _k, _bf in _brain.items():
+    _bf = _bf.get("form") if isinstance(_bf, dict) else _bf
+    if not _bf:
+        continue
+    cur = out.get(_k)
+    if cur and cur.get("source") == "text":       # app's own word beats our inference
+        continue
+    if not cur or cur.get("form") != _bf:
+        _n_brain += 1
+    out[_k] = {"form": _bf, "source": "brain", "margin": None}
+if _n_brain:
+    print(f"  CASCADE step 0 · FORM BRAIN set/corrected {_n_brain} forms (cached in form_brain.json)")
+
 json.dump(out, open(os.path.join(outdir, "form_labels.json"), "w"), indent=1)
 with open(os.path.join(outdir, "FORM_REVIEW.csv"), "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(review[0].keys()))

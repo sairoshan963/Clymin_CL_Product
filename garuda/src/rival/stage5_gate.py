@@ -84,7 +84,7 @@ for p in rj["products"]:
         if not o:
             broken.append(f"{p['cly_riv_id']} -> {v['rival_id']} (rival not a known product)"); continue
         why = None
-        if p["norm_brand"].strip().lower() == o["norm_brand"].strip().lower(): why = "same brand"
+        if RP.same_brand(p["norm_brand"], o["norm_brand"]):                    why = "same brand"
         elif not p["type"] or p["type"] != o["type"]:                         why = "type"
         elif p["flavour"] != o["flavour"]:                                    why = "flavour"
         elif tier(p["sugar"]) != tier(o["sugar"]):                            why = "sugar tier"
@@ -103,7 +103,7 @@ check("G2. rules hold (re-derived independently)", not broken,
 # ---- G3 NO SELF / SAME-BRAND ----
 selfs = sum(1 for p in rj["products"] for v in p["rivals"] if v["rival_id"] == p["cly_riv_id"])
 sameb = sum(1 for p in rj["products"] for v in p["rivals"]
-            if (v["rival_brand"] or "").strip().lower() == (p["norm_brand"] or "").strip().lower())
+            if RP.same_brand(v["rival_brand"], p["norm_brand"]))
 check("G3. no self / same-brand rival", selfs == 0 and sameb == 0,
       f"{selfs} self, {sameb} same-brand rival pairs")
 
@@ -132,7 +132,7 @@ check("G6. cly_riv_id unique", len(out_ids) == len(rj["products"]),
 plist = list(rj["products"])
 def _core(a, b):
     if a is b: return False
-    if a["norm_brand"].strip().lower() == b["norm_brand"].strip().lower(): return False
+    if RP.same_brand(a["norm_brand"], b["norm_brand"]): return False
     if not a["type"] or a["type"] != b["type"]: return False
     if a["flavour"] != b["flavour"]: return False
     if tier(a["sugar"]) != tier(b["sugar"]): return False

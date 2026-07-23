@@ -34,3 +34,7 @@ scratchpad/
 # image POC: large regenerable artifacts (keep on disk, not in git)
 garuda-intel/IMAGE_MATCH_VERIFY.html
 scratchpad/embeddings.npz
+
+# rival form scratch (downloaded images/batches/verdicts — regenerable; caches like form_brain.json are kept)
+garuda-rival-intel/**/_formbrain/
+garuda-rival-intel/**/_vision_work/

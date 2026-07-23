@@ -81,8 +81,8 @@ def _slot_size(me, o):
     sugar-tier/pack, size within the derived band."""
     if o is me:
         return False
-    if (me["norm_brand"] or "").strip().lower() == (o["norm_brand"] or "").strip().lower():
-        return False                                             # DIFFERENT brand
+    if RP.same_brand(me["norm_brand"], o["norm_brand"]):
+        return False                                             # DIFFERENT brand (family-aware — IMP-8)
     if not me["type"] or me["type"] != o["type"]:
         return False                                             # TYPE must match
     if me["flavour"] != o["flavour"]:
