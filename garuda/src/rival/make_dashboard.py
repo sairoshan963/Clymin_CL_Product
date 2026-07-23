@@ -67,7 +67,7 @@ def build():
         if os.path.exists(rp):
             t = open(rp).read(); hi = str(t.count("🔴")); md = str(t.count("🟠"))
 
-        row = {"category": cat, "subcategory": sub, "listings": len(listings)}
+        row = {"category": cat, "subcategory": sub, "total_listings": len(listings)}
         for a in APPS:
             row[a] = apps.get(a, 0)
         row.update({"products": prods, "collapsed": collapsed, "rival_pairs": pairs,
@@ -81,7 +81,14 @@ def build():
                     "review_HIGH": hi, "review_MED": md})
         rows.append(row)
 
-    cols = (["category", "subcategory", "listings"] + APPS +
+    # grand TOTAL row across all subcategories (total listing count + rolled-up results)
+    if rows:
+        total = {"category": "TOTAL", "subcategory": f"({len(rows)} subcats)"}
+        for c in ["total_listings"] + APPS + ["products", "collapsed", "rival_pairs", "uncontested", "held", "cross_tier"]:
+            total[c] = sum(int(r[c]) for r in rows if str(r.get(c, "")).strip().lstrip("-").isdigit())
+        rows.append(total)
+
+    cols = (["category", "subcategory", "total_listings"] + APPS +
             ["products", "collapsed", "rival_pairs", "uncontested", "held", "cross_tier",
              "M1·normalize", "M2·embed",
              "R1·extract", "R2·enrich", "R3·group", "R3.5·bands", "R4·map", "R5·gate",
@@ -98,7 +105,6 @@ if __name__ == "__main__":
     rows, out = build()
     print(f"RIVAL DASHBOARD · {len(rows)} subcategories → {os.path.relpath(out, RP.ROOT)}")
     for r in rows:
-        print(f"  {r['category']}/{r['subcategory']:<12} {r['listings']} listings "
+        print(f"  {r['category']}/{r['subcategory']:<13} {r['total_listings']:>4} listings "
               f"(B{r['blinkit']}/I{r['instamart']}/Z{r['zepto']}) → {r['products']} products (collapsed {r['collapsed']}) · "
-              f"{r['rival_pairs']} pairs | stages M1{r['M1·normalize'] or '·'} M2{r['M2·embed'] or '·'} "
-              f"R1{r['R1·extract'] or '·'}→R6{r['R6·review_agent'] or '·'} · gate {r['R5·gate']} · 🔴{r['review_HIGH'] or '-'} 🟠{r['review_MED'] or '-'}")
+              f"{r['rival_pairs']} pairs · gate {r.get('R5·gate','')} · 🔴{r['review_HIGH'] or '-'} 🟠{r['review_MED'] or '-'}")

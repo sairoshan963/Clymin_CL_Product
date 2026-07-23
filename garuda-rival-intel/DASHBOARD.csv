@@ -1,4 +1,5 @@
-category,subcategory,listings,blinkit,instamart,zepto,products,collapsed,rival_pairs,uncontested,held,cross_tier,M1·normalize,M2·embed,R1·extract,R2·enrich,R3·group,R3.5·bands,R4·map,R5·gate,R5·review_page,R6·review_agent,review_HIGH,review_MED
+category,subcategory,total_listings,blinkit,instamart,zepto,products,collapsed,rival_pairs,uncontested,held,cross_tier,M1·normalize,M2·embed,R1·extract,R2·enrich,R3·group,R3.5·bands,R4·map,R5·gate,R5·review_page,R6·review_agent,review_HIGH,review_MED
 cold-drinks-juices,soft-drinks,397,336,29,32,347,50,152,246,0,14,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,0,0
 oil-ghee,cooking-oil,482,223,199,60,368,114,2448,52,23,48,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,0,3
 oil-ghee,ghee,234,162,40,32,185,49,1908,39,0,40,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,0,1
+TOTAL,(3 subcats),1113,721,268,124,900,213,4508,337,23,102,,,,,,,,,,,,
