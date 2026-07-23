@@ -4,15 +4,28 @@ The rival engine answers ONE question: **which OTHER products compete with this 
 It is independent of the mapping engine (reads its OUTPUTS, never its code; writes only under
 `garuda-rival-intel/` and `garuda-rival-veda/`). Every subcategory is onboarded the SAME way.
 
-## The 5 stages (each a script, run in order)
+## The stages (each a script, run in order)
 
 | Stage | Script | Does | Output |
 |---|---|---|---|
 | 1 · extract+clean | `stage1_extract.py` | read the engine's stage-2 `normalized.json`, keep the fields rival needs, fix image URLs, one row per LISTING | `rival_clean.csv` |
 | 2 · enrich | `stage2_enrich.py` (+ `rival_form.py`, `stage2_vision.py`) | fill the 3 decision fields: **type** (AI label, cached), **flavour** (AI re-verify), **form** (cascade: text → CLIP → Claude vision → blank) | `rival_enriched.csv` |
 | 3 · group | `stage3_group.py` | group same-product listings across apps into DISTINCT PRODUCTS, mint stable `CLY-RIV-000000` ids, tag platforms + per-app prices | `rival_products.csv` |
-| 4 · map | `stage4_map.py` | for each product, find rivals (the locked rules); split output | `rivals_matched.csv` + `rivals_uncontested.csv` + `rivals.json` |
-| 5 · gate+review | `stage5_gate.py` · `stage5_review.py` | independent re-verify (6 checks) + the white review HTML | gate GREEN/RED · `RIVAL_REVIEW.html` |
+| 3.5 · bands | `stage3_5_bandsetter.py` | DATA-DERIVE this shelf's size band + price tier cutoff from its own distribution | `bands.json` |
+| 4 · map | `stage4_map.py` | for each product, find rivals (the locked rules); split output 3 ways | `rivals_matched.csv` + `rivals_uncontested.csv` + `rivals_form_unconfirmed.csv` + `rivals_cross_tier.csv` + `rivals.json` |
+| 5 · gate+review | `stage5_gate.py` · `stage5_review.py` | independent re-verify (7 checks — **consistency**) + the white review HTML | gate GREEN/RED · `RIVAL_REVIEW.html` |
+| 6 · REVIEW AGENT | `stage6_review.py` | independent **correctness** audit (not consistency): every encoded rule/lesson as a check + a review of the per-shelf DECISIONS (form_matters, bands…) + an AI pass that thinks like skeptical Yash (absurd rivals, wrong decisions, label errors) | `REVIEW_REPORT.md` |
+
+**Gate (5) vs Review Agent (6) — the crucial difference.** The GATE proves the rules were applied
+CONSISTENTLY → it is always GREEN (the producer checking its own arithmetic). It CANNOT catch a wrong
+DECISION (e.g. `form_matters=false` where bottle≠pouch) or a real-world-absurd rival. The REVIEW AGENT
+is an independent CONSUMER that audits CORRECTNESS against everything we've agreed, and hands a feedback
+report to Roshan BEFORE he reviews — so his mistakes are caught by an agent, not by Roshan hunting, and
+Yash's questions are answered before he asks. Every rule we encode becomes a check here (it only gets
+stronger). Proven: it flags the `form_matters=false` mistake as HIGH.
+
+Run: `stage6_review.py` (deterministic + packet) → spawn AI agent over `review_packet.json` →
+`review_ai.json` → `stage6_review.py ingest` (merge AI findings into the report).
 
 ## The LOCKED rules (a rival must be…)
 
