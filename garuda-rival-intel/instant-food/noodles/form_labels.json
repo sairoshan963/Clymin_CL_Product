@@ -711,7 +711,7 @@
  },
  "blinkit_786366": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_775046": {
@@ -980,8 +980,8 @@
   "margin": null
  },
  "blinkit_513022": {
-  "form": "box",
-  "source": "claude-vision",
+  "form": "pouch",
+  "source": "brain",
   "margin": null
  },
  "blinkit_571680": {
@@ -1080,8 +1080,8 @@
   "margin": null
  },
  "blinkit_580100": {
-  "form": "box",
-  "source": "claude-vision",
+  "form": "pouch",
+  "source": "brain",
   "margin": null
  },
  "blinkit_477239": {
@@ -1160,8 +1160,8 @@
   "margin": null
  },
  "blinkit_513023": {
-  "form": "box",
-  "source": "claude-vision",
+  "form": "pouch",
+  "source": "brain",
   "margin": null
  },
  "blinkit_458199": {
@@ -1201,12 +1201,12 @@
  },
  "blinkit_474931": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_477916": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_528319": {
@@ -1215,8 +1215,8 @@
   "margin": null
  },
  "blinkit_13497": {
-  "form": "box",
-  "source": "claude-vision",
+  "form": "pouch",
+  "source": "brain",
   "margin": null
  },
  "blinkit_707191": {
@@ -1231,17 +1231,17 @@
  },
  "blinkit_474932": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_477917": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_689102": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_569626": {
@@ -1286,7 +1286,7 @@
  },
  "blinkit_729690": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_549458": {
@@ -1311,17 +1311,17 @@
  },
  "blinkit_12035": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_792425": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_774028": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_717895": {
@@ -1495,8 +1495,8 @@
   "margin": null
  },
  "blinkit_12036": {
-  "form": "box",
-  "source": "claude-vision",
+  "form": "pouch",
+  "source": "brain",
   "margin": null
  },
  "blinkit_706912": {
@@ -2012,6 +2012,11 @@
  "zepto_9d3cad31-b35a-51bb-a053-cac0921c292f": {
   "form": "pouch",
   "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_648860": {
+  "form": "box",
+  "source": "brain",
   "margin": null
  }
 }

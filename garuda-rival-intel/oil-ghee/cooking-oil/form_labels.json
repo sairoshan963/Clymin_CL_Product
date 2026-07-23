@@ -201,8 +201,8 @@
  },
  "blinkit_749100": {
   "form": "jar",
-  "source": "vision",
-  "margin": 0.0296
+  "source": "brain",
+  "margin": null
  },
  "blinkit_226696": {
   "form": "pouch",
@@ -211,8 +211,8 @@
  },
  "blinkit_750842": {
   "form": "tin",
-  "source": "vision",
-  "margin": 0.0156
+  "source": "brain",
+  "margin": null
  },
  "blinkit_478971": {
   "form": "bottle",
@@ -220,9 +220,9 @@
   "margin": 0.0165
  },
  "blinkit_734681": {
-  "form": "jar",
-  "source": "vision",
-  "margin": 0.012
+  "form": "bottle",
+  "source": "brain",
+  "margin": null
  },
  "blinkit_11216": {
   "form": "pouch",
@@ -256,8 +256,8 @@
  },
  "blinkit_457382": {
   "form": "jar",
-  "source": "vision",
-  "margin": 0.0567
+  "source": "brain",
+  "margin": null
  },
  "blinkit_497038": {
   "form": "bottle",
@@ -521,8 +521,8 @@
  },
  "blinkit_497161": {
   "form": "jar",
-  "source": "vision",
-  "margin": 0.0377
+  "source": "brain",
+  "margin": null
  },
  "blinkit_3769": {
   "form": "pouch",
@@ -605,9 +605,9 @@
   "margin": 0.0128
  },
  "blinkit_541456": {
-  "form": "jar",
-  "source": "vision",
-  "margin": 0.0141
+  "form": "can",
+  "source": "brain",
+  "margin": null
  },
  "blinkit_37": {
   "form": "bottle",
@@ -636,8 +636,8 @@
  },
  "blinkit_722831": {
   "form": "jar",
-  "source": "vision",
-  "margin": 0.0103
+  "source": "brain",
+  "margin": null
  },
  "blinkit_579109": {
   "form": "pouch",
@@ -736,8 +736,8 @@
  },
  "blinkit_564362": {
   "form": "jar",
-  "source": "vision",
-  "margin": 0.0341
+  "source": "brain",
+  "margin": null
  },
  "blinkit_83166": {
   "form": "bottle",
@@ -890,9 +890,9 @@
   "margin": 0.0485
  },
  "instamart_FG5RKSKNZ7": {
-  "form": "tin",
-  "source": "vision",
-  "margin": 0.0104
+  "form": "can",
+  "source": "brain",
+  "margin": null
  },
  "instamart_IS8O6P9Y1D": {
   "form": "pouch",
@@ -941,8 +941,8 @@
  },
  "instamart_F8OQY8QUO5": {
   "form": "jar",
-  "source": "vision",
-  "margin": 0.0268
+  "source": "brain",
+  "margin": null
  },
  "instamart_87BWJOW1PW": {
   "form": "pouch",
@@ -1001,8 +1001,8 @@
  },
  "instamart_WVNF6JUI1W": {
   "form": "jar",
-  "source": "vision",
-  "margin": 0.0504
+  "source": "brain",
+  "margin": null
  },
  "instamart_OBG73M78XD": {
   "form": "pouch",
@@ -1226,8 +1226,8 @@
  },
  "instamart_3CIW553T9X": {
   "form": "tin",
-  "source": "vision",
-  "margin": 0.0165
+  "source": "brain",
+  "margin": null
  },
  "instamart_J9TOBOT5YH": {
   "form": "bottle",
@@ -1800,8 +1800,8 @@
   "margin": null
  },
  "blinkit_39411": {
-  "form": "bottle",
-  "source": "claude-vision",
+  "form": "can",
+  "source": "brain",
   "margin": null
  },
  "blinkit_28776": {
@@ -1821,7 +1821,7 @@
  },
  "blinkit_18721": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_17537": {
@@ -1831,7 +1831,7 @@
  },
  "blinkit_409325": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_109136": {
@@ -1841,7 +1841,7 @@
  },
  "blinkit_34718": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_505205": {
@@ -1856,7 +1856,7 @@
  },
  "blinkit_52183": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_474688": {
@@ -1866,12 +1866,12 @@
  },
  "blinkit_616574": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_554078": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_524274": {
@@ -1896,7 +1896,7 @@
  },
  "blinkit_734008": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_612989": {
@@ -1906,7 +1906,7 @@
  },
  "blinkit_521149": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_678108": {
@@ -1916,12 +1916,12 @@
  },
  "blinkit_66193": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_616570": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_499737": {
@@ -1936,7 +1936,7 @@
  },
  "blinkit_24621": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_545244": {
@@ -1956,12 +1956,12 @@
  },
  "blinkit_487646": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_409324": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_513175": {
@@ -1996,22 +1996,22 @@
  },
  "blinkit_15902": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_641917": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_641803": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_38196": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_513174": {
@@ -2020,8 +2020,8 @@
   "margin": null
  },
  "blinkit_793800": {
-  "form": "bottle",
-  "source": "claude-vision",
+  "form": "can",
+  "source": "brain",
   "margin": null
  },
  "blinkit_564366": {
@@ -2036,22 +2036,22 @@
  },
  "blinkit_5069": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_39": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_106804": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_579572": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_754149": {
@@ -2061,12 +2061,12 @@
  },
  "blinkit_230242": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_67624": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_722614": {
@@ -2081,32 +2081,32 @@
  },
  "blinkit_43307": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_117696": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_YLY5A9G4MI": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_NDLI561L9J": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_SK13Q03FHV": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_HQGFQIMIV2": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_4BUS9CRMYS": {
@@ -2121,12 +2121,12 @@
  },
  "instamart_1TMN1ND484": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_A3XU4JK8WP": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_ZARBXH6U85": {
@@ -2151,7 +2151,7 @@
  },
  "instamart_8JY5L1R501": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_36J9QT4PPB": {
@@ -2166,7 +2166,7 @@
  },
  "instamart_52BCM5DJHD": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_I917ZJ1G5G": {
@@ -2196,7 +2196,7 @@
  },
  "instamart_95L92MM9RJ": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_0Y6TUCPL1B": {
@@ -2206,7 +2206,7 @@
  },
  "instamart_LZ1CXNO3UR": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_6O6WCU8YRV": {
@@ -2216,7 +2216,7 @@
  },
  "instamart_MA511ZIMOV": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_SAYKRZI9B1": {
@@ -2226,7 +2226,7 @@
  },
  "instamart_5RX1573A6K": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_FTRAFDY9MO": {
@@ -2241,17 +2241,17 @@
  },
  "instamart_S0SKHYM8YA": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_KZD45DMNVP": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_I1K6N86HIZ": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_00VFRSXG90": {
@@ -2261,17 +2261,17 @@
  },
  "instamart_H4LPPH0PMY": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_55U95AZJ9G": {
-  "form": "bottle",
-  "source": "claude-vision",
+  "form": "can",
+  "source": "brain",
   "margin": null
  },
  "instamart_2875FUMNLR": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_1OHVLHY9FW": {
@@ -2281,7 +2281,7 @@
  },
  "instamart_X3FYDNBDIK": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "instamart_MLFG8TKLK3": {
@@ -2291,7 +2291,7 @@
  },
  "zepto_cd53051c-abb9-51ff-9839-915bd4e0cac4": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "zepto_82b378ef-9656-5394-86fd-9777dec80db3": {
@@ -2301,7 +2301,7 @@
  },
  "zepto_c6310e65-d414-5875-86a7-162322cad5fc": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "zepto_cce87928-ed14-51f5-b767-b8e645a18817": {
@@ -2311,37 +2311,67 @@
  },
  "zepto_fdd0ecbf-f6ba-5bc7-b259-47571fc9d6d6": {
   "form": "can",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "zepto_c7f15432-2020-5c71-b50c-04ec7bff5af6": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "zepto_bf195f32-050a-5ae3-b4dc-c292b93c2881": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "zepto_8578cb71-fedf-502f-9d2f-a753c1d2d43b": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "zepto_1b66062c-af90-5a0c-980b-b95adfd2bcb8": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "zepto_01e557d0-e5b6-5630-a736-12faa13e40c0": {
   "form": "tin",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "zepto_48608b23-a597-536d-a70b-472556045e94": {
   "form": "bottle",
   "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_497054": {
+  "form": "jar",
+  "source": "brain",
+  "margin": null
+ },
+ "blinkit_778916": {
+  "form": "can",
+  "source": "brain",
+  "margin": null
+ },
+ "blinkit_729336": {
+  "form": "bottle",
+  "source": "brain",
+  "margin": null
+ },
+ "blinkit_753606": {
+  "form": "bottle",
+  "source": "brain",
+  "margin": null
+ },
+ "instamart_2JQ5IOMCG6": {
+  "form": "bottle",
+  "source": "brain",
+  "margin": null
+ },
+ "instamart_F7T3U6Y28M": {
+  "form": "bottle",
+  "source": "brain",
   "margin": null
  }
 }

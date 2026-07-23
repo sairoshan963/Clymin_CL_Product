@@ -1,24 +1,11 @@
 cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,held_reason,pincode,city,snapshot_date
-CLY-RIV-000957,Amrove Cold Pressed Mustard Oil,amrove,,mustard_oil,plain,jar,regular,1000,1,blinkit,blinkit:249,counterpart form unread,560001,Bangalore,2026-06-29
-CLY-RIV-001016,Anveshan Coconut Oil (Wood Pressed),anveshan,Amaara Food and Wellness,coconut_oil,plain,,regular,1000,1,instamart,instamart:749,own form blank,560001,Bangalore,2026-06-29
-CLY-RIV-000717,Anveshan Coconut Oil (Wood Pressed),anveshan,Amaara Food and Wellness,coconut_oil,plain,,regular,500,1,instamart,instamart:379,own form blank,560001,Bangalore,2026-06-29
-CLY-RIV-000715,Anveshan Cold Pressed Sunflower Oil,anveshan,Amaara Food and Wellness,sunflower_oil,plain,,regular,5000,1,blinkit,blinkit:1601,own form blank,560001,Bangalore,2026-06-29
 CLY-RIV-000802,Atharva Wooden Cold Pressed Groundnut Oil,atharva,Atharva Foods,groundnut_oil,plain,,regular,1000,1,instamart,instamart:265,own form blank,560001,Bangalore,2026-06-29
 CLY-RIV-000960,Chekko Virgin Wooden Cold Pressed Groundnut Oil,chekko,,groundnut_oil,plain,tin,regular,1000,1,blinkit,blinkit:369,counterpart form unread,560001,Bangalore,2026-06-29
-CLY-RIV-000684,Fortune Sunlight Refined Sunflower Oil,fortune,Adani Wilmar,sunflower_oil,plain,pouch,regular,4550,1,blinkit,blinkit:903,counterpart form unread,560001,Bangalore,2026-06-29
-CLY-RIV-001031,Gold Winner Refined Sunflower Oil - Jar,gold winner,Gemini Edibles & Fats,sunflower_oil,plain,jar,regular,5000,1,zepto,zepto:900,counterpart form unread,560001,Bangalore,2026-06-29
 CLY-RIV-000618,Gramiyaa Wood Cold Pressed Coconut Oil - ltr (Thengina Enne),gramiyaa,Trichi Kaveri Foods Private Limited,coconut_oil,plain,,regular,1000,1,blinkit,blinkit:696,own form blank,560001,Bangalore,2026-06-29
 CLY-RIV-000699,Gramiyaa Wood Cold Pressed Sesame Oil (Thampina Ellu Enne),gramiyaa,Trichi Kaveri Foods Private Limited,sesame_oil,plain,,regular,500,1,blinkit,blinkit:279,own form blank,560001,Bangalore,2026-06-29
 CLY-RIV-000973,Gramiyaa Wood Cold Pressed Sesame Oil - Pack of 2 (Thampina Ellu Enne),gramiyaa,Trichi Kaveri Foods Private Limited,sesame_oil,plain,,regular,500,2,blinkit,blinkit:540,own form blank,560001,Bangalore,2026-06-29
-CLY-RIV-000679,Gulab Cold Pressed Virgin Coconut Oil (Thengina Enne),gulab,,coconut_oil,plain,bottle,regular,200,1,blinkit,blinkit:186,counterpart form unread,560001,Bangalore,2026-06-29
-CLY-RIV-000996,Hayyan Extra Virgin Cold Pressed Coconut Oil,hayyan,Ayyan & Co,coconut_oil,plain,,regular,1000,1,blinkit,blinkit:590,own form blank,560001,Bangalore,2026-06-29
-CLY-RIV-000987,Hesthetic Cold Pressed Black Seed Oil (Kalonji),hesthetic,,other,plain,,regular,100,1,blinkit,blinkit:349,own form blank,560001,Bangalore,2026-06-29
 CLY-RIV-000911,Idhayam Gingelly Oil,idhayam,Idhayam Aachi Group,sesame_oil,plain,pouch,regular,500,2,instamart,instamart:479,counterpart form unread,560001,Bangalore,2026-06-29
 CLY-RIV-000983,KLF Nirmal 100% Pure Coconut Oil,klf nirmal,KLF Nirmal Industries,coconut_oil,plain,can,regular,1000,1,blinkit,blinkit:487,counterpart form unread,560001,Bangalore,2026-06-29
-CLY-RIV-000982,KLF Nirmal 100% Pure Coconut Oil,klf nirmal,KLF Nirmal Industries,coconut_oil,plain,can,regular,500,1,blinkit,blinkit:190,counterpart form unread,560001,Bangalore,2026-06-29
-CLY-RIV-000974,Max Care Cold Pressed Virgin Coconut Oil,max care,,coconut_oil,plain,jar,regular,500,1,blinkit,blinkit:467,counterpart form unread,560001,Bangalore,2026-06-29
 CLY-RIV-000819,Natureland Organics Sunflower Oil,natureland organics,Natureland Organic Foods,sunflower_oil,plain,,regular,1000,2,instamart,instamart:560,own form blank,560001,Bangalore,2026-06-29
 CLY-RIV-000820,Natureland Organics Sunflower Oil,natureland organics,Natureland Organic Foods,sunflower_oil,plain,,regular,1000,1,instamart,instamart:280,own form blank,560001,Bangalore,2026-06-29
-CLY-RIV-000632,Pro Nature Virgin Organic Coconut Oil,pro nature,Pro Nature Organic Foods Pvt Ltd,coconut_oil,plain,,regular,200,1,blinkit,blinkit:393,own form blank,560001,Bangalore,2026-06-29
 CLY-RIV-000584,Saffola Cold Pressed Mustard Oil | 100% Cold Pressed Mustard Seed Oil,saffola,Marico,mustard_oil,plain,,regular,1000,1,instamart,instamart:205,own form blank,560001,Bangalore,2026-06-29
-CLY-RIV-000941,Sunpure Refined Sunflower Oil,sunpure,Gemini Edibles & Fats India,sunflower_oil,plain,bottle,regular,5000,1,blinkit|instamart,blinkit:886|instamart:885,counterpart form unread,560001,Bangalore,2026-06-29

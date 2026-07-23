@@ -1,5 +1,5 @@
 {
- "next": 3034,
+ "next": 3048,
  "map": {
   "coca-cola|carbonated_soft_drink|cola|diet|330|1|can": "CLY-RIV-000001",
   "coca-cola|carbonated_soft_drink|cola|diet|300|1|can": "CLY-RIV-000002",
@@ -3033,6 +3033,20 @@
   "taj mahal|black_tea|plain|regular|1000|1|box": "CLY-RIV-003030",
   "red label natural care|black_tea|plain|regular|250|1|box": "CLY-RIV-003031",
   "red label natural care|black_tea|plain|regular|500|1|box": "CLY-RIV-003032",
-  "taj mahal|black_tea|rose|regular|250|1|box": "CLY-RIV-003033"
+  "taj mahal|black_tea|rose|regular|250|1|box": "CLY-RIV-003033",
+  "lotus biscoff|other|other|regular|45|1|box": "CLY-RIV-003034",
+  "lotus-s imported|other|other|regular|45|1|box": "CLY-RIV-003035",
+  "blue dragon|other|curry|regular|253|1|box": "CLY-RIV-003036",
+  "nissin|instant_noodles|chilli|regular|80|5|pouch": "CLY-RIV-003037",
+  "nissin|instant_noodles|other|regular|400|1|pouch": "CLY-RIV-003038",
+  "nissin|instant_noodles|chicken|regular|80|5|pouch": "CLY-RIV-003039",
+  "real thai|other|plain|regular|375|1|pouch": "CLY-RIV-003040",
+  "amrove|mustard_oil|plain|regular|1000|1|bottle": "CLY-RIV-003041",
+  "pro nature|coconut_oil|plain|regular|200|1|jar": "CLY-RIV-003042",
+  "anveshan|sunflower_oil|plain|regular|5000|1|bottle": "CLY-RIV-003043",
+  "anveshan|groundnut_oil|plain|regular|5000|1|bottle": "CLY-RIV-003044",
+  "anveshan|sunflower_oil|plain|regular|5000|1|can": "CLY-RIV-003045",
+  "anveshan|groundnut_oil|plain|regular|5000|1|can": "CLY-RIV-003046",
+  "anveshan|groundnut_oil|plain|regular|5000|2|can": "CLY-RIV-003047"
  }
 }
