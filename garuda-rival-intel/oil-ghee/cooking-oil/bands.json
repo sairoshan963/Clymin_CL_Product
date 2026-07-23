@@ -1,7 +1,7 @@
 {
  "subcategory": "cooking-oil",
  "size_delta": 0.1997,
- "price_ratio": 2.554,
+ "price_ratio": 2.5,
  "_derivation": {
   "size_rungs": [
    100,
@@ -58,10 +58,10 @@
    100,
    100
   ],
-  "n_candidate_pairs": 1056,
-  "price_ratio_p50": 1.195,
-  "price_ratio_p95": 2.143,
-  "price_ratio_p98": 2.554,
+  "n_candidate_pairs": 1231,
+  "price_ratio_p50": 1.212,
+  "price_ratio_p95": 2.182,
+  "price_ratio_p98": 2.486,
   "price_ratio_max": 6.131,
   "price_border_drops": 11
  },

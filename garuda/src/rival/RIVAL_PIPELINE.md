@@ -55,9 +55,14 @@ them ALL (a forgotten form = silent blanks). If form is rarely stated OR pack sh
 competitive distinction, you'll turn form off in step 4 (it's captured for display, not gated).
 
 **3. `garuda-rival-veda/rival_config.json`** entry (only the toggles that differ from default):
-   - `form_matters: false` — if pack shape does NOT separate products on this shelf (e.g. cooking-oil:
-     a 1L sunflower competes bottle-or-pouch; the variety + size decide). Switches the strict form gate OFF.
-   - `trust_clip_form: false` — for FORM-CRITICAL shelves where forms look alike in a photo (ghee).
+   - `form_matters: false` — ⚠️ RARE. Default is TRUE and it should almost always STAY true: bottle /
+     pouch / tin / jar are different SKUs at different prices (a client selling bottles wants bottle
+     rivals, not pouches). Do NOT turn form off just because it is mostly BLANK in the text — that is a
+     trap (it re-introduces the exact bottle-vs-pouch mixing the ghee fix killed). When form is blank,
+     RESOLVE it (CLIP + vision), do not switch off the gate. Only set false with strong evidence that
+     pack shape is genuinely NOT a competitive distinction on this shelf.
+   - `trust_clip_form: false` — for FORM-CRITICAL shelves where forms look alike in a photo (ghee
+     jar/tin/pouch, ~84% CLIP). Where forms look DISTINCT (oil bottle/pouch/tin, ~96% CLIP) keep it true.
    - (size_delta / price_ratio are auto-derived by stage 3.5 — leave them unless overriding.)
 
 **4. Label the types (AI pass, once).** Run stage 2; it flags the distinct unlabelled names to

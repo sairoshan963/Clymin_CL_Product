@@ -18,7 +18,11 @@
   "can": [
    "a photo of cooking oil in a plastic jerry can",
    "a large plastic can of edible oil"
+  ],
+  "jar": [
+   "a photo of oil in a wide rigid jar or tub",
+   "a screw-lid jar of solid coconut oil"
   ]
  },
- "_note": "bottle / pouch / tin / can are the real oil packs. Not gated (form_matters=false) so partial coverage is fine."
+ "_note": "bottle / pouch / tin / can / jar are the real oil packs. JAR added 2026-07-23 — coconut oil is commonly sold in wide screw-lid jars/tubs (a vision agent surfaced them falling to 'unsure'). Same lesson as ghee's missing carton: list EVERY form the shelf sells."
 }
