@@ -146,6 +146,15 @@ pair appears; `tests/test_form_gate.py` locks the Amul-tin case forever.
 Baidyanath/Patanjali cardboard packs), so those products stayed blank. A forgotten form silently
 becomes a pile of blanks. Scan names + photos for container words before locking the vocab.
 
+**L2b · But on a CLIP-TRUSTED shelf, adding a RARE form can REGRESS the common ones.** Adding `carton`
+to cooking-oil (CLIP-trusted, 3 tetra-paks) re-shuffled CLIP's zero-shot and dropped coverage 97%→93%
+— CLIP now had to weigh a 6th phrase and the COMMON forms' margins shrank to blank. A rare form is not
+worth destabilising the common forms; leave those 3 HELD (blank beats wrong). This does NOT happen on a
+CLIP-OFF shelf (ghee) — that's why ghee could add carton freely. GUARD: stage 6 check J — form coverage
+is tracked against a per-shelf high-water mark (`form_hwm.json`) and flags HIGH if it ever drops >2 pts,
+so a vocab/config change that hurts coverage can't slip through silently again (proven: a 30-form drop
+fires the flag).
+
 **L3 · GREEN ≠ CLEAN.** The gate stayed green through all of this because its arithmetic was
 consistent. A numbers-check proves consistency, NOT real-world correctness — a HUMAN eye caught the
 tin-vs-pouch card. Expect the consumer (the person reading the output) to surface what the producer

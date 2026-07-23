@@ -17,6 +17,7 @@ Independent correctness audit (stage 6) — read this BEFORE reviewing. 0 high �
     → _AI labels are not web-verified; the AI pass should spot-check a sample_
 - ✅ **brand-slot sanity (brand appears in the name)** — 0/185 products whose norm_brand's first word isn't in the name
 - ✅ **grouping vs engine (POC-grade check)** — ours 185 · engine 188 (diff 3)
+- ✅ **form coverage (no silent regression)** — 100% resolved · high-water 100%
 
 ## AI review
 - PENDING — spawn the AI review agent over `review_packet.json`, save its JSON to `review_ai.json`, then run `stage6_review.py ingest`.

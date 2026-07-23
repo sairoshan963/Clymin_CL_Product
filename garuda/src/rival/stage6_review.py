@@ -153,6 +153,26 @@ note("INFO", "per-shelf decisions (for your eyes)",
      f"form_matters={FORM_MATTERS} · trust_clip_form={TRUST_CLIP} · size_band=±{int(DELTA*100)}% · price_tier<={PRICE_RATIO:.2f}x "
      f"(size rungs {bands.get('_derivation',{}).get('size_rungs','?')})", "")
 
+# --- J. FORM COVERAGE never silently REGRESSES (guard encoded 2026-07-23: adding 'carton' to this
+#        CLIP-trusted shelf re-shuffled CLIP and dropped coverage 97%->93% before I caught it by eye).
+fl_path = os.path.join(outdir, "form_labels.json")
+cl_path = os.path.join(outdir, "rival_clean.csv")
+if os.path.exists(fl_path) and os.path.exists(cl_path):
+    n_listings = sum(1 for _ in open(cl_path)) - 1
+    cov = (len(json.load(open(fl_path))) / n_listings) if n_listings else 0
+    hwm_path = os.path.join(outdir, "form_hwm.json")
+    hwm = json.load(open(hwm_path)).get("coverage", 0) if os.path.exists(hwm_path) else 0
+    if cov < hwm - 0.02:                                   # coverage fell >2 pts below the best ever seen
+        note("HIGH", "form coverage REGRESSED (silent-drop guard)",
+             f"form coverage fell to {round(100*cov)}% (best was {round(100*hwm)}%) — a config/vocab change likely hurt it",
+             "on a CLIP-trusted shelf, adding a rare form re-shuffles CLIP and can drop the COMMON forms; "
+             "compare coverage before/after a form-vocab change and revert if it falls")
+    else:
+        note("OK", "form coverage (no silent regression)",
+             f"{round(100*cov)}% resolved · high-water {round(100*max(cov, hwm))}%")
+        if cov > hwm + 1e-9:                               # new best → update the high-water mark
+            json.dump({"coverage": round(cov, 4)}, open(hwm_path, "w"), indent=1)
+
 
 # ============ REVIEW PACKET for the AI pass (a SAMPLE to eyeball) ============
 import hashlib

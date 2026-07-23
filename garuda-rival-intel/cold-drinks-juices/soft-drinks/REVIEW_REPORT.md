@@ -18,6 +18,7 @@ Independent correctness audit (stage 6) — read this BEFORE reviewing. 0 high �
 - ✅ **brand-slot sanity (brand appears in the name)** — 1/347 products whose norm_brand's first word isn't in the name
     → _sample these — a brand that isn't in the name may be a slot/normalisation error (check G)_
 - ✅ **grouping vs engine (POC-grade check)** — ours 347 · engine 349 (diff 2)
+- ✅ **form coverage (no silent regression)** — 100% resolved · high-water 100%
 
 ## AI review
 - PENDING — spawn the AI review agent over `review_packet.json`, save its JSON to `review_ai.json`, then run `stage6_review.py ingest`.
