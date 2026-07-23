@@ -170,6 +170,10 @@ zero = sum(1 for p in rj["products"] if p["n_rivals"] == 0)
 print(f"   {len(rj['products'])} products · {pairs} rival pairs · {zero} with no rival · size ±{int(DELTA*100)}%")
 _flag = f"  ⚠ {border} borderline — cutoff may be too aggressive, review" if n_ct and border > 0.3 * n_ct else ""
 print(f"   PRICE band {PRICE_RATIO:.2f}x (not gate-verified — a judgment) · {n_ct} cross-tier held out{_flag}")
+# write a status marker the dashboard reads (so it doesn't re-run the gate for every shelf)
+json.dump({"status": "RED" if fails else "GREEN", "products": len(rj["products"]), "pairs": pairs,
+           "zero": zero, "fails": fails},
+          open(os.path.join(outdir, "gate_status.json"), "w"), indent=1)
 if fails:
     print(f"❌ RED — do NOT show ({len(fails)} check(s) failed):")
     for f in fails: print("   -", f)

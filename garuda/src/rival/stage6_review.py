@@ -218,3 +218,12 @@ else:
             print(f"   {f['sev']}: {f['check']} — {f['detail'][:80]}")
     print(f"  → {os.path.relpath(os.path.join(outdir,'REVIEW_REPORT.md'), RP.ROOT)}  ·  packet: review_packet.json")
     print(f"  NEXT: spawn AI review agent over review_packet.json → review_ai.json → stage6_review.py ingest")
+
+# auto-refresh the tracking dashboard after every shelf (Roshan: it should update per subcategory).
+# stage 6 is the LAST stage, so finishing it means this shelf is fully processed.
+try:
+    import make_dashboard
+    make_dashboard.build()
+    print("  · DASHBOARD.csv refreshed (auto)")
+except Exception as _e:
+    print(f"  · (dashboard auto-refresh skipped: {_e})")

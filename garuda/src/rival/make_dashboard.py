@@ -2,14 +2,21 @@
 """
 Garuda · RIVAL — DASHBOARD builder.
 
-One row per subcategory so Roshan can track EVERYTHING at a glance: where we are (category/subcategory),
-how many listings on each app (Blinkit/Instamart/Zepto), the results (products/pairs/uncontested/held/
-cross-tier), a ✅ TICK for each pipeline stage that has passed, the gate status, and the review-agent
-flag counts. Open DASHBOARD.csv in Excel/Sheets — the ticks show which stages are done.
+One row per subcategory so Roshan can track EVERYTHING at a glance:
+  - WHERE:   category / subcategory
+  - MAPPING ENGINE stages (the cheap path rival needs): ME·normalize · ME·embed
+  - PER APP: listings on Blinkit / Instamart / Zepto
+  - GROUPING (stage 3 transparency): listings → products, and COLLAPSED (how many duplicate listings merged)
+  - RESULTS: rival_pairs · uncontested · held · cross_tier
+  - STAGES:  a ✅ tick for every RIVAL pipeline stage passed (1..6)
+  - STATUS:  gate GREEN/RED · review-agent 🔴HIGH · 🟠MED counts
+
+Open DASHBOARD.csv in Excel/Sheets — the ✅ ticks show which stages are done. It reads the gate's
+status marker (stage 5 writes it) so it's pure file-reads: fast, and safe to auto-refresh after any run.
 
 Run: python3 garuda/src/rival/make_dashboard.py
 """
-import os, sys, csv, json, glob, subprocess, collections
+import os, sys, csv, json, glob, collections
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import rival_paths as RP
@@ -18,69 +25,78 @@ TICK, BLANK = "✅", ""
 APPS = ["blinkit", "instamart", "zepto"]
 
 
-def gate_status(sub, d):
-    """Authoritative gate result — run stage5_gate (cheap) and read its exit code."""
-    if not os.path.exists(os.path.join(d, "rivals.json")):
-        return ""
-    r = subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "stage5_gate.py")],
-                       env=dict(os.environ, GARUDA_SUBCAT=sub), capture_output=True, text=True)
-    return "✅ GREEN" if r.returncode == 0 else "❌ RED"
+def build():
+    rows = []
+    for cleanp in sorted(glob.glob(os.path.join(RP.RIVAL_INTEL, "*", "*", "rival_clean.csv"))):
+        d = os.path.dirname(cleanp)
+        sub = os.path.basename(d)
+        cat = os.path.basename(os.path.dirname(d))
+        listings = list(csv.DictReader(open(cleanp)))
+        apps = collections.Counter((r.get("platform") or "?").strip().lower() for r in listings)
+
+        def has(f):
+            return TICK if os.path.exists(os.path.join(d, f)) else BLANK
+
+        # --- MAPPING ENGINE (the cheap path rival reads) ---
+        eng_dir = RP.subcat_dir(sub)
+        me_norm = TICK if (RP.normalized(sub) and os.path.exists(RP.normalized(sub))) else BLANK
+        me_embed = TICK if (eng_dir and os.path.exists(os.path.join(eng_dir, "_embeddings.npz"))) else BLANK
+
+        # --- GROUPING (stage 3) + RESULTS from rivals.json ---
+        prods = collapsed = pairs = unc = held = ct = ""
+        if os.path.exists(os.path.join(d, "rivals.json")):
+            rj = json.load(open(os.path.join(d, "rivals.json")))
+            ps = rj["products"]
+            b = collections.Counter(p.get("bucket", "matched") for p in ps)
+            prods = len(ps)
+            collapsed = len(listings) - len(ps)          # how many duplicate listings merged in stage 3
+            pairs = sum(p["n_rivals"] for p in ps)
+            unc = b.get("uncontested", 0)
+            held = b.get("form-unconfirmed", 0)
+            ct = sum(p.get("n_cross_tier", 0) for p in ps)
+
+        # --- GATE status (read the marker stage 5 wrote — no re-run) ---
+        gp = os.path.join(d, "gate_status.json")
+        gate = ""
+        if os.path.exists(gp):
+            gate = "✅ GREEN" if json.load(open(gp)).get("status") == "GREEN" else "❌ RED"
+
+        # --- REVIEW agent flags ---
+        hi = md = ""
+        rp = os.path.join(d, "REVIEW_REPORT.md")
+        if os.path.exists(rp):
+            t = open(rp).read(); hi = str(t.count("🔴")); md = str(t.count("🟠"))
+
+        row = {"category": cat, "subcategory": sub,
+               "ME·normalize": me_norm, "ME·embed": me_embed, "listings": len(listings)}
+        for a in APPS:
+            row[a] = apps.get(a, 0)
+        row.update({"products": prods, "collapsed": collapsed, "rival_pairs": pairs,
+                    "uncontested": unc, "held": held, "cross_tier": ct,
+                    "R1·extract": has("rival_clean.csv"), "R2·enrich": has("rival_enriched.csv"),
+                    "R3·group": has("rival_products.csv"), "R3.5·bands": has("bands.json"),
+                    "R4·map": has("rivals.json"), "R5·gate": gate,
+                    "R5·review_page": has("RIVAL_REVIEW.html"), "R6·review_agent": has("REVIEW_REPORT.md"),
+                    "review_HIGH": hi, "review_MED": md})
+        rows.append(row)
+
+    cols = (["category", "subcategory", "ME·normalize", "ME·embed", "listings"] + APPS +
+            ["products", "collapsed", "rival_pairs", "uncontested", "held", "cross_tier",
+             "R1·extract", "R2·enrich", "R3·group", "R3.5·bands", "R4·map", "R5·gate",
+             "R5·review_page", "R6·review_agent", "review_HIGH", "review_MED"])
+    out = os.path.join(RP.RIVAL_INTEL, "DASHBOARD.csv")
+    with open(out, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=cols)
+        w.writeheader()
+        w.writerows(rows)
+    return rows, out
 
 
-def review_counts(d):
-    rp = os.path.join(d, "REVIEW_REPORT.md")
-    if not os.path.exists(rp):
-        return "", ""
-    t = open(rp).read()
-    return str(t.count("🔴")), str(t.count("🟠"))
-
-
-rows = []
-for cleanp in sorted(glob.glob(os.path.join(RP.RIVAL_INTEL, "*", "*", "rival_clean.csv"))):
-    d = os.path.dirname(cleanp)
-    sub = os.path.basename(d)
-    cat = os.path.basename(os.path.dirname(d))
-    listings = list(csv.DictReader(open(cleanp)))
-    apps = collections.Counter((r.get("platform") or "?").strip().lower() for r in listings)
-
-    def has(f):
-        return TICK if os.path.exists(os.path.join(d, f)) else BLANK
-
-    prods = pairs = unc = held = ct = ""
-    if os.path.exists(os.path.join(d, "rivals.json")):
-        rj = json.load(open(os.path.join(d, "rivals.json")))
-        ps = rj["products"]
-        b = collections.Counter(p.get("bucket", "matched") for p in ps)
-        prods = len(ps)
-        pairs = sum(p["n_rivals"] for p in ps)
-        unc = b.get("uncontested", 0)
-        held = b.get("form-unconfirmed", 0)
-        ct = sum(p.get("n_cross_tier", 0) for p in ps)
-    hi, md = review_counts(d)
-
-    row = {"category": cat, "subcategory": sub, "listings": len(listings)}
-    for a in APPS:
-        row[a] = apps.get(a, 0)
-    row.update({"products": prods, "rival_pairs": pairs, "uncontested": unc, "held": held, "cross_tier": ct,
-                "1·extract": has("rival_clean.csv"), "2·enrich": has("rival_enriched.csv"),
-                "3·group": has("rival_products.csv"), "3.5·bands": has("bands.json"),
-                "4·map": has("rivals.json"), "5·gate": gate_status(sub, d),
-                "5·review_page": has("RIVAL_REVIEW.html"), "6·review_agent": has("REVIEW_REPORT.md"),
-                "review_HIGH": hi, "review_MED": md})
-    rows.append(row)
-
-cols = (["category", "subcategory", "listings"] + APPS +
-        ["products", "rival_pairs", "uncontested", "held", "cross_tier",
-         "1·extract", "2·enrich", "3·group", "3.5·bands", "4·map", "5·gate",
-         "5·review_page", "6·review_agent", "review_HIGH", "review_MED"])
-out = os.path.join(RP.RIVAL_INTEL, "DASHBOARD.csv")
-with open(out, "w", newline="") as f:
-    w = csv.DictWriter(f, fieldnames=cols)
-    w.writeheader()
-    w.writerows(rows)
-
-print(f"RIVAL DASHBOARD · {len(rows)} subcategories → {os.path.relpath(out, RP.ROOT)}")
-for r in rows:
-    print(f"  {r['category']}/{r['subcategory']:<12} {r['listings']:>4} listings "
-          f"(B{r['blinkit']}/I{r['instamart']}/Z{r['zepto']}) · {r['products']} products · "
-          f"{r['rival_pairs']} pairs · gate {r['5·gate']} · review 🔴{r['review_HIGH']} 🟠{r['review_MED']}")
+if __name__ == "__main__":
+    rows, out = build()
+    print(f"RIVAL DASHBOARD · {len(rows)} subcategories → {os.path.relpath(out, RP.ROOT)}")
+    for r in rows:
+        print(f"  {r['category']}/{r['subcategory']:<12} {r['ME·normalize'] or '·'}norm {r['ME·embed'] or '·'}embed "
+              f"| {r['listings']} listings (B{r['blinkit']}/I{r['instamart']}/Z{r['zepto']}) → "
+              f"{r['products']} products (collapsed {r['collapsed']}) · {r['rival_pairs']} pairs · "
+              f"gate {r['R5·gate']} · 🔴{r['review_HIGH'] or '-'} 🟠{r['review_MED'] or '-'}")
