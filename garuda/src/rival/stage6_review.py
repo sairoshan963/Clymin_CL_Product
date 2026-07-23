@@ -109,6 +109,20 @@ note("OK" if not false_singles else "HIGH", "no false 'only you' (uncontested re
      f"{len(false_singles)} products claimed uncontested yet appear as someone's cross-tier peer (must be 0)",
      "" if not false_singles else "a product can't be 'only you' AND a cross-tier rival at once — e.g. " + ", ".join(false_singles[:3]))
 
+# --- E3. UNDER-GROUPING → false singles (the TRUE root of the Leonardo/Saffola catch 2026-07-23):
+#         the SAME name + SAME size + SAME pack appearing as >1 product = a duplicate not deduped across
+#         apps (same name at DIFFERENT sizes is legit — different SKUs). A duplicate shown 'uncontested'
+#         is a false single.
+_dup_key = collections.defaultdict(list)
+for p in prods:
+    _dup_key[((p["product_name"] or "").strip().lower(), str(p.get("qty_ml_or_g")), str(p.get("pack_count")))].append(p)
+true_dups = {k: ps for k, ps in _dup_key.items() if len(ps) > 1}
+dup_single = [ps[0]["product_name"] for ps in true_dups.values() if any(x.get("bucket") == "uncontested" for x in ps)]
+note("OK" if not true_dups else ("HIGH" if dup_single else "MED"), "under-grouping (same name+size+pack split into >1 product)",
+     f"{len(true_dups)} exact duplicates (same name+size+pack) exist as >1 product; {len(dup_single)} have a copy shown 'uncontested' (a false single)",
+     "same product not deduped across apps — a grouping-quality issue (POC-grade; production inherits the engine's verified grouping). e.g. "
+     + "; ".join(k[0][:30] for k in list(true_dups)[:3]) if true_dups else "")
+
 # --- F. LABEL confidence (GREEN != CLEAN — labels are AI, not verified) ---
 conf = collections.Counter((r.get("label_confidence") or "?") for r in enr)
 low = conf.get("low", 0) + conf.get("medium", 0)

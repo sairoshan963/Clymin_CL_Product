@@ -1,11 +1,13 @@
 # RIVAL REVIEW REPORT · cooking-oil
 
-Independent correctness audit (stage 6) — read this BEFORE reviewing. 0 high · 2 medium.
+Independent correctness audit (stage 6) — read this BEFORE reviewing. 0 high · 3 medium.
 
 ## Deterministic audit (encoded rules + decisions)
 
 - 🟠 **price tier cutoff — borderline drops** — price cutoff 2.50x dropped 48 cross-tier pairs, but 22 (46%) are borderline (just above the cutoff)
     → _the ratio is a PROXY sitting in a dense region; the real fix is the tier attribute (Yash-gated). Note before showing._
+- 🟠 **under-grouping (same name+size+pack split into >1 product)** — 2 exact duplicates (same name+size+pack) exist as >1 product; 0 have a copy shown 'uncontested' (a false single)
+    → _same product not deduped across apps — a grouping-quality issue (POC-grade; production inherits the engine's verified grouping). e.g. max care cold pressed virgin c; sundrop refined sunflower oil_
 - 🟠 **grouping vs engine (POC-grade check)** — ours 368 · engine 382 (diff 14)
     → _our attribute grouping diverges from the engine's; POC-grade — production should inherit the engine's verified grouping_
 - ℹ️ **per-shelf decisions (for your eyes)** — form_matters=True · trust_clip_form=True · size_band=±19% · price_tier<=2.50x (size rungs [100, 200, 250, 500, 730, 750, 800, 810, 820, 825, 840, 850, 870, 900, 910, 930, 1000, 1740, 2000, 2730, 3000, 4125, 4250, 4350, 4550, 5000])
