@@ -106,5 +106,5 @@ if __name__ == "__main__":
     print(f"RIVAL DASHBOARD · {len(rows)} subcategories → {os.path.relpath(out, RP.ROOT)}")
     for r in rows:
         print(f"  {r['category']}/{r['subcategory']:<13} {r['total_listings']:>4} listings "
-              f"(B{r['blinkit']}/I{r['instamart']}/Z{r['zepto']}) → {r['products']} products (collapsed {r['collapsed']}) · "
-              f"{r['rival_pairs']} pairs · gate {r.get('R5·gate','')} · 🔴{r['review_HIGH'] or '-'} 🟠{r['review_MED'] or '-'}")
+              f"(B{r.get('blinkit',0)}/I{r.get('instamart',0)}/Z{r.get('zepto',0)}) → {r.get('products','')} products (collapsed {r.get('collapsed','')}) · "
+              f"{r.get('rival_pairs','')} pairs · gate {r.get('R5·gate','')} · 🔴{r.get('review_HIGH','') or '-'} 🟠{r.get('review_MED','') or '-'}")
