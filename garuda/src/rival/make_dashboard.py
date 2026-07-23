@@ -67,12 +67,13 @@ def build():
         if os.path.exists(rp):
             t = open(rp).read(); hi = str(t.count("🔴")); md = str(t.count("🟠"))
 
-        row = {"category": cat, "subcategory": sub,
-               "ME·normalize": me_norm, "ME·embed": me_embed, "listings": len(listings)}
+        row = {"category": cat, "subcategory": sub, "listings": len(listings)}
         for a in APPS:
             row[a] = apps.get(a, 0)
         row.update({"products": prods, "collapsed": collapsed, "rival_pairs": pairs,
                     "uncontested": unc, "held": held, "cross_tier": ct,
+                    # STAGES in pipeline flow order: mapping engine (M1·M2) → rival (R1..R6)
+                    "M1·normalize": me_norm, "M2·embed": me_embed,
                     "R1·extract": has("rival_clean.csv"), "R2·enrich": has("rival_enriched.csv"),
                     "R3·group": has("rival_products.csv"), "R3.5·bands": has("bands.json"),
                     "R4·map": has("rivals.json"), "R5·gate": gate,
@@ -80,8 +81,9 @@ def build():
                     "review_HIGH": hi, "review_MED": md})
         rows.append(row)
 
-    cols = (["category", "subcategory", "ME·normalize", "ME·embed", "listings"] + APPS +
+    cols = (["category", "subcategory", "listings"] + APPS +
             ["products", "collapsed", "rival_pairs", "uncontested", "held", "cross_tier",
+             "M1·normalize", "M2·embed",
              "R1·extract", "R2·enrich", "R3·group", "R3.5·bands", "R4·map", "R5·gate",
              "R5·review_page", "R6·review_agent", "review_HIGH", "review_MED"])
     out = os.path.join(RP.RIVAL_INTEL, "DASHBOARD.csv")
@@ -96,7 +98,7 @@ if __name__ == "__main__":
     rows, out = build()
     print(f"RIVAL DASHBOARD · {len(rows)} subcategories → {os.path.relpath(out, RP.ROOT)}")
     for r in rows:
-        print(f"  {r['category']}/{r['subcategory']:<12} {r['ME·normalize'] or '·'}norm {r['ME·embed'] or '·'}embed "
-              f"| {r['listings']} listings (B{r['blinkit']}/I{r['instamart']}/Z{r['zepto']}) → "
-              f"{r['products']} products (collapsed {r['collapsed']}) · {r['rival_pairs']} pairs · "
-              f"gate {r['R5·gate']} · 🔴{r['review_HIGH'] or '-'} 🟠{r['review_MED'] or '-'}")
+        print(f"  {r['category']}/{r['subcategory']:<12} {r['listings']} listings "
+              f"(B{r['blinkit']}/I{r['instamart']}/Z{r['zepto']}) → {r['products']} products (collapsed {r['collapsed']}) · "
+              f"{r['rival_pairs']} pairs | stages M1{r['M1·normalize'] or '·'} M2{r['M2·embed'] or '·'} "
+              f"R1{r['R1·extract'] or '·'}→R6{r['R6·review_agent'] or '·'} · gate {r['R5·gate']} · 🔴{r['review_HIGH'] or '-'} 🟠{r['review_MED'] or '-'}")
