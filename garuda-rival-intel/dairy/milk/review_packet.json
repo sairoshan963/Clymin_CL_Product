@@ -36,6 +36,17 @@
    "flavour": "plain"
   },
   {
+   "product": "Nestle a+ Toned Milk - Pack of 2",
+   "p_form": "tetra",
+   "p_size": "1000",
+   "p_price": "204.0",
+   "rival": "Amul Taaza Toned Milk",
+   "r_form": "tetra",
+   "r_price": "308.0",
+   "type": "toned_milk",
+   "flavour": "plain"
+  },
+  {
    "product": "Amul Taaza Toned Milk",
    "p_form": "pouch",
    "p_size": "500",
@@ -133,28 +144,17 @@
    "r_price": "24.0",
    "type": "toned_milk",
    "flavour": "plain"
-  },
-  {
-   "product": "Heritage Nourish+ Fresh Milk | 18g Protein | Pouch",
-   "p_form": "pouch",
-   "p_size": "500",
-   "p_price": "29.0",
-   "rival": "Nandini N Pro High Protein Milk",
-   "r_form": "pouch",
-   "r_price": "27.0",
-   "type": "other",
-   "flavour": "plain"
   }
  ],
  "sample_uncontested": [
   "Amul Lactose Free Milk",
+  "Heritage Special Milk",
+  "Amul Gold Homogenised Standardised Full Cream Milk",
+  "Amul Gold Homogenised Standardised Full Cream Milk",
   "Nandini GoodLife Slim Skimmed Milk",
-  "Amul Buffalo A2 Milk",
-  "Amul Calci+ Calcium Rich High Protein Milk",
-  "Milky Mist UHT Sterilized Lactose Free Toned Milk",
-  "Amul Gold Milk",
-  "Amul Gold Premium Full Cream Milk",
-  "Akshayakalpa Organic High Protein Cow Milk"
+  "Amul Lactose Free Milk",
+  "Yakult Light Probiotic Drink",
+  "Nandini GoodLife Slim Skimmed Milk"
  ],
  "sample_cross_tier": [
   {

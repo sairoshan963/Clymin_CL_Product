@@ -4,7 +4,7 @@ Independent correctness audit (stage 6) — read this BEFORE reviewing. 0 high �
 
 ## Deterministic audit (encoded rules + decisions)
 
-- 🟠 **price tier cutoff — borderline drops** — price cutoff 3.50x dropped 26 cross-tier pairs, but 12 (46%) are borderline (just above the cutoff)
+- 🟠 **price tier cutoff — borderline drops** — price cutoff 3.50x dropped 40 cross-tier pairs, but 16 (40%) are borderline (just above the cutoff)
     → _the ratio is a PROXY sitting in a dense region; the real fix is the tier attribute (Yash-gated). Note before showing._
 - 🟠 **under-grouping (same name+size+pack split into >1 product)** — 3 exact duplicates (same name+size+pack) exist as >1 product; 0 have a copy shown 'uncontested' (a false single)
     → _same product not deduped across apps — a grouping-quality issue (POC-grade; production inherits the engine's verified grouping). e.g. cadbury dairy milk fruit & nut; cadbury dairy milk chocolate b; cadbury dairy milk crackle cho_
@@ -14,9 +14,10 @@ Independent correctness audit (stage 6) — read this BEFORE reviewing. 0 high �
     → _our attribute grouping diverges from the engine's; POC-grade — production should inherit the engine's verified grouping_
 - ℹ️ **per-shelf decisions (for your eyes)** — form_matters=True · trust_clip_form=True · size_band=±14% · price_tier<=3.50x (size rungs [15, 16, 17, 20, 23, 24, 25, 26, 28, 30, 32, 34, 35, 36, 38, 40, 42, 43, 45, 46, 48, 50, 51, 52, 54, 56, 58, 60, 65, 70, 75, 78, 80, 90, 100, 104, 110, 112, 116, 125, 131, 134, 135, 140, 144, 150, 180, 200, 320, 400, 500])
 - ✅ **form gate (no bottle/pouch/tin mixing)** — form_matters=TRUE · 0 matched pairs with mismatched/blank form (must be 0) · forms present: ['bar', 'box', 'pouch', 'tin']
-- ✅ **no silent drops (every product bucketed)** — 333 products = matched 107 + uncontested 112 + held 3 | cross-tier pairs kept VISIBLE: 26
+- ✅ **no silent drops (every product bucketed)** — 333 products = matched 134 + uncontested 185 + held 6 | cross-tier pairs kept VISIBLE: 40
 - ✅ **no self / same-brand rival** — 0 pairs (must be 0)
-- ✅ **'only you' (uncontested) is a claim — review the count** — 112 products claimed uncontested (34% of shelf)
+- ✅ **'only you' (uncontested) is a claim — review the count** — 185 products claimed uncontested (56% of shelf)
+    → _if this % looks high, spot-check a few — an 'only you' shown to a client must be true_
 - ✅ **no false 'only you' (uncontested reconciled vs cross-tier)** — 0 products claimed uncontested yet appear as someone's cross-tier peer (must be 0)
 - ✅ **brand-slot sanity (brand appears in the name)** — 4/333 products whose norm_brand's first word isn't in the name
     → _sample these — a brand that isn't in the name may be a slot/normalisation error (check G)_

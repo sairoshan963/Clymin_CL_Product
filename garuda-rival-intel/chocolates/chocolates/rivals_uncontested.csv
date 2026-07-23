@@ -1,43 +1,99 @@
 cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,pincode,city,snapshot_date
 CLY-RIV-002764,Amul Fruit & Nut Dark Chocolate Bar,amul,GCMMF,dark_chocolate,fruit_nut,bar,regular,150,1,blinkit,blinkit:180,560001,Bangalore,2026-06-29
 CLY-RIV-002857,Amul Tropical Orange Dark Chocolate Bar,amul,GCMMF,dark_chocolate,orange,bar,regular,150,1,blinkit,blinkit:180,560001,Bangalore,2026-06-29
+CLY-RIV-002858,Amul Tropical Orange Dark Chocolate Bar - Pack of 2,amul,GCMMF,dark_chocolate,orange,bar,regular,150,2,blinkit,blinkit:357,560001,Bangalore,2026-06-29
+CLY-RIV-002784,Amul 99% Cacao Dark Chocolate Bar - Pack of 2,amul,GCMMF,dark_chocolate,plain,bar,regular,125,2,blinkit,blinkit:357,560001,Bangalore,2026-06-29
 CLY-RIV-002640,Amul 55% Cocoa Dark Chocolate Bar,amul,GCMMF,dark_chocolate,plain,bar,regular,150,1,blinkit|zepto,blinkit:180|zepto:180,560001,Bangalore,2026-06-29
+CLY-RIV-002641,Amul 55% Cocoa Dark Chocolate Bar - Pack of 2,amul,GCMMF,dark_chocolate,plain,bar,regular,150,2,blinkit,blinkit:357,560001,Bangalore,2026-06-29
 CLY-RIV-002722,Amul Sugar Free Dark Chocolate Bar,amul,GCMMF,dark_chocolate,plain,bar,zero,150,1,blinkit|zepto,blinkit:180|zepto:180,560001,Bangalore,2026-06-29
+CLY-RIV-002723,Amul Sugar Free Dark Chocolate Bar - Pack of 2,amul,GCMMF,dark_chocolate,plain,bar,zero,150,2,blinkit,blinkit:357,560001,Bangalore,2026-06-29
 CLY-RIV-002637,Amul Sugar Free Dark Chocolate Bar,amul,GCMMF,dark_chocolate,plain,bar,zero,35,1,blinkit|zepto,blinkit:45|zepto:45,560001,Bangalore,2026-06-29
+CLY-RIV-002638,Amul Sugar Free Dark Chocolate Bar - Pack of 2,amul,GCMMF,dark_chocolate,plain,bar,zero,35,2,blinkit,blinkit:89,560001,Bangalore,2026-06-29
 CLY-RIV-002992,Amul Almondo Milk Chocolate Pack,amul,GCMMF,milk_chocolate,almond,box,regular,200,1,blinkit,blinkit:209,560001,Bangalore,2026-06-29
+CLY-RIV-002693,Amul India Twilight Tryst Single Origin Milk Chocolate Bar - Pack of 2,amul,GCMMF,milk_chocolate,plain,bar,regular,125,2,blinkit,blinkit:218,560001,Bangalore,2026-06-29
 CLY-RIV-002990,Beanly Mighty Coffee Spread with Breadsticks,beanly,Beanly Beverages Private Limited,other,coffee,tin,regular,52,1,blinkit,blinkit:85,560001,Bangalore,2026-06-29
 CLY-RIV-002754,Beanly Choco Hazelnut Spread with Breadsticks,beanly,Beanly Beverages Private Limited,other,hazelnut,tin,regular,52,1,blinkit,blinkit:99,560001,Bangalore,2026-06-29
 CLY-RIV-002806,Bounty Coconut Chocolate Filled Bar,bounty,"Mars, Incorporated",filled_chocolate,coconut,bar,regular,50,1,blinkit,blinkit:98,560001,Bangalore,2026-06-29
+CLY-RIV-002807,Bounty Coconut Chocolate Filled Bar - Pack of 2,bounty,"Mars, Incorporated",filled_chocolate,coconut,bar,regular,50,2,blinkit,blinkit:183,560001,Bangalore,2026-06-29
+CLY-RIV-002943,Cadbury Bournville Rich Cocoa 70% Dark Chocolate Bar Combo,bournville,Mondelez,dark_chocolate,plain,bar,regular,75,2,zepto,zepto:248,560001,Bangalore,2026-06-29
 CLY-RIV-002679,Butlers Caramel Crunch Milk Chocolate Bar,butlers,Butlers Chocolates,milk_chocolate,caramel,bar,regular,75,1,blinkit,blinkit:299,560001,Bangalore,2026-06-29
+CLY-RIV-002909,Cadbury Fuse Chocolate Bar,cadbury,Mondelez,filled_chocolate,caramel,bar,regular,23,3,instamart,instamart:54,560001,Bangalore,2026-06-29
+CLY-RIV-002920,Cadbury Fuse Chocolate Bar,cadbury,Mondelez,filled_chocolate,caramel,bar,regular,23,2,instamart,instamart:36,560001,Bangalore,2026-06-29
 CLY-RIV-002921,Cadbury Fuse Chocolate Bar,cadbury,Mondelez,filled_chocolate,caramel,bar,regular,23,1,instamart,instamart:18,560001,Bangalore,2026-06-29
 CLY-RIV-002941,Cadbury 5 Star Chocolate Bar,cadbury,Mondelez,filled_chocolate,caramel,bar,regular,33,1,zepto,zepto:20,560001,Bangalore,2026-06-29
 CLY-RIV-002872,Cadbury Nutties Chocolate,cadbury,Mondelez,gems_buttons,almond,pouch,regular,30,1,instamart,instamart:38,560001,Bangalore,2026-06-29
 CLY-RIV-002906,Cadbury Nutties Chocolate Mini Treats,cadbury,Mondelez,gems_buttons,almond,pouch,regular,54,1,instamart,instamart:67,560001,Bangalore,2026-06-29
+CLY-RIV-002926,Cadbury Nutties Chocolate Mini Treats,cadbury,Mondelez,gems_buttons,almond,pouch,regular,54,3,instamart,instamart:188,560001,Bangalore,2026-06-29
+CLY-RIV-002927,Cadbury Nutties Chocolate Mini Treats,cadbury,Mondelez,gems_buttons,almond,pouch,regular,54,2,instamart,instamart:134,560001,Bangalore,2026-06-29
+CLY-RIV-002871,Cadbury Shots Chocolate,cadbury,Mondelez,gems_buttons,plain,pouch,regular,16,2,instamart,instamart:20,560001,Bangalore,2026-06-29
 CLY-RIV-002911,Cadbury Shots Chocolate,cadbury,Mondelez,gems_buttons,plain,pouch,regular,16,1,instamart|zepto,instamart:10|zepto:10,560001,Bangalore,2026-06-29
+CLY-RIV-002939,Cadbury Dairy Milk Roast Almond Chocolate Bar Combo  ,cadbury,Mondelez,milk_chocolate,almond,bar,regular,36,6,zepto,zepto:288,560001,Bangalore,2026-06-29
+CLY-RIV-002897,Cadbury Dairy Milk Silk Roast Almond Chocolate Bar,cadbury,Mondelez,milk_chocolate,almond,bar,regular,52,2,instamart,instamart:164,560001,Bangalore,2026-06-29
 CLY-RIV-002898,Cadbury Dairy Milk Silk Roast Almond Chocolate Bar,cadbury,Mondelez,milk_chocolate,almond,bar,regular,52,1,instamart,instamart:88,560001,Bangalore,2026-06-29
+CLY-RIV-002925,Cadbury Dairy Milk Silk Roast Almond Chocolate Bar,cadbury,Mondelez,milk_chocolate,almond,bar,regular,52,4,instamart,instamart:352,560001,Bangalore,2026-06-29
+CLY-RIV-002887,Cadbury Dairy Milk Bites Almond Chocolate Pack,cadbury,Mondelez,milk_chocolate,almond,pouch,regular,54,2,instamart,instamart:151,560001,Bangalore,2026-06-29
 CLY-RIV-002888,Cadbury Dairy Milk Bites Almond Chocolate Pack,cadbury,Mondelez,milk_chocolate,almond,pouch,regular,54,1,instamart,instamart:80,560001,Bangalore,2026-06-29
+CLY-RIV-002894,Cadbury Dairy Milk Silk Oreo Chocolate,cadbury,Mondelez,milk_chocolate,cookies_cream,bar,regular,58,2,instamart,instamart:164,560001,Bangalore,2026-06-29
+CLY-RIV-002913,Cadbury Dairy Milk Silk Oreo Chocolate Bar,cadbury,Mondelez,milk_chocolate,cookies_cream,bar,regular,58,4,instamart,instamart:328,560001,Bangalore,2026-06-29
 CLY-RIV-002914,Cadbury Dairy Milk Silk Oreo Chocolate Bar,cadbury,Mondelez,milk_chocolate,cookies_cream,bar,regular,58,1,instamart|zepto,instamart:88|zepto:100,560001,Bangalore,2026-06-29
+CLY-RIV-002947,Cadbury Dairy Milk Fruit & Nut Chocolate Bar Combo  ,cadbury,Mondelez,milk_chocolate,fruit_nut,bar,regular,36,6,zepto,zepto:288,560001,Bangalore,2026-06-29
 CLY-RIV-002902,Cadbury Dairy Milk Silk Fruit and Nut Chocolate Bar,cadbury,Mondelez,milk_chocolate,fruit_nut,bar,regular,51,1,instamart,instamart:88,560001,Bangalore,2026-06-29
+CLY-RIV-002881,Cadbury Temptations Rum & Raisin Chocolate,cadbury,Mondelez,milk_chocolate,other,bar,regular,70,2,instamart,instamart:202,560001,Bangalore,2026-06-29
+CLY-RIV-002879,Cadbury Dairy Milk Chocolate Mini Treats,cadbury,Mondelez,milk_chocolate,plain,pouch,regular,140,3,instamart,instamart:355,560001,Bangalore,2026-06-29
 CLY-RIV-002880,Cadbury Dairy Milk Chocolate Mini Treats,cadbury,Mondelez,milk_chocolate,plain,pouch,regular,140,1,instamart,instamart:127,560001,Bangalore,2026-06-29
+CLY-RIV-002891,Cadbury Dairy Milk Milkinis Duo Pack Chocolate Bar 34g,cadbury,Mondelez,milk_chocolate,plain,bar,regular,34,2,instamart|zepto,instamart:57|zepto:64,560001,Bangalore,2026-06-29
 CLY-RIV-002901,Cadbury Dairy Milk Silk Milk Chocolate Bar,cadbury,Mondelez,milk_chocolate,plain,bar,regular,40,1,instamart,instamart:58,560001,Bangalore,2026-06-29
+CLY-RIV-002873,Cadbury 5 Star Oreo Chocolate Bar,cadbury (imported),Mondelez,filled_chocolate,cookies_cream,bar,regular,24,2,instamart,instamart:40,560001,Bangalore,2026-06-29
 CLY-RIV-002874,Cadbury 5 Star Oreo Chocolate Bar,cadbury (imported),Mondelez,filled_chocolate,cookies_cream,bar,regular,24,1,instamart,instamart:20,560001,Bangalore,2026-06-29
+CLY-RIV-002732,Cadbury 5 Star Chocolate Filled Bar - Pack of 2,cadbury 5 star,Mondelez,filled_chocolate,caramel,bar,regular,35,2,blinkit,blinkit:39,560001,Bangalore,2026-06-29
+CLY-RIV-002733,Cadbury 5 Star Chocolate Filled Bar - Pack of 3,cadbury 5 star,Mondelez,filled_chocolate,caramel,bar,regular,35,3,blinkit,blinkit:57,560001,Bangalore,2026-06-29
 CLY-RIV-002685,Cadbury 5 Star Oreo Chocolate Filled Bar,cadbury 5 star,Mondelez,filled_chocolate,cookies_cream,bar,regular,40,1,blinkit,blinkit:42,560001,Bangalore,2026-06-29
+CLY-RIV-002686,Cadbury 5 Star Oreo Chocolate Filled Bar - Pack of 2,cadbury 5 star,Mondelez,filled_chocolate,cookies_cream,bar,regular,40,2,blinkit,blinkit:81,560001,Bangalore,2026-06-29
+CLY-RIV-002721,Cadbury Bournville Fruit & Nut Dark Chocolate Bar - Pack of 2,cadbury bournville,Mondelez,dark_chocolate,fruit_nut,bar,regular,75,2,blinkit,blinkit:224,560001,Bangalore,2026-06-29
 CLY-RIV-002777,Cadbury Bournville Orange 50% Dark Chocolate Bar,cadbury bournville,Mondelez,dark_chocolate,orange,bar,regular,75,1,blinkit,blinkit:113,560001,Bangalore,2026-06-29
+CLY-RIV-002778,Cadbury Bournville Orange 50% Dark Chocolate Bar - Pack of 2,cadbury bournville,Mondelez,dark_chocolate,orange,bar,regular,75,2,blinkit,blinkit:224,560001,Bangalore,2026-06-29
 CLY-RIV-002635,Cadbury Bournville Cranberry Dark Chocolate Bar,cadbury bournville,Mondelez,dark_chocolate,other,bar,regular,78,1,blinkit,blinkit:113,560001,Bangalore,2026-06-29
+CLY-RIV-002636,Cadbury Bournville Cranberry Dark Chocolate Bar - Pack of 2,cadbury bournville,Mondelez,dark_chocolate,other,bar,regular,78,2,blinkit,blinkit:224,560001,Bangalore,2026-06-29
+CLY-RIV-002627,Cadbury Bournville Rich Cocoa 50% Dark Chocolate Bar - Pack of 2,cadbury bournville,Mondelez,dark_chocolate,plain,bar,regular,75,2,blinkit,blinkit:224,560001,Bangalore,2026-06-29
 CLY-RIV-002819,Cadbury Dairy Milk Shots,cadbury dairy milk,Mondelez,gems_buttons,plain,pouch,regular,186,1,blinkit,blinkit:116,560001,Bangalore,2026-06-29
+CLY-RIV-002770,Cadbury Dairy Milk Roast Almond Milk Chocolate Bar - Pack of 2,cadbury dairy milk,Mondelez,milk_chocolate,almond,bar,regular,36,2,blinkit,blinkit:96,560001,Bangalore,2026-06-29
+CLY-RIV-002771,Cadbury Dairy Milk Roast Almond Milk Chocolate Bar - Pack of 3,cadbury dairy milk,Mondelez,milk_chocolate,almond,bar,regular,36,3,blinkit,blinkit:139,560001,Bangalore,2026-06-29
+CLY-RIV-002643,Cadbury Dairy Milk Fruit & Nut Small Milk Chocolate Bar - Pack of 2,cadbury dairy milk,Mondelez,milk_chocolate,fruit_nut,bar,regular,36,2,blinkit,blinkit:97,560001,Bangalore,2026-06-29
+CLY-RIV-002644,Cadbury Dairy Milk Fruit & Nut Small Milk Chocolate Bar - Pack of 3,cadbury dairy milk,Mondelez,milk_chocolate,fruit_nut,bar,regular,36,3,blinkit,blinkit:142,560001,Bangalore,2026-06-29
 CLY-RIV-002786,Cadbury Dairy Milk Fruit & Nut Chocolate Bar Cricket Pack,cadbury dairy milk,Mondelez,milk_chocolate,fruit_nut,bar,regular,75,1,blinkit,blinkit:101,560001,Bangalore,2026-06-29
+CLY-RIV-002629,Cadbury Dairy Milk Chocolate Bar,cadbury dairy milk,Mondelez,milk_chocolate,plain,bar,regular,26,2,blinkit,blinkit:51,560001,Bangalore,2026-06-29
+CLY-RIV-002630,Cadbury Dairy Milk Chocolate Bar,cadbury dairy milk,Mondelez,milk_chocolate,plain,bar,regular,26,3,blinkit,blinkit:75,560001,Bangalore,2026-06-29
+CLY-RIV-002622,Cadbury Dairy Milk Milkinis Milk Chocolate Bar - Pack of 2,cadbury dairy milk,Mondelez,milk_chocolate,plain,bar,regular,34,2,blinkit,blinkit:65,560001,Bangalore,2026-06-29
+CLY-RIV-002761,Cadbury Dairy Milk Crispello Milk Chocolate Bar - Pack of 2,cadbury dairy milk,Mondelez,milk_chocolate,plain,bar,regular,35,2,blinkit,blinkit:75,560001,Bangalore,2026-06-29
+CLY-RIV-002762,Cadbury Dairy Milk Crispello Milk Chocolate Bar - Pack of 3,cadbury dairy milk,Mondelez,milk_chocolate,plain,bar,regular,35,3,blinkit,blinkit:108,560001,Bangalore,2026-06-29
+CLY-RIV-002749,Cadbury Dairy Milk Crackle Milk Chocolate Bar - Pack of 2,cadbury dairy milk,Mondelez,milk_chocolate,plain,bar,regular,36,2,blinkit,blinkit:96,560001,Bangalore,2026-06-29
+CLY-RIV-002750,Cadbury Dairy Milk Crackle Milk Chocolate Bar - Pack of 3,cadbury dairy milk,Mondelez,milk_chocolate,plain,bar,regular,36,3,blinkit,blinkit:139,560001,Bangalore,2026-06-29
+CLY-RIV-002725,Cadbury Dairy Milk Milk Chocolate Bar - Pack of 2,cadbury dairy milk,Mondelez,milk_chocolate,plain,bar,regular,46,2,blinkit,blinkit:100,560001,Bangalore,2026-06-29
 CLY-RIV-002813,Cadbury Dairy Milk Silk Roast Almond Milk Chocolate Bar,cadbury dairy milk silk,Mondelez,milk_chocolate,almond,bar,regular,134,1,blinkit,blinkit:204,560001,Bangalore,2026-06-29
 CLY-RIV-002752,Cadbury Dairy Milk Silk Roast Almond Milk Chocolate Bar,cadbury dairy milk silk,Mondelez,milk_chocolate,almond,bar,regular,52,1,blinkit,blinkit:100,560001,Bangalore,2026-06-29
+CLY-RIV-002753,Cadbury Dairy Milk Silk Roast Almond Milk Chocolate Bar - Pack of 2,cadbury dairy milk silk,Mondelez,milk_chocolate,almond,bar,regular,52,2,blinkit,blinkit:189,560001,Bangalore,2026-06-29
 CLY-RIV-002795,Cadbury Dairy Milk Silk Oreo Large Milk Chocolate Bar,cadbury dairy milk silk,Mondelez,milk_chocolate,cookies_cream,bar,regular,124,1,blinkit,blinkit:204,560001,Bangalore,2026-06-29
 CLY-RIV-002632,Cadbury Dairy Milk Silk Oreo Milk Chocolate Bar,cadbury dairy milk silk,Mondelez,milk_chocolate,cookies_cream,bar,regular,58,1,blinkit,blinkit:100,560001,Bangalore,2026-06-29
+CLY-RIV-002633,Cadbury Dairy Milk Silk Oreo Milk Chocolate Bar - Pack of 2,cadbury dairy milk silk,Mondelez,milk_chocolate,cookies_cream,bar,regular,58,2,blinkit,blinkit:189,560001,Bangalore,2026-06-29
 CLY-RIV-002787,Cadbury Dairy Milk Silk Fruit & Nut Milk Chocolate Bar,cadbury dairy milk silk,Mondelez,milk_chocolate,fruit_nut,bar,regular,129,1,blinkit,blinkit:204,560001,Bangalore,2026-06-29
 CLY-RIV-002746,Cadbury Dairy Milk Silk Fruit & Nut Small Milk Chocolate Bar,cadbury dairy milk silk,Mondelez,milk_chocolate,fruit_nut,bar,regular,51,1,blinkit,blinkit:100,560001,Bangalore,2026-06-29
+CLY-RIV-002747,Cadbury Dairy Milk Silk Fruit & Nut Small Milk Chocolate Bar - Pack of 2,cadbury dairy milk silk,Mondelez,milk_chocolate,fruit_nut,bar,regular,51,2,blinkit,blinkit:189,560001,Bangalore,2026-06-29
 CLY-RIV-002821,Cadbury Dairy Milk Silk Hazelnut Milk Chocolate Bar,cadbury dairy milk silk,Mondelez,milk_chocolate,hazelnut,bar,regular,134,1,blinkit,blinkit:204,560001,Bangalore,2026-06-29
 CLY-RIV-002791,Cadbury Dairy Milk Silk Hazelnut Small Milk Chocolate Bar,cadbury dairy milk silk,Mondelez,milk_chocolate,hazelnut,bar,regular,54,1,blinkit,blinkit:100,560001,Bangalore,2026-06-29
+CLY-RIV-002792,Cadbury Dairy Milk Silk Hazelnut Small Milk Chocolate Bar - Pack of 2,cadbury dairy milk silk,Mondelez,milk_chocolate,hazelnut,bar,regular,54,2,blinkit,blinkit:189,560001,Bangalore,2026-06-29
 CLY-RIV-002687,Cadbury Dairy Milk Silk Desserts Brownie Milk Chocolate Bar,cadbury dairy milk silk,Mondelez,milk_chocolate,other,bar,regular,140,1,blinkit,blinkit:221,560001,Bangalore,2026-06-29
+CLY-RIV-002730,Cadbury Dairy Milk Silk Bubbly Small Milk Chocolate Bar - Pack of 2,cadbury dairy milk silk,Mondelez,milk_chocolate,plain,bar,regular,46,2,blinkit,blinkit:189,560001,Bangalore,2026-06-29
+CLY-RIV-002768,Cadbury Dairy Milk Silk Mousse Milk Chocolate Bar - Pack of 2,cadbury dairy milk silk,Mondelez,milk_chocolate,plain,bar,regular,48,2,blinkit,blinkit:189,560001,Bangalore,2026-06-29
+CLY-RIV-002800,Cadbury Dairy Milk Silk Ganache Milk Chocolate Bar - Pack of 2,cadbury dairy milk silk,Mondelez,milk_chocolate,plain,bar,regular,54,2,blinkit,blinkit:189,560001,Bangalore,2026-06-29
+CLY-RIV-002682,Cadbury Dairy Milk Silk Milk Chocolate Bar - Pack of 2,cadbury dairy milk silk,Mondelez,milk_chocolate,plain,bar,regular,60,2,blinkit,blinkit:184,560001,Bangalore,2026-06-29
 CLY-RIV-002830,Cadbury Gems Mini Treats Shaped Chocolate Pack,cadbury gems,Mondelez,gems_buttons,plain,pouch,regular,118,1,blinkit,blinkit:90,560001,Bangalore,2026-06-29
 CLY-RIV-002835,Cadbury Gems Surprise Chocolates Ball,cadbury gems,Mondelez,gems_buttons,plain,pouch,regular,15,1,blinkit,blinkit:42,560001,Bangalore,2026-06-29
+CLY-RIV-002836,Cadbury Gems Surprise Shaped Chocolates Ball - Pack of 2,cadbury gems,Mondelez,gems_buttons,plain,pouch,regular,15,2,blinkit,blinkit:81,560001,Bangalore,2026-06-29
 CLY-RIV-002735,Cadbury Gems Duo Chocolates Pack,cadbury gems,Mondelez,gems_buttons,plain,pouch,regular,25,1,blinkit,blinkit:20,560001,Bangalore,2026-06-29
+CLY-RIV-002736,Cadbury Gems Duo Shaped Chocolates Pack - Pack of 3,cadbury gems,Mondelez,gems_buttons,plain,pouch,regular,25,3,blinkit,blinkit:57,560001,Bangalore,2026-06-29
+CLY-RIV-002737,Cadbury Gems Duo Shaped Chocolates Pack - Pack of 2,cadbury gems,Mondelez,gems_buttons,plain,pouch,regular,25,2,blinkit,blinkit:39,560001,Bangalore,2026-06-29
+CLY-RIV-002782,Cadbury Temptations Almond Treat Premium Milk Chocolate Bar - Pack of 2,cadbury temptations,Mondelez,milk_chocolate,almond,bar,regular,70,2,blinkit,blinkit:210,560001,Bangalore,2026-06-29
+CLY-RIV-002741,Cadbury Temptations Rum & Raisins Premium Milk Chocolate Bar - Pack of 2,cadbury temptations,Mondelez,milk_chocolate,other,bar,regular,70,2,blinkit,blinkit:210,560001,Bangalore,2026-06-29
 CLY-RIV-002699,CARRA Sugar Free Rock Salt & Roasted Almonds Dark Chocolate Bar,carra,,dark_chocolate,almond,bar,zero,50,1,blinkit,blinkit:249,560001,Bangalore,2026-06-29
 CLY-RIV-002993,Choki Choki Chocomilk Shaped Chocolates,choki choki,Perfetti Van Melle,gems_buttons,plain,pouch,regular,225,1,blinkit,blinkit:113,560001,Bangalore,2026-06-29
 CLY-RIV-002820,Choki Choki Choco Creme Crunchy Stix,choki choki,Perfetti Van Melle,other,plain,box,regular,48,1,blinkit,blinkit:29,560001,Bangalore,2026-06-29
@@ -54,11 +110,15 @@ CLY-RIV-002866,Fabelle Luxury Chocolates Strawberry Cheesecake Box,fabelle,ITC,a
 CLY-RIV-002822,Fabelle Intense 84% Dark Chocolate Centre Filled Bar,fabelle,ITC,filled_chocolate,plain,bar,regular,130,1,blinkit,blinkit:486,560001,Bangalore,2026-06-29
 CLY-RIV-002843,Fabelle Strawberry Cheesecake Handcrafted Centre Filled Milk Chocolate Bar,fabelle,ITC,filled_chocolate,strawberry,bar,regular,131,1,blinkit,blinkit:459,560001,Bangalore,2026-06-29
 CLY-RIV-002934,Farmley Choco Orange Chocolate Date Bites | No Added Sugar ,farmley,Farmley,other,orange,pouch,regular,20,1,zepto,zepto:34,560001,Bangalore,2026-06-29
+CLY-RIV-002935,Farmley Choco Orange Chocolate Date Bites | No Added Sugar  Combo,farmley,Farmley,other,orange,pouch,regular,20,4,zepto,zepto:128,560001,Bangalore,2026-06-29
 CLY-RIV-002838,Galaxy Fusions Dark Chocolate Bar with 70% Cocoa,galaxy,Mars,dark_chocolate,plain,bar,regular,28,1,blinkit,blinkit:80,560001,Bangalore,2026-06-29
 CLY-RIV-002709,Galaxy Cookie Crumble Milk Chocolate Bar With Cookie Pieces,galaxy,Mars,milk_chocolate,cookies_cream,bar,regular,50,1,blinkit,blinkit:85,560001,Bangalore,2026-06-29
 CLY-RIV-002844,Hershey's Dark 'N' Rich Coffee Dark Chocolate Bar,hershey's,The Hershey Company,dark_chocolate,coffee,bar,regular,90,1,blinkit,blinkit:135,560001,Bangalore,2026-06-29
+CLY-RIV-002877,Hershey's Kisses Almond Chocolate,hershey's,The Hershey Company,milk_chocolate,almond,pouch,regular,34,3,instamart,instamart:126,560001,Bangalore,2026-06-29
 CLY-RIV-002824,Hershey's Whole Almonds Milk Chocolate Bar,hershey's,The Hershey Company,milk_chocolate,almond,bar,regular,90,1,blinkit,blinkit:135,560001,Bangalore,2026-06-29
 CLY-RIV-002779,Hershey's Cookies N Creme Chocolate,hershey's,The Hershey Company,white_chocolate,cookies_cream,bar,regular,38,1,blinkit|instamart,blinkit:63|instamart:56,560001,Bangalore,2026-06-29
+CLY-RIV-002919,Hershey's Cookies 'N' Creme Chocolate,hershey's,The Hershey Company,white_chocolate,cookies_cream,bar,regular,38,2,instamart,instamart:112,560001,Bangalore,2026-06-29
+CLY-RIV-002929,Hershey's Cookies 'N' Creme Chocolate,hershey's,The Hershey Company,white_chocolate,cookies_cream,bar,regular,38,3,instamart,instamart:168,560001,Bangalore,2026-06-29
 CLY-RIV-002823,Hershey's Cookies n Creme White Chocolate Bar 90 g,hershey's,The Hershey Company,white_chocolate,cookies_cream,bar,regular,90,1,blinkit,blinkit:138,560001,Bangalore,2026-06-29
 CLY-RIV-002646,Karachi Bakery Dubai Kunefe Hazelnut Milk Chocolate Bar,karachi bakery,Karachi Bakery,filled_chocolate,hazelnut,bar,regular,90,1,blinkit,blinkit:279,560001,Bangalore,2026-06-29
 CLY-RIV-002678,Karachi Bakery Cocoa Dusted Almond Shaped Chocolates,karachi bakery,Karachi Bakery,gems_buttons,almond,box,regular,180,1,blinkit,blinkit:357,560001,Bangalore,2026-06-29
@@ -66,6 +126,8 @@ CLY-RIV-002670,Karachi Bakery Cookie Pop Shaped Chocolates,karachi bakery,Karach
 CLY-RIV-002661,Karachi Bakery Choco Almond Dates Shaped Chocolates,karachi bakery,Karachi Bakery,other,almond,pouch,regular,100,1,blinkit,blinkit:128,560001,Bangalore,2026-06-29
 CLY-RIV-002809,Kinder Schoko Bons Crispy,kinder,Ferrero,gems_buttons,hazelnut,pouch,regular,22,1,blinkit,blinkit:50,560001,Bangalore,2026-06-29
 CLY-RIV-002989,Kinder Joy Spiderman 20g,kinder joy,Ferrero,other,plain,bar,regular,20,1,blinkit,blinkit:50,560001,Bangalore,2026-06-29
+CLY-RIV-002797,Kinder Joy Super Mario (Pack of 3) 60g,kinder joy,Ferrero,other,plain,box,regular,60,1,blinkit,blinkit:146,560001,Bangalore,2026-06-29
+CLY-RIV-002831,Kinder Joy Blue (Pack of 3) 60g,kinder joy,Ferrero,other,plain,bar,regular,60,1,blinkit,blinkit:147,560001,Bangalore,2026-06-29
 CLY-RIV-002948,Nestle KitKat Pops,kit-kat,Nestle,wafer_chocolate,plain,pouch,regular,32,1,zepto,zepto:34,560001,Bangalore,2026-06-29
 CLY-RIV-002718,KitKat Delights Caramel Coated Wafer Chocolate,kitkat delights,Nestle,wafer_chocolate,caramel,bar,regular,50,1,blinkit,blinkit:90,560001,Bangalore,2026-06-29
 CLY-RIV-002825,Lindt Excellence Caramel Sea Salt Dark Chocolate Bar,lindt excellence,Lindt & Sprungli,dark_chocolate,caramel,bar,regular,100,1,blinkit,blinkit:599,560001,Bangalore,2026-06-29
@@ -74,6 +136,7 @@ CLY-RIV-002845,Lindt Lindor Filled Milk Chocolate Bar,lindt lindor,Lindt & Sprü
 CLY-RIV-002659,Loyka Choco Dates,loyka,August Assortments Pvt Ltd,other,plain,pouch,regular,48,1,blinkit,blinkit:86,560001,Bangalore,2026-06-29
 CLY-RIV-002832,Manam Chocolate Dark Chocolate & Orange Clusters,manam chocolate,Distinct Origins,dark_chocolate,orange,pouch,regular,200,1,blinkit,blinkit:675,560001,Bangalore,2026-06-29
 CLY-RIV-002702,Manam Chocolate Almond Praline Clusters,manam chocolate,Distinct Origins,other,almond,pouch,regular,200,1,blinkit,blinkit:675,560001,Bangalore,2026-06-29
+CLY-RIV-002673,Melted Joy Cashew N'Raisin Dark Nectar Chocolate Bar,melted joy,Melted Joy,dark_chocolate,fruit_nut,bar,regular,16,6,blinkit,blinkit:399,560001,Bangalore,2026-06-29
 CLY-RIV-002869,"Nestle Milkybar, Yummy Creamy Treat, Made with Milk",milkybar,Nestle,white_chocolate,plain,bar,regular,21,1,instamart|zepto,instamart:17|zepto:17,560001,Bangalore,2026-06-29
 CLY-RIV-002883,Milkybar Choo Strawberry Flavour Treats,milkybar,Nestle,white_chocolate,strawberry,bar,regular,80,1,instamart|zepto,instamart:50|zepto:50,560001,Bangalore,2026-06-29
 CLY-RIV-002780,Morde Dark Compound Chocolate Bar,morde,Morde Foods,dark_chocolate,plain,bar,regular,400,1,blinkit,blinkit:220,560001,Bangalore,2026-06-29
@@ -85,17 +148,26 @@ CLY-RIV-002870,Munch King Size Chocolate Coated Wafer Bar,munch,Nestle,wafer_cho
 CLY-RIV-002816,Nestlé Classic Fruit ‘N’ Nut with Almond & Raisins,nestle classic,Nestle,milk_chocolate,fruit_nut,bar,regular,65,1,blinkit,blinkit:50,560001,Bangalore,2026-06-29
 CLY-RIV-002715,Nestle KitKat Chunky Caramel Wafer Chocolate,nestle kitkat,Nestle,wafer_chocolate,caramel,bar,regular,42,1,blinkit,blinkit:80,560001,Bangalore,2026-06-29
 CLY-RIV-002634,Nestle KitKat Choco-Coated Wafer Pops,nestle kitkat,Nestle,wafer_chocolate,plain,pouch,regular,32,1,blinkit,blinkit:34,560001,Bangalore,2026-06-29
+CLY-RIV-002815,Nestle KitKat Share & Snap 2x3 Fingers Wafer Bar,nestle kitkat,Nestle,wafer_chocolate,plain,bar,regular,57,1,blinkit,blinkit:50,560001,Bangalore,2026-06-29
 CLY-RIV-002726,Nestle Milkybar Creamy Milky Treat,nestle milkybar,Nestle,white_chocolate,plain,bar,regular,42,1,blinkit,blinkit:40,560001,Bangalore,2026-06-29
+CLY-RIV-002727,Nestle Milkybar Creamy Milky Treat - Pack of 3,nestle milkybar,Nestle,white_chocolate,plain,bar,regular,42,3,blinkit,blinkit:113,560001,Bangalore,2026-06-29
+CLY-RIV-002728,Nestle Milkybar Creamy Milky Treat - Pack of 2,nestle milkybar,Nestle,white_chocolate,plain,bar,regular,42,2,blinkit,blinkit:76,560001,Bangalore,2026-06-29
+CLY-RIV-002756,Nestle Munch Brownie Max Choco Coated Wafer Chocolate - Pack of 2,nestle munch,Nestle,wafer_chocolate,other,bar,regular,38,2,blinkit,blinkit:46,560001,Bangalore,2026-06-29
+CLY-RIV-002757,Nestle Munch Brownie Max Choco Coated Wafer Chocolate - Pack of 3,nestle munch,Nestle,wafer_chocolate,other,bar,regular,38,3,blinkit,blinkit:68,560001,Bangalore,2026-06-29
 CLY-RIV-002719,Nestle Munch Max - Choco Coated Crunchy Wafer Chocolate,nestle munch,Nestle,wafer_chocolate,plain,bar,regular,116,1,blinkit,blinkit:54,560001,Bangalore,2026-06-29
 CLY-RIV-002936,Nestle MUNCH King Size Wafer Bar,nestlé munch,Nestle,wafer_chocolate,plain,bar,regular,10,1,zepto,zepto:10,560001,Bangalore,2026-06-29
 CLY-RIV-002847,"Nova Nova Best Bite Chocolate Filled Waffle Cones -Belgian, Dark & White Chocolate",nova nova,,wafer_chocolate,plain,pouch,regular,100,1,blinkit,blinkit:204,560001,Bangalore,2026-06-29
 CLY-RIV-002853,Nova Nova Best Bite Chocolate Filled Waffle Cones - Dark Chocolate,nova nova,,wafer_chocolate,plain,pouch,regular,50,1,blinkit,blinkit:97,560001,Bangalore,2026-06-29
+CLY-RIV-002950,Open Secret Zero Maida Chocolate Almond Cookies | Pack of 6 | Healthy Snacks | High Protein,open secret pf,Immaculate Bites,other,almond,box,zero,12,6,zepto,zepto:98,560001,Bangalore,2026-06-29
 CLY-RIV-002839,Oreo Vanila Flavored Cream Wafer Chocolate,oreo,Mondelez,wafer_chocolate,cookies_cream,box,regular,54,1,blinkit,blinkit:194,560001,Bangalore,2026-06-29
 CLY-RIV-002648,Paancho Choco Paan Dates,paancho,August Assortments Pvt Ltd,other,other,pouch,regular,50,1,blinkit,blinkit:45,560001,Bangalore,2026-06-29
+CLY-RIV-002663,Ritter Sport Gourmet Mix Assorted Chocolate Pack,ritter sport,Alfred Ritter GmbH,assorted,plain,bar,regular,17,2,blinkit,blinkit:169,560001,Bangalore,2026-06-29
 CLY-RIV-002653,Skinny Choco Buttons Shaped Chocolates,skinny,Shellz India Pvt Ltd,gems_buttons,plain,pouch,regular,20,1,blinkit,blinkit:49,560001,Bangalore,2026-06-29
 CLY-RIV-002864,SMOOR Nougat Bar Strawberry- Single,smoor,Smoor Chocolates,filled_chocolate,strawberry,bar,regular,24,1,instamart,instamart:45,560001,Bangalore,2026-06-29
+CLY-RIV-002889,Snickers Best of Minis Assorted Chocolate Pack,snickers,Mars,assorted,other,pouch,regular,104,3,instamart,instamart:456,560001,Bangalore,2026-06-29
 CLY-RIV-002890,Snickers Best of Minis Assorted Chocolate Pack,snickers,Mars,assorted,other,pouch,regular,104,1,instamart,instamart:152,560001,Bangalore,2026-06-29
 CLY-RIV-002688,Snickers Almond Filled Chocolate Bar,snickers,Mars,filled_chocolate,almond,bar,regular,40,1,blinkit,blinkit:67,560001,Bangalore,2026-06-29
+CLY-RIV-002886,Snickers Nougat & Caramel Miniatures Filled Bar Chocolate Pack,snickers,Mars,filled_chocolate,caramel,bar,regular,104,2,instamart,instamart:208,560001,Bangalore,2026-06-29
 CLY-RIV-002933,Snickers Peanut Filled Chocolate,snickers,Mars,filled_chocolate,other,bar,regular,20,1,zepto,zepto:18,560001,Bangalore,2026-06-29
 CLY-RIV-002684,Sugar Free D'Lite Dark Chocolate Bar (Dark Crispy Quinoa & Roasted Almonds),sugar free d'lite,Zydus Wellness,dark_chocolate,almond,bar,zero,40,1,blinkit,blinkit:93,560001,Bangalore,2026-06-29
 CLY-RIV-002706,Sugar Free D'Lite Rich Cocoa Dark Chocolate Bar (Naturally Sweetened),sugar free d'lite,Zydus Wellness,dark_chocolate,plain,bar,zero,40,1,blinkit,blinkit:86,560001,Bangalore,2026-06-29
@@ -108,6 +180,7 @@ CLY-RIV-002650,Tiffany Crunch N Cream Wafer Bar (Orange),tiffany,Tiffany Industr
 CLY-RIV-002658,Tiffany Crunch N Cream Wafer Bar (Chocolate),tiffany,Tiffany Industries,wafer_chocolate,plain,bar,regular,65,1,blinkit,blinkit:49,560001,Bangalore,2026-06-29
 CLY-RIV-002840,Tiffany Crunch n Cream Wafer Bar - Strawberry,tiffany,Tiffany Industries,wafer_chocolate,strawberry,bar,regular,135,1,blinkit,blinkit:100,560001,Bangalore,2026-06-29
 CLY-RIV-002664,Tiffany Crunch N Cream Wafer Bar (Strawberry),tiffany,Tiffany Industries,wafer_chocolate,strawberry,bar,regular,65,1,blinkit,blinkit:49,560001,Bangalore,2026-06-29
+CLY-RIV-002651,Unibic Qubz Assorted Wafer Chocolate,unibic,Unibic Foods India,wafer_chocolate,plain,pouch,regular,30,3,blinkit,blinkit:79,560001,Bangalore,2026-06-29
 CLY-RIV-002674,Yalla Delights Dates Kunafa Chocolate Bar,yalla delights,Yalla Foods,filled_chocolate,other,bar,regular,70,1,blinkit,blinkit:350,560001,Bangalore,2026-06-29
 CLY-RIV-002672,Yalla Delights Filled & Coated Choco Dates,yalla delights,Yalla Foods,other,plain,box,regular,250,1,blinkit,blinkit:547,560001,Bangalore,2026-06-29
 CLY-RIV-002675,Yalla Delights Biscoff Caramel White Chocolate Bar,yalla delights,Yalla Foods,white_chocolate,caramel,bar,regular,70,1,blinkit,blinkit:360,560001,Bangalore,2026-06-29

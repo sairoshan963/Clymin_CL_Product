@@ -24,6 +24,39 @@
    "flavour": "apple"
   },
   {
+   "product": "Jimmy's Zero Sugar Sparkling Water (Peach) - Pack of 4",
+   "p_form": "bottle",
+   "p_size": "600",
+   "p_price": "226.0",
+   "rival": "Paper Boat Zero Sugar Peach Sparkling Drink - Pack of 2",
+   "r_form": "bottle",
+   "r_price": "118.0",
+   "type": "flavoured_sparkling_drink",
+   "flavour": "peach"
+  },
+  {
+   "product": "Thums Up X Force | Zero Sugar",
+   "p_form": "can",
+   "p_size": "300",
+   "p_price": "74.0",
+   "rival": "Pepsi Zero Sugar Soft Drink - Pack of 4",
+   "r_form": "can",
+   "r_price": "157.0",
+   "type": "carbonated_soft_drink",
+   "flavour": "cola"
+  },
+  {
+   "product": "Coca-Cola Cola Soft Drink - Pack of 2",
+   "p_form": "bottle",
+   "p_size": "2250",
+   "p_price": "173.0",
+   "rival": "Thums Up Soft Drink Bottle",
+   "r_form": "bottle",
+   "r_price": "186.0",
+   "type": "carbonated_soft_drink",
+   "flavour": "cola"
+  },
+  {
    "product": "Mirinda Orange Soft Drink",
    "p_form": "bottle",
    "p_size": "1250",
@@ -68,6 +101,28 @@
    "flavour": "cola"
   },
   {
+   "product": "Mirinda Orange Soft Drink - Pack of 2",
+   "p_form": "bottle",
+   "p_size": "750",
+   "p_price": "76.0",
+   "rival": "Fanta Orange Soft Drink - Pack of 2",
+   "r_form": "bottle",
+   "r_price": "77.0",
+   "type": "carbonated_soft_drink",
+   "flavour": "orange"
+  },
+  {
+   "product": "Pepsi Soft Drink Bottle",
+   "p_form": "bottle",
+   "p_size": "750",
+   "p_price": "94.0",
+   "rival": "Thums Up Soft Drink",
+   "r_form": "bottle",
+   "r_price": "39.0",
+   "type": "carbonated_soft_drink",
+   "flavour": "cola"
+  },
+  {
    "product": "7UP Zero Sugar Soft Drink Can",
    "p_form": "can",
    "p_size": "330",
@@ -88,72 +143,17 @@
    "r_price": "50.0",
    "type": "carbonated_soft_drink",
    "flavour": "orange"
-  },
-  {
-   "product": "Thums Up Soft Drink | Carbonated Beverage",
-   "p_form": "bottle",
-   "p_size": "2250",
-   "p_price": "86.0",
-   "rival": "Coca-Cola Soft Drink | Carbonated Beverage",
-   "r_form": "bottle",
-   "r_price": "86.0",
-   "type": "carbonated_soft_drink",
-   "flavour": "cola"
-  },
-  {
-   "product": "Coca-Cola Zero Sugar Soft Drink",
-   "p_form": "can",
-   "p_size": "300",
-   "p_price": "40.0",
-   "rival": "Thums Up X Force Zero Sugar Soft Drink Can | Zero Calories | Carbonated Beverage",
-   "r_form": "can",
-   "r_price": "38.0",
-   "type": "carbonated_soft_drink",
-   "flavour": "cola"
-  },
-  {
-   "product": "Coca-Cola Soft Drink | Carbonated Beverage",
-   "p_form": "bottle",
-   "p_size": "2250",
-   "p_price": "86.0",
-   "rival": "Thums Up Soft Drink | Carbonated Beverage",
-   "r_form": "bottle",
-   "r_price": "86.0",
-   "type": "carbonated_soft_drink",
-   "flavour": "cola"
-  },
-  {
-   "product": "Jameson Ginger Ale",
-   "p_form": "can",
-   "p_size": "250",
-   "p_price": "100.0",
-   "rival": "Real Cheers Ginger Ale Cocktail Mix",
-   "r_form": "can",
-   "r_price": "60.0",
-   "type": "mixer",
-   "flavour": "ginger ale"
-  },
-  {
-   "product": "Coca-Cola Soft Drink | Carbonated Beverage",
-   "p_form": "bottle",
-   "p_size": "750",
-   "p_price": "37.0",
-   "rival": "Thums Up Soft Drink",
-   "r_form": "bottle",
-   "r_price": "39.0",
-   "type": "carbonated_soft_drink",
-   "flavour": "cola"
   }
  ],
  "sample_uncontested": [
   "Schweppes Zero Calories Flavoured Sparkling Water - Cranberry",
   "Pepsi Max Mango No Sugar Soft Drink",
   "Plix Watermelon Lime Rizz Fizzy Soft Drink Can|Low Calorie & Zero Sugar|Prebiotics with 6g Fibre | Soda",
+  "Jimmy's Mint Mojito Cocktail Mix - Pack of 4",
   "Sepoy & Co. Mixed Berry Lemonade Sparkling Drink",
   "Fanta Tutti Frutti Soft Drink Zero Sugar",
-  "Coolberg Diet Strawberry Non-Alcoholic Beer",
-  "Coolberg Strawberry Non-Alcoholic Beer",
-  "Paper Boat Zero Sugar Lemon Lime Sparkling Drink"
+  "Paper Boat Prebiotics Soda",
+  "Sepoy & Co. Pink Rose Lemonade Sparkling Drink - Pack of 3"
  ],
  "sample_cross_tier": [
   {
@@ -181,27 +181,27 @@
    "tier": "cheaper"
   },
   {
+   "product": "Coca-Cola Soft Drink | Carbonated Beverage",
+   "rival": "Thums Up Soft Drink Bottle",
+   "ratio": 10.7,
+   "tier": "pricier"
+  },
+  {
+   "product": "Coca-Cola Soft Drink Bottle",
+   "rival": "Thums Up Soft Drink",
+   "ratio": 11.38,
+   "tier": "cheaper"
+  },
+  {
    "product": "Fanta Premium Lemon Lime Soft Drink",
    "rival": "7UP Lime Soft Drink",
    "ratio": 4.97,
    "tier": "cheaper"
   },
   {
-   "product": "Pepsi Zero Sugar Soft Drink",
-   "rival": "Coca-Cola Light Soft Drink",
-   "ratio": 5.1,
-   "tier": "pricier"
-  },
-  {
-   "product": "Pepsi Soft Drink",
-   "rival": "Coca-Cola Plus Soft Drink",
-   "ratio": 4.97,
-   "tier": "pricier"
-  },
-  {
-   "product": "Sprite Zero Lemon Diet Soft Drink Can | Crisp & Light",
-   "rival": "7UP Zero Sugar Soft Drink Can",
-   "ratio": 3.76,
+   "product": "Limca Lemon 'N' Lime Soft Drink 750 ml",
+   "rival": "Sprite Soft Drink Bottle",
+   "ratio": 3.38,
    "tier": "pricier"
   }
  ]

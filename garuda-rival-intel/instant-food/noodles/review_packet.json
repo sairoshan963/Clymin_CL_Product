@@ -58,13 +58,35 @@
    "flavour": "chicken"
   },
   {
+   "product": "Nissin Super Hot Chilli Cup Noodles - Pack of 3",
+   "p_form": "cup",
+   "p_size": "70",
+   "p_price": "149.0",
+   "rival": "WickedGud Fiery 2X Spicy Korean Cup Noodles - Pack of 3",
+   "r_form": "cup",
+   "r_price": "125.0",
+   "type": "cup_noodles",
+   "flavour": "chilli"
+  },
+  {
+   "product": "MAGGI Masala Cuppa Noodles",
+   "p_form": "cup",
+   "p_size": "70",
+   "p_price": "104.0",
+   "rival": "Wai Wai Ready To Eat Veg Masala Cup Noodles",
+   "r_form": "cup",
+   "r_price": "52.0",
+   "type": "cup_noodles",
+   "flavour": "masala"
+  },
+  {
    "product": "Ching's Secret Kimchi Korean Instant Noodles",
    "p_form": "pouch",
    "p_size": "80",
    "p_price": "49.0",
-   "rival": "Indomie Mi Goreng Fried Instant Noodles",
+   "rival": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles 73 g",
    "r_form": "pouch",
-   "r_price": "23.0",
+   "r_price": "114.0",
    "type": "instant_noodles",
    "flavour": "other"
   },
@@ -122,39 +144,17 @@
    "r_price": "101.0",
    "type": "instant_noodles",
    "flavour": "masala"
-  },
-  {
-   "product": "Ottogi Stir Fry Cheese Ramen Instant Noodles",
-   "p_form": "pouch",
-   "p_size": "130",
-   "p_price": "99.0",
-   "rival": "Otoki Stir-Fry Cheesy Instant Noodles (Spicy Chilli Cheddar)",
-   "r_form": "pouch",
-   "r_price": "127.0",
-   "type": "instant_noodles",
-   "flavour": "cheese"
-  },
-  {
-   "product": "Indomie Vegitable Flavour Noodles",
-   "p_form": "pouch",
-   "p_size": "70",
-   "p_price": "20.0",
-   "rival": "Wow! Korean Kimchi Veg Ramen",
-   "r_form": "pouch",
-   "r_price": "36.0",
-   "type": "instant_noodles",
-   "flavour": "other"
   }
  ],
  "sample_uncontested": [
+  "Blue Dragon Medium Egg Noodles - Pack of 2",
+  "Top Ramen Masala Noodles - Pack of 2",
   "Maggi Spicy Garlic Instant Noodles",
   "Slurrp Farm Instant Millet Noodles",
   "Blue Dragon 3 Step Green Curry Mix",
   "Yopokki Hot & Spicy Topokki Rice Cake",
   "Nongshim Kimchi Shin Noodles",
-  "Maggi Chicken Instant Noodles",
-  "Wok Tok by Veeba Masala Cup Noodles (No Maida & Palm Oil)",
-  "Maggi 2 - Minute Instant Noodles Made With Quality Spices"
+  "Maggi Chicken Instant Noodles"
  ],
  "sample_cross_tier": [
   {
@@ -168,6 +168,18 @@
    "rival": "Gimi Gimi Soulful Umami Veg Korean Ramen Noodles",
    "ratio": 2.53,
    "tier": "cheaper"
+  },
+  {
+   "product": "Ching's Secret Hot & Spicy Korean Ramen Soupy Noodles",
+   "rival": "Nongshim Shin Ramyun Noodle Soup",
+   "ratio": 4.0,
+   "tier": "pricier"
+  },
+  {
+   "product": "Ching's Secret Kimchi Korean Instant Noodles",
+   "rival": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles 73 g",
+   "ratio": 3.49,
+   "tier": "pricier"
   },
   {
    "product": "Gimi Gimi Fiery Hot - Veg Korean Ramen Noodles",
@@ -191,18 +203,6 @@
    "product": "Indomie Mi Goreng Spicy Curry Instant Noodles",
    "rival": "Maggi Kari Curry Instant Noodles",
    "ratio": 3.87,
-   "tier": "pricier"
-  },
-  {
-   "product": "Indomie Vegitable Flavour Noodles",
-   "rival": "YiPPee! Tom Yum Tangy Thai Style Flat Noodles",
-   "ratio": 2.85,
-   "tier": "pricier"
-  },
-  {
-   "product": "Indomie Mi Goreng Fried Instant Noodles",
-   "rival": "Yippee Yaki Udon Instant Noodles - Thick & Savoury",
-   "ratio": 2.61,
    "tier": "pricier"
   }
  ]

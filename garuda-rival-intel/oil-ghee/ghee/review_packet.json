@@ -165,6 +165,12 @@
    "tier": "pricier"
   },
   {
+   "product": "Aashirvaad Svasti Pure Cow Ghee (Hasuvina Tuppa)",
+   "rival": "Akshayakalpa Organic Cow Ghee",
+   "ratio": 3.48,
+   "tier": "pricier"
+  },
+  {
    "product": "Aashirvaad Svasti Low Cholesterol Cow Ghee (Hasuvina Tuppa)",
    "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
    "ratio": 4.56,
@@ -174,6 +180,12 @@
    "product": "Akshayakalpa Organic Cow Ghee",
    "rival": "Desi Farms Cow Ghee",
    "ratio": 3.14,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Akshayakalpa Organic Cow Ghee",
+   "rival": "Amul High Aroma Cow Ghee (Hasuvina Tuppa)",
+   "ratio": 4.26,
    "tier": "cheaper"
   },
   {
@@ -193,18 +205,6 @@
    "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
    "ratio": 4.96,
    "tier": "pricier"
-  },
-  {
-   "product": "Barosi Cultured Cow Ghee (Hasuvina Tuppa)",
-   "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-   "ratio": 2.72,
-   "tier": "pricier"
-  },
-  {
-   "product": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-   "rival": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
-   "ratio": 5.54,
-   "tier": "cheaper"
   }
  ]
 }

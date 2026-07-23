@@ -1,6 +1,9 @@
 cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,pincode,city,snapshot_date
+CLY-RIV-003047,Anveshan Cold Pressed Groundnut Oil - Pack of 2 (Kadale Enne),anveshan,Amaara Food and Wellness,groundnut_oil,plain,can,regular,5000,2,blinkit,blinkit:2960,560001,Bangalore,2026-06-29
+CLY-RIV-000716,Anveshan Cold Pressed Sunflower Oil - Pack of 2,anveshan,Amaara Food and Wellness,sunflower_oil,plain,pouch,regular,5000,2,blinkit,blinkit:3139,560001,Bangalore,2026-06-29
 CLY-RIV-001024,Borges Olive Oil for Indian Cooking - 2 L,borges,Borges,olive_oil,plain,bottle,regular,2000,1,instamart,instamart:2019,560001,Bangalore,2026-06-29
 CLY-RIV-000854,Emami Healthy & Tasty Kachchi Ghani Mustard Oil Strong,emami,Emami,mustard_oil,plain,pouch,regular,825,1,instamart,instamart:178,560001,Bangalore,2026-06-29
+CLY-RIV-001021,Emami Regular Kachchi Ghani Mustard Oil,emami,Emami,mustard_oil,plain,pouch,regular,825,2,instamart,instamart:352,560001,Bangalore,2026-06-29
 CLY-RIV-000892,Emami Healthy & Tasty Ultra Lite Refined Soyabean Oil,emami,Emami,soybean_oil,plain,pouch,light,730,1,instamart,instamart:147,560001,Bangalore,2026-06-29
 CLY-RIV-000991,Figaro Pure Olive Oil (Shuddha Olive Enne),figaro,Deoleo,olive_oil,plain,tin,regular,1000,1,blinkit|zepto,blinkit:1255|zepto:1350,560001,Bangalore,2026-06-29
 CLY-RIV-000990,Figaro Pure Olive Oil,figaro,Deoleo,olive_oil,plain,tin,regular,500,1,blinkit|instamart|zepto,blinkit:851|instamart:865|zepto:846,560001,Bangalore,2026-06-29
@@ -37,6 +40,9 @@ CLY-RIV-000775,Saffola Gold Sunflower & Rice Bran Refined Blended Cooking Oil (A
 CLY-RIV-000703,Saffola Gold Sunflower & Rice Bran Refined Blended Cooking Oil (Aduge Enne),saffola,Marico,blended_oil,plain,pouch,regular,1820,1,blinkit,blinkit:402,560001,Bangalore,2026-06-29
 CLY-RIV-001001,Saffola Gold Refined Cooking Oil Blend Of Rice Bran & Sunflower Oil,saffola,Marico,blended_oil,plain,can,regular,2000,1,instamart,instamart:402,560001,Bangalore,2026-06-29
 CLY-RIV-001002,Saffola Gold Pro Healthy Lifestyle Edible Oil Jar,saffola,Marico,blended_oil,plain,jar,regular,3000,1,instamart,instamart:598,560001,Bangalore,2026-06-29
+CLY-RIV-000651,Saffola Gold Sunflower & Rice Bran Refined Blended Cooking Oil (1 ltr) - Pack of 2 (Aduge Enne),saffola,Marico,blended_oil,plain,pouch,regular,910,2,blinkit,blinkit:400,560001,Bangalore,2026-06-29
+CLY-RIV-000652,Saffola Gold Sunflower & Rice Bran Refined Blended Cooking Oil (1 ltr) - Pack of 3 (Aduge Enne),saffola,Marico,blended_oil,plain,pouch,regular,910,3,blinkit,blinkit:603,560001,Bangalore,2026-06-29
+CLY-RIV-000647,Saffola Active Rice Bran & Soyabean Blended Cooking Oil - Pack of 2 (Aduge Enne),saffola,Marico,blended_oil,plain,pouch,regular,930,2,blinkit,blinkit:325,560001,Bangalore,2026-06-29
 CLY-RIV-000789,Sundrop Lite Blended Cooking Oil,sundrop,Conagra Brands,blended_oil,plain,bottle,light,1000,1,instamart,instamart:215,560001,Bangalore,2026-06-29
 CLY-RIV-000971,Sundrop Lite Blended Cooking Oil (Aduge Enne),sundrop,Conagra Brands,blended_oil,plain,bottle,light,850,1,blinkit,blinkit:216,560001,Bangalore,2026-06-29
 CLY-RIV-000907,Sundrop Superlite Advanced Sunflower Oil Saver Pack,sundrop,Conagra Brands,sunflower_oil,plain,pouch,regular,1700,1,instamart,instamart:445,560001,Bangalore,2026-06-29

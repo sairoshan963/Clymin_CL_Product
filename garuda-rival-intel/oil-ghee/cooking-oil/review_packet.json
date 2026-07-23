@@ -152,13 +152,31 @@
   "Jivo Cold Pressed Canola Oil (Canola Enne)",
   "Natureland Organics Organic Coconut Oil",
   "Rice Bran Oil 3Ltr Jar & Maida 500g",
+  "Anveshan Cold Pressed Groundnut Oil - Pack of 2 (Kadale Enne)",
   "KLF Nirmal 100% Pure Coconut Oil",
   "Fortune Sunlight Refined Sunflower Oil",
   "Saffola Gold Refined Cooking Oil Blend Of Rice Bran & Sunflower Oil",
-  "Saffola Gold Sunflower & Rice Bran Refined Blended Cooking Oil (Aduge Enne)",
-  "Oleev Active Cooking Olive Oil"
+  "Saffola Gold Sunflower & Rice Bran Refined Blended Cooking Oil (1 ltr) - Pack of 3 (Aduge Enne)"
  ],
  "sample_cross_tier": [
+  {
+   "product": "24 Mantra Groundnut Oil",
+   "rival": "Anveshan Groundnut Oil (Wood Pressed)",
+   "ratio": 3.58,
+   "tier": "pricier"
+  },
+  {
+   "product": "24 Mantra Organic Unrefined Mustard Oil Sarson Oil Avanune",
+   "rival": "Jivo Cold Press Kachi Ghani Mustard Oil",
+   "ratio": 4.01,
+   "tier": "cheaper"
+  },
+  {
+   "product": "24 Mantra Organic Expeller Pressed Sunflower Oil",
+   "rival": "Sunpure Sunflower Oil",
+   "ratio": 3.81,
+   "tier": "cheaper"
+  },
   {
    "product": "24 Mantra Organic Sunflower Oil, Cold Pressed",
    "rival": "Sunpure Sunflower Oil",
@@ -166,46 +184,28 @@
    "tier": "cheaper"
   },
   {
-   "product": "Anveshan Cold Pressed Coconut Oil",
-   "rival": "Karikku Pure Coconut Oil",
-   "ratio": 2.41,
-   "tier": "cheaper"
-  },
-  {
-   "product": "Anveshan Extra Virgin Olive Oil | PET Bottle | Cold Pressed Extraction",
-   "rival": "Jivo Extra Virgin Olive Oil",
-   "ratio": 4.85,
-   "tier": "cheaper"
-  },
-  {
-   "product": "Aroga Foods Mustard (Sarson) Cold Pressed Oil | Healthy Cooking Oil",
-   "rival": "Jivo Cold Press Kachi Ghani Mustard Oil",
-   "ratio": 2.36,
-   "tier": "cheaper"
-  },
-  {
-   "product": "Borges Cold-Pressed Extra Virgin Olive Oil 1 l (Extra Virgin Olive Enne)",
-   "rival": "Jivo Extra Virgin Olive Oil",
-   "ratio": 3.79,
-   "tier": "cheaper"
-  },
-  {
-   "product": "Conscious Food Groundnut Oil",
-   "rival": "GEM'S GOLD Cold Pressed Groundnut oil",
-   "ratio": 2.44,
-   "tier": "cheaper"
-  },
-  {
-   "product": "Del Monte Pomace Olive Oil (Pomace Olive Enne)",
-   "rival": "Leonardo Pomace Olive Oil (Pomace Olive Enne)",
-   "ratio": 2.76,
+   "product": "Aadhar Refined Sunflower Oil",
+   "rival": "Sundrop Refined Sunflower Oil",
+   "ratio": 2.68,
    "tier": "pricier"
   },
   {
-   "product": "Disano Extra Virgin Olive Oil",
-   "rival": "Jivo Extra Virgin Olive Oil",
-   "ratio": 3.28,
-   "tier": "cheaper"
+   "product": "Aadhyam Gingelly Sesame Oil/Til Oil (Ellu Enne)",
+   "rival": "Idhayam Gingelly Oil",
+   "ratio": 3.66,
+   "tier": "pricier"
+  },
+  {
+   "product": "Amrove Cold Pressed Mustard Oil",
+   "rival": "Dabur Cold Pressed Mustard Oil",
+   "ratio": 2.37,
+   "tier": "pricier"
+  },
+  {
+   "product": "Anjali Gold Yellow Cold Pressed Mustard Oil",
+   "rival": "24 Mantra Organic Unrefined Mustard Oil Sarson Oil Avanune",
+   "ratio": 2.31,
+   "tier": "pricier"
   }
  ]
 }

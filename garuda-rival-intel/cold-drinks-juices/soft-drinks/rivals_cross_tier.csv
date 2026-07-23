@@ -5,11 +5,27 @@ CLY-RIV-000109,Coca-Cola Light Soft Drink,coca-cola,can,320,1,blinkit:199,CLY-RI
 CLY-RIV-000109,Coca-Cola Light Soft Drink,coca-cola,can,320,1,blinkit:199,CLY-RIV-000155,Pepsi Zero Sugar Soft Drink,pepsi,can,300,1,blinkit:40|instamart:39|zepto:40,5.1,cheaper,560001,Bangalore,2026-06-29
 CLY-RIV-000117,Coca-Cola Plus Soft Drink,coca-cola,can,320,1,blinkit:199,CLY-RIV-000194,Pepsi Soft Drink,pepsi,can,300,1,blinkit:40,4.97,cheaper,560001,Bangalore,2026-06-29
 CLY-RIV-000117,Coca-Cola Plus Soft Drink,coca-cola,can,320,1,blinkit:199,CLY-RIV-000031,Thums Up Soft Drink,thums up,can,300,1,blinkit:40|zepto:40,4.97,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-000007,Coca-Cola Soft Drink | Carbonated Beverage,coca-cola,bottle,750,1,blinkit:39|zepto:37,CLY-RIV-000328,Thums Up Soft Drink Bottle,thums up,bottle,750,12,instamart:396,10.7,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-000007,Coca-Cola Soft Drink | Carbonated Beverage,coca-cola,bottle,750,1,blinkit:39|zepto:37,CLY-RIV-000330,Pepsi Soft Drink Bottle,pepsi,bottle,750,4,instamart:94,2.54,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-000327,Coca-Cola Soft Drink Bottle,coca-cola,bottle,750,12,instamart:444,CLY-RIV-000020,Thums Up Soft Drink,thums up,bottle,750,1,blinkit:39|zepto:39,11.38,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-000327,Coca-Cola Soft Drink Bottle,coca-cola,bottle,750,12,instamart:444,CLY-RIV-000142,Pepsi Soft Drink,pepsi,bottle,750,1,blinkit:40,11.1,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-000327,Coca-Cola Soft Drink Bottle,coca-cola,bottle,750,12,instamart:444,CLY-RIV-000330,Pepsi Soft Drink Bottle,pepsi,bottle,750,4,instamart:94,4.72,cheaper,560001,Bangalore,2026-06-29
 CLY-RIV-000128,Fanta Premium Lemon Lime Soft Drink,fanta,can,330,1,blinkit:199,CLY-RIV-000263,7UP Lime Soft Drink,7up,can,300,1,blinkit:40,4.97,cheaper,560001,Bangalore,2026-06-29
 CLY-RIV-000128,Fanta Premium Lemon Lime Soft Drink,fanta,can,330,1,blinkit:199,CLY-RIV-000106,Sprite Lime Soft Drink,sprite,can,300,1,blinkit:40,4.97,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-000034,Limca Lemon 'N' Lime Soft Drink 750 ml,limca,bottle,750,1,blinkit:39,CLY-RIV-000329,Sprite Soft Drink Bottle,sprite,bottle,750,4,instamart:132,3.38,pricier,560001,Bangalore,2026-06-29
 CLY-RIV-000155,Pepsi Zero Sugar Soft Drink,pepsi,can,300,1,blinkit:40|instamart:39|zepto:40,CLY-RIV-000109,Coca-Cola Light Soft Drink,coca-cola,can,320,1,blinkit:199,5.1,pricier,560001,Bangalore,2026-06-29
 CLY-RIV-000194,Pepsi Soft Drink,pepsi,can,300,1,blinkit:40,CLY-RIV-000117,Coca-Cola Plus Soft Drink,coca-cola,can,320,1,blinkit:199,4.97,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-000142,Pepsi Soft Drink,pepsi,bottle,750,1,blinkit:40,CLY-RIV-000328,Thums Up Soft Drink Bottle,thums up,bottle,750,12,instamart:396,9.9,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-000142,Pepsi Soft Drink,pepsi,bottle,750,1,blinkit:40,CLY-RIV-000327,Coca-Cola Soft Drink Bottle,coca-cola,bottle,750,12,instamart:444,11.1,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-000330,Pepsi Soft Drink Bottle,pepsi,bottle,750,4,instamart:94,CLY-RIV-000007,Coca-Cola Soft Drink | Carbonated Beverage,coca-cola,bottle,750,1,blinkit:39|zepto:37,2.54,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-000330,Pepsi Soft Drink Bottle,pepsi,bottle,750,4,instamart:94,CLY-RIV-000328,Thums Up Soft Drink Bottle,thums up,bottle,750,12,instamart:396,4.21,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-000330,Pepsi Soft Drink Bottle,pepsi,bottle,750,4,instamart:94,CLY-RIV-000327,Coca-Cola Soft Drink Bottle,coca-cola,bottle,750,12,instamart:444,4.72,pricier,560001,Bangalore,2026-06-29
 CLY-RIV-000101,Sprite Zero Lemon Diet Soft Drink Can | Crisp & Light,sprite,can,300,1,blinkit:40|zepto:38,CLY-RIV-000317,7UP Zero Sugar Soft Drink Can,7up,can,330,1,blinkit:199|zepto:143,3.76,pricier,560001,Bangalore,2026-06-29
 CLY-RIV-000106,Sprite Lime Soft Drink,sprite,can,300,1,blinkit:40,CLY-RIV-000128,Fanta Premium Lemon Lime Soft Drink,fanta,can,330,1,blinkit:199,4.97,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-000329,Sprite Soft Drink Bottle,sprite,bottle,750,4,instamart:132,CLY-RIV-000034,Limca Lemon 'N' Lime Soft Drink 750 ml,limca,bottle,750,1,blinkit:39,3.38,cheaper,560001,Bangalore,2026-06-29
 CLY-RIV-000031,Thums Up Soft Drink,thums up,can,300,1,blinkit:40|zepto:40,CLY-RIV-000117,Coca-Cola Plus Soft Drink,coca-cola,can,320,1,blinkit:199,4.97,pricier,560001,Bangalore,2026-06-29
 CLY-RIV-000161,Thums Up X Force Zero Sugar Soft Drink Can | Zero Calories | Carbonated Beverage,thums up,can,300,1,blinkit:40|zepto:38,CLY-RIV-000109,Coca-Cola Light Soft Drink,coca-cola,can,320,1,blinkit:199,5.24,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-000020,Thums Up Soft Drink,thums up,bottle,750,1,blinkit:39|zepto:39,CLY-RIV-000327,Coca-Cola Soft Drink Bottle,coca-cola,bottle,750,12,instamart:444,11.38,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-000328,Thums Up Soft Drink Bottle,thums up,bottle,750,12,instamart:396,CLY-RIV-000007,Coca-Cola Soft Drink | Carbonated Beverage,coca-cola,bottle,750,1,blinkit:39|zepto:37,10.7,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-000328,Thums Up Soft Drink Bottle,thums up,bottle,750,12,instamart:396,CLY-RIV-000142,Pepsi Soft Drink,pepsi,bottle,750,1,blinkit:40,9.9,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-000328,Thums Up Soft Drink Bottle,thums up,bottle,750,12,instamart:396,CLY-RIV-000330,Pepsi Soft Drink Bottle,pepsi,bottle,750,4,instamart:94,4.21,cheaper,560001,Bangalore,2026-06-29
