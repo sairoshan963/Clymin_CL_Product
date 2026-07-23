@@ -25,28 +25,6 @@
    "flavour": "chocolate"
   },
   {
-   "product": "Britannia Good Day Cashew Cookies Family Pack - Pack of 2",
-   "p_form": "pouch",
-   "p_size": "526",
-   "p_price": "164.0",
-   "rival": "Parle 20-20 Gold Cashew Cookies - Pack of 2",
-   "r_form": "pouch",
-   "r_price": "173.0",
-   "type": "cookie",
-   "flavour": "cashew"
-  },
-  {
-   "product": "The Baker's Dozen Chocolate Chip Cookies - Pack of 2",
-   "p_form": "pouch",
-   "p_size": "60",
-   "p_price": "119.0",
-   "rival": "RiteBite Max Protein No Maida 7 Grains Choco Chips 10 g Protein Cookies - Pack of 2",
-   "r_form": "pouch",
-   "r_price": "97.0",
-   "type": "cookie",
-   "flavour": "choco_chip"
-  },
-  {
    "product": "Sunfeast Mom's Magic Shines Butter Cookies",
    "p_form": "pouch",
    "p_size": "128",
@@ -144,17 +122,39 @@
    "r_price": "102.0",
    "type": "cookie",
    "flavour": "choco_chip"
+  },
+  {
+   "product": "Parle Hide & Seek Choco Chip Cookies",
+   "p_form": "pouch",
+   "p_size": "200",
+   "p_price": "48.0",
+   "rival": "Hide & Seek Parle Chocolate Chip Cookies",
+   "r_form": "pouch",
+   "r_price": "44.0",
+   "type": "cookie",
+   "flavour": "choco_chip"
+  },
+  {
+   "product": "Lotus Biscoff & GO Biscoff Spread and Breadsticks Snack",
+   "p_form": "box",
+   "p_size": "45",
+   "p_price": "309.0",
+   "rival": "Pocky Strawberry Flavour Biscuit Sticks",
+   "r_form": "box",
+   "r_price": "169.0",
+   "type": "other",
+   "flavour": "other"
   }
  ],
  "sample_uncontested": [
-  "Sunfeast Baked Creations Rich Choco Chip Cookies - Pack of 3",
   "Lo Foods Gluten Free Cashew Millet Cookies (No Added Sugar)",
-  "Britannia Good Day Cashew Cookies",
   "Sapphire Original Danish Chocochip Biscuits Gift Pack",
-  "Open Secret Celebration Chocolate Biscuits Gift Pack (Zero Maida) - Pack of 2",
   "Lal Classic Almond Stick Cookies",
   "Sunfeast Dark Fantasy Choco Fill Cookies",
-  "Lotus Biscoff Caramelized Cookies"
+  "Lotus Biscoff Caramelized Cookies",
+  "Karachi Bakery Fruit Bakery Cookies",
+  "Satvikveda Millet Jaggery Assorted Cookies Biscuits",
+  "Unibic Sugar-Free Digestive Cookies (200 g)"
  ],
  "sample_cross_tier": [
   {
@@ -188,12 +188,6 @@
    "tier": "pricier"
   },
   {
-   "product": "Britannia Good Day Chunkies Chocochip Cookies (75 g) - Pack of 2",
-   "rival": "Slurrp Farm Milky Choco Chip Cookies - Buy 2 Get 1 Free",
-   "ratio": 2.44,
-   "tier": "pricier"
-  },
-  {
    "product": "Britannia Good Day Chunkies Coconut Cookies",
    "rival": "Cookieman Coconut Macaroon Cookies",
    "ratio": 3.48,
@@ -203,6 +197,12 @@
    "product": "Cookieman Butter Cashew Cookies",
    "rival": "Let's Try Ragi Kaju Pista Cookies",
    "ratio": 2.36,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Cookieman Coconut Macaroon Cookies",
+   "rival": "Britannia Good Day Chunkies Coconut Cookies",
+   "ratio": 3.48,
    "tier": "cheaper"
   }
  ]

@@ -1,29 +1,20 @@
 cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,pincode,city,snapshot_date
 CLY-RIV-002531,1950 origins Assam Whole Leaf Tea,1950 origins,Bengal Tea & Fabrics Limited,black_tea,plain,tin,regular,80,1,blinkit,blinkit:456,560001,Bangalore,2026-06-29
 CLY-RIV-003002,Brooke Bond 3 Roses Tea,brooke bond 3 roses,Hindustan Unilever,black_tea,plain,tin,regular,250,1,blinkit,blinkit:225,560001,Bangalore,2026-06-29
-CLY-RIV-003003,Brooke Bond 3 Roses Tea - Pack of 2,brooke bond 3 roses,Hindustan Unilever,black_tea,plain,tin,regular,250,2,blinkit,blinkit:446,560001,Bangalore,2026-06-29
-CLY-RIV-003009,Brooke Bond Red Label Tea - Pack of 4,brooke bond red label,Hindustan Unilever,black_tea,plain,box,regular,100,4,blinkit,blinkit:179,560001,Bangalore,2026-06-29
-CLY-RIV-002563,Brooke Bond Red Label Tea - Pack of 2,brooke bond red label,Hindustan Unilever,black_tea,plain,pouch,regular,100,2,blinkit,blinkit:99,560001,Bangalore,2026-06-29
-CLY-RIV-002506,Brooke Bond Red Label Tea - Pack of 4,brooke bond red label,Hindustan Unilever,black_tea,plain,pouch,regular,100,4,blinkit,blinkit:198,560001,Bangalore,2026-06-29
 CLY-RIV-003000,Brooke Bond Taj Mahal Tea - Rich and Flavourful Chai,brooke bond taj mahal,Hindustan Unilever,black_tea,plain,box,regular,1000,1,blinkit,blinkit:672,560001,Bangalore,2026-06-29
 CLY-RIV-002556,Brooke Bond Taj Mahal Tea (Deccan Rose),brooke bond taj mahal,Hindustan Unilever,black_tea,rose,box,regular,250,1,blinkit,blinkit:212,560001,Bangalore,2026-06-29
 CLY-RIV-002520,Brooke Bond Taj Mahal Deccan Rose Tea,brooke bond taj mahal,Hindustan Unilever,black_tea,rose,box,regular,500,1,blinkit,blinkit:423,560001,Bangalore,2026-06-29
 CLY-RIV-003004,Chaayos Cardamom Instant Tea Premix Regular Sugar,chaayos,Sunshine Teahouse (Chaayos),black_tea,cardamom,box,regular,15,1,blinkit,blinkit:161,560001,Bangalore,2026-06-29
-CLY-RIV-003005,Chaayos Cardamom Instant Tea Premix Regular Sugar - Pack of 2,chaayos,Sunshine Teahouse (Chaayos),black_tea,cardamom,box,regular,15,2,blinkit,blinkit:303,560001,Bangalore,2026-06-29
 CLY-RIV-002488,Chaayos Instant Tea Premix (Ginger),chaayos,Sunshine Teahouse (Chaayos),black_tea,ginger,box,regular,4,1,blinkit,blinkit:59,560001,Bangalore,2026-06-29
 CLY-RIV-002461,Chaayos Masala Instant Tea Premix Regular Sugar,chaayos,Sunshine Teahouse (Chaayos),masala_tea,masala,box,regular,15,1,blinkit,blinkit:151,560001,Bangalore,2026-06-29
-CLY-RIV-002462,Chaayos Masala Instant Tea Premix Regular Sugar - Pack of 2,chaayos,Sunshine Teahouse (Chaayos),masala_tea,masala,box,regular,15,2,blinkit,blinkit:289,560001,Bangalore,2026-06-29
 CLY-RIV-002463,Chaayos Masala Chai Tea Bags,chaayos,Sunshine Teahouse (Chaayos),masala_tea,masala,box,regular,25,1,blinkit,blinkit:150,560001,Bangalore,2026-06-29
 CLY-RIV-002494,Chaayos Instant Tea Premix (Masala),chaayos,Sunshine Teahouse (Chaayos),masala_tea,masala,box,regular,4,1,blinkit,blinkit:59,560001,Bangalore,2026-06-29
-CLY-RIV-002495,Chai Point Cardamom Instant Tea Premix,chai point,Chai Point,black_tea,cardamom,box,regular,14,10,blinkit,blinkit:185,560001,Bangalore,2026-06-29
-CLY-RIV-003006,Chai Point Ginger Instant Tea Premix,chai point,Chai Point,black_tea,ginger,box,regular,14,10,blinkit,blinkit:185,560001,Bangalore,2026-06-29
 CLY-RIV-002490,Chai Point Mixed Classics Instant Tea Premix,chai point,Chai Point,masala_tea,masala,box,regular,20,1,blinkit,blinkit:378,560001,Bangalore,2026-06-29
-CLY-RIV-002445,Girnar Masala Instant Tea Premix - Pack of 2,girnar,Girnar Foods & Beverages,masala_tea,masala,box,regular,10,2,blinkit,blinkit:268,560001,Bangalore,2026-06-29
+CLY-RIV-002527,Freshleaf Cardamom Spiced Masala Chai,freshleaf,,masala_tea,masala,pouch,regular,200,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
 CLY-RIV-002537,Glenburn Darjeeling Whole Leaf Pyramid Tea Bags,glenburn,Glenburn Tea,black_tea,plain,pouch,regular,50,1,blinkit,blinkit:399,560001,Bangalore,2026-06-29
 CLY-RIV-002500,Heapwell Superfoods Japanese Matcha,heapwell superfoods,Heapwell Superfoods,green_tea,plain,pouch,regular,50,1,blinkit,blinkit:469,560001,Bangalore,2026-06-29
 CLY-RIV-003028,Lipton Lemongrass Ginger I 25 Tea Bags I Tasty Green Tea I Reduce Bally Fat,lipton,Unilever,green_tea,ginger,box,regular,25,1,instamart,instamart:171,560001,Bangalore,2026-06-29
 CLY-RIV-002586,Lipton Honey Lemon Green Tea (Tea Bags),lipton,Unilever,green_tea,lemon,box,regular,250,1,instamart,instamart:180,560001,Bangalore,2026-06-29
-CLY-RIV-002593,Lipton Honey Lemon Green Tea (Tea Bags),lipton,Unilever,green_tea,lemon,box,regular,500,2,instamart,instamart:360,560001,Bangalore,2026-06-29
 CLY-RIV-003025,A TATA Product - Organic India Tulsi Green Tea - Lemon Ginger (25 Tea Bags),organic india,Tata Consumer Products,herbal_tea,ginger,box,regular,250,1,instamart,instamart:237,560001,Bangalore,2026-06-29
 CLY-RIV-002574,A TATA Product - Organic India Tulsi Honey Chamomile Tea (25 Tea Bags),organic india,Tata Consumer Products,herbal_tea,honey,box,regular,250,1,instamart,instamart:247,560001,Bangalore,2026-06-29
 CLY-RIV-003027,A TATA Product - Organic India Tulsi Green Tea - Honey Lemon (25 Tea Bags),organic india,Tata Consumer Products,herbal_tea,lemon,box,regular,120,1,instamart,instamart:228,560001,Bangalore,2026-06-29
@@ -37,17 +28,12 @@ CLY-RIV-003033,Taj Mahal Deccan Rose Tea,taj mahal,Hindustan Unilever,black_tea,
 CLY-RIV-002587,Tata Tea Gold Care Rich In Taste Goodness Of Elaichi Ginger Tulsi Brahmi & Mulethi,tata tea,Tata Consumer Products,black_tea,cardamom,box,regular,250,1,instamart,instamart:152,560001,Bangalore,2026-06-29
 CLY-RIV-002464,Tata Tea Agni Elaichi Flavoured Tea,tata tea agni,Tata Consumer Products,black_tea,cardamom,pouch,regular,1000,1,blinkit|zepto,blinkit:306|zepto:306,560001,Bangalore,2026-06-29
 CLY-RIV-002478,Tata Tea Agni Elaichi Tea,tata tea agni,Tata Consumer Products,black_tea,cardamom,pouch,regular,250,1,blinkit,blinkit:85,560001,Bangalore,2026-06-29
-CLY-RIV-002479,Tata Tea Agni Elaichi Tea - Pack of 2,tata tea agni,Tata Consumer Products,black_tea,cardamom,pouch,regular,250,2,blinkit,blinkit:169,560001,Bangalore,2026-06-29
-CLY-RIV-003008,Tata Tea Chakra Gold Elaichi Dust Tea - Pack of 2,tata tea chakra gold,Tata Consumer Products,black_tea,cardamom,box,regular,250,2,blinkit,blinkit:486,560001,Bangalore,2026-06-29
 CLY-RIV-002458,Tata Tea Gold All in 1 Instant Premix (Cardamom),tata tea gold,Tata Consumer Products,black_tea,cardamom,box,regular,10,1,blinkit,blinkit:89,560001,Bangalore,2026-06-29
 CLY-RIV-002441,Tata Tea Gold,tata tea gold,Tata Consumer Products,black_tea,plain,pouch,regular,100,1,blinkit,blinkit:50,560001,Bangalore,2026-06-29
 CLY-RIV-002604,Tata Tea Gold Tea (1.5 kg),tata tea gold,Tata Consumer Products,black_tea,plain,pouch,regular,1500,1,blinkit|zepto,blinkit:651|zepto:663,560001,Bangalore,2026-06-29
 CLY-RIV-002607,Tata Tea Gold Care Cardamom and Ginger Black Tea,tata tea gold care,Tata Consumer Products,black_tea,cardamom,box,regular,500,1,zepto,zepto:283,560001,Bangalore,2026-06-29
 CLY-RIV-003018,The Divine Foods Iyal Kotagari Tea,the divine foods,Vishnuthulsi International,black_tea,plain,box,regular,400,1,blinkit,blinkit:310,560001,Bangalore,2026-06-29
 CLY-RIV-002544,Twinings Classics Earl Grey Tea Bags,twinings,Associated British Foods,black_tea,other,box,regular,25,1,blinkit,blinkit:347,560001,Bangalore,2026-06-29
-CLY-RIV-003019,Twinings English Breakfast Tea Bags - Pack of 2,twinings,Associated British Foods,black_tea,plain,box,regular,25,2,blinkit,blinkit:687,560001,Bangalore,2026-06-29
 CLY-RIV-003013,Twinings Lemon Tea Bags,twinings,Associated British Foods,lemon_tea,lemon,box,regular,50,1,blinkit,blinkit:351,560001,Bangalore,2026-06-29
 CLY-RIV-003022,Twinings The Silk Route Collection Tea Gift Set,twinings,Associated British Foods,other,other,box,regular,66,1,blinkit,blinkit:209,560001,Bangalore,2026-06-29
 CLY-RIV-002466,Wagh Bakri Sipz Instant Tea Premix Elaichi + Ginger + Masala,wagh bakri,Wagh Bakri Tea Group,masala_tea,masala,box,regular,12,1,blinkit,blinkit:139,560001,Bangalore,2026-06-29
-CLY-RIV-002467,Wagh Bakri Sipz Instant Tea Premix Elaichi + Ginger + Masala - Pack of 2,wagh bakri,Wagh Bakri Tea Group,masala_tea,masala,box,regular,12,2,blinkit,blinkit:275,560001,Bangalore,2026-06-29
-CLY-RIV-002477,Wagh Bakri Spiced Tea - Pack of 2,wagh bakri,Wagh Bakri Tea Group,masala_tea,masala,box,regular,250,2,blinkit,blinkit:337,560001,Bangalore,2026-06-29

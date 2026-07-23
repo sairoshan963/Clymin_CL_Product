@@ -1,37 +1,15 @@
 cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,pincode,city,snapshot_date
-CLY-RIV-002071,Akshayakalpa Amrutha Farm Fresh Organic Cow Milk,akshayakalpa,Akshayakalpa Farms & Foods,cow_milk,plain,pouch,regular,500,3,instamart,instamart:159,560001,Bangalore,2026-06-29
-CLY-RIV-002073,Akshayakalpa Amrutha Farm Fresh Organic Cow Milk,akshayakalpa,Akshayakalpa Farms & Foods,cow_milk,plain,pouch,regular,500,4,instamart,instamart:212,560001,Bangalore,2026-06-29
 CLY-RIV-002033,Akshayakalpa Organic High Protein Cow Milk,akshayakalpa organic,Akshayakalpa Farms & Foods,cow_milk,plain,tetra,regular,250,1,blinkit,blinkit:95,560001,Bangalore,2026-06-29
 CLY-RIV-002044,Amul Buffalo A2 Milk,amul,GCMMF,a2_milk,plain,tetra,regular,1000,1,blinkit,blinkit:90,560001,Bangalore,2026-06-29
 CLY-RIV-002030,Amul Gold Milk,amul,GCMMF,full_cream_milk,plain,tetra,regular,1000,1,blinkit|instamart|zepto,blinkit:83|instamart:83|zepto:83,560001,Bangalore,2026-06-29
 CLY-RIV-002057,Amul Gold Premium Full Cream Milk,amul,GCMMF,full_cream_milk,plain,bottle,regular,1000,1,blinkit,blinkit:95,560001,Bangalore,2026-06-29
-CLY-RIV-002086,Amul Gold Homogenised Standardised Full Cream Milk,amul,GCMMF,full_cream_milk,plain,tetra,regular,1000,12,instamart,instamart:996,560001,Bangalore,2026-06-29
-CLY-RIV-002087,Amul Gold Homogenised Standardised Full Cream Milk,amul,GCMMF,full_cream_milk,plain,tetra,regular,1000,2,instamart,instamart:166,560001,Bangalore,2026-06-29
 CLY-RIV-002048,Amul Calci+ Calcium Rich High Protein Milk,amul,GCMMF,other,plain,tetra,regular,1000,1,blinkit,blinkit:98,560001,Bangalore,2026-06-29
 CLY-RIV-002022,Amul Lactose Free Milk,amul,GCMMF,other,plain,tetra,regular,250,1,blinkit|instamart,blinkit:26|instamart:26,560001,Bangalore,2026-06-29
-CLY-RIV-002076,Amul Lactose Free Milk,amul,GCMMF,other,plain,tetra,regular,250,2,instamart,instamart:52,560001,Bangalore,2026-06-29
-CLY-RIV-002093,Amul Lactose Free Milk,amul,GCMMF,other,plain,tetra,regular,250,4,instamart,instamart:104,560001,Bangalore,2026-06-29
 CLY-RIV-002032,Amul Slim 'n' Trim Skimmed Milk (Zero Cholesterol),amul,GCMMF,skimmed_milk,plain,tetra,zero,1000,1,blinkit,blinkit:85,560001,Bangalore,2026-06-29
-CLY-RIV-002089,Amul Slim n Trim UHT Skimmed Milk,amul,GCMMF,skimmed_milk,plain,tetra,regular,1000,12,instamart,instamart:1020,560001,Bangalore,2026-06-29
-CLY-RIV-002090,Amul Slim n Trim UHT Skimmed Milk,amul,GCMMF,skimmed_milk,plain,tetra,regular,1000,2,instamart,instamart:170,560001,Bangalore,2026-06-29
-CLY-RIV-002095,Amul Slim n Trim UHT Skimmed Milk,amul,GCMMF,skimmed_milk,plain,tetra,regular,1000,4,instamart,instamart:340,560001,Bangalore,2026-06-29
-CLY-RIV-002084,Amul Taaza Toned Milk,amul,GCMMF,toned_milk,plain,tetra,regular,1000,4,instamart,instamart:308,560001,Bangalore,2026-06-29
-CLY-RIV-002094,Amul Taaza Toned Milk,amul,GCMMF,toned_milk,plain,tetra,regular,1000,12,instamart,instamart:924,560001,Bangalore,2026-06-29
 CLY-RIV-002027,Amul Taaza Toned Milk,amul,GCMMF,toned_milk,plain,tetra,regular,200,1,blinkit|instamart,blinkit:17|instamart:17,560001,Bangalore,2026-06-29
-CLY-RIV-002028,Amul Taaza Toned Milk - Pack of 2,amul,GCMMF,toned_milk,plain,tetra,regular,200,2,blinkit,blinkit:34,560001,Bangalore,2026-06-29
 CLY-RIV-002103,Country Delight Buffalo Fresh Milk | Pouch,country delight,Country Delight,buffalo_milk,plain,pouch,regular,450,1,zepto,zepto:53,560001,Bangalore,2026-06-29
-CLY-RIV-002074,Heritage Special Milk,heritage,Heritage Foods,other,plain,pouch,regular,450,4,instamart,instamart:124,560001,Bangalore,2026-06-29
-CLY-RIV-002075,Heritage Special Milk,heritage,Heritage Foods,other,plain,pouch,regular,450,2,instamart,instamart:62,560001,Bangalore,2026-06-29
 CLY-RIV-002052,Milky Mist Double Toned Milk,milky mist,Milky Mist Dairy Food,double_toned_milk,plain,tetra,regular,1000,1,blinkit|zepto,blinkit:80|zepto:73,560001,Bangalore,2026-06-29
 CLY-RIV-002049,Milky Mist UHT Sterilized Lactose Free Toned Milk,milky mist,Milky Mist Dairy Food,toned_milk,plain,tetra,regular,250,1,blinkit,blinkit:30,560001,Bangalore,2026-06-29
 CLY-RIV-002994,Mother Dairy FIT Life Homogenized Double Toned Milk (450 ml),mother dairy,Mother Dairy,double_toned_milk,plain,pouch,regular,450,1,blinkit,blinkit:33,560001,Bangalore,2026-06-29
 CLY-RIV-002096,Nandini Standardized Fresh Milk | Pouch,nandini,Karnataka Milk Federation (KMF),full_cream_milk,plain,pouch,regular,1000,1,zepto,zepto:52,560001,Bangalore,2026-06-29
-CLY-RIV-002081,Nandini GoodLife Slim Skimmed Milk,nandini,Karnataka Milk Federation (KMF),skimmed_milk,plain,tetra,regular,500,2,instamart,instamart:74,560001,Bangalore,2026-06-29
 CLY-RIV-002082,Nandini GoodLife Slim Skimmed Milk,nandini,Karnataka Milk Federation (KMF),skimmed_milk,plain,tetra,regular,500,1,instamart,instamart:37,560001,Bangalore,2026-06-29
-CLY-RIV-002067,Nandini GoodLife Toned Milk,nandini,Karnataka Milk Federation (KMF),toned_milk,plain,tetra,regular,500,4,instamart,instamart:144,560001,Bangalore,2026-06-29
-CLY-RIV-002068,Nandini GoodLife Toned Milk,nandini,Karnataka Milk Federation (KMF),toned_milk,plain,tetra,regular,500,2,instamart,instamart:72,560001,Bangalore,2026-06-29
-CLY-RIV-002039,Nestle a+ Slim Skimmed Milk - Pack of 3,nestle a+,Nestle,skimmed_milk,plain,tetra,regular,1000,3,blinkit,blinkit:268,560001,Bangalore,2026-06-29
-CLY-RIV-002046,Nestle a+ Toned Milk - Pack of 2,nestle a+,Nestle,toned_milk,plain,tetra,regular,1000,2,blinkit,blinkit:204,560001,Bangalore,2026-06-29
-CLY-RIV-002047,Nestle a+ Toned Milk - Pack of 3,nestle a+,Nestle,toned_milk,plain,tetra,regular,1000,3,blinkit,blinkit:299,560001,Bangalore,2026-06-29
-CLY-RIV-002031,Yakult Probiotic Drink,yakult,Yakult Honsha,other,other,bottle,regular,65,5,blinkit,blinkit:90,560001,Bangalore,2026-06-29
-CLY-RIV-002040,Yakult Light Probiotic Drink,yakult,Yakult Honsha,other,other,bottle,light,65,5,blinkit,blinkit:100,560001,Bangalore,2026-06-29

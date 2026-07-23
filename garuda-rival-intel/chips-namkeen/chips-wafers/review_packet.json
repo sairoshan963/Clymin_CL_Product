@@ -14,28 +14,6 @@
  ],
  "sample_rival_pairs": [
   {
-   "product": "YELLOW DIAMOND Spicy Korean Chips",
-   "p_form": "pouch",
-   "p_size": "75",
-   "p_price": "47.0",
-   "rival": "Too Yumm! Naagin Sauce Smoking Hot Bhoot Chips",
-   "r_form": "pouch",
-   "r_price": "64.0",
-   "type": "potato_chips",
-   "flavour": "chilli"
-  },
-  {
-   "product": "4700BC Himalayan Salt Pretzels - Pack of 3",
-   "p_form": "pouch",
-   "p_size": "50",
-   "p_price": "155.0",
-   "rival": "BRB Classic Salted Rice Popped Chips - Pack of 3",
-   "r_form": "pouch",
-   "r_price": "102.0",
-   "type": "other",
-   "flavour": "salted"
-  },
-  {
    "product": "DOKi Sea Salt Chicken Chips",
    "p_form": "pouch",
    "p_size": "30",
@@ -144,17 +122,39 @@
    "r_price": "16.0",
    "type": "potato_chips",
    "flavour": "chilli"
+  },
+  {
+   "product": "Crax Pudina Spice Treat Potato Chips",
+   "p_form": "pouch",
+   "p_size": "90",
+   "p_price": "24.0",
+   "rival": "Haldiram's Pudina Treat Potato Chips",
+   "r_form": "pouch",
+   "r_price": "34.0",
+   "type": "potato_chips",
+   "flavour": "pudina"
+  },
+  {
+   "product": "Let's try Vrat Potato Chips | Fasting Snack",
+   "p_form": "pouch",
+   "p_size": "57",
+   "p_price": "40.0",
+   "rival": "Lay's Classic Salted Potato Chips",
+   "r_form": "pouch",
+   "r_price": "20.0",
+   "type": "potato_chips",
+   "flavour": "salted"
   }
  ],
  "sample_uncontested": [
-  "Bingo Popped Salt n Pepper Potato Chips - Pack of 2",
   "Bingo Original Style Salt Potato Chips",
   "BRB Pudina Punch Rice Popped Chips",
   "4700BC Tangy Guacamole Nachos",
   "Chheda's Golden Rock Salt Potato Wafers",
   "Flavours Of Calicut Ripe Banana Chips",
-  "Tbh - To Be Honest Mixed Sweet Potato With Rock Salt & Pepper",
-  "Lay'S Magic Masala & Chilli Potato Combo"
+  "Beyond Snack Original Style Nendran Banana Chips",
+  "Modern Kitchens Roasted Chana",
+  "Bingo Mad Angles Achaari Masti Crisps"
  ],
  "sample_cross_tier": [
   {
@@ -177,18 +177,6 @@
   },
   {
    "product": "Bingo Mad Angles Achaari Masti Masala Crisps",
-   "rival": "Sweet Karam Coffee Tapioca Chips - Indian Masala - Pack of 3",
-   "ratio": 3.5,
-   "tier": "pricier"
-  },
-  {
-   "product": "Bingo Mad Angles Achaari Masti Masala Crisps",
-   "rival": "Sweet Karam Coffee Tapioca Chips - Indian Masala - Pack of 2",
-   "ratio": 3.35,
-   "tier": "pricier"
-  },
-  {
-   "product": "Bingo Mad Angles Achaari Masti Masala Crisps",
    "rival": "Sweet Karam Coffee Tapioca Chips - Indian Masala",
    "ratio": 3.28,
    "tier": "pricier"
@@ -200,9 +188,21 @@
    "tier": "pricier"
   },
   {
-   "product": "Bingo Potato Chips Hot & Spicy Korean Style",
-   "rival": "Kettle Studio Air Fried Lime & Chilli Potato Chips - Pack of 2",
-   "ratio": 2.71,
+   "product": "Bingo Original Style Chilli Sprinkled Potato Chips",
+   "rival": "Kettle Studio Air Fried Lime & Chilli Potato Chips",
+   "ratio": 2.68,
+   "tier": "pricier"
+  },
+  {
+   "product": "Bingo Hot & Spicy Korean Style Potato Chips",
+   "rival": "Kettle Studio Air Fried Lime & Chilli Potato Chips",
+   "ratio": 3.0,
+   "tier": "pricier"
+  },
+  {
+   "product": "Bingo Bangin Butter & Garlic Potato Chips",
+   "rival": "Lay's Hot 'N' Sweet Chilli Potato Chips 80g & Lay's American Style Cream & Onion Chips 80 g & Lays Potato Chips - India's Magic Masala 80g",
+   "ratio": 3.45,
    "tier": "pricier"
   }
  ]

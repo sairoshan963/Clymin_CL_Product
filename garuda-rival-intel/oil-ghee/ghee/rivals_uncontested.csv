@@ -1,24 +1,17 @@
 cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,pincode,city,snapshot_date
-CLY-RIV-000552,Akshayakalpa Organic Cow Ghee,akshayakalpa,Akshayakalpa Farms & Foods,cow_ghee,plain,jar,regular,195,2,instamart,instamart:664,560001,Bangalore,2026-06-29
 CLY-RIV-000449,Akshayakalpa Organic Desi Organic Cow Ghee,akshayakalpa organic,Akshayakalpa Farms & Foods,cow_ghee,plain,jar,regular,300,1,blinkit,blinkit:741,560001,Bangalore,2026-06-29
 CLY-RIV-000468,Amul Buffalo Ghee (Tuppa),amul,GCMMF,buffalo_ghee,plain,tin,regular,1000,1,blinkit,blinkit:669,560001,Bangalore,2026-06-29
-CLY-RIV-000508,Amul High Aroma Cow Ghee Jar,amul,GCMMF,cow_ghee,plain,jar,regular,500,2,instamart,instamart:730,560001,Bangalore,2026-06-29
 CLY-RIV-000564,Amul Pure Ghee | Carton | Classic & Authentic,amul,GCMMF,plain_ghee,plain,carton,regular,1000,1,blinkit|zepto,blinkit:606|zepto:605,560001,Bangalore,2026-06-29
 CLY-RIV-000486,Amul Pure Ghee (Tuppa),amul,GCMMF,plain_ghee,plain,tin,regular,1000,1,blinkit|instamart|zepto,blinkit:620|instamart:631|zepto:620,560001,Bangalore,2026-06-29
-CLY-RIV-000498,AMUL Pure Ghee,amul,GCMMF,plain_ghee,plain,tin,regular,1000,2,instamart,instamart:1249,560001,Bangalore,2026-06-29
-CLY-RIV-000501,Amul Pure Ghee Pouch,amul,GCMMF,plain_ghee,plain,pouch,regular,500,2,instamart,instamart:612,560001,Bangalore,2026-06-29
 CLY-RIV-000390,Anveshan Desi Cow A2 Ghee - Bilona Churned,anveshan,Amaara Food and Wellness,a2_ghee,plain,jar,regular,150,1,blinkit,blinkit:180,560001,Bangalore,2026-06-29
 CLY-RIV-000394,Anveshan Desi Cow A2 Ghee with Dolchi,anveshan,Amaara Food and Wellness,a2_ghee,plain,tin,regular,5000,1,blinkit,blinkit:7609,560001,Bangalore,2026-06-29
 CLY-RIV-000376,Barosi Desi Cow A2 Ghee,barosi,,a2_ghee,plain,jar,regular,300,1,blinkit,blinkit:499,560001,Bangalore,2026-06-29
-CLY-RIV-000558,Country Delight Desi Danedar Cow Ghee - Pack of 2,country delight,Country Delight,cow_ghee,plain,jar,regular,700,2,blinkit,blinkit:1158,560001,Bangalore,2026-06-29
 CLY-RIV-000494,Country Delight Desi Danedar Ghee,country delight,Country Delight,plain_ghee,plain,jar,regular,700,1,instamart,instamart:659,560001,Bangalore,2026-06-29
 CLY-RIV-000489,Dalda Vanaspati,dalda,Bunge India,vanaspati,plain,pouch,regular,420,1,blinkit,blinkit:98,560001,Bangalore,2026-06-29
 CLY-RIV-000469,Dalda Vanaspati,dalda,Bunge India,vanaspati,plain,pouch,regular,840,1,blinkit,blinkit:193,560001,Bangalore,2026-06-29
 CLY-RIV-000485,Gold Winner Vanaspati (Tuppa),gold winner,Gemini Edibles & Fats,vanaspati,plain,pouch,regular,500,1,blinkit,blinkit:82,560001,Bangalore,2026-06-29
 CLY-RIV-000472,GRB Buffalo Ghee (Tuppa),grb,GRB Dairy Foods,buffalo_ghee,plain,jar,regular,200,1,blinkit,blinkit:191,560001,Bangalore,2026-06-29
 CLY-RIV-000356,GRB Desi Cow Ghee (Tuppa),grb,GRB Dairy Foods,cow_ghee,plain,pouch,regular,10,1,blinkit,blinkit:10,560001,Bangalore,2026-06-29
-CLY-RIV-000357,GRB Desi Cow Ghee - Pack of 5 (Tuppa),grb,GRB Dairy Foods,cow_ghee,plain,pouch,regular,10,5,blinkit,blinkit:49,560001,Bangalore,2026-06-29
-CLY-RIV-000358,GRB Desi Cow Ghee - Pack of 10 (Tuppa),grb,GRB Dairy Foods,cow_ghee,plain,pouch,regular,10,10,blinkit,blinkit:99,560001,Bangalore,2026-06-29
 CLY-RIV-000477,Heritage - Buffalo Ghee (Tuppa),heritage,Heritage Foods,buffalo_ghee,plain,pouch,regular,1000,1,blinkit,blinkit:705,560001,Bangalore,2026-06-29
 CLY-RIV-000465,Heritage Buffalo Ghee (Tuppa),heritage,Heritage Foods,buffalo_ghee,plain,pouch,regular,500,1,blinkit,blinkit:363,560001,Bangalore,2026-06-29
 CLY-RIV-000551,Heritage Cow Ghee,heritage,Heritage Foods,cow_ghee,plain,jar,regular,45,1,instamart,instamart:47,560001,Bangalore,2026-06-29
@@ -33,8 +26,6 @@ CLY-RIV-000561,Patanjali Cow Ghee (Hasuvina Tuppa),patanjali,Patanjali Ayurved,c
 CLY-RIV-000562,Patanjali Cow Ghee (Hasuvina Tuppa),patanjali,Patanjali Ayurved,cow_ghee,plain,carton,regular,500,1,blinkit,blinkit:425,560001,Bangalore,2026-06-29
 CLY-RIV-000444,Pro Nature Gir A2 Ghee,pro nature,Pro Nature Organic Foods Pvt Ltd,a2_ghee,plain,tin,regular,1000,1,blinkit,blinkit:1709,560001,Bangalore,2026-06-29
 CLY-RIV-000473,RKG Ghee Agmark Ghee (Tuppa),rkg ghee,,plain_ghee,plain,jar,regular,200,1,blinkit,blinkit:190,560001,Bangalore,2026-06-29
-CLY-RIV-000491,Sid's Farm Cow Ghee,sid's farm,Sid's Farm,cow_ghee,plain,jar,regular,350,3,instamart,instamart:1395,560001,Bangalore,2026-06-29
-CLY-RIV-000492,Sid's Farm Desi cow ghee,sid's farm,Sid's Farm,cow_ghee,plain,jar,regular,350,2,instamart,instamart:918,560001,Bangalore,2026-06-29
 CLY-RIV-000475,Sids Farm Buffalo Ghee (Tuppa),sids farm,Sid's Farm,buffalo_ghee,plain,jar,regular,350,1,blinkit,blinkit:329,560001,Bangalore,2026-06-29
 CLY-RIV-000484,Suruchi Ghee Brown Ghee,suruchi ghee,Upadrasta Dairy Specialities Ltd.,brown_ghee,plain,pouch,regular,1000,1,blinkit,blinkit:750,560001,Bangalore,2026-06-29
 CLY-RIV-000499,Ved A2 Premium Gir Cow Cultured Ghee,ved a2,,a2_ghee,plain,jar,regular,750,1,instamart,instamart:1285,560001,Bangalore,2026-06-29

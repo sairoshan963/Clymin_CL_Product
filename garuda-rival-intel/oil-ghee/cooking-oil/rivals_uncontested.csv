@@ -1,34 +1,24 @@
 cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,pincode,city,snapshot_date
-CLY-RIV-003047,Anveshan Cold Pressed Groundnut Oil - Pack of 2 (Kadale Enne),anveshan,Amaara Food and Wellness,groundnut_oil,plain,can,regular,5000,2,blinkit,blinkit:2960,560001,Bangalore,2026-06-29
-CLY-RIV-000716,Anveshan Cold Pressed Sunflower Oil - Pack of 2,anveshan,Amaara Food and Wellness,sunflower_oil,plain,pouch,regular,5000,2,blinkit,blinkit:3139,560001,Bangalore,2026-06-29
 CLY-RIV-001024,Borges Olive Oil for Indian Cooking - 2 L,borges,Borges,olive_oil,plain,bottle,regular,2000,1,instamart,instamart:2019,560001,Bangalore,2026-06-29
 CLY-RIV-000854,Emami Healthy & Tasty Kachchi Ghani Mustard Oil Strong,emami,Emami,mustard_oil,plain,pouch,regular,825,1,instamart,instamart:178,560001,Bangalore,2026-06-29
-CLY-RIV-001021,Emami Regular Kachchi Ghani Mustard Oil,emami,Emami,mustard_oil,plain,pouch,regular,825,2,instamart,instamart:352,560001,Bangalore,2026-06-29
 CLY-RIV-000892,Emami Healthy & Tasty Ultra Lite Refined Soyabean Oil,emami,Emami,soybean_oil,plain,pouch,light,730,1,instamart,instamart:147,560001,Bangalore,2026-06-29
 CLY-RIV-000991,Figaro Pure Olive Oil (Shuddha Olive Enne),figaro,Deoleo,olive_oil,plain,tin,regular,1000,1,blinkit|zepto,blinkit:1255|zepto:1350,560001,Bangalore,2026-06-29
 CLY-RIV-000990,Figaro Pure Olive Oil,figaro,Deoleo,olive_oil,plain,tin,regular,500,1,blinkit|instamart|zepto,blinkit:851|instamart:865|zepto:846,560001,Bangalore,2026-06-29
-CLY-RIV-000852,Fortune Kachi Ghani Pure Mustard Oil,fortune,Adani Wilmar,mustard_oil,plain,pouch,regular,1000,3,instamart,instamart:642,560001,Bangalore,2026-06-29
 CLY-RIV-000856,Fortune Kachi Ghani Mustard Oil,fortune,Adani Wilmar,mustard_oil,plain,pouch,regular,4550,1,instamart,instamart:1064,560001,Bangalore,2026-06-29
 CLY-RIV-000877,Fortune Rice Bran 1L & Mustard Oil 1L Pet,fortune,Adani Wilmar,other,plain,pouch,regular,1000,1,instamart,instamart:363,560001,Bangalore,2026-06-29
 CLY-RIV-000883,Fortune Rice Bran 870g & Mustard Oil 1L Pouch,fortune,Adani Wilmar,other,plain,pouch,regular,870,1,instamart,instamart:381,560001,Bangalore,2026-06-29
 CLY-RIV-001028,Rice Bran Oil 3Ltr Jar & Maida 500g,fortune,Adani Wilmar,rice_bran_oil,plain,jar,regular,3000,1,instamart,instamart:515,560001,Bangalore,2026-06-29
 CLY-RIV-000693,Fortune Rice Bran Oil (Akki Enne),fortune,Adani Wilmar,rice_bran_oil,plain,pouch,regular,4350,1,blinkit,blinkit:868,560001,Bangalore,2026-06-29
-CLY-RIV-000874,Fortune Health Rice Bran Refined Oil Pouch,fortune,Adani Wilmar,rice_bran_oil,plain,pouch,regular,870,3,instamart,instamart:500,560001,Bangalore,2026-06-29
 CLY-RIV-000893,Fortune Soya Health Refined Soybean Oil & Fortune Besan Flour & Aashirvaad Iodised Salt,fortune,Adani Wilmar,soybean_oil,plain,pouch,regular,2500,1,instamart,instamart:247,560001,Bangalore,2026-06-29
-CLY-RIV-000894,Fortune Soya Health Refined Soybean Oil,fortune,Adani Wilmar,soybean_oil,plain,pouch,regular,910,2,instamart,instamart:320,560001,Bangalore,2026-06-29
-CLY-RIV-000902,Fortune Sunlite Refined Sunflower Oil,fortune,Adani Wilmar,sunflower_oil,plain,bottle,regular,1740,2,instamart,instamart:746,560001,Bangalore,2026-06-29
 CLY-RIV-000684,Fortune Sunlight Refined Sunflower Oil,fortune,Adani Wilmar,sunflower_oil,plain,pouch,regular,4550,1,blinkit,blinkit:903,560001,Bangalore,2026-06-29
 CLY-RIV-001029,Fortune Sun Lite Refined sunflower oil,fortune,Adani Wilmar,sunflower_oil,plain,can,light,5000,1,instamart,instamart:970,560001,Bangalore,2026-06-29
 CLY-RIV-000580,Fortune Sunlite Refined Sunflower Oil (Suryakanthi Enne),fortune,Adani Wilmar,sunflower_oil,plain,bottle,regular,800,1,blinkit,blinkit:185,560001,Bangalore,2026-06-29
-CLY-RIV-000876,Freedom Rice Bran Oil Physically Refined,freedom,Gemini Edibles & Fats (3F Oil),rice_bran_oil,plain,pouch,regular,1000,2,instamart,instamart:352,560001,Bangalore,2026-06-29
 CLY-RIV-001031,Gold Winner Refined Sunflower Oil - Jar,gold winner,Gemini Edibles & Fats,sunflower_oil,plain,jar,regular,5000,1,zepto,zepto:900,560001,Bangalore,2026-06-29
-CLY-RIV-000807,Gramiyaa Wood Cold Pressed Groundnut Oil,gramiyaa,Trichi Kaveri Foods Private Limited,groundnut_oil,plain,pouch,regular,1000,2,instamart,instamart:588,560001,Bangalore,2026-06-29
 CLY-RIV-000679,Gulab Cold Pressed Virgin Coconut Oil (Thengina Enne),gulab,,coconut_oil,plain,bottle,regular,200,1,blinkit,blinkit:186,560001,Bangalore,2026-06-29
 CLY-RIV-000736,Hesthetic Cold Pressed Black Seed Oil (Kalonji),hesthetic,,other,plain,bottle,regular,100,1,blinkit,blinkit:349,560001,Bangalore,2026-06-29
 CLY-RIV-001004,India Gate Uplife Go Less Gut Pro Blended Cooking Oil,india gate uplife,,blended_oil,plain,bottle,regular,810,1,instamart,instamart:189,560001,Bangalore,2026-06-29
 CLY-RIV-000798,India Gate Uplife Lite -Weight Management Blended Cooking Oil,india gate uplife,,blended_oil,plain,pouch,light,810,1,instamart,instamart:179,560001,Bangalore,2026-06-29
 CLY-RIV-000711,Jivo Cold Pressed Canola Oil (Canola Enne),jivo,Jivo Wellness,canola_oil,plain,bottle,regular,1000,1,blinkit,blinkit:234,560001,Bangalore,2026-06-29
-CLY-RIV-000863,Jivo Extra Light Daily Cooking Olive Oil,jivo,Jivo Wellness,olive_oil,plain,bottle,light,1000,2,instamart,instamart:1142,560001,Bangalore,2026-06-29
 CLY-RIV-000968,KLF Tilnad Gingelly/ Sesame Oil (Ellu Enne),klf,KLF Nirmal Industries,sesame_oil,plain,bottle,regular,200,1,blinkit,blinkit:80,560001,Bangalore,2026-06-29
 CLY-RIV-000737,KLF Nirmal Cold Pressed Virgin Coconut Oil (Thampina Thengina Enne),klf nirmal,KLF Nirmal Industries,coconut_oil,plain,pouch,regular,250,1,blinkit,blinkit:258,560001,Bangalore,2026-06-29
 CLY-RIV-000982,KLF Nirmal 100% Pure Coconut Oil,klf nirmal,KLF Nirmal Industries,coconut_oil,plain,can,regular,500,1,blinkit,blinkit:190,560001,Bangalore,2026-06-29
@@ -52,7 +42,6 @@ CLY-RIV-000971,Sundrop Lite Blended Cooking Oil (Aduge Enne),sundrop,Conagra Bra
 CLY-RIV-000907,Sundrop Superlite Advanced Sunflower Oil Saver Pack,sundrop,Conagra Brands,sunflower_oil,plain,pouch,regular,1700,1,instamart,instamart:445,560001,Bangalore,2026-06-29
 CLY-RIV-000976,Sundrop Superlite Advanced Sunflower Oil,sundrop,Conagra Brands,sunflower_oil,plain,can,regular,2550,1,blinkit|instamart,blinkit:671|instamart:629,560001,Bangalore,2026-06-29
 CLY-RIV-000926,Sundrop Super Lite Advanced | Sunflower Oil | Bottle,sundrop,Conagra Brands,sunflower_oil,plain,bottle,light,850,1,zepto,zepto:248,560001,Bangalore,2026-06-29
-CLY-RIV-000897,Sunpure Refined Sunflower Oil,sunpure,Gemini Edibles & Fats India,sunflower_oil,plain,pouch,regular,1000,3,instamart,instamart:519,560001,Bangalore,2026-06-29
 CLY-RIV-000966,Tata Simply Better Groundnut (Peanut) Cold Pressed Oil | Pure & Unrefined Healthy Cooking Oil,tata simply better,Tata Consumer Products,groundnut_oil,plain,tin,regular,5000,1,blinkit|zepto,blinkit:1789|zepto:1637,560001,Bangalore,2026-06-29
 CLY-RIV-000953,Tata Simply Better Mustard (Sarson) Cold Pressed Oil | Unrefined & Healthy Cooking Oil,tata simply better,Tata Consumer Products,mustard_oil,plain,tin,regular,5000,1,blinkit|instamart|zepto,blinkit:1429|instamart:1429|zepto:1138,560001,Bangalore,2026-06-29
 CLY-RIV-000759,Tata Simply Better Cold Pressed Avocado Oil,tata simply better,Tata Consumer Products,other,plain,bottle,regular,1000,1,blinkit,blinkit:1207,560001,Bangalore,2026-06-29

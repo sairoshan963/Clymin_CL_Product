@@ -1,11 +1,11 @@
 category,subcategory,total_listings,blinkit,instamart,zepto,products,collapsed,rival_pairs,uncontested,held,cross_tier,M1·normalize,M2·embed,R1·extract,R2·enrich,R3·group,R3.5·bands,R4·map,R5·gate,R5·review_page,R6·review_agent,filter_page,review_HIGH,review_MED
-biscuits,cookies,337,270,33,34,302,35,222,145,21,78,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,3,7
-chips-namkeen,chips-wafers,516,415,62,39,458,58,514,234,4,72,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,9
-chocolates,chocolates,375,266,71,38,333,42,318,200,3,30,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,8
-cold-drinks-juices,soft-drinks,397,336,29,32,347,50,152,246,0,14,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,3
-dairy,milk,131,51,50,30,88,43,180,36,0,6,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,8
-instant-food,noodles,404,317,55,32,324,80,622,112,0,50,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,8
-oil-ghee,cooking-oil,482,223,199,60,363,119,2346,57,10,94,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,6
-oil-ghee,ghee,234,162,40,32,185,49,1850,39,0,86,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,6
-tea-coffee,tea,226,155,38,33,174,52,978,52,0,62,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,4,6
-TOTAL,(9 subcats),3102,2195,577,330,2574,528,7182,1121,38,492,,,,,,,,,,,,,
+biscuits,cookies,337,270,33,34,302,35,176,77,20,74,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,3,7
+chips-namkeen,chips-wafers,516,415,62,39,458,58,350,105,1,50,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,8
+chocolates,chocolates,375,266,71,38,333,42,282,112,3,26,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,8
+cold-drinks-juices,soft-drinks,397,336,29,32,347,50,84,129,0,14,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,3
+dairy,milk,131,51,50,30,88,43,174,14,0,6,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,8
+instant-food,noodles,404,317,55,32,324,80,494,51,0,40,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,8
+oil-ghee,cooking-oil,482,223,199,60,363,119,2270,46,7,94,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,6
+oil-ghee,ghee,234,162,40,32,185,49,1850,30,0,86,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,6
+tea-coffee,tea,226,155,38,33,174,52,816,38,0,42,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,3,7
+TOTAL,(9 subcats),3102,2195,577,330,2574,528,6496,602,31,432,,,,,,,,,,,,,
