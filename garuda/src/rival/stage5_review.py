@@ -45,18 +45,18 @@ for p in rj["products"]:
     rows.append({
         "n": p["product_name"], "b": p["norm_brand"], "co": p["company"],
         "ty": p["type"], "fl": p["flavour"], "fm": p["form"], "sg": p["sugar"],
-        "sz": p["qty_ml_or_g"], "szl": RP.size_label(p["qty_ml_or_g"], p.get("qty_unit")), "pk": p["pack_count"], "ap": p["platforms"], "pr": p["price_by_app"],
+        "sz": p.get("unit_size") or p["qty_ml_or_g"], "szl": RP.size_label(p.get("unit_size") or p["qty_ml_or_g"], p.get("qty_unit")), "pk": p.get("unit_count") or 1, "ap": p["platforms"], "pr": p["price_by_app"],
         "img": thumb(PHOTO.get(p["cly_riv_id"], "")), "nr": p["n_rivals"],
         "bk": p.get("bucket", "matched"),
         "id": p["cly_riv_id"], "mrp": MRP.get(p["cly_riv_id"], ""), "nl": NLIST.get(p["cly_riv_id"], 1),
         "rv": [{"n": v["rival_name"], "b": v["rival_brand"], "sc": v["same_company"],
                 "ty": v.get("rival_type",""), "fl": v.get("rival_flavour",""), "sg": v.get("rival_sugar",""),
-                "fm": v["rival_form"], "sz": v["rival_size_ml_g"], "szl": RP.size_label(v["rival_size_ml_g"], v.get("rival_qty_unit")), "pk": v["rival_pack_count"], "ap": v["rival_platforms"],
+                "fm": v["rival_form"], "sz": v.get("rival_unit_size") or v["rival_size_ml_g"], "szl": RP.size_label(v.get("rival_unit_size") or v["rival_size_ml_g"], v.get("rival_qty_unit")), "pk": v.get("rival_unit_count") or 1, "ap": v["rival_platforms"],
                 "pr": v["rival_price_by_app"], "mrp": v.get("rival_mrp",""), "img": thumb(PHOTO.get(v["rival_id"], ""))}
                for v in p["rivals"]],
         "nct": p.get("n_cross_tier", 0),
-        "ct": [{"n": v["rival_name"], "b": v["rival_brand"], "fm": v["rival_form"], "sz": v["rival_size_ml_g"], "szl": RP.size_label(v["rival_size_ml_g"], v.get("rival_qty_unit")),
-                "pk": v["rival_pack_count"], "ap": v["rival_platforms"], "pr": v["rival_price_by_app"],
+        "ct": [{"n": v["rival_name"], "b": v["rival_brand"], "fm": v["rival_form"], "sz": v.get("rival_unit_size") or v["rival_size_ml_g"], "szl": RP.size_label(v.get("rival_unit_size") or v["rival_size_ml_g"], v.get("rival_qty_unit")),
+                "pk": v.get("rival_unit_count") or 1, "ap": v["rival_platforms"], "pr": v["rival_price_by_app"],
                 "ratio": v.get("price_ratio",""), "tier": v.get("tier",""), "img": thumb(PHOTO.get(v["rival_id"], ""))}
                for v in p.get("cross_tier", [])],
     })

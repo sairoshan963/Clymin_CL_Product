@@ -84,19 +84,19 @@ for p in rj["products"]:
         if not o:
             broken.append(f"{p['cly_riv_id']} -> {v['rival_id']} (rival not a known product)"); continue
         why = None
-        if not RP.data_reliable(p) or not RP.data_reliable(o):                 why = "missing-data (multipack basis unreliable — should not pair)"
+        if not p.get("resolved") or not o.get("resolved"):                    why = "missing-data (per-unit not resolved — should not pair)"
         elif RP.same_family(p["product_name"], p["norm_brand"], p.get("company"),
                             o["product_name"], o["norm_brand"], o.get("company")): why = "same brand/family"
         elif not p["type"] or p["type"] != o["type"]:                         why = "type"
         elif p["flavour"] != o["flavour"]:                                    why = "flavour"
         elif tier(p["sugar"]) != tier(o["sugar"]):                            why = "sugar tier"
-        elif p["pack_count"] != o["pack_count"]:                              why = "pack"
+        elif bool(p.get("is_multi")) != bool(o.get("is_multi")):             why = "pack occasion (single vs multi)"
         else:
-            a = float(p["qty_ml_or_g"] or 0); b = float(o["qty_ml_or_g"] or 0)
+            a = float(p.get("unit_size") or 0); b = float(o.get("unit_size") or 0)   # PER-UNIT size
             pf = (p["form"] or "").strip(); of = (o["form"] or "").strip()
             if not a or not b or not (max(a, b) / min(a, b) <= 1 + DELTA):    why = "size"
             elif FORM_MATTERS and (not pf or not of or pf != of):            why = "form not confirmed same"
-            elif not _price_tier_ok(p.get("min_price"), o.get("min_price")):  why = "price tier (cross-tier)"
+            elif not _price_tier_ok(p.get("unit_price"), o.get("unit_price")): why = "price tier (cross-tier)"
         if why:
             broken.append(f"{p['product_name'][:22]} -> {v['rival_name'][:22]} ({why})")
 check("G2. rules hold (re-derived independently)", not broken,
@@ -135,16 +135,16 @@ check("G6. cly_riv_id unique", len(out_ids) == len(rj["products"]),
 plist = list(rj["products"])
 def _core(a, b):
     if a is b: return False
-    if not RP.data_reliable(a) or not RP.data_reliable(b): return False   # missing-data never a rival
+    if not a.get("resolved") or not b.get("resolved"): return False   # missing-data never a rival
     if RP.same_family(a["product_name"], a["norm_brand"], a.get("company"),
                       b["product_name"], b["norm_brand"], b.get("company")): return False
     if not a["type"] or a["type"] != b["type"]: return False
     if a["flavour"] != b["flavour"]: return False
     if tier(a["sugar"]) != tier(b["sugar"]): return False
-    if a["pack_count"] != b["pack_count"]: return False
-    x = float(a["qty_ml_or_g"] or 0); y = float(b["qty_ml_or_g"] or 0)
+    if bool(a.get("is_multi")) != bool(b.get("is_multi")): return False   # single vs multi occasion
+    x = float(a.get("unit_size") or 0); y = float(b.get("unit_size") or 0)   # PER-UNIT size
     if not (x and y and (max(x, y) / min(x, y) <= 1 + DELTA)): return False   # SYMMETRIC size band
-    return _price_tier_ok(a.get("min_price"), b.get("min_price"))     # same price tier too
+    return _price_tier_ok(a.get("unit_price"), b.get("unit_price"))     # same PER-UNIT price tier
 # when form matters, no rival pair may carry a blank form; when it doesn't, blank form is fine
 blank_pairs = sum(1 for p in plist for v in p["rivals"]
                   if not (p["form"] or "").strip() or not (v["rival_form"] or "").strip()) if FORM_MATTERS else 0

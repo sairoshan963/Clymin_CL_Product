@@ -38,3 +38,6 @@ scratchpad/embeddings.npz
 # rival form scratch (downloaded images/batches/verdicts — regenerable; caches like form_brain.json are kept)
 garuda-rival-intel/**/_formbrain/
 garuda-rival-intel/**/_vision_work/
+
+# pack-vision scratch (downloaded pack photos/batches/verdicts — regenerable; pack_units.json is kept)
+garuda-rival-intel/**/_packvision/

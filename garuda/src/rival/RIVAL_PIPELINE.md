@@ -249,6 +249,24 @@ NOTE: with multipacks quarantined, the `uncontested` claim is form/size/tier-sco
 review HTML says "only you at the same type/flavour/FORM/size/price tier" (form stays a strict divide per
 Roshan; that's a DECISION, not a bug).
 
+**L10 · Don't QUARANTINE data you can RECONCILE — the platform already states the pack.** L9's blunt
+"quarantine every multipack" parked 32% of the catalog (816 products) — Yash-unacceptable. But the data
+was never missing, only scattered: `pack_text` states "**2 x 300 g**" (count AND per-unit size, explicit)
+for 71% of multipacks, and it agrees with qty 98% (100% self-consistent). → Fix: `pack_resolver.py`
+computes a canonical per-unit (size, count, price) by LAYERING signals, platform-truth first:
+`pack_text 'N x M'` (100%) > name `'Pack of N'` > AI-vision count (reads the photo) > `pack_count`;
+unit_size = pack_text > AI-legible read > `qty`. The AI vision pass earns its keep TWO ways — a few
+legible per-unit reads AND (bigger) **correcting wrong `pack_count` scrape flags**: many single-unit hero
+shots were tagged pack-of-2/3, so a vision `count=1` turns a false-multipack back into a scorable single.
+RESULT: missing-data **32% → 0.04% (1 product)**, ~95% accuracy (pack_text + single carry it), and
+multipacks now score **multi-vs-multi on the per-unit basis** (a 12-pack rivals a 6-pack of the same
+product). Matching switched from `pack_count` EXACT to per-unit size band + per-unit price tier + OCCASION
+class (single↔single, multi↔multi) — wired through stage4 (`_size`/`_price`/`_ismulti` from `pack_units.json`)
++ gate G2/_core + the review display. The last ~5% + the 1 unresolved sit honestly in `missing-data`.
+The real remaining ask is DATA quality (Akash: emit `pack_text` / per-unit size consistently). GUARD/TEST:
+`tests/test_pack_resolver.py` (locks the priority). Run: `pack_resolver.py` → `prep` → vision agents →
+`ingest`/`build`, before stage4.
+
 **Housekeeping (2026-07-23):** the old monolith trio (`rival_map.py` · `rival_gate.py` ·
 `make_rival_review.py`) was retired to `_deprecated/` — it wrote the SAME output paths as the staged
 pipeline (schema schism / "which gate ran?"). Live pipeline = stages 1–6 only. Nothing imports the trio.

@@ -67,11 +67,22 @@ def tier(sugar):
 
 
 prods = list(csv.DictReader(open(pcsv)))
+# PER-UNIT truth from the pack resolver (pack_units.json): unit_size + unit_price + count. This is what
+# makes multipacks scorable apples-to-apples — a 12-pack and a 6-pack of the same product compare on the
+# same per-unit size & price. A product the resolver could not resolve -> _resolved False -> missing-data.
+_pu = {}
+_pu_path = os.path.join(outdir, "pack_units.json")
+if os.path.exists(_pu_path):
+    _pu = json.load(open(_pu_path))
 for p in prods:
-    p["_size"] = float(p["qty_ml_or_g"]) if p["qty_ml_or_g"] else 0.0
+    u = _pu.get(p["cly_riv_id"], {})
+    p["_resolved"] = bool(u.get("resolved"))
+    p["_ucount"] = int(u.get("unit_count") or 1)
+    p["_ismulti"] = bool(u.get("is_multi"))
+    p["_size"] = float(u["unit_size"]) if u.get("unit_size") else (float(p["qty_ml_or_g"]) if p["qty_ml_or_g"] else 0.0)
     p["_tier"] = tier(p["sugar"])
     try:
-        p["_price"] = float(p["min_price"])
+        p["_price"] = float(u["unit_price"]) if u.get("unit_price") is not None else float(p["min_price"])
     except (TypeError, ValueError):
         p["_price"] = 0.0
 
@@ -81,8 +92,8 @@ def _slot_size(me, o):
     sugar-tier/pack, size within the derived band."""
     if o is me:
         return False
-    if not RP.data_reliable(me) or not RP.data_reliable(o):
-        return False                                             # multipack/unreliable per-unit basis → missing-data, never a rival
+    if not me["_resolved"] or not o["_resolved"]:
+        return False                                             # per-unit size/price not resolved → missing-data, never a rival
     if RP.same_family(me["product_name"], me["norm_brand"], me.get("company"),
                       o["product_name"], o["norm_brand"], o.get("company")):
         return False                                             # DIFFERENT brand (family+name+company — IMP-8b)
@@ -92,8 +103,8 @@ def _slot_size(me, o):
         return False                                             # FLAVOUR must match
     if me["_tier"] != o["_tier"]:
         return False                                             # SUGAR tier must match
-    if me["pack_count"] != o["pack_count"]:
-        return False                                             # PACK exact
+    if me["_ismulti"] != o["_ismulti"]:
+        return False                                             # OCCASION: single-vs-single, multi-vs-multi (per-unit size handles the rest — Roshan 2026-07-23)
     if not me["_size"] or not o["_size"]:
         return False
     if not (max(me["_size"], o["_size"]) / min(me["_size"], o["_size"]) <= 1 + DELTA):
@@ -157,6 +168,7 @@ def rival_view(me, o):
         "same_company": bool(o["company"]) and o["company"].strip().lower() == (me["company"] or "#").strip().lower(),
         "rival_type": o["type"], "rival_flavour": o["flavour"], "rival_sugar": o["sugar"],
         "rival_form": o["form"], "rival_size_ml_g": o["qty_ml_or_g"], "rival_qty_unit": o.get("qty_unit", ""), "rival_pack_count": o["pack_count"],
+        "rival_unit_size": o["_size"], "rival_unit_count": o["_ucount"], "rival_unit_price": round(o["_price"], 2) if o["_price"] else None,
         "rival_platforms": o["platforms"], "rival_price_by_app": o["price_by_app"], "rival_min_price": o["min_price"],
         "rival_mrp": o.get("mrp", ""),
     }
@@ -185,8 +197,8 @@ for me in prods:
     # cross-tier: same product + form, DIFFERENT price tier (the band dropped these — kept VISIBLE)
     ct = sorted((cross_tier_view(me, o) for o in prods if is_cross_tier(me, o)),
                 key=lambda r: (r["rival_min_price"] in ("", None), r["rival_min_price"]))
-    if not RP.data_reliable(me):
-        bucket = "missing-data"        # multipack/bulk: per-unit size & price not reliably captured → don't score (Roshan 2026-07-23)
+    if not me["_resolved"]:
+        bucket = "missing-data"        # pack resolver could not derive a reliable per-unit size/price → don't score (Roshan 2026-07-23)
     elif riv:
         bucket = "matched"
     elif has_unconf:
@@ -201,6 +213,8 @@ for me in prods:
         "type": me["type"], "flavour": me["flavour"], "form": me["form"], "sugar": me["sugar"],
         "qty_ml_or_g": me["qty_ml_or_g"], "qty_unit": me.get("qty_unit", ""), "pack_count": me["pack_count"],
         "is_multipack": me.get("is_multipack", ""),
+        "unit_size": me["_size"], "unit_count": me["_ucount"], "unit_price": round(me["_price"], 2) if me["_price"] else None,
+        "is_multi": me["_ismulti"], "resolved": me["_resolved"],
         "platforms": me["platforms"], "price_by_app": me["price_by_app"], "min_price": me["min_price"],
         "n_rivals": len(riv), "bucket": bucket, "rivals": riv,
         "n_cross_tier": len(ct), "cross_tier": ct,
