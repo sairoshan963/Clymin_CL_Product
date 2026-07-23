@@ -198,6 +198,22 @@ reproduces the old bug). After the fix: all one-directional edges → 0 on all 9
 pairs dropped by exactly the invented count. Lesson: **when you write a comparison that decides a pair,
 check it gives the same answer both ways** — and let the GATE re-derive the claim, not just the pair.
 
+**L7 · A "re-judge only the DOUBTFUL" pass is BLIND to systematic errors in the DOMINANT bucket.**
+The form-brain re-cleans the doubtful subset (`minority` mode = forms <25% of the shelf + blanks), which
+lets CLIP keep the confident majority for free (the vote+verify). But that means a whole CLASS of error
+inside a *dominant* form is never re-examined. On cooking-oil the 5L HDPE **jerrycan** is the ambiguous
+star (looks like a bottle by its neck+cap, like a can by its handle); CLIP/vision had scattered them across
+`bottle` (dominant, not re-judged) AND `can`/`tin`/`jar` (minority, re-judged). Reconciling only the
+doubtful ones to `can` left **5 jerrycans still mislabelled `bottle`** — an identical 5L jerrycan then would
+not rival itself (form mismatch). → Fix this run: after reconciling, a **form-vs-size sanity check** flags an
+oil `bottle` at an implausible size (≥5L doesn't exist as a handle-less bottle) → confirmed by eye → 5
+corrected `bottle`→`can`. Lesson: **whenever you re-verify a SUBSET, ask what error lives in the part you
+skipped** — a physical-plausibility guard (form × size) catches the dominant-bucket residue the subset pass
+can't. GUARD to build (backlog IMP-14): assert no rigid non-jerrycan form sits at an out-of-range size.
+CONVENTION (already in `forms_cookingoil.json`): plastic jerry can = `can`, metal tin = `tin`; the
+form-brain now enforces it consistently where CLIP couldn't (jerrycan/jug → `can`, "Jar" in a jug's name is
+marketing, not the shape).
+
 **Housekeeping (2026-07-23):** the old monolith trio (`rival_map.py` · `rival_gate.py` ·
 `make_rival_review.py`) was retired to `_deprecated/` — it wrote the SAME output paths as the staged
 pipeline (schema schism / "which gate ran?"). Live pipeline = stages 1–6 only. Nothing imports the trio.

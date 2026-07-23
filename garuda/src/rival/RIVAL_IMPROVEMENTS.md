@@ -135,10 +135,21 @@ scrape/shelf-membership should not file whiteners/probiotics under liquid milk; 
 `type=other` non-coherent items from the rival pool (they are not a real segment). Ties to IMP-4 (the `other`
 catch-all lumps dissimilar products — also seen on chips: biscuit + coated-peanuts + tapioca all `other`).
 
+### IMP-14 · Form × size physical-plausibility guard (the dominant-bucket blind spot)  🟢 (low-risk)
+The form-brain re-cleans only the DOUBTFUL subset (minority forms + blanks), so a systematic error inside a
+DOMINANT form is never re-examined (RIVAL_PIPELINE L7). It bit cooking-oil: 5 × 5L HDPE jerrycans sat
+mislabelled `bottle` (the dominant bucket) — a 5L handle-less bottle is physically implausible. Caught this
+run by a one-off size check + eyeballing; make it a STANDING guard: assert no form sits at an out-of-range
+size (oil `bottle`/`jar` shouldn't be ≥5L; a `pouch` shouldn't be a 15L drum; etc.), per-shelf size envelopes
+derived from the data. Belongs in `stage6_review.py` (correctness, not consistency) or a `data_sanity` check.
+Cheap, no judgment calls, and it catches the exact class the subset-verify pass structurally cannot. TEST:
+seed a mislabelled big `bottle` → guard must flag it.
+
 ## Applying these
 
 Trigger = **scale / new-location phase** (more cities, production data). Order within that phase:
 engine brand fix (IMP-8) → CLIP guard (IMP-9) → "only you" honesty (IMP-1/2/3) → segment facets with
 Yash (IMP-4/5/6). IMP-7 (`jar`) and IMP-10 (seeded controls) are low-risk and can land anytime.
+IMP-14 (form×size guard) is low-risk and worth landing early — it protects every future form reclean.
 Every one, when done, gets: rule + automated GUARD + regression TEST + a Review-Agent check (the
 compounding discipline — a fix that can't recur).

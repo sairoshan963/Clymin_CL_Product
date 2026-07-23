@@ -64,6 +64,13 @@ def prep(mode):
     rows = list(csv.DictReader(open(enr)))
     if mode == "all":
         doubt = rows
+    elif mode == "minority":
+        # verify only the MINORITY forms (<25% of the shelf) + blanks — the error-prone claims where
+        # the dominant form(s) are already reliable. Efficient for already-decent shelves.
+        fc = collections.Counter((r.get("form") or "").strip() for r in rows if (r.get("form") or "").strip())
+        tot = sum(fc.values()) or 1
+        minority = {f for f, c in fc.items() if c / tot < 0.25}
+        doubt = [r for r in rows if (r.get("form") or "").strip() in minority or not (r.get("form") or "").strip()]
     else:  # rigid: the over-claim class + blanks (default)
         doubt = [r for r in rows if (r.get("form") or "").strip() in RIGID or not (r.get("form") or "").strip()]
     # dedupe by image (same product across apps) to save calls
