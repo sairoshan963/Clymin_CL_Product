@@ -1,6 +1,6 @@
 {
  "subcategory": "milk",
- "n_products": 91,
+ "n_products": 88,
  "decisions": {
   "form_matters": true,
   "trust_clip_form": true,
@@ -18,18 +18,18 @@
    "p_form": "tetra",
    "p_size": "500",
    "p_price": "36.0",
-   "rival": "Nandini Toned Milk",
+   "rival": "Amul Taaza Toned Milk",
    "r_form": "tetra",
-   "r_price": "24.0",
+   "r_price": "40.0",
    "type": "toned_milk",
    "flavour": "plain"
   },
   {
-   "product": "Arokya Toned Fresh Milk | Pouch",
+   "product": "Arokya Toned Milk",
    "p_form": "pouch",
    "p_size": "500",
    "p_price": "26.0",
-   "rival": "Nandini Pasteurised Toned Milk",
+   "rival": "Nandini Toned Milk",
    "r_form": "pouch",
    "r_price": "24.0",
    "type": "toned_milk",
@@ -40,7 +40,7 @@
    "p_form": "pouch",
    "p_size": "500",
    "p_price": "29.0",
-   "rival": "Nandini Pasteurised Toned Milk",
+   "rival": "Nandini Toned Milk",
    "r_form": "pouch",
    "r_price": "24.0",
    "type": "toned_milk",
@@ -58,24 +58,13 @@
    "flavour": "plain"
   },
   {
-   "product": "Heritage Daily Health Toned Milk",
-   "p_form": "tetra",
-   "p_size": "500",
-   "p_price": "27.0",
-   "rival": "Nandini Toned Milk",
-   "r_form": "tetra",
-   "r_price": "24.0",
-   "type": "toned_milk",
-   "flavour": "plain"
-  },
-  {
    "product": "Nestle a+ Toned Milk",
    "p_form": "tetra",
    "p_size": "1000",
    "p_price": "103.0",
-   "rival": "Nestle a+ Toned Milk",
+   "rival": "Nandini GoodLife Toned Milk",
    "r_form": "tetra",
-   "r_price": "104.0",
+   "r_price": "70.0",
    "type": "toned_milk",
    "flavour": "plain"
   },
@@ -84,9 +73,9 @@
    "p_form": "tetra",
    "p_size": "500",
    "p_price": "40.0",
-   "rival": "Nandini Toned Milk",
+   "rival": "Nandini GoodLife Toned Milk",
    "r_form": "tetra",
-   "r_price": "24.0",
+   "r_price": "36.0",
    "type": "toned_milk",
    "flavour": "plain"
   },
@@ -139,10 +128,21 @@
    "p_form": "pouch",
    "p_size": "500",
    "p_price": "27.0",
-   "rival": "Nandini Pasteurised Toned Milk",
+   "rival": "Nandini Toned Milk",
    "r_form": "pouch",
    "r_price": "24.0",
    "type": "toned_milk",
+   "flavour": "plain"
+  },
+  {
+   "product": "Heritage Nourish+ Fresh Milk | 18g Protein | Pouch",
+   "p_form": "pouch",
+   "p_size": "500",
+   "p_price": "29.0",
+   "rival": "Nandini N Pro High Protein Milk",
+   "r_form": "pouch",
+   "r_price": "27.0",
+   "type": "other",
    "flavour": "plain"
   }
  ],

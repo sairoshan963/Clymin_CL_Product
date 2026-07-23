@@ -431,8 +431,8 @@
  },
  "blinkit_566929": {
   "form": "tin",
-  "source": "vision",
-  "margin": 0.0142
+  "source": "brain",
+  "margin": null
  },
  "blinkit_678592": {
   "form": "bar",
@@ -646,8 +646,8 @@
  },
  "blinkit_507408": {
   "form": "tin",
-  "source": "vision",
-  "margin": 0.0146
+  "source": "brain",
+  "margin": null
  },
  "blinkit_675830": {
   "form": "bar",
@@ -1741,37 +1741,37 @@
  },
  "blinkit_746845": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_684382": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_409617": {
-  "form": "tin",
-  "source": "claude-vision",
+  "form": "box",
+  "source": "brain",
   "margin": null
  },
  "blinkit_769934": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_506339": {
-  "form": "box",
-  "source": "claude-vision",
+  "form": "pouch",
+  "source": "brain",
   "margin": null
  },
  "blinkit_521092": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_495829": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_490630": {
@@ -1781,7 +1781,7 @@
  },
  "blinkit_771557": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_45745": {
@@ -1796,7 +1796,7 @@
  },
  "blinkit_474418": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
   "margin": null
  },
  "blinkit_490634": {
@@ -1841,7 +1841,32 @@
  },
  "zepto_77ec6efa-f081-54ce-8fe1-ca032a0b2eee": {
   "form": "box",
-  "source": "claude-vision",
+  "source": "brain",
+  "margin": null
+ },
+ "blinkit_19825": {
+  "form": "bar",
+  "source": "brain",
+  "margin": null
+ },
+ "blinkit_16779": {
+  "form": "bar",
+  "source": "brain",
+  "margin": null
+ },
+ "blinkit_507409": {
+  "form": "tin",
+  "source": "brain",
+  "margin": null
+ },
+ "blinkit_567086": {
+  "form": "tin",
+  "source": "brain",
+  "margin": null
+ },
+ "blinkit_488070": {
+  "form": "bar",
+  "source": "brain",
   "margin": null
  }
 }

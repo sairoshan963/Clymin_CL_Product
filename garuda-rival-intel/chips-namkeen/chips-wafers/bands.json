@@ -106,12 +106,12 @@
    39,
    80
   ],
-  "n_candidate_pairs": 305,
-  "price_ratio_p50": 1.406,
+  "n_candidate_pairs": 339,
+  "price_ratio_p50": 1.358,
   "price_ratio_p95": 3.25,
   "price_ratio_p98": 3.455,
   "price_ratio_max": 10.038,
-  "price_border_drops": 15
+  "price_border_drops": 13
  },
  "_note": "DATA-DERIVED per shelf by stage3_5_bandsetter. size_delta = natural break in the size ladder; price_ratio = conservative TIER cutoff (rivals must have max/min price <= this, floored at 2x so moderate gaps stay). Deterministic \u2014 Yash sanity-checks these values."
 }

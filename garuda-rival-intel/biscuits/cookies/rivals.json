@@ -202,7 +202,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:28",
    "min_price": "28.0",
-   "n_rivals": 3,
+   "n_rivals": 2,
    "bucket": "matched",
    "rivals": [
     {
@@ -239,24 +239,6 @@
      "rival_platforms": "blinkit",
      "rival_price_by_app": "blinkit:27",
      "rival_min_price": "27.0",
-     "rival_mrp": "30.0"
-    },
-    {
-     "rival_id": "CLY-RIV-001390",
-     "rival_name": "Cadbury Bournvita Biscuit | Biscuit Snack",
-     "rival_brand": "bournvita biscuits",
-     "rival_company": "Mondelez",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "chocolate",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "112",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:28",
-     "rival_min_price": "28.0",
      "rival_mrp": "30.0"
     }
    ],
@@ -278,7 +260,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:28",
    "min_price": "28.0",
-   "n_rivals": 3,
+   "n_rivals": 2,
    "bucket": "matched",
    "rivals": [
     {
@@ -316,24 +298,6 @@
      "rival_price_by_app": "blinkit:27",
      "rival_min_price": "27.0",
      "rival_mrp": "30.0"
-    },
-    {
-     "rival_id": "CLY-RIV-001205",
-     "rival_name": "Bournvita Biscuit",
-     "rival_brand": "bournvita",
-     "rival_company": "Mondelez",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "chocolate",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "112",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:28",
-     "rival_min_price": "28.0",
-     "rival_mrp": "30.0"
     }
    ],
    "n_cross_tier": 0,
@@ -354,28 +318,9 @@
    "platforms": "zepto",
    "price_by_app": "zepto:19",
    "min_price": "19.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-001400",
-     "rival_name": "Britannia Good Day Pista Badam Biscuit",
-     "rival_brand": "britannia good day",
-     "rival_company": "Britannia Industries",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "badam_pista",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "113",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:25",
-     "rival_min_price": "25.0",
-     "rival_mrp": ""
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "uncontested",
+   "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
   },
@@ -534,7 +479,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:99",
    "min_price": "99.0",
-   "n_rivals": 2,
+   "n_rivals": 1,
    "bucket": "matched",
    "rivals": [
     {
@@ -554,24 +499,6 @@
      "rival_price_by_app": "blinkit:125",
      "rival_min_price": "125.0",
      "rival_mrp": "256.0"
-    },
-    {
-     "rival_id": "CLY-RIV-001453",
-     "rival_name": "Britannia Good Day Cashew Biscuit",
-     "rival_brand": "britannia good day",
-     "rival_company": "Britannia Industries",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "cashew",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "827",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:140",
-     "rival_min_price": "140.0",
-     "rival_mrp": "275.0"
     }
    ],
    "n_cross_tier": 0,
@@ -592,28 +519,9 @@
    "platforms": "instamart|zepto",
    "price_by_app": "instamart:37|zepto:40",
    "min_price": "37.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-001091",
-     "rival_name": "Britannia Good Day Chunkies Chocochip Cookies",
-     "rival_brand": "britannia good day chunkies",
-     "rival_company": "Britannia Industries",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "choco_chip",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "75",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:40",
-     "rival_min_price": "40.0",
-     "rival_mrp": "45.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "cross-tier-only",
+   "rivals": [],
    "n_cross_tier": 1,
    "cross_tier": [
     {
@@ -737,28 +645,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:25",
    "min_price": "25.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-001551",
-     "rival_name": "Britannia Good Day Pista Badam Cookies | Trans Fat-free",
-     "rival_brand": "britannia",
-     "rival_company": "Britannia Industries",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "badam_pista",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "100",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:19",
-     "rival_min_price": "19.0",
-     "rival_mrp": "25.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "uncontested",
+   "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
   },
@@ -1038,7 +927,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:140",
    "min_price": "140.0",
-   "n_rivals": 2,
+   "n_rivals": 1,
    "bucket": "matched",
    "rivals": [
     {
@@ -1058,24 +947,6 @@
      "rival_price_by_app": "blinkit:125",
      "rival_min_price": "125.0",
      "rival_mrp": "256.0"
-    },
-    {
-     "rival_id": "CLY-RIV-001549",
-     "rival_name": "Britannia Good Day Cashew Cookies| Trans Fat-free",
-     "rival_brand": "britannia",
-     "rival_company": "Britannia Industries",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "cashew",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "905",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:99",
-     "rival_min_price": "99.0",
-     "rival_mrp": "275.0"
     }
    ],
    "n_cross_tier": 0,
@@ -1349,28 +1220,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:40",
    "min_price": "40.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-001352",
-     "rival_name": "Britannia Good Day Chunkies Chocolate Chip Cookies",
-     "rival_brand": "britannia",
-     "rival_company": "Britannia Industries",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "choco_chip",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "75",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart|zepto",
-     "rival_price_by_app": "instamart:37|zepto:40",
-     "rival_min_price": "37.0",
-     "rival_mrp": "45.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "cross-tier-only",
+   "rivals": [],
    "n_cross_tier": 1,
    "cross_tier": [
     {
@@ -1689,7 +1541,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:35",
    "min_price": "35.0",
-   "n_rivals": 3,
+   "n_rivals": 2,
    "bucket": "matched",
    "rivals": [
     {
@@ -1727,24 +1579,6 @@
      "rival_price_by_app": "zepto:28",
      "rival_min_price": "28.0",
      "rival_mrp": "30.0"
-    },
-    {
-     "rival_id": "CLY-RIV-001540",
-     "rival_name": "Cadbury Choc Chip Cookies",
-     "rival_brand": "cadbury chocobakes",
-     "rival_company": "Mondelez",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "choco_chip",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "83",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:35",
-     "rival_min_price": "35.0",
-     "rival_mrp": "35.0"
     }
    ],
    "n_cross_tier": 0,
@@ -1881,7 +1715,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:35",
    "min_price": "35.0",
-   "n_rivals": 3,
+   "n_rivals": 2,
    "bucket": "matched",
    "rivals": [
     {
@@ -1919,24 +1753,6 @@
      "rival_price_by_app": "zepto:28",
      "rival_min_price": "28.0",
      "rival_mrp": "30.0"
-    },
-    {
-     "rival_id": "CLY-RIV-001508",
-     "rival_name": "Cadbury Choco Chip Cookies",
-     "rival_brand": "cadbury",
-     "rival_company": "Mondelez",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "choco_chip",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "83",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:35",
-     "rival_min_price": "35.0",
-     "rival_mrp": ""
     }
    ],
    "n_cross_tier": 0,
@@ -3394,7 +3210,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:62",
    "min_price": "62.0",
-   "n_rivals": 3,
+   "n_rivals": 2,
    "bucket": "matched",
    "rivals": [
     {
@@ -3414,24 +3230,6 @@
      "rival_price_by_app": "blinkit:108",
      "rival_min_price": "108.0",
      "rival_mrp": "120.0"
-    },
-    {
-     "rival_id": "CLY-RIV-001151",
-     "rival_name": "Hide & Seek Milano Biscuit",
-     "rival_brand": "hide & seek milano",
-     "rival_company": "Parle Products",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "choco_chip",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "100",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:61",
-     "rival_min_price": "61.0",
-     "rival_mrp": "75.0"
     },
     {
      "rival_id": "CLY-RIV-001350",
@@ -3686,27 +3484,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:61",
    "min_price": "61.0",
-   "n_rivals": 2,
+   "n_rivals": 1,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-001088",
-     "rival_name": "Hide & Seek Milano Choco Chip Cookies",
-     "rival_brand": "hide & seek",
-     "rival_company": "Parle Products",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "choco_chip",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "120",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:62",
-     "rival_min_price": "62.0",
-     "rival_mrp": "120.0"
-    },
     {
      "rival_id": "CLY-RIV-001350",
      "rival_name": "Parle Hide & Seek Milano Cookies",
@@ -4910,28 +4690,9 @@
    "platforms": "zepto",
    "price_by_app": "zepto:38",
    "min_price": "38.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-001234",
-     "rival_name": "Lotte Pepero Biscuit Sticks",
-     "rival_brand": "lotte pepero",
-     "rival_company": "Lotte Corporation",
-     "same_company": true,
-     "rival_type": "other",
-     "rival_flavour": "chocolate",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "30",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:39",
-     "rival_min_price": "39.0",
-     "rival_mrp": "45.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "form-unconfirmed",
+   "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
   },
@@ -4950,28 +4711,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:39",
    "min_price": "39.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-001379",
-     "rival_name": "Lotte Pepero | Original | Biscuit Stick Snack",
-     "rival_brand": "lotte",
-     "rival_company": "Lotte Corporation",
-     "same_company": true,
-     "rival_type": "other",
-     "rival_flavour": "chocolate",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "30",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:38",
-     "rival_min_price": "38.0",
-     "rival_mrp": "45.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "form-unconfirmed",
+   "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
   },
@@ -6734,28 +6476,9 @@
    "platforms": "zepto",
    "price_by_app": "zepto:29",
    "min_price": "29.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-001191",
-     "rival_name": "Parle Milano Hide & Seek Milano Choco Chip Biscuit",
-     "rival_brand": "parle milano",
-     "rival_company": "Parle Products",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "choco_chip",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "60",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:30",
-     "rival_min_price": "30.0",
-     "rival_mrp": "35.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "cross-tier-only",
+   "rivals": [],
    "n_cross_tier": 1,
    "cross_tier": [
     {
@@ -7185,28 +6908,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:30",
    "min_price": "30.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-001375",
-     "rival_name": "Parle Hide & Seek Milano Choco Chip Cookies",
-     "rival_brand": "parle",
-     "rival_company": "Parle Products",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "choco_chip",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "60",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:29",
-     "rival_min_price": "29.0",
-     "rival_mrp": "35.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "cross-tier-only",
+   "rivals": [],
    "n_cross_tier": 1,
    "cross_tier": [
     {
@@ -8990,7 +8694,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:33",
    "min_price": "33.0",
-   "n_rivals": 2,
+   "n_rivals": 1,
    "bucket": "matched",
    "rivals": [
     {
@@ -9010,24 +8714,6 @@
      "rival_price_by_app": "zepto:23",
      "rival_min_price": "23.0",
      "rival_mrp": "25.0"
-    },
-    {
-     "rival_id": "CLY-RIV-001457",
-     "rival_name": "Sunfeast Mom's Magic Shines Butter Cookies",
-     "rival_brand": "sunfeast mom's magic",
-     "rival_company": "ITC",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "butter",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "128",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:34",
-     "rival_min_price": "34.0",
-     "rival_mrp": "35.0"
     }
    ],
    "n_cross_tier": 0,
@@ -9676,7 +9362,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:34",
    "min_price": "34.0",
-   "n_rivals": 2,
+   "n_rivals": 1,
    "bucket": "matched",
    "rivals": [
     {
@@ -9696,24 +9382,6 @@
      "rival_price_by_app": "zepto:23",
      "rival_min_price": "23.0",
      "rival_mrp": "25.0"
-    },
-    {
-     "rival_id": "CLY-RIV-001541",
-     "rival_name": "Shines Glazed Butter Cookies by Sunfeast Mom's Magic",
-     "rival_brand": "sunfeast",
-     "rival_company": "ITC",
-     "same_company": true,
-     "rival_type": "cookie",
-     "rival_flavour": "butter",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "128",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:33",
-     "rival_min_price": "33.0",
-     "rival_mrp": "35.0"
     }
    ],
    "n_cross_tier": 0,
@@ -12028,28 +11696,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:70",
    "min_price": "70.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-001469",
-     "rival_name": "Unibic Swaadesi Atta Biskut Bakery Cookies - No Maida, No Palm Oil",
-     "rival_brand": "unibic swaadesi",
-     "rival_company": "Unibic Foods India",
-     "same_company": true,
-     "rival_type": "digestive",
-     "rival_flavour": "digestive",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "200",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:105",
-     "rival_min_price": "105.0",
-     "rival_mrp": "200.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "uncontested",
+   "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
   },
@@ -12168,28 +11817,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:105",
    "min_price": "105.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-001446",
-     "rival_name": "Unibic Sugar-Free Digestive Cookies (200 g)",
-     "rival_brand": "unibic",
-     "rival_company": "Unibic Foods India",
-     "same_company": true,
-     "rival_type": "digestive",
-     "rival_flavour": "digestive",
-     "rival_sugar": "regular",
-     "rival_form": "box",
-     "rival_size_ml_g": "200",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:70",
-     "rival_min_price": "70.0",
-     "rival_mrp": "80.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "uncontested",
+   "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
   },

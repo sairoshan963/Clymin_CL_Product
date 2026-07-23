@@ -695,7 +695,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:681",
    "min_price": "681.0",
-   "n_rivals": 9,
+   "n_rivals": 8,
    "bucket": "matched",
    "rivals": [
     {
@@ -787,24 +787,6 @@
      "rival_price_by_app": "zepto:670",
      "rival_min_price": "670.0",
      "rival_mrp": "695.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000381",
-     "rival_name": "Aashirvaad Svasti Pure Cow Ghee (Hasuvina Tuppa)",
-     "rival_brand": "aashirvaad svasti",
-     "rival_company": "ITC",
-     "same_company": true,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:677",
-     "rival_min_price": "677.0",
-     "rival_mrp": "830.0"
     },
     {
      "rival_id": "CLY-RIV-000369",
@@ -1189,7 +1171,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:677",
    "min_price": "677.0",
-   "n_rivals": 9,
+   "n_rivals": 8,
    "bucket": "matched",
    "rivals": [
     {
@@ -1281,24 +1263,6 @@
      "rival_price_by_app": "zepto:670",
      "rival_min_price": "670.0",
      "rival_mrp": "695.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000519",
-     "rival_name": "Aashirvaad Pure Cow Ghee | Pouch | Rich Aroma",
-     "rival_brand": "aashirvaad",
-     "rival_company": "ITC",
-     "same_company": true,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:681",
-     "rival_min_price": "681.0",
-     "rival_mrp": "830.0"
     },
     {
      "rival_id": "CLY-RIV-000369",
@@ -2426,7 +2390,7 @@
    "platforms": "instamart",
    "price_by_app": "instamart:339",
    "min_price": "339.0",
-   "n_rivals": 9,
+   "n_rivals": 8,
    "bucket": "matched",
    "rivals": [
     {
@@ -2554,24 +2518,6 @@
      "rival_price_by_app": "blinkit:191",
      "rival_min_price": "191.0",
      "rival_mrp": "210.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000355",
-     "rival_name": "Akshayakalpa Organic Cow Ghee",
-     "rival_brand": "akshayakalpa organic",
-     "rival_company": "Akshayakalpa Farms & Foods",
-     "same_company": true,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "195",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:362",
-     "rival_min_price": "362.0",
-     "rival_mrp": ""
     },
     {
      "rival_id": "CLY-RIV-000460",
@@ -2704,7 +2650,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:362",
    "min_price": "362.0",
-   "n_rivals": 9,
+   "n_rivals": 8,
    "bucket": "matched",
    "rivals": [
     {
@@ -2832,24 +2778,6 @@
      "rival_price_by_app": "blinkit:191",
      "rival_min_price": "191.0",
      "rival_mrp": "210.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000554",
-     "rival_name": "Akshayakalpa Organic Cow Ghee",
-     "rival_brand": "akshayakalpa",
-     "rival_company": "Akshayakalpa Farms & Foods",
-     "same_company": true,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "195",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:339",
-     "rival_min_price": "339.0",
-     "rival_mrp": "362.0"
     },
     {
      "rival_id": "CLY-RIV-000460",
@@ -25924,7 +25852,7 @@
    "platforms": "blinkit|instamart",
    "price_by_app": "blinkit:327|instamart:349",
    "min_price": "327.0",
-   "n_rivals": 5,
+   "n_rivals": 4,
    "bucket": "matched",
    "rivals": [
     {
@@ -25980,24 +25908,6 @@
      "rival_price_by_app": "blinkit:360",
      "rival_min_price": "360.0",
      "rival_mrp": "400.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000386",
-     "rival_name": "Nandini Goodlife Pure Cow Ghee",
-     "rival_brand": "nandini goodlife",
-     "rival_company": "Karnataka Milk Federation (KMF)",
-     "same_company": true,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "500",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:362",
-     "rival_min_price": "362.0",
-     "rival_mrp": "380.0"
     },
     {
      "rival_id": "CLY-RIV-000354",
@@ -26711,7 +26621,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:362",
    "min_price": "362.0",
-   "n_rivals": 5,
+   "n_rivals": 4,
    "bucket": "matched",
    "rivals": [
     {
@@ -26731,24 +26641,6 @@
      "rival_price_by_app": "blinkit:326",
      "rival_min_price": "326.0",
      "rival_mrp": "383.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000348",
-     "rival_name": "Nandini Pure Cow Ghee (Pouch) (Hasuvina Tuppa)",
-     "rival_brand": "nandini",
-     "rival_company": "Karnataka Milk Federation (KMF)",
-     "same_company": true,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "500",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit|instamart",
-     "rival_price_by_app": "blinkit:327|instamart:349",
-     "rival_min_price": "327.0",
-     "rival_mrp": "350.0"
     },
     {
      "rival_id": "CLY-RIV-000507",
@@ -26823,7 +26715,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:799",
    "min_price": "799.0",
-   "n_rivals": 25,
+   "n_rivals": 24,
    "bucket": "matched",
    "rivals": [
     {
@@ -27205,24 +27097,6 @@
      "rival_mrp": "1225.0"
     },
     {
-     "rival_id": "CLY-RIV-000442",
-     "rival_name": "Native Again Heritage Sacred Cow A2 Ghee",
-     "rival_brand": "native again heritage",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "a2_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "450",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:899",
-     "rival_min_price": "899.0",
-     "rival_mrp": "1150.0"
-    },
-    {
      "rival_id": "CLY-RIV-000443",
      "rival_name": "Palan Poshan Cow A2 Gir Ghee",
      "rival_brand": "palan poshan",
@@ -27295,7 +27169,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:899",
    "min_price": "899.0",
-   "n_rivals": 25,
+   "n_rivals": 24,
    "bucket": "matched",
    "rivals": [
     {
@@ -27531,24 +27405,6 @@
      "rival_price_by_app": "blinkit:799",
      "rival_min_price": "799.0",
      "rival_mrp": "1500.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000547",
-     "rival_name": "Native Desi Gir Bilona Cow A2 Ghee",
-     "rival_brand": "native",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "a2_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "500",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:799",
-     "rival_min_price": "799.0",
-     "rival_mrp": "1175.0"
     },
     {
      "rival_id": "CLY-RIV-000410",
@@ -31736,7 +31592,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:1966",
    "min_price": "1966.0",
-   "n_rivals": 10,
+   "n_rivals": 9,
    "bucket": "matched",
    "rivals": [
     {
@@ -31792,24 +31648,6 @@
      "rival_price_by_app": "zepto:1692",
      "rival_min_price": "1692.0",
      "rival_mrp": "2509.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000520",
-     "rival_name": "Pride Of Cows Pure Cow Ghee | Single Origin Jar",
-     "rival_brand": "pride of cows ghee",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:1896",
-     "rival_min_price": "1896.0",
-     "rival_mrp": "2500.0"
     },
     {
      "rival_id": "CLY-RIV-000404",
@@ -32254,7 +32092,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:1896",
    "min_price": "1896.0",
-   "n_rivals": 10,
+   "n_rivals": 9,
    "bucket": "matched",
    "rivals": [
     {
@@ -32310,24 +32148,6 @@
      "rival_price_by_app": "zepto:1692",
      "rival_min_price": "1692.0",
      "rival_mrp": "2509.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000425",
-     "rival_name": "Pride of Cows Pure Cow Ghee - Single Origin (1 ltr) (Tuppa)",
-     "rival_brand": "pride of cows",
-     "rival_company": "",
-     "same_company": false,
-     "rival_type": "cow_ghee",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "jar",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1966",
-     "rival_min_price": "1966.0",
-     "rival_mrp": "2500.0"
     },
     {
      "rival_id": "CLY-RIV-000404",

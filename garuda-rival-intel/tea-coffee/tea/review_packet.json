@@ -1,6 +1,6 @@
 {
  "subcategory": "tea",
- "n_products": 186,
+ "n_products": 174,
  "decisions": {
   "form_matters": true,
   "trust_clip_form": true,
@@ -13,28 +13,6 @@
   "tin"
  ],
  "sample_rival_pairs": [
-  {
-   "product": "Chaayos Desi Tea",
-   "p_form": "pouch",
-   "p_size": "500",
-   "p_price": "308.0",
-   "rival": "Tata Tea Kanan Devan Classic Pure & Natural",
-   "r_form": "pouch",
-   "r_price": "161.0",
-   "type": "black_tea",
-   "flavour": "plain"
-  },
-  {
-   "product": "Tata Tea Gold Care - Pack Of 2",
-   "p_form": "pouch",
-   "p_size": "250",
-   "p_price": "311.0",
-   "rival": "Brooke Bond Taaza Tea 250 g - Pack of 2",
-   "r_form": "pouch",
-   "r_price": "139.0",
-   "type": "black_tea",
-   "flavour": "plain"
-  },
   {
    "product": "Tata Tea Premium Tea - Pack of 2",
    "p_form": "pouch",
@@ -51,20 +29,9 @@
    "p_form": "pouch",
    "p_size": "500",
    "p_price": "273.0",
-   "rival": "Tata Tea Kanan Devan Classic Pure & Natural",
+   "rival": "Tata Tea Kanan Devan Classic Tea",
    "r_form": "pouch",
-   "r_price": "161.0",
-   "type": "black_tea",
-   "flavour": "plain"
-  },
-  {
-   "product": "Tata Tea Chakra Gold Premium Leaf Tea",
-   "p_form": "pouch",
-   "p_size": "250",
-   "p_price": "165.0",
-   "rival": "Tata Tea Premium Tea",
-   "r_form": "pouch",
-   "r_price": "135.0",
+   "r_price": "162.0",
    "type": "black_tea",
    "flavour": "plain"
   },
@@ -102,37 +69,15 @@
    "flavour": "plain"
   },
   {
-   "product": "Tata Tea Gold Care Rich In Taste Goodness Of Elaichi Ginger Tulsi Brahmi & Mulethi",
-   "p_form": "box",
-   "p_size": "250",
-   "p_price": "152.0",
-   "rival": "Tata Tea Gold Care Cardamom and Ginger Tea",
-   "r_form": "box",
-   "r_price": "157.0",
-   "type": "black_tea",
-   "flavour": "cardamom"
-  },
-  {
    "product": "Society Tea Masala Tea",
    "p_form": "pouch",
    "p_size": "250",
    "p_price": "179.0",
-   "rival": "Chaayos Masala Tea - Premium Chai Patti with 100% Natural Spices | Masala Chai Patti",
+   "rival": "Chaayos Adrak Elaichi Tea",
    "r_form": "pouch",
-   "r_price": "161.0",
+   "r_price": "172.0",
    "type": "masala_tea",
    "flavour": "masala"
-  },
-  {
-   "product": "Marvel Premium Tea",
-   "p_form": "tin",
-   "p_size": "1000",
-   "p_price": "322.0",
-   "rival": "Tata Tea Gold",
-   "r_form": "tin",
-   "r_price": "455.0",
-   "type": "black_tea",
-   "flavour": "plain"
   },
   {
    "product": "Tata Tea Agni Strong Leaf 10% Extra Strong Black Tea",
@@ -144,29 +89,78 @@
    "r_price": "240.0",
    "type": "black_tea",
    "flavour": "plain"
+  },
+  {
+   "product": "Brooke Bond Red Label Natural Care Tea",
+   "p_form": "box",
+   "p_size": "500",
+   "p_price": "277.0",
+   "rival": "Brooke Bond Red Label Tea - 500 g",
+   "r_form": "box",
+   "r_price": "275.0",
+   "type": "black_tea",
+   "flavour": "plain"
+  },
+  {
+   "product": "Brooke Bond Red Label Tea - Pack of 2",
+   "p_form": "box",
+   "p_size": "100",
+   "p_price": "89.0",
+   "rival": "Tata Tea Gold Tea",
+   "r_form": "box",
+   "r_price": "100.0",
+   "type": "black_tea",
+   "flavour": "plain"
+  },
+  {
+   "product": "Brooke Bond Red Label Tea",
+   "p_form": "box",
+   "p_size": "500",
+   "p_price": "249.0",
+   "rival": "Brooke Bond Red Label Tea - 500 g",
+   "r_form": "box",
+   "r_price": "275.0",
+   "type": "black_tea",
+   "flavour": "plain"
+  },
+  {
+   "product": "Tata Tea Gold Premium Assam Tea Rich Taste & Irresistible Aroma",
+   "p_form": "box",
+   "p_size": "100",
+   "p_price": "50.0",
+   "rival": "Bagicha By Jay Shree Tea Roasted Aromatic Darjeeling Black Tea",
+   "r_form": "box",
+   "r_price": "110.0",
+   "type": "black_tea",
+   "flavour": "plain"
+  },
+  {
+   "product": "Twinings Assam Second Flush Ctc Tea | Authentic Assam Tea| Premium Black Tea | Strong Flavour",
+   "p_form": "box",
+   "p_size": "250",
+   "p_price": "302.0",
+   "rival": "Brooke Bond Red Label Tea",
+   "r_form": "box",
+   "r_price": "131.0",
+   "type": "black_tea",
+   "flavour": "plain"
   }
  ],
  "sample_uncontested": [
   "Wagh Bakri Sipz Instant Tea Premix Elaichi + Ginger + Masala - Pack of 2",
-  "Twinings The Silk Route Collection Tea Gift Set",
+  "Tata Tea Gold Care Rich In Taste Goodness Of Elaichi Ginger Tulsi Brahmi & Mulethi",
   "Chai Point Cardamom Instant Tea Premix",
   "Sleepy Owl Classic Matcha Premix",
   "Heapwell Superfoods Japanese Matcha",
-  "Lipton Lemongrass Ginger I 25 Tea Bags I Tasty Green Tea I Reduce Bally Fat",
+  "Brooke Bond 3 Roses Tea - Pack of 2",
   "Wagh Bakri Spiced Tea - Pack of 2",
   "Tata Tea Agni Elaichi Tea - Pack of 2"
  ],
  "sample_cross_tier": [
   {
    "product": "AVT Premium Garden Fresh CTC Dust Tea",
-   "rival": "Twinings Assam Second Flush Ctc Tea | Authentic Assam Tea| Premium Black Tea | Strong Flavour",
-   "ratio": 3.51,
-   "tier": "pricier"
-  },
-  {
-   "product": "AVT Premium Garden Fresh CTC Dust Tea - Pack of 2",
-   "rival": "Lipton Darjeeling Tea - Pack of 2",
-   "ratio": 6.02,
+   "rival": "Twinings Assam CTC Black Tea",
+   "ratio": 3.48,
    "tier": "pricier"
   },
   {
@@ -174,12 +168,6 @@
    "rival": "Twinings Origins Classic Assam Tea Bags",
    "ratio": 3.07,
    "tier": "pricier"
-  },
-  {
-   "product": "Brooke Bond 3 Roses Tea",
-   "rival": "Brooke Bond Taaza Tea 250 g",
-   "ratio": 3.21,
-   "tier": "cheaper"
   },
   {
    "product": "Brooke Bond Red Label Tea",
@@ -195,7 +183,7 @@
   },
   {
    "product": "Brooke Bond Red Label Tea",
-   "rival": "Lipton Darjeeling Long Leaf Loose Tea",
+   "rival": "Lipton Darjeeling Tea",
    "ratio": 3.71,
    "tier": "pricier"
   },
@@ -204,6 +192,18 @@
    "rival": "Lipton Darjeeling Tea - Pack of 2",
    "ratio": 3.71,
    "tier": "pricier"
+  },
+  {
+   "product": "Brooke Bond Taaza Tea 250 g",
+   "rival": "DHT Darjeeling Black Tea",
+   "ratio": 3.0,
+   "tier": "pricier"
+  },
+  {
+   "product": "DHT Darjeeling Black Tea",
+   "rival": "Brooke Bond Taaza Tea 250 g",
+   "ratio": 3.0,
+   "tier": "cheaper"
   }
  ]
 }

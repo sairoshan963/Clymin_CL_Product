@@ -12,9 +12,9 @@ Independent correctness audit (stage 6) — read this BEFORE reviewing. 0 high �
     → _our attribute grouping diverges from the engine's; POC-grade — production should inherit the engine's verified grouping_
 - ℹ️ **per-shelf decisions (for your eyes)** — form_matters=True · trust_clip_form=True · size_band=±20% · price_tier<=2.30x (size rungs [100, 200, 250, 500, 730, 750, 800, 810, 820, 825, 840, 850, 870, 900, 910, 930, 1000, 1740, 2000, 2730, 3000, 4125, 4250, 4350, 4550, 5000])
 - ✅ **form gate (no bottle/pouch/tin mixing)** — form_matters=TRUE · 0 matched pairs with mismatched/blank form (must be 0) · forms present: ['bottle', 'can', 'jar', 'pouch', 'tin']
-- ✅ **no silent drops (every product bucketed)** — 368 products = matched 291 + uncontested 52 + held 23 | cross-tier pairs kept VISIBLE: 92
+- ✅ **no silent drops (every product bucketed)** — 368 products = matched 290 + uncontested 53 + held 23 | cross-tier pairs kept VISIBLE: 92
 - ✅ **no self / same-brand rival** — 0 pairs (must be 0)
-- ✅ **'only you' (uncontested) is a claim — review the count** — 52 products claimed uncontested (14% of shelf)
+- ✅ **'only you' (uncontested) is a claim — review the count** — 53 products claimed uncontested (14% of shelf)
 - ✅ **no false 'only you' (uncontested reconciled vs cross-tier)** — 0 products claimed uncontested yet appear as someone's cross-tier peer (must be 0)
 - ✅ **label confidence (type/flavour are AI labels)** — confidence: {'high': 463, 'medium': 17, 'low': 2} · 19 low/medium
     → _AI labels are not web-verified; the AI pass should spot-check a sample_

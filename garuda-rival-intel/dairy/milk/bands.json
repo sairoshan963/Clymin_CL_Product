@@ -20,10 +20,10 @@
    100,
    208
   ],
-  "n_candidate_pairs": 105,
-  "price_ratio_p50": 1.208,
-  "price_ratio_p95": 2.069,
-  "price_ratio_p98": 8.226,
+  "n_candidate_pairs": 99,
+  "price_ratio_p50": 1.156,
+  "price_ratio_p95": 1.986,
+  "price_ratio_p98": 8.793,
   "price_ratio_max": 9.444,
   "price_border_drops": 0
  },

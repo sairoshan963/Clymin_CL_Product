@@ -1,6 +1,6 @@
 {
  "subcategory": "chips-wafers",
- "n_products": 464,
+ "n_products": 458,
  "decisions": {
   "form_matters": true,
   "trust_clip_form": true,
@@ -25,6 +25,17 @@
    "flavour": "chilli"
   },
   {
+   "product": "4700BC Himalayan Salt Pretzels - Pack of 3",
+   "p_form": "pouch",
+   "p_size": "50",
+   "p_price": "155.0",
+   "rival": "BRB Classic Salted Rice Popped Chips - Pack of 3",
+   "r_form": "pouch",
+   "r_price": "102.0",
+   "type": "other",
+   "flavour": "salted"
+  },
+  {
    "product": "DOKi Sea Salt Chicken Chips",
    "p_form": "pouch",
    "p_size": "30",
@@ -33,17 +44,6 @@
    "r_form": "pouch",
    "r_price": "150.0",
    "type": "other",
-   "flavour": "salted"
-  },
-  {
-   "product": "Bingo Original Style Salt Potato Chips",
-   "p_form": "pouch",
-   "p_size": "43",
-   "p_price": "19.0",
-   "rival": "Bingo! Yumitos Original Style | Salted | Crunchy & Classic",
-   "r_form": "pouch",
-   "r_price": "18.0",
-   "type": "potato_chips",
    "flavour": "salted"
   },
   {
@@ -147,8 +147,8 @@
   }
  ],
  "sample_uncontested": [
-  "4700BC Himalayan Salt Pretzels - Pack of 3",
   "Bingo Popped Salt n Pepper Potato Chips - Pack of 2",
+  "Bingo Original Style Salt Potato Chips",
   "BRB Pudina Punch Rice Popped Chips",
   "4700BC Tangy Guacamole Nachos",
   "Chheda's Golden Rock Salt Potato Wafers",

@@ -128,22 +128,22 @@
    "p_form": "pouch",
    "p_size": "435",
    "p_price": "133.0",
-   "rival": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+   "rival": "Wai Wai Masala Delight Instant Noodles",
    "r_form": "pouch",
-   "r_price": "77.0",
+   "r_price": "80.0",
    "type": "instant_noodles",
    "flavour": "masala"
   },
   {
-   "product": "Maggi Chicken Instant Noodles",
+   "product": "Yippee Magic Masala Instant Noodles with Added Veggies",
    "p_form": "pouch",
-   "p_size": "304",
-   "p_price": "80.0",
-   "rival": "Maggi Chicken Instant Noodles",
+   "p_size": "290",
+   "p_price": "56.0",
+   "rival": "Maggi Veg Atta Noodles Made with Only Atta flour",
    "r_form": "pouch",
-   "r_price": "80.0",
+   "r_price": "101.0",
    "type": "instant_noodles",
-   "flavour": "chicken"
+   "flavour": "masala"
   }
  ],
  "sample_uncontested": [
@@ -153,8 +153,8 @@
   "Slurrp Farm Instant Millet Noodles",
   "Yopokki Hot & Spicy Topokki Rice Cake",
   "Nongshim Kimchi Shin Noodles",
-  "Wok Tok by Veeba Masala Cup Noodles (No Maida & Palm Oil)",
-  "Yippee Magic Masala Instant Noodles"
+  "Maggi Chicken Instant Noodles",
+  "Wok Tok by Veeba Masala Cup Noodles (No Maida & Palm Oil)"
  ],
  "sample_cross_tier": [
   {

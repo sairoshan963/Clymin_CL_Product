@@ -58,7 +58,7 @@
    "platforms": "instamart",
    "price_by_app": "instamart:209",
    "min_price": "209.0",
-   "n_rivals": 13,
+   "n_rivals": 12,
    "bucket": "matched",
    "rivals": [
     {
@@ -276,24 +276,6 @@
      "rival_price_by_app": "blinkit:404",
      "rival_min_price": "404.0",
      "rival_mrp": "425.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000728",
-     "rival_name": "24 Mantra Organic Cold Pressed Groundnut Oil",
-     "rival_brand": "24 mantra organic",
-     "rival_company": "Sresta Natural Bioproducts",
-     "same_company": true,
-     "rival_type": "groundnut_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:429",
-     "rival_min_price": "429.0",
-     "rival_mrp": "550.0"
     }
    ],
    "n_cross_tier": 0,
@@ -938,7 +920,7 @@
    "platforms": "instamart|zepto",
    "price_by_app": "instamart:330|zepto:334",
    "min_price": "330.0",
-   "n_rivals": 14,
+   "n_rivals": 13,
    "bucket": "matched",
    "rivals": [
     {
@@ -1122,24 +1104,6 @@
      "rival_mrp": "450.0"
     },
     {
-     "rival_id": "CLY-RIV-000972",
-     "rival_name": "24 Mantra Organic Sunflower Oil, Cold Pressed",
-     "rival_brand": "24 mantra organic",
-     "rival_company": "Sresta Natural Bioproducts",
-     "same_company": true,
-     "rival_type": "sunflower_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:415",
-     "rival_min_price": "415.0",
-     "rival_mrp": "550.0"
-    },
-    {
      "rival_id": "CLY-RIV-000681",
      "rival_name": "Organic India Cold Pressed Sunflower Oil",
      "rival_brand": "organic india",
@@ -1212,7 +1176,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:429",
    "min_price": "429.0",
-   "n_rivals": 13,
+   "n_rivals": 12,
    "bucket": "matched",
    "rivals": [
     {
@@ -1232,24 +1196,6 @@
      "rival_price_by_app": "instamart:193",
      "rival_min_price": "193.0",
      "rival_mrp": "560.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000828",
-     "rival_name": "24 Mantra Groundnut Oil",
-     "rival_brand": "24 mantra",
-     "rival_company": "Sresta Natural Bioproducts",
-     "same_company": true,
-     "rival_type": "groundnut_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:209",
-     "rival_min_price": "209.0",
-     "rival_mrp": "550.0"
     },
     {
      "rival_id": "CLY-RIV-000838",
@@ -1468,7 +1414,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:415",
    "min_price": "415.0",
-   "n_rivals": 12,
+   "n_rivals": 11,
    "bucket": "matched",
    "rivals": [
     {
@@ -1559,24 +1505,6 @@
      "rival_platforms": "instamart",
      "rival_price_by_app": "instamart:324",
      "rival_min_price": "324.0",
-     "rival_mrp": "550.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000830",
-     "rival_name": "24 Mantra Organic Expeller Pressed Sunflower Oil",
-     "rival_brand": "24 mantra",
-     "rival_company": "Sresta Natural Bioproducts",
-     "same_company": true,
-     "rival_type": "sunflower_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart|zepto",
-     "rival_price_by_app": "instamart:330|zepto:334",
-     "rival_min_price": "330.0",
      "rival_mrp": "550.0"
     },
     {
@@ -9494,7 +9422,7 @@
    "platforms": "blinkit|instamart",
    "price_by_app": "blinkit:537|instamart:544",
    "min_price": "537.0",
-   "n_rivals": 2,
+   "n_rivals": 1,
    "bucket": "matched",
    "rivals": [
     {
@@ -9514,24 +9442,6 @@
      "rival_price_by_app": "blinkit:499|zepto:529",
      "rival_min_price": "499.0",
      "rival_mrp": "1300.0"
-    },
-    {
-     "rival_id": "CLY-RIV-001036",
-     "rival_name": "Del Monte Extra Virgin Olive Oil | Cold Pressed | Zero Cholesterol & Trans-Fat | 75% Mufa",
-     "rival_brand": "del monte premium oils",
-     "rival_company": "Del Monte Foods / FieldFresh Foods",
-     "same_company": true,
-     "rival_type": "olive_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "zero",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "500",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:559",
-     "rival_min_price": "559.0",
-     "rival_mrp": "1499.0"
     }
    ],
    "n_cross_tier": 0,
@@ -9776,7 +9686,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:559",
    "min_price": "559.0",
-   "n_rivals": 2,
+   "n_rivals": 1,
    "bucket": "matched",
    "rivals": [
     {
@@ -9796,24 +9706,6 @@
      "rival_price_by_app": "blinkit:499|zepto:529",
      "rival_min_price": "499.0",
      "rival_mrp": "1300.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000868",
-     "rival_name": "Del Monte Extra Light Olive Oil (Olive Enne)",
-     "rival_brand": "del monte",
-     "rival_company": "Del Monte Foods / FieldFresh Foods",
-     "same_company": true,
-     "rival_type": "olive_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "light",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "500",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit|instamart",
-     "rival_price_by_app": "blinkit:537|instamart:544",
-     "rival_min_price": "537.0",
-     "rival_mrp": "1250.0"
     }
    ],
    "n_cross_tier": 0,
@@ -11915,27 +11807,9 @@
    "platforms": "instamart",
    "price_by_app": "instamart:179",
    "min_price": "179.0",
-   "n_rivals": 2,
+   "n_rivals": 1,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000734",
-     "rival_name": "Emami Healthy & Tasty Kachi Ghani Mustard Oil (Sasive Enne)",
-     "rival_brand": "emami healthy & tasty",
-     "rival_company": "Emami",
-     "same_company": true,
-     "rival_type": "mustard_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "825",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:184",
-     "rival_min_price": "184.0",
-     "rival_mrp": "215.0"
-    },
     {
      "rival_id": "CLY-RIV-000568",
      "rival_name": "Fortune Premium Kachi Ghani Pure Mustard Oil (910 g) (Sasive Enne)",
@@ -11973,28 +11847,9 @@
    "platforms": "instamart",
    "price_by_app": "instamart:178",
    "min_price": "178.0",
-   "n_rivals": 1,
-   "bucket": "matched",
-   "rivals": [
-    {
-     "rival_id": "CLY-RIV-000609",
-     "rival_name": "Emami Healthy & Tasty Super Strong Kachchi Ghani Mustard Oil (Sasive Enne)",
-     "rival_brand": "emami healthy & tasty",
-     "rival_company": "Emami",
-     "same_company": true,
-     "rival_type": "mustard_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "900",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:207",
-     "rival_min_price": "207.0",
-     "rival_mrp": "225.0"
-    }
-   ],
+   "n_rivals": 0,
+   "bucket": "uncontested",
+   "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
   },
@@ -12247,27 +12102,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:184",
    "min_price": "184.0",
-   "n_rivals": 2,
+   "n_rivals": 1,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000851",
-     "rival_name": "Emami Healthy & Tasty Kachchi Ghani Mustard Oil Regular",
-     "rival_brand": "emami",
-     "rival_company": "Emami",
-     "same_company": true,
-     "rival_type": "mustard_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "825",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:179",
-     "rival_min_price": "179.0",
-     "rival_mrp": "215.0"
-    },
     {
      "rival_id": "CLY-RIV-000568",
      "rival_name": "Fortune Premium Kachi Ghani Pure Mustard Oil (910 g) (Sasive Enne)",
@@ -12305,27 +12142,9 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:207",
    "min_price": "207.0",
-   "n_rivals": 5,
+   "n_rivals": 4,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000854",
-     "rival_name": "Emami Healthy & Tasty Kachchi Ghani Mustard Oil Strong",
-     "rival_brand": "emami",
-     "rival_company": "Emami",
-     "same_company": true,
-     "rival_type": "mustard_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "825",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:178",
-     "rival_min_price": "178.0",
-     "rival_mrp": "210.0"
-    },
     {
      "rival_id": "CLY-RIV-000756",
      "rival_name": "Pansari Kacchi Ghani Mustard Oil (Sasive Enne)",
@@ -13954,27 +13773,9 @@
    "platforms": "instamart",
    "price_by_app": "instamart:182",
    "min_price": "182.0",
-   "n_rivals": 10,
+   "n_rivals": 8,
    "bucket": "matched",
    "rivals": [
-    {
-     "rival_id": "CLY-RIV-000636",
-     "rival_name": "Fortune Xpert Active Rice Bran & Soyabean Blended Cooking Oil",
-     "rival_brand": "fortune xpert",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "blended_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "850",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:165",
-     "rival_min_price": "165.0",
-     "rival_mrp": "200.0"
-    },
     {
      "rival_id": "CLY-RIV-000707",
      "rival_name": "Natural 9 Refined Sunflower & Rice Bran Blended Cooking Oil",
@@ -14028,24 +13829,6 @@
      "rival_price_by_app": "instamart:166",
      "rival_min_price": "166.0",
      "rival_mrp": "208.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000624",
-     "rival_name": "Fortune Xpert Pro Sugar Conscious Blended Cooking Oil (Aduge Enne)",
-     "rival_brand": "fortune xpert",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "blended_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:179",
-     "rival_min_price": "179.0",
-     "rival_mrp": "220.0"
     },
     {
      "rival_id": "CLY-RIV-000614",
@@ -14156,7 +13939,7 @@
    "platforms": "instamart",
    "price_by_app": "instamart:888",
    "min_price": "888.0",
-   "n_rivals": 5,
+   "n_rivals": 4,
    "bucket": "matched",
    "rivals": [
     {
@@ -14230,24 +14013,6 @@
      "rival_price_by_app": "blinkit:892|instamart:876",
      "rival_min_price": "876.0",
      "rival_mrp": "950.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000994",
-     "rival_name": "Fortune Xpert Pro Sugar Conscious Blended Cooking Oil (Aduge Enne)",
-     "rival_brand": "fortune xpert",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "blended_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "can",
-     "rival_size_ml_g": "5000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:938",
-     "rival_min_price": "938.0",
-     "rival_mrp": "1100.0"
     }
    ],
    "n_cross_tier": 0,
@@ -14456,7 +14221,7 @@
    "platforms": "instamart",
    "price_by_app": "instamart:179",
    "min_price": "179.0",
-   "n_rivals": 13,
+   "n_rivals": 11,
    "bucket": "matched",
    "rivals": [
     {
@@ -14476,24 +14241,6 @@
      "rival_price_by_app": "blinkit:149",
      "rival_min_price": "149.0",
      "rival_mrp": ""
-    },
-    {
-     "rival_id": "CLY-RIV-000636",
-     "rival_name": "Fortune Xpert Active Rice Bran & Soyabean Blended Cooking Oil",
-     "rival_brand": "fortune xpert",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "blended_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "850",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:165",
-     "rival_min_price": "165.0",
-     "rival_mrp": "200.0"
     },
     {
      "rival_id": "CLY-RIV-000790",
@@ -14584,24 +14331,6 @@
      "rival_price_by_app": "instamart:166",
      "rival_min_price": "166.0",
      "rival_mrp": "208.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000624",
-     "rival_name": "Fortune Xpert Pro Sugar Conscious Blended Cooking Oil (Aduge Enne)",
-     "rival_brand": "fortune xpert",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "blended_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:179",
-     "rival_min_price": "179.0",
-     "rival_mrp": "220.0"
     },
     {
      "rival_id": "CLY-RIV-000614",
@@ -14896,7 +14625,7 @@
    "platforms": "instamart|zepto",
    "price_by_app": "instamart:192|zepto:198",
    "min_price": "192.0",
-   "n_rivals": 24,
+   "n_rivals": 23,
    "bucket": "matched",
    "rivals": [
     {
@@ -15150,24 +14879,6 @@
      "rival_price_by_app": "instamart:289|zepto:252",
      "rival_min_price": "252.0",
      "rival_mrp": "350.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000944",
-     "rival_name": "Fortune Pehli Dhar Kachi Ghani Cold Pressed Mustard Oil (Sasive Enne)",
-     "rival_brand": "fortune pehli dhar",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "mustard_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:266",
-     "rival_min_price": "266.0",
-     "rival_mrp": "299.0"
     },
     {
      "rival_id": "CLY-RIV-000943",
@@ -15696,7 +15407,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:199",
    "min_price": "199.0",
-   "n_rivals": 26,
+   "n_rivals": 25,
    "bucket": "matched",
    "rivals": [
     {
@@ -15986,24 +15697,6 @@
      "rival_price_by_app": "instamart:289|zepto:252",
      "rival_min_price": "252.0",
      "rival_mrp": "350.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000944",
-     "rival_name": "Fortune Pehli Dhar Kachi Ghani Cold Pressed Mustard Oil (Sasive Enne)",
-     "rival_brand": "fortune pehli dhar",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "mustard_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:266",
-     "rival_min_price": "266.0",
-     "rival_mrp": "299.0"
     },
     {
      "rival_id": "CLY-RIV-000943",
@@ -17866,7 +17559,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:266",
    "min_price": "266.0",
-   "n_rivals": 25,
+   "n_rivals": 23,
    "bucket": "matched",
    "rivals": [
     {
@@ -17996,24 +17689,6 @@
      "rival_mrp": "225.0"
     },
     {
-     "rival_id": "CLY-RIV-000812",
-     "rival_name": "Fortune Premio Cold Pressed Mustard Oil  pet",
-     "rival_brand": "fortune",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "mustard_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart|zepto",
-     "rival_price_by_app": "instamart:192|zepto:198",
-     "rival_min_price": "192.0",
-     "rival_mrp": "425.0"
-    },
-    {
      "rival_id": "CLY-RIV-000861",
      "rival_name": "Pansari Kacchi Ghani Mustard Oil (Sarso Ka Tel)",
      "rival_brand": "pansari",
@@ -18048,24 +17723,6 @@
      "rival_price_by_app": "blinkit:198|instamart:209",
      "rival_min_price": "198.0",
      "rival_mrp": "215.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000568",
-     "rival_name": "Fortune Premium Kachi Ghani Pure Mustard Oil (910 g) (Sasive Enne)",
-     "rival_brand": "fortune",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "mustard_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "910",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:199",
-     "rival_min_price": "199.0",
-     "rival_mrp": "245.0"
     },
     {
      "rival_id": "CLY-RIV-000585",
@@ -18338,7 +17995,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:179",
    "min_price": "179.0",
-   "n_rivals": 10,
+   "n_rivals": 8,
    "bucket": "matched",
    "rivals": [
     {
@@ -18394,42 +18051,6 @@
      "rival_price_by_app": "instamart:166",
      "rival_min_price": "166.0",
      "rival_mrp": "208.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000786",
-     "rival_name": "Fortune Xpert Pro Immunity Oil",
-     "rival_brand": "fortune",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "blended_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "850",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:179",
-     "rival_min_price": "179.0",
-     "rival_mrp": "200.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000804",
-     "rival_name": "Fortune Xpert Pro Sugar Conscious Edible Oil",
-     "rival_brand": "fortune",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "blended_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:182",
-     "rival_min_price": "182.0",
-     "rival_mrp": "220.0"
     },
     {
      "rival_id": "CLY-RIV-000614",
@@ -18580,7 +18201,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:938",
    "min_price": "938.0",
-   "n_rivals": 4,
+   "n_rivals": 3,
    "bucket": "matched",
    "rivals": [
     {
@@ -18636,24 +18257,6 @@
      "rival_price_by_app": "blinkit:852",
      "rival_min_price": "852.0",
      "rival_mrp": "1040.0"
-    },
-    {
-     "rival_id": "CLY-RIV-001007",
-     "rival_name": "Fortune Xpert Pro Immunity Oil Blend of Rice Bran & Sunflower Oil",
-     "rival_brand": "fortune",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "blended_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "can",
-     "rival_size_ml_g": "4250",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:888",
-     "rival_min_price": "888.0",
-     "rival_mrp": "950.0"
     }
    ],
    "n_cross_tier": 0,
@@ -18674,7 +18277,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:165",
    "min_price": "165.0",
-   "n_rivals": 13,
+   "n_rivals": 11,
    "bucket": "matched",
    "rivals": [
     {
@@ -18784,42 +18387,6 @@
      "rival_price_by_app": "instamart:166",
      "rival_min_price": "166.0",
      "rival_mrp": "208.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000786",
-     "rival_name": "Fortune Xpert Pro Immunity Oil",
-     "rival_brand": "fortune",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "blended_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "850",
-     "rival_qty_unit": "g",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:179",
-     "rival_min_price": "179.0",
-     "rival_mrp": "200.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000804",
-     "rival_name": "Fortune Xpert Pro Sugar Conscious Edible Oil",
-     "rival_brand": "fortune",
-     "rival_company": "Adani Wilmar",
-     "same_company": true,
-     "rival_type": "blended_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:182",
-     "rival_min_price": "182.0",
-     "rival_mrp": "220.0"
     },
     {
      "rival_id": "CLY-RIV-000614",
@@ -30157,7 +29724,7 @@
    "platforms": "instamart",
    "price_by_app": "instamart:311",
    "min_price": "311.0",
-   "n_rivals": 4,
+   "n_rivals": 3,
    "bucket": "matched",
    "rivals": [
     {
@@ -30195,24 +29762,6 @@
      "rival_price_by_app": "blinkit:292|instamart:338",
      "rival_min_price": "292.0",
      "rival_mrp": "510.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000648",
-     "rival_name": "KLF Coconad 100 % Edible Coconut Oil (Thengina Enne)",
-     "rival_brand": "klf coconad",
-     "rival_company": "KLF Nirmal Industries",
-     "same_company": true,
-     "rival_type": "coconut_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "900",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:311",
-     "rival_min_price": "311.0",
-     "rival_mrp": "345.0"
     },
     {
      "rival_id": "CLY-RIV-000909",
@@ -30441,7 +29990,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:311",
    "min_price": "311.0",
-   "n_rivals": 4,
+   "n_rivals": 3,
    "bucket": "matched",
    "rivals": [
     {
@@ -30479,24 +30028,6 @@
      "rival_price_by_app": "blinkit:292|instamart:338",
      "rival_min_price": "292.0",
      "rival_mrp": "510.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000914",
-     "rival_name": "KLF Coconad 100% Pure Coconut Oil",
-     "rival_brand": "klf",
-     "rival_company": "KLF Nirmal Industries",
-     "same_company": true,
-     "rival_type": "coconut_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "900",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:311",
-     "rival_min_price": "311.0",
-     "rival_mrp": "345.0"
     },
     {
      "rival_id": "CLY-RIV-000909",
@@ -31378,7 +30909,7 @@
    "platforms": "zepto",
    "price_by_app": "zepto:175",
    "min_price": "175.0",
-   "n_rivals": 12,
+   "n_rivals": 11,
    "bucket": "matched",
    "rivals": [
     {
@@ -31562,24 +31093,6 @@
      "rival_mrp": "195.0"
     },
     {
-     "rival_id": "CLY-RIV-000908",
-     "rival_name": "MR.GOLD Refined Sunflower",
-     "rival_brand": "mr.gold",
-     "rival_company": "Gemini Edibles & Fats India",
-     "same_company": true,
-     "rival_type": "sunflower_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:185",
-     "rival_min_price": "185.0",
-     "rival_mrp": "205.0"
-    },
-    {
      "rival_id": "CLY-RIV-000665",
      "rival_name": "Sundrop Refined Sunflower Oil",
      "rival_brand": "sundrop",
@@ -31616,7 +31129,7 @@
    "platforms": "instamart",
    "price_by_app": "instamart:185",
    "min_price": "185.0",
-   "n_rivals": 12,
+   "n_rivals": 11,
    "bucket": "matched",
    "rivals": [
     {
@@ -31726,24 +31239,6 @@
      "rival_price_by_app": "blinkit:175|instamart:175",
      "rival_min_price": "175.0",
      "rival_mrp": "220.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000921",
-     "rival_name": "Mr.Gold Refined Sunflower Pouch",
-     "rival_brand": "mr. gold",
-     "rival_company": "Gemini Edibles & Fats India",
-     "same_company": true,
-     "rival_type": "sunflower_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "pouch",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "zepto",
-     "rival_price_by_app": "zepto:175",
-     "rival_min_price": "175.0",
-     "rival_mrp": "205.0"
     },
     {
      "rival_id": "CLY-RIV-000566",
@@ -46736,7 +46231,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:749",
    "min_price": "749.0",
-   "n_rivals": 6,
+   "n_rivals": 5,
    "bucket": "matched",
    "rivals": [
     {
@@ -46792,24 +46287,6 @@
      "rival_price_by_app": "blinkit:521",
      "rival_min_price": "521.0",
      "rival_mrp": "849.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000806",
-     "rival_name": "Tata Simply Better Virgin Coconut Cold Pressed Oil | Pure & Unrefined Oil",
-     "rival_brand": "tata simply better",
-     "rival_company": "Tata Consumer Products",
-     "same_company": true,
-     "rival_type": "coconut_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart|zepto",
-     "rival_price_by_app": "instamart:749|zepto:744",
-     "rival_min_price": "744.0",
-     "rival_mrp": "999.0"
     },
     {
      "rival_id": "CLY-RIV-000691",
@@ -46887,7 +46364,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:361",
    "min_price": "361.0",
-   "n_rivals": 13,
+   "n_rivals": 12,
    "bucket": "matched",
    "rivals": [
     {
@@ -47035,24 +46512,6 @@
      "rival_mrp": "425.0"
     },
     {
-     "rival_id": "CLY-RIV-000913",
-     "rival_name": "Tata Simply Better Groundnut (Peanut) Cold Pressed Oil | Pure & Unrefined Healthy Cooking Oil",
-     "rival_brand": "tata simply better",
-     "rival_company": "Tata Consumer Products",
-     "same_company": true,
-     "rival_type": "groundnut_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart|zepto",
-     "rival_price_by_app": "instamart:368|zepto:359",
-     "rival_min_price": "359.0",
-     "rival_mrp": "500.0"
-    },
-    {
      "rival_id": "CLY-RIV-000956",
      "rival_name": "Dabur Cold Pressed Groundnut Oil (Kadale Enne)",
      "rival_brand": "dabur",
@@ -47143,7 +46602,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:289",
    "min_price": "289.0",
-   "n_rivals": 25,
+   "n_rivals": 24,
    "bucket": "matched",
    "rivals": [
     {
@@ -47417,24 +46876,6 @@
      "rival_mrp": "375.0"
     },
     {
-     "rival_id": "CLY-RIV-000845",
-     "rival_name": "Tata Simply Better Mustard (Sarson) Cold Pressed Oil | Unrefined & Healthy Cooking Oil",
-     "rival_brand": "tata simply better",
-     "rival_company": "Tata Consumer Products",
-     "same_company": true,
-     "rival_type": "mustard_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart|zepto",
-     "rival_price_by_app": "instamart:289|zepto:252",
-     "rival_min_price": "252.0",
-     "rival_mrp": "350.0"
-    },
-    {
      "rival_id": "CLY-RIV-000944",
      "rival_name": "Fortune Pehli Dhar Kachi Ghani Cold Pressed Mustard Oil (Sasive Enne)",
      "rival_brand": "fortune pehli dhar",
@@ -47615,7 +47056,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:1252",
    "min_price": "1252.0",
-   "n_rivals": 8,
+   "n_rivals": 7,
    "bucket": "matched",
    "rivals": [
     {
@@ -47635,24 +47076,6 @@
      "rival_price_by_app": "blinkit:1039|instamart:1142|zepto:1099",
      "rival_min_price": "1039.0",
      "rival_mrp": "2300.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000862",
-     "rival_name": "Tata Simply Better Extra Virgin Olive Oil",
-     "rival_brand": "tata simply better",
-     "rival_company": "Tata Consumer Products",
-     "same_company": true,
-     "rival_type": "olive_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart|zepto",
-     "rival_price_by_app": "instamart:1274|zepto:1116",
-     "rival_min_price": "1116.0",
-     "rival_mrp": "1449.0"
     },
     {
      "rival_id": "CLY-RIV-000661",
@@ -47842,7 +47265,7 @@
    "platforms": "instamart|zepto",
    "price_by_app": "instamart:749|zepto:744",
    "min_price": "744.0",
-   "n_rivals": 6,
+   "n_rivals": 5,
    "bucket": "matched",
    "rivals": [
     {
@@ -47916,24 +47339,6 @@
      "rival_price_by_app": "blinkit:749",
      "rival_min_price": "749.0",
      "rival_mrp": "950.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000979",
-     "rival_name": "Tata Simply Better 100% Pure Cold Pressed Virgin Coconut Oil (Thampina Thengina Enne)",
-     "rival_brand": "tata",
-     "rival_company": "Tata Consumer Products",
-     "same_company": true,
-     "rival_type": "coconut_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:749",
-     "rival_min_price": "749.0",
-     "rival_mrp": "899.0"
     },
     {
      "rival_id": "CLY-RIV-000702",
@@ -48238,7 +47643,7 @@
    "platforms": "instamart|zepto",
    "price_by_app": "instamart:368|zepto:359",
    "min_price": "359.0",
-   "n_rivals": 13,
+   "n_rivals": 12,
    "bucket": "matched",
    "rivals": [
     {
@@ -48386,24 +47791,6 @@
      "rival_mrp": "425.0"
     },
     {
-     "rival_id": "CLY-RIV-000576",
-     "rival_name": "Tata Simply Better 100% Pure Cold Pressed Groundnut Oil / Peanut Oil (Cold Pressed Kadale Enne)",
-     "rival_brand": "tata",
-     "rival_company": "Tata Consumer Products",
-     "same_company": true,
-     "rival_type": "groundnut_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:361",
-     "rival_min_price": "361.0",
-     "rival_mrp": "500.0"
-    },
-    {
      "rival_id": "CLY-RIV-000956",
      "rival_name": "Dabur Cold Pressed Groundnut Oil (Kadale Enne)",
      "rival_brand": "dabur",
@@ -48515,7 +47902,7 @@
    "platforms": "instamart|zepto",
    "price_by_app": "instamart:289|zepto:252",
    "min_price": "252.0",
-   "n_rivals": 25,
+   "n_rivals": 24,
    "bucket": "matched",
    "rivals": [
     {
@@ -48861,24 +48248,6 @@
      "rival_mrp": "545.0"
     },
     {
-     "rival_id": "CLY-RIV-000667",
-     "rival_name": "Tata Simply Better 100% Pure Cold Pressed Mustard Oil /Sarso Oil (Cold Pressed Sasive Enne)",
-     "rival_brand": "tata",
-     "rival_company": "Tata Consumer Products",
-     "same_company": true,
-     "rival_type": "mustard_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:289",
-     "rival_min_price": "289.0",
-     "rival_mrp": "350.0"
-    },
-    {
      "rival_id": "CLY-RIV-000745",
      "rival_name": "Dabur Cold Pressed Mustard Oil",
      "rival_brand": "dabur",
@@ -49008,7 +48377,7 @@
    "platforms": "instamart|zepto",
    "price_by_app": "instamart:1274|zepto:1116",
    "min_price": "1116.0",
-   "n_rivals": 9,
+   "n_rivals": 8,
    "bucket": "matched",
    "rivals": [
     {
@@ -49046,24 +48415,6 @@
      "rival_price_by_app": "blinkit:1165|instamart:1237|zepto:1165",
      "rival_min_price": "1165.0",
      "rival_mrp": "1999.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000727",
-     "rival_name": "Tata Simply Better Extra Virgin Olive Oil (Extra Virgin Olive Enne)",
-     "rival_brand": "tata",
-     "rival_company": "Tata Consumer Products",
-     "same_company": true,
-     "rival_type": "olive_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:1252",
-     "rival_min_price": "1252.0",
-     "rival_mrp": "1449.0"
     },
     {
      "rival_id": "CLY-RIV-000929",
@@ -50365,7 +49716,7 @@
    "platforms": "blinkit",
    "price_by_app": "blinkit:375",
    "min_price": "375.0",
-   "n_rivals": 24,
+   "n_rivals": 23,
    "bucket": "matched",
    "rivals": [
     {
@@ -50763,24 +50114,6 @@
      "rival_price_by_app": "instamart:324",
      "rival_min_price": "324.0",
      "rival_mrp": "495.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000831",
-     "rival_name": "Two Brothers Organic Farms Wood Pressed Mustard Single-Filtered Oil Kachi Ghani",
-     "rival_brand": "two brothers organic farms",
-     "rival_company": "Two Brothers Organic Farms",
-     "same_company": true,
-     "rival_type": "mustard_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "instamart",
-     "rival_price_by_app": "instamart:375",
-     "rival_min_price": "375.0",
-     "rival_mrp": "395.0"
     },
     {
      "rival_id": "CLY-RIV-000935",
@@ -50840,7 +50173,7 @@
    "platforms": "instamart",
    "price_by_app": "instamart:375",
    "min_price": "375.0",
-   "n_rivals": 24,
+   "n_rivals": 23,
    "bucket": "matched",
    "rivals": [
     {
@@ -51238,24 +50571,6 @@
      "rival_price_by_app": "instamart:324",
      "rival_min_price": "324.0",
      "rival_mrp": "495.0"
-    },
-    {
-     "rival_id": "CLY-RIV-000689",
-     "rival_name": "Two Brothers Black Cold Pressed Mustard Oil",
-     "rival_brand": "two brothers",
-     "rival_company": "Two Brothers Organic Farms",
-     "same_company": true,
-     "rival_type": "mustard_oil",
-     "rival_flavour": "plain",
-     "rival_sugar": "regular",
-     "rival_form": "bottle",
-     "rival_size_ml_g": "1000",
-     "rival_qty_unit": "ml",
-     "rival_pack_count": "1",
-     "rival_platforms": "blinkit",
-     "rival_price_by_app": "blinkit:375",
-     "rival_min_price": "375.0",
-     "rival_mrp": "395.0"
     },
     {
      "rival_id": "CLY-RIV-000935",

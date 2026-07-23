@@ -113,17 +113,6 @@
    "flavour": "digestive"
   },
   {
-   "product": "Britannia Good Day Chunkies Chocolate Chip Cookies",
-   "p_form": "box",
-   "p_size": "75",
-   "p_price": "37.0",
-   "rival": "Britannia Good Day Chunkies Chocochip Cookies",
-   "r_form": "box",
-   "r_price": "40.0",
-   "type": "cookie",
-   "flavour": "choco_chip"
-  },
-  {
    "product": "Sunfeast Mom's Magic Bakery Fruit & Nut Cookies",
    "p_form": "pouch",
    "p_size": "438",
@@ -144,6 +133,17 @@
    "r_price": "124.0",
    "type": "cookie",
    "flavour": "cashew"
+  },
+  {
+   "product": "Britannia Tiger Krunch Choco chips Cookies",
+   "p_form": "pouch",
+   "p_size": "400",
+   "p_price": "67.0",
+   "rival": "Britannia Good Day Choco chip Cookies",
+   "r_form": "pouch",
+   "r_price": "102.0",
+   "type": "cookie",
+   "flavour": "choco_chip"
   }
  ],
  "sample_uncontested": [

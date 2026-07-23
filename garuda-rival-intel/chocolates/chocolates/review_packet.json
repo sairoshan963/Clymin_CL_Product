@@ -26,39 +26,6 @@
    "flavour": "caramel"
   },
   {
-   "product": "Cadbury Dairy Milk Silk Oreo Milk Chocolate Bar - Pack of 2",
-   "p_form": "bar",
-   "p_size": "58",
-   "p_price": "189.0",
-   "rival": "Cadbury Dairy Milk Silk Oreo Chocolate",
-   "r_form": "bar",
-   "r_price": "164.0",
-   "type": "milk_chocolate",
-   "flavour": "cookies_cream"
-  },
-  {
-   "product": "Cadbury 5 Star Chocolate Filled Bar - Pack of 2",
-   "p_form": "bar",
-   "p_size": "35",
-   "p_price": "39.0",
-   "rival": "Cadbury 5 Star",
-   "r_form": "bar",
-   "r_price": "33.0",
-   "type": "filled_chocolate",
-   "flavour": "caramel"
-  },
-  {
-   "product": "Cadbury Dairy Milk Roast Almond Milk Chocolate Bar - Pack of 3",
-   "p_form": "bar",
-   "p_size": "36",
-   "p_price": "139.0",
-   "rival": "Cadbury Dairy Milk Roast Almond Chocolate Bar",
-   "r_form": "bar",
-   "r_price": "129.0",
-   "type": "milk_chocolate",
-   "flavour": "almond"
-  },
-  {
    "product": "Cadbury Dairy Milk Crackle Milk Chocolate Bar - Pack of 3",
    "p_form": "bar",
    "p_size": "36",
@@ -74,9 +41,9 @@
    "p_form": "bar",
    "p_size": "54",
    "p_price": "100.0",
-   "rival": "Cadbury Dairy Milk Silk Mousse Chocolate Bar",
+   "rival": "Choc Coin Silver Milk Chocolate Candy",
    "r_form": "bar",
-   "r_price": "100.0",
+   "r_price": "150.0",
    "type": "milk_chocolate",
    "flavour": "plain"
   },
@@ -96,22 +63,11 @@
    "p_form": "bar",
    "p_size": "42",
    "p_price": "20.0",
-   "rival": "Munch Max Choco Coated Crunchy Wafer Bar",
+   "rival": "Cadbury Perk Plus Coated Wafer Chocolate Bar",
    "r_form": "bar",
-   "r_price": "17.0",
+   "r_price": "20.0",
    "type": "wafer_chocolate",
    "flavour": "plain"
-  },
-  {
-   "product": "Cadbury 5 Star",
-   "p_form": "bar",
-   "p_size": "35",
-   "p_price": "33.0",
-   "rival": "Cadbury 5 Star Chocolate Filled Bar - Pack of 2",
-   "r_form": "bar",
-   "r_price": "39.0",
-   "type": "filled_chocolate",
-   "flavour": "caramel"
   },
   {
    "product": "Choc Coin Silver Milk Chocolate Candy",
@@ -125,17 +81,6 @@
    "flavour": "plain"
   },
   {
-   "product": "Cadbury Dairy Milk Milk Chocolate Bar - Pack of 2",
-   "p_form": "bar",
-   "p_size": "46",
-   "p_price": "100.0",
-   "rival": "Cadbury Dairy Milk Silk Bubbly Chocolate Bar",
-   "r_form": "bar",
-   "r_price": "188.0",
-   "type": "milk_chocolate",
-   "flavour": "plain"
-  },
-  {
    "product": "Nestle Classic Rich and Creamy Milk Treat",
    "p_form": "bar",
    "p_size": "28",
@@ -145,17 +90,72 @@
    "r_price": "26.0",
    "type": "milk_chocolate",
    "flavour": "plain"
+  },
+  {
+   "product": "Cadbury 5 Star Chocolate Filled Bar",
+   "p_form": "bar",
+   "p_size": "35",
+   "p_price": "20.0",
+   "rival": "Milkybar Moosha Caramel Nougat Bar",
+   "r_form": "bar",
+   "r_price": "20.0",
+   "type": "filled_chocolate",
+   "flavour": "caramel"
+  },
+  {
+   "product": "Cadbury Dairy Milk Silk Mousse Milk Chocolate Bar",
+   "p_form": "bar",
+   "p_size": "48",
+   "p_price": "100.0",
+   "rival": "Choc Coin Silver Milk Chocolate Candy",
+   "r_form": "bar",
+   "r_price": "150.0",
+   "type": "milk_chocolate",
+   "flavour": "plain"
+  },
+  {
+   "product": "Nestle Munch Max Choco Coated Crunchy Wafer Bar",
+   "p_form": "bar",
+   "p_size": "38",
+   "p_price": "20.0",
+   "rival": "Munch Max Choco Coated Crunchy Wafer Bar",
+   "r_form": "bar",
+   "r_price": "17.0",
+   "type": "wafer_chocolate",
+   "flavour": "plain"
+  },
+  {
+   "product": "Cadbury Dairy Milk Chocolate Bar Cricket Pack Family Pack",
+   "p_form": "bar",
+   "p_size": "112",
+   "p_price": "110.0",
+   "rival": "Amul India Twilight Tryst Single Origin Milk Chocolate Bar",
+   "r_form": "bar",
+   "r_price": "111.0",
+   "type": "milk_chocolate",
+   "flavour": "plain"
+  },
+  {
+   "product": "Fabelle Kunafa Milk Chocolate Bar with Pistachio Creme",
+   "p_form": "bar",
+   "p_size": "128",
+   "p_price": "693.0",
+   "rival": "Cadbury Dairy Milk Silk Dubai Kunafa Chocolate Bar",
+   "r_form": "bar",
+   "r_price": "499.0",
+   "type": "filled_chocolate",
+   "flavour": "other"
   }
  ],
  "sample_uncontested": [
   "Galaxy Fusions Dark Chocolate Bar with 70% Cocoa",
   "Cadbury Dairy Milk Silk Hazelnut Milk Chocolate Bar",
+  "Cadbury Dairy Milk Silk Oreo Milk Chocolate Bar - Pack of 2",
+  "Cadbury Shots Chocolate",
   "Nestle Milkybar Creamy Milky Treat",
+  "Cadbury 5 Star Chocolate Filled Bar - Pack of 2",
   "Hershey's Cookies N Creme Chocolate",
-  "Tiffany Crunch N Cream Wafer Bar (Orange)",
-  "Morde Dark Compound Chocolate Bar",
-  "Nova Nova Best Bite Chocolate Filled Waffle Cones - Dark Chocolate",
-  "Cadbury Fuse Chocolate Bar"
+  "Cadbury Dairy Milk Roast Almond Milk Chocolate Bar - Pack of 3"
  ],
  "sample_cross_tier": [
   {
@@ -177,18 +177,6 @@
    "tier": "pricier"
   },
   {
-   "product": "Cadbury Shots Chocolate",
-   "rival": "Cadbury Gems Surprise Shaped Chocolates Ball - Pack of 2",
-   "ratio": 4.05,
-   "tier": "pricier"
-  },
-  {
-   "product": "Cadbury Shots Chocolate",
-   "rival": "Cadbury Gems Surprise Chocolates Ball",
-   "ratio": 4.2,
-   "tier": "pricier"
-  },
-  {
    "product": "Cadbury Dairy Milk Chocolate Bar Cricket Pack Family Pack",
    "rival": "Fabelle Open Secret Milk Chocolate Bar",
    "ratio": 4.5,
@@ -205,6 +193,18 @@
    "rival": "Fabelle Open Secret Milk Chocolate Bar",
    "ratio": 4.42,
    "tier": "pricier"
+  },
+  {
+   "product": "Cadbury Dairy Milk Limited Edition Milk Chocolate Bar",
+   "rival": "Fabelle Open Secret Milk Chocolate Bar",
+   "ratio": 4.3,
+   "tier": "pricier"
+  },
+  {
+   "product": "Fabelle Open Secret Milk Chocolate Bar",
+   "rival": "Cadbury Dairy Milk Chocolate Bar Cricket Pack Family Pack",
+   "ratio": 4.5,
+   "tier": "cheaper"
   }
  ]
 }
