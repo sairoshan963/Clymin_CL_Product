@@ -36,6 +36,57 @@ def same_brand(a, b):
     return ta[:n] == tb[:n]
 
 
+def _name_tokens(s):
+    return re.sub(r"[^a-z0-9 ]", " ", (s or "").lower()).split()
+
+
+def _leading_shared(ta, tb):
+    n = 0
+    for x, y in zip(ta, tb):
+        if x != y:
+            break
+        n += 1
+    return n
+
+
+def same_family(name_a, brand_a, co_a, name_b, brand_b, co_b):
+    """Same brand FAMILY / same product — blocks a product rivalling ITSELF or its own sub-brand line
+    when the engine's norm_brand is spelled inconsistently (IMP-8b, 2026-07-23). The token-prefix
+    same_brand() only caught CLEAN splits (bingo ⊂ bingo mad angles); it MISSED the messy ones the
+    stage-6 review surfaced — 'munch' vs 'nestle munch', 'bournville' vs 'cadbury bournville', Red Label
+    normalised 4 ways — so a product was shown competing with itself (26 leaked pairs across choc/tea/
+    cookies/noodles). Two products are the same family if:
+      (1) same_brand(norm_brand)  — the clean-prefix case, OR
+      (2) SAME company AND their product NAMES are the same sub-brand line, via EITHER:
+          - a >=3-token leading PREFIX (same line, differ only in a size/variant suffix:
+            'Cadbury Bournville Rich Cocoa 70%' vs '... 50%'), OR
+          - token SUBSET: every token of the shorter name is in the longer (umbrella/prefix dup:
+            '3 Roses Dust Tea' ⊆ 'Brooke Bond 3 Roses Dust Tea').
+    CONSERVATIVE by design — and this is WHY Jaccard was rejected: a genuine cross-brand same-company
+    RIVAL keeps a DISTINCTIVE brand token even when the descriptive tail matches. 'Coca-Cola Cola Soft
+    Drink 300ml' vs 'Thums Up Cola Soft Drink 300ml' (both Coca-Cola COMPANY, THE cola rivalry) share
+    'cola soft drink 300 ml' but neither is a prefix or subset of the other (coca-cola∉Thums, thums∉Coke)
+    → SURVIVES as a rival. Jaccard wrongly killed it (shared descriptors outweighed the brand token).
+    Company is the only consistent brand signal here (norm_brand AND brand_core both drift). A
+    Tiger-vs-Good-Day call is left to a human — this kills only the CLEAR self / same-sub-brand.
+    RESIDUAL (deferred): misspelling dups ('Otoki' vs 'Ottogi') are neither prefix nor subset — those are
+    an UNDER-GROUPING/dedup issue (same product listed twice), not the rival rule."""
+    if same_brand(brand_a, brand_b):
+        return True
+    ca = (co_a or "").strip().lower()
+    cb = (co_b or "").strip().lower()
+    if not ca or ca != cb:
+        return False
+    ta, tb = _name_tokens(name_a), _name_tokens(name_b)
+    if not ta or not tb:
+        return False
+    if _leading_shared(ta, tb) >= 3:
+        return True
+    sa, sb = set(ta), set(tb)                 # token SUBSET (shorter ⊆ longer), min 2 tokens
+    small, big = (sa, sb) if len(sa) <= len(sb) else (sb, sa)
+    return len(small) >= 2 and small <= big
+
+
 def size_label(qty, unit):
     """Measure-aware size string — weight g→g/kg, volume ml→ml/L, count→pcs. NO pack suffix (the HTML
     adds ×N itself). Fixes the hardcoded 'ml' in the review/filter pages: a SOLID must read g/kg, not ml.

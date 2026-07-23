@@ -214,6 +214,23 @@ CONVENTION (already in `forms_cookingoil.json`): plastic jerry can = `can`, meta
 form-brain now enforces it consistently where CLIP couldn't (jerrycan/jug → `can`, "Jar" in a jug's name is
 marketing, not the shape).
 
+**L8 · A metric that reuses the function it's checking is BLIND to that function's bug (self-rivals).**
+`same_brand()` (token-prefix) killed the CLEAN norm_brand split (bingo ⊂ bingo mad angles). But the
+engine's norm_brand drifts in MESSY ways — 'munch' vs 'nestle munch', 'bournville' vs 'cadbury
+bournville', Red Label 4 ways — that a prefix can't see, so products were shown competing with
+THEMSELVES (34 pairs on choc/tea/cookies/noodles). The trap: our "0 self-rivals" check ALSO called
+`same_brand()`, so it reported 0 while the leaks were real — the producer grading its own homework with
+the broken pen. The stage-6 AI review, reading the NAMES not the norm_brand, caught them (the consumer
+finds what the producer can't — CLAUDE.md). → Fix: `same_family()` also blocks when SAME company AND the
+NAMES are the same sub-brand line (>=3-token leading prefix OR token subset). CONSERVATIVE: a genuine
+cross-brand same-company RIVAL keeps a distinctive brand token and SURVIVES. **Jaccard was tried and
+REJECTED** — shared descriptors ('Coca-Cola vs Thums Up: Cola Soft Drink 300ml') outweighed the brand
+token and killed THE cola rivalry; token-SUBSET fixed it (each keeps a distinct brand word). Wired into
+stage4_map + stage5_gate G2/G3/_core; measured self-rivals 34→0 with Coke×Thums (18 pairs) preserved.
+GUARD/TEST: `tests/test_same_family.py` locks the kill AND the over-block. META-LESSON: **verify a fix
+with an INDEPENDENT signal, never the same predicate you changed** — and let a real CONSUMER (the AI
+review, reading names) grade it, not the gate (which re-derives from the same broken field).
+
 **Housekeeping (2026-07-23):** the old monolith trio (`rival_map.py` · `rival_gate.py` ·
 `make_rival_review.py`) was retired to `_deprecated/` — it wrote the SAME output paths as the staged
 pipeline (schema schism / "which gate ran?"). Live pipeline = stages 1–6 only. Nothing imports the trio.
