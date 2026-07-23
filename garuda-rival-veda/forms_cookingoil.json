@@ -1,6 +1,6 @@
 {
- "_what": "Container forms on the COOKING-OIL shelf. Captured for DISPLAY only — form is NOT a competitive gate here (see rival_config.json form_matters=false).",
- "_why": "Only 28 of 482 cooking-oil listings state a form, and for oil the pack shape is a WEAK competitive separator — a 1L sunflower oil competes whether it's a bottle or a pouch (the variety + size decide, not the container). So form does not gate rivals on this shelf; this vocab just lets rival_form label what it can for the review page.",
+ "_what": "Container forms on the COOKING-OIL shelf. Form DOES gate rivals here (form_matters=true, corrected 2026-07-23): a bottle and a pouch of the same oil are different SKUs at different prices, like ghee jar/tin/pouch.",
+ "_why": "Form is stated in only ~28/482 names, so we RESOLVE it from the photo: text -> CLIP (trusted, ~96% on oil \u2014 bottle/pouch/tin look distinct) -> Claude vision -> blank. ~97% resolved; the rest (no photo, lifestyle shots, tetra cartons) stay HELD (blank beats wrong).",
  "subcategory": "cooking-oil",
  "forms": {
   "bottle": [
@@ -24,5 +24,5 @@
    "a screw-lid jar of solid coconut oil"
   ]
  },
- "_note": "bottle / pouch / tin / can / jar are the real oil packs. JAR added 2026-07-23 — coconut oil is commonly sold in wide screw-lid jars/tubs (a vision agent surfaced them falling to 'unsure'). Same lesson as ghee's missing carton: list EVERY form the shelf sells."
+ "_note": "bottle / pouch / tin / can / jar are the real oil packs. JAR added 2026-07-23 (coconut tubs). CARTON tried + REVERTED 2026-07-23: adding it to this CLIP-trusted shelf re-shuffled CLIP and DROPPED coverage 97%->93%; a rare form (3 Gramiyaa tetra-paks) isn't worth destabilising the common forms' CLIP. Those 3 cartons stay HELD (blank beats wrong). LESSON: on a CLIP-trusted shelf, adding a rare form can regress the common ones \u2014 weigh it."
 }
