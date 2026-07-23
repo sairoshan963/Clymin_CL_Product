@@ -47,7 +47,7 @@ def thumb(u, w=200):
 rows = []
 for r in csv.DictReader(open(enr)):
     rows.append({"n": r["name"], "b": r["norm_brand"], "fl": r["flavour"], "ty": title(r["type"]),
-                 "fm": r.get("form", ""), "sz": r["qty_ml_or_g"], "pk": r["pack_count"],
+                 "fm": r.get("form", ""), "sz": r["qty_ml_or_g"], "szl": RP.size_label(r["qty_ml_or_g"], r.get("qty_unit")), "pk": r["pack_count"],
                  "pr": r.get("price", ""), "app": r["platform"], "img": thumb(r["image_url"])})
 
 DATA = json.dumps(rows, ensure_ascii=False)
@@ -120,7 +120,7 @@ function card(r){
         ${r.ty?`<span class="tag ty">${esc(r.ty)}</span>`:''}
         ${r.fl?`<span class="tag">${esc(r.fl)}</span>`:''}
         ${r.fm?`<span class="tag fm">${esc(r.fm)}</span>`:''}
-        <span class="tag">${esc(r.sz)}${r.pk>1?' ×'+r.pk:''}</span>
+        <span class="tag">${esc(r.szl)}${r.pk>1?' ×'+r.pk:''}</span>
       </div>
       <div class="price">${r.pr?'₹'+r.pr:'—'}<span class="app">${esc(r.app)}</span></div>
     </div></div>`;

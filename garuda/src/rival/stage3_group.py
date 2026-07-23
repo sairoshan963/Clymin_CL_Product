@@ -105,7 +105,8 @@ for key, members in groups.items():
         "norm_brand": best["norm_brand"], "brand_core": best["brand_core"],
         "company": best["company"], "sub_brand": best["sub_brand"],
         "type": best["type"], "flavour": best["flavour"], "form": best["form"], "sugar": best["sugar"],
-        "qty_ml_or_g": best["qty_ml_or_g"], "pack_count": best["pack_count"], "is_multipack": best["is_multipack"],
+        "qty_ml_or_g": best["qty_ml_or_g"], "qty_unit": best.get("qty_unit", ""), "qty_family": best.get("qty_family", ""),
+        "pack_count": best["pack_count"], "is_multipack": best["is_multipack"],
         "platforms": "|".join(apps), "n_platforms": len(apps),
         "price_by_app": "|".join(f"{a}:{by_app[a]:g}" for a in sorted(by_app)),
         "min_price": min(by_app.values()) if by_app else "",
@@ -120,7 +121,7 @@ for key, members in groups.items():
 
 # --- write ---
 COLS = ["cly_riv_id", "product_name", "norm_brand", "brand_core", "company", "sub_brand",
-        "type", "flavour", "form", "sugar", "qty_ml_or_g", "pack_count", "is_multipack",
+        "type", "flavour", "form", "sugar", "qty_ml_or_g", "qty_unit", "qty_family", "pack_count", "is_multipack",
         "platforms", "n_platforms", "price_by_app", "min_price", "mrp",
         "listing_ids", "n_listings", "image_url",
         "type_source", "flavour_source", "form_source", "label_confidence",

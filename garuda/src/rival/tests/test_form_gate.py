@@ -36,7 +36,7 @@ def _core(a, b):
         return False
     if not a["size"] or not b["size"]:
         return False
-    return 1 - DELTA <= b["size"] / a["size"] <= 1 + DELTA
+    return max(a["size"], b["size"]) / min(a["size"], b["size"]) <= 1 + DELTA   # SYMMETRIC (resync 2026-07-23)
 
 
 def is_rival(a, b):

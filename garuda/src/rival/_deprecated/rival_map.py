@@ -40,11 +40,19 @@ labels = json.load(open(LABELS)) if os.path.exists(LABELS) else {}
 # matches out of 314, and Coca-Cola 750ml was showing DIET COKE's photo. Names are not identities;
 # they get reworded and joins on them rot silently. So rival_map now carries photo/form/sugar
 # through on the identity key and the page has nothing left to guess.
+# form comes from OUR own classifier (rival_form.py): the app's text where it states the format,
+# else read from the product photo. Blank when neither is confident — blank beats wrong.
+_FL = os.path.join(RP.rivals_dir(SUB), "form_labels.json")
+FORM = json.load(open(_FL)) if os.path.exists(_FL) else {}
+
 listing = {}
 for r in json.load(open(RP.normalized(SUB))):
     listing[(r["platform"], str(r["source_id"]))] = {
         "sugar": (r.get("sugar") or "").strip(),
-        "form": (r.get("form") or "").strip(),          # can / bottle / tetra / pet — mostly blank today
+        # prefer our own label (text-or-photo); fall back to whatever the engine parsed
+        "form": (FORM.get(f"{r['platform']}_{r['source_id']}", {}).get("form")
+                 or (r.get("form") or "").strip()),
+        "form_source": FORM.get(f"{r['platform']}_{r['source_id']}", {}).get("source", "engine-text"),
         "image_url": r.get("image_url") or "",
         "name": r.get("name") or "",
     }
@@ -75,6 +83,8 @@ def enrich(p):
                       if i in listing and listing[i]["image_url"]), "")
     p["_form"] = next((listing[i]["form"] for i in ids
                        if i in listing and listing[i]["form"]), "")
+    p["_form_src"] = next((listing[i]["form_source"] for i in ids
+                           if i in listing and listing[i]["form"]), "")
     p["_img_src"] = "identity" if p["_img"] else "none"     # never "guessed" — that path is gone
     return p
 
@@ -148,7 +158,7 @@ for me in prods:
         "product": me.get("name"), "brand": me.get("brand"), "company": me.get("company"),
         "type": me["_type"], "flavour": me["_flav"], "sugar": me["_sugar"],
         "size": me["_qty"], "pack": me["_pack"], "price": me["_price"], "mrp": me["_mrp"], "apps": me["_apps"],
-        "form": me["_form"], "image_url": me["_img"], "image_source": me["_img_src"], "listing_ids": me["_ids"],
+        "form": me["_form"], "form_source": me["_form_src"], "image_url": me["_img"], "image_source": me["_img_src"], "listing_ids": me["_ids"],
         "n_rivals": len(riv),
         # same_company flag (decision 1, 2026-07-21): siblings STAY in for POC — 89% of lists already
         # carry a real outside rival — but each row is tagged so a client can filter siblings out later.
@@ -173,6 +183,72 @@ json.dump({"built_from": {"catalog_fingerprint": CAT_FP, "catalog_products": cat
                      "sugar": "must match", "pack": "exact", "size_delta": SIZE_DELTA,
                      "price": "shown, not filtered", "no_rivals": "show empty"},
            "products": results}, open(outp, "w"), indent=1, ensure_ascii=False)
+
+# ---------------------------------------------------------------------------------------------
+# RIVAL_INPUT.CSV — the receipt of what rival actually READ, written into our own folder.
+# Roshan: "we need it in this folder, why do we have to see the mapping engine file".
+# We deliberately do NOT copy normalized.json here: two copies of the same data drift apart, and
+# the fix that reaches one would silently miss the other (today's brand repairs reached rivals for
+# free precisely because there is ONE copy). So this is an OUTPUT — a receipt, not a source of
+# truth — showing every attribute rival used per product, with the identity key beside it, so the
+# whole decision is auditable without leaving garuda-intel/<cat>/<sub>/rivals/.
+# ---------------------------------------------------------------------------------------------
+import csv
+
+_pin, _city, _snap = RP.PINCODE, RP.CITY, RP.SNAPSHOT_DATE
+
+PROD_COLS = ["product_name", "brand", "company", "type", "flavour", "sugar", "form",
+           "size_ml_g", "pack_count", "price", "mrp", "apps", "n_apps", "n_rivals",
+           "listing_ids", "image_url", "image_source", "label_source", "form_source",
+           "pincode", "city", "snapshot_date", "catalog_fingerprint"]
+in_rows = []
+for me, r in zip(prods, results):
+    names = [l.get("name") or "" for l in me.get("listings", [])]
+    lab_src = next((n for n in names if n in labels), "")
+    in_rows.append({
+        "product_name": r["product"], "brand": r["brand"], "company": r["company"],
+        "type": r["type"], "flavour": r["flavour"], "sugar": r["sugar"], "form": r["form"],
+        "size_ml_g": r["size"], "pack_count": r["pack"], "price": r["price"], "mrp": r["mrp"],
+        "apps": "|".join(r["apps"]), "n_apps": len(r["apps"]), "n_rivals": r["n_rivals"],
+        "listing_ids": "|".join(r["listing_ids"]), "image_url": r["image_url"],
+        "image_source": r["image_source"], "form_source": r.get("form_source", ""),
+        # where the type/flavour label came from — blank means UNLABELLED, so this product can
+        # never have a rival (type must match) and that is visible rather than mysterious
+        "label_source": lab_src or "(no label)",
+        "pincode": _pin, "city": _city, "snapshot_date": _snap, "catalog_fingerprint": CAT_FP,
+    })
+ipath = os.path.join(outdir, "rival_normalisation_products.csv")
+with open(ipath, "w", newline="") as f:
+    w = csv.DictWriter(f, fieldnames=PROD_COLS, extrasaction="ignore")
+    w.writeheader(); w.writerows(in_rows)
+_nolab = sum(1 for x in in_rows if x["label_source"] == "(no label)")
+_noform = sum(1 for x in in_rows if not x["form"])
+print(f"  NORMALISATION (products): {len(in_rows)} rows · {_nolab} unlabelled (can never have a "
+      f"rival) · {_noform} without form → {os.path.relpath(ipath, ROOT)}")
+
+# --- the per-LISTING view: what each APP actually said, so the raw data is reviewable here too ---
+# 397 app rows vs 349 products — the difference is cross-app matching done by the mapping engine.
+LIST_COLS = ["platform", "source_id", "listing_name", "brand", "size_ml_g", "pack_count",
+             "flavour", "sugar", "form", "form_source", "price", "mrp", "image_url",
+             "pincode", "city", "snapshot_date", "catalog_fingerprint"]
+lrows = []
+for r in json.load(open(RP.normalized(SUB))):
+    k = (r["platform"], str(r["source_id"]))
+    li = listing.get(k, {})
+    lrows.append({"platform": r["platform"], "source_id": r["source_id"],
+                  "listing_name": r.get("name"), "brand": r.get("norm_brand"),
+                  "size_ml_g": r.get("qty_ml_or_g"), "pack_count": r.get("pack_count"),
+                  "flavour": r.get("flavour"), "sugar": r.get("sugar"),
+                  "form": li.get("form", ""), "form_source": li.get("form_source", ""),
+                  "price": r.get("price"), "mrp": r.get("mrp"), "image_url": r.get("image_url"),
+                  "pincode": _pin, "city": _city, "snapshot_date": _snap,
+                  "catalog_fingerprint": CAT_FP})
+lpath = os.path.join(outdir, "rival_normalisation_listings.csv")
+with open(lpath, "w", newline="") as f:
+    w = csv.DictWriter(f, fieldnames=LIST_COLS, extrasaction="ignore")
+    w.writeheader(); w.writerows(lrows)
+print(f"  NORMALISATION (listings): {len(lrows)} rows (what each APP said) "
+      f"→ {os.path.relpath(lpath, ROOT)}")
 
 # surface the collapsed pairs — they are stage-3 recall misses, NOT rival noise
 if MISSES:
@@ -214,7 +290,6 @@ CSV_COLS = [
     "catalog_fingerprint", "rules_version", "generated_at",
 ]
 RULES_VERSION = "rival-v1-strict-2026-07-21"
-_pin, _city, _snap = RP.PINCODE, RP.CITY, RP.SNAPSHOT_DATE
 _gen = time.strftime("%Y-%m-%dT%H:%M:%S")
 
 csv_rows = []

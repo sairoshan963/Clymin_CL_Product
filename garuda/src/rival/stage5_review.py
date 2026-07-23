@@ -45,17 +45,17 @@ for p in rj["products"]:
     rows.append({
         "n": p["product_name"], "b": p["norm_brand"], "co": p["company"],
         "ty": p["type"], "fl": p["flavour"], "fm": p["form"], "sg": p["sugar"],
-        "sz": p["qty_ml_or_g"], "pk": p["pack_count"], "ap": p["platforms"], "pr": p["price_by_app"],
+        "sz": p["qty_ml_or_g"], "szl": RP.size_label(p["qty_ml_or_g"], p.get("qty_unit")), "pk": p["pack_count"], "ap": p["platforms"], "pr": p["price_by_app"],
         "img": thumb(PHOTO.get(p["cly_riv_id"], "")), "nr": p["n_rivals"],
         "bk": p.get("bucket", "matched"),
         "id": p["cly_riv_id"], "mrp": MRP.get(p["cly_riv_id"], ""), "nl": NLIST.get(p["cly_riv_id"], 1),
         "rv": [{"n": v["rival_name"], "b": v["rival_brand"], "sc": v["same_company"],
                 "ty": v.get("rival_type",""), "fl": v.get("rival_flavour",""), "sg": v.get("rival_sugar",""),
-                "fm": v["rival_form"], "sz": v["rival_size_ml_g"], "pk": v["rival_pack_count"], "ap": v["rival_platforms"],
+                "fm": v["rival_form"], "sz": v["rival_size_ml_g"], "szl": RP.size_label(v["rival_size_ml_g"], v.get("rival_qty_unit")), "pk": v["rival_pack_count"], "ap": v["rival_platforms"],
                 "pr": v["rival_price_by_app"], "mrp": v.get("rival_mrp",""), "img": thumb(PHOTO.get(v["rival_id"], ""))}
                for v in p["rivals"]],
         "nct": p.get("n_cross_tier", 0),
-        "ct": [{"n": v["rival_name"], "b": v["rival_brand"], "fm": v["rival_form"], "sz": v["rival_size_ml_g"],
+        "ct": [{"n": v["rival_name"], "b": v["rival_brand"], "fm": v["rival_form"], "sz": v["rival_size_ml_g"], "szl": RP.size_label(v["rival_size_ml_g"], v.get("rival_qty_unit")),
                 "pk": v["rival_pack_count"], "ap": v["rival_platforms"], "pr": v["rival_price_by_app"],
                 "ratio": v.get("price_ratio",""), "tier": v.get("tier",""), "img": thumb(PHOTO.get(v["rival_id"], ""))}
                for v in p.get("cross_tier", [])],
@@ -82,6 +82,10 @@ TEMPLATE = r"""<!doctype html><meta charset="utf-8"><title>Rival review · @@SUB
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 header{position:sticky;top:0;z-index:9;background:#ffffffee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:13px 18px}
 h1{margin:0 0 3px;font-size:19px;font-weight:750}.sub{color:var(--dim);font-size:12px;margin-bottom:6px}.sub b{color:var(--ink);font-variant-numeric:tabular-nums}
+.bands{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 10px}
+.bandpill{font-size:12.5px;font-weight:750;border-radius:8px;padding:4px 11px;font-variant-numeric:tabular-nums}
+.bandpill.sz{background:#eef4ff;border:1px solid #bcd4ff;color:#1d4ed8}.bandpill.pr{background:#fff4ec;border:1px solid #f3c99b;color:#b45309}
+.bandsrc{font-size:11.5px;color:var(--dim);font-weight:700}.bandnote{font-size:11px;color:var(--dim)}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 select,input{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:7px 10px;font-size:13px}
 input[type=search]{min-width:220px}
@@ -115,7 +119,13 @@ main{padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fill,minma
 </style>
 <header>
   <h1>@@SUB@@ · rival review</h1>
-  <div class="sub">Each product with what competes with it (different brand · same type/flavour/sugar-tier · size ±@@DELTA@@% · pack exact · form). POC.</div>
+  <div class="sub">Each product with what competes with it (different brand · same type/flavour/sugar-tier · pack exact · form). POC.</div>
+  <div class="bands">
+    <span class="bandpill sz">SIZE band · ±@@DELTA@@%</span>
+    <span class="bandpill pr">PRICE tier · ≤ @@PRICEBAND@@×</span>
+    <span class="bandsrc">@@BANDSRC@@</span>
+    <span class="bandnote">a rival must sit within BOTH bands · a same-product peer beyond the price tier is shown as “different price tier”, never a rival</span>
+  </div>
   <div class="sub">Built from <b>@@NLIST@@</b> listings → <b>@@NPROD@@</b> distinct products (<b>@@NDUP@@</b> duplicate listings collapsed — same product on multiple apps).</div>
   <div class="bar">
     <input type="search" id="q" placeholder="search product or rival…">
@@ -148,7 +158,7 @@ function card(r){
         <div class="rvm">${esc(v.b)}</div>
         <div class="tags">
           <span class="tag brand">${esc(v.b)}</span>
-          <span class="tag">${v.sz}ml${v.pk>1?' ×'+v.pk:''}</span>
+          <span class="tag">${v.szl}${v.pk>1?' ×'+v.pk:''}</span>
           ${v.ty?`<span class="tag">${esc(v.ty)}</span>`:''}
           ${v.fl?`<span class="tag">${esc(v.fl)}</span>`:''}
           ${v.fm?`<span class="tag">${esc(v.fm)}</span>`:''}
@@ -168,7 +178,7 @@ function card(r){
         <div class="rvm">${esc(v.b)}</div>
         <div class="tags">
           <span class="tag brand">${esc(v.b)}</span>
-          <span class="tag">${v.sz}ml${v.pk>1?' ×'+v.pk:''}</span>
+          <span class="tag">${v.szl}${v.pk>1?' ×'+v.pk:''}</span>
           ${v.fm?`<span class="tag">${esc(v.fm)}</span>`:''}
           <span class="tag ct ${v.tier==='pricier'?'up':'down'}">${v.tier} · ${v.ratio}×</span>
           <span class="tag">${esc(v.ap)}</span>
@@ -182,7 +192,7 @@ function card(r){
         <div class="meta">${esc(r.b)}${r.co?' · '+esc(r.co):''} · <span class="gid">${esc(r.id)}</span> · ${r.nl} listing${r.nl==1?'':'s'} grouped</div>
         <div class="tags">
           <span class="tag brand">${esc(r.b)}</span>
-          <span class="tag">${r.sz}ml${r.pk>1?' ×'+r.pk:''}</span>
+          <span class="tag">${r.szl}${r.pk>1?' ×'+r.pk:''}</span>
           ${r.ty?`<span class="tag">${esc(r.ty)}</span>`:''}
           ${r.fl?`<span class="tag">${esc(r.fl)}</span>`:''}
           ${r.fm?`<span class="tag">${esc(r.fm)}</span>`:''}
@@ -229,7 +239,16 @@ document.querySelectorAll('select,input').forEach(e=>e.addEventListener('input',
 render();
 </script>
 """
-page = (TEMPLATE.replace("@@SUB@@", html.escape(SUB)).replace("@@DELTA@@", str(int(rj.get("size_delta", 0.15) * 100)))
+# bands for the header strip (size + price tier + how each was set) — read the shelf's own bands.json
+_bp = RP.bands(SUB)
+_bands = json.load(open(_bp)) if _bp and os.path.exists(_bp) else {}
+_pr = _bands.get("price_ratio", RP.price_ratio(SUB))
+_priceband = f"{_pr:g}" if isinstance(_pr, (int, float)) and _pr < 100 else "—"
+_src = str(_bands.get("band_source", "formula"))
+_bandsrc = "🤖 agent-tuned to this shelf" if _src.startswith("agent") else "📊 data-derived formula"
+
+page = (TEMPLATE.replace("@@SUB@@", html.escape(SUB)).replace("@@DELTA@@", str(round(rj.get("size_delta", 0.15) * 100)))
+        .replace("@@PRICEBAND@@", _priceband).replace("@@BANDSRC@@", html.escape(_bandsrc))
         .replace("@@TYPES@@", opts(TYPES, _tc)).replace("@@FLAVS@@", opts(FLAVS, _fc)).replace("@@BRANDS@@", opts(BRANDS, _bc)).replace("@@FORMS@@", opts(FORMS, _fmc)).replace("@@PACKS@@", opts(PACKS, _pkc))
         .replace("@@MAXR@@", str(MAXR)).replace("@@NLIST@@", str(N_LISTINGS)).replace("@@NPROD@@", str(N_PRODUCTS)).replace("@@NDUP@@", str(N_DUP)).replace("@@DATA@@", DATA))
 outp = os.path.join(outdir, "RIVAL_REVIEW.html")

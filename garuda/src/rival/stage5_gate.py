@@ -13,14 +13,17 @@ the pairs (the inputs — type/flavour/form — were AI-verified upstream in Sta
 CHECKS
   G1 FRESH        rivals.json newer than the rival_products.csv it was built from
   G2 RULES HOLD   re-derive every emitted pair; each must satisfy different-brand + same
-                  type/flavour/sugar-tier + size ±delta + pack exact + STRICT form (both known, equal)
+                  type/flavour/sugar-tier + size ±delta (SYMMETRIC: max/min<=1+δ) + pack exact
+                  + STRICT form (both known, equal)
   G3 NO SELF      no product is its own rival; no rival shares the product's brand
   G4 NO DUP       no rival product appears twice in one product's list
   G5 NO SILENT DROP every Stage-3 product appears in the output (incl. zero-rival)
   G6 IDS          cly_riv_id unique across products
-  G7 FORM CONFIRMED  no emitted pair has a blank form on either side, and no product is claimed
-                  'uncontested' while a same-slot counterpart's form is unread (the 2026-07-22 guard:
-                  a TIN was shown competing with a blank that was really a CARTON — never again)
+  G7 UNCONTESTED EARNED  no emitted pair has a blank form on either side; AND no product claimed
+                  'uncontested' while (a) its own form is blank, (b) a same-slot counterpart's form is
+                  unread [2026-07-22 tin-vs-carton guard], or (c) a fully-valid same-KNOWN-form rival
+                  actually exists [2026-07-23: re-derive the 'only you' claim — kills the asymmetric-size
+                  false single]. This is the guard the money-critical 'single must be earned' rides on.
 
 Exit 0 = GREEN, 1 = RED (failures listed).
 Run: GARUDA_SUBCAT=soft-drinks python3 garuda/src/rival/stage5_gate.py
@@ -89,7 +92,7 @@ for p in rj["products"]:
         else:
             a = float(p["qty_ml_or_g"] or 0); b = float(o["qty_ml_or_g"] or 0)
             pf = (p["form"] or "").strip(); of = (o["form"] or "").strip()
-            if not a or not b or not (1 - DELTA <= b / a <= 1 + DELTA):       why = "size"
+            if not a or not b or not (max(a, b) / min(a, b) <= 1 + DELTA):    why = "size"
             elif FORM_MATTERS and (not pf or not of or pf != of):            why = "form not confirmed same"
             elif not _price_tier_ok(p.get("min_price"), o.get("min_price")):  why = "price tier (cross-tier)"
         if why:
@@ -135,7 +138,7 @@ def _core(a, b):
     if tier(a["sugar"]) != tier(b["sugar"]): return False
     if a["pack_count"] != b["pack_count"]: return False
     x = float(a["qty_ml_or_g"] or 0); y = float(b["qty_ml_or_g"] or 0)
-    if not (x and y and (1 - DELTA <= y / x <= 1 + DELTA)): return False
+    if not (x and y and (max(x, y) / min(x, y) <= 1 + DELTA)): return False   # SYMMETRIC size band
     return _price_tier_ok(a.get("min_price"), b.get("min_price"))     # same price tier too
 # when form matters, no rival pair may carry a blank form; when it doesn't, blank form is fine
 blank_pairs = sum(1 for p in plist for v in p["rivals"]
@@ -150,6 +153,11 @@ if FORM_MATTERS:   # a blank form only compromises 'uncontested' when form is a 
             continue
         if any(_core(p, o) and not (o["form"] or "").strip() for o in plist):
             bad_unc.append(f"{p['product_name'][:24]} (blank-form counterpart)")
+        # (c) independently RE-DERIVE the 'only you' claim: if a fully-valid, same-KNOWN-form rival
+        #     actually exists, this product was NEVER uncontested (the asymmetric-size bug produced
+        #     exactly this). With the symmetric size test, GREEN now truly guards 'single must be earned'.
+        elif any(_core(p, o) and (o["form"] or "").strip() == (p["form"] or "").strip() for o in plist):
+            bad_unc.append(f"{p['product_name'][:24]} (real same-form rival exists)")
 check("G7. form confirmed (no blank mixed; uncontested earned)", blank_pairs == 0 and not bad_unc,
       f"{blank_pairs} rival pair(s) with a blank form; {len(bad_unc)} over-claimed uncontested: "
       + " | ".join(bad_unc[:3]))

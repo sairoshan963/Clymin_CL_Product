@@ -16,10 +16,31 @@ gate is what lets rival evolve on its own terms — and it makes a future repo s
 since after this file rival crosses the line only via DATA, never via code.
 
 # COPIED FROM garuda/src/subcategories.py (PINCODE, CITY, SNAPSHOT, out_dir, CONFIG keys)
-# on 2026-07-21 — resync if the original changes. rival_gate check R6 fails if these paths stop
+# on 2026-07-21 — resync if the original changes. stage5_gate fails if these paths stop
 # resolving, so drift turns the gate RED instead of failing silently.
 """
 import json, os
+
+
+def size_label(qty, unit):
+    """Measure-aware size string — weight g→g/kg, volume ml→ml/L, count→pcs. NO pack suffix (the HTML
+    adds ×N itself). Fixes the hardcoded 'ml' in the review/filter pages: a SOLID must read g/kg, not ml.
+    # COPIED FROM garuda/src/mapper.py::_size_label on 2026-07-23 — resync if the original changes."""
+    try:
+        q = float(qty)
+    except (TypeError, ValueError):
+        return str(qty or "")
+    u = (unit or "").strip().lower()
+    if u in ("g", "gm", "gram", "grams", "kg"):
+        return f"{q/1000:g} kg" if q >= 1000 else f"{q:g} g"
+    if u in ("ml", "l", "ltr", "litre", "liter"):
+        return f"{q/1000:g} L" if q >= 1000 else f"{q:g} ml"
+    if u in ("pc", "pcs", "piece", "pieces", "n", "count"):
+        return f"{q:g} pc" if q == 1 else f"{q:g} pcs"
+    if u:
+        return f"{q:g} {u}"          # length (m/cm) or any other STATED unit — show it, never fake 'ml'
+    return f"{q:g}"                   # unit unknown -> number only (blank beats a wrong 'ml')
+
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 INTEL = os.path.join(ROOT, "garuda-intel")            # the ENGINE's tree — we only READ from it

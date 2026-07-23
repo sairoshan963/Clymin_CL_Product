@@ -52,11 +52,13 @@ for p in rj["products"]:
         "t": p["type"] or "", "f": p["flavour"] or "", "s": p["sugar"] or "",
         "sz": p["size"], "pk": p["pack"], "pr": p["price"], "mrp": p.get("mrp"),
         "ap": p["apps"], "nr": p["n_rivals"], "img": thumb_url(p.get("image_url")),
+        "fm": p.get("form") or "", "fs": p.get("form_source") or "",
         "rv": [{"n": v["product"], "b": v["brand"] or "", "co": v["company"] or "",
                 "t": v.get("type") or "", "f": v.get("flavour") or "", "s": v.get("sugar") or "",
                 "sc": bool(v.get("same_company")), "sz": v["size"], "pk": v["pack"],
                 "pr": v["price"], "mrp": v.get("mrp"), "ap": v["apps"],
-                "al": v.get("also_listed_as") or [], "img": thumb_url(v.get("image_url"))}
+                "al": v.get("also_listed_as") or [], "img": thumb_url(v.get("image_url")),
+                "fm": v.get("form") or ""}
                for v in p["rivals"]],
     })
 
@@ -96,6 +98,8 @@ img{width:120px;height:120px;object-fit:contain;background:#fff;border-radius:11
 .rp{margin-left:auto;text-align:right;flex:none;font-variant-numeric:tabular-nums}
 .none{color:var(--dim);font-style:italic;font-size:12px;padding:4px 2px}
 .sib{background:#2b2416;border-color:#4a3c1a;color:var(--warn)}
+.fmt{background:#16261f;border-color:#1f4a33;color:#3fb950}
+.nof{background:#2a1a1a;border-color:#4a2020;color:#c96}
 .also{font-size:10.5px;color:var(--dim);margin-top:2px}
 .hidden{display:none}
 </style>
@@ -110,6 +114,7 @@ img{width:120px;height:120px;object-fit:contain;background:#fff;border-radius:11
     <select id="sg"><option value="">all sugar</option><option>regular</option><option>zero</option><option>diet</option><option>light</option></select>
     <select id="rc"><option value="">any rival count</option><option value="0">no rivals</option><option value="1">has rivals</option></select>
     <select id="sc"><option value="">siblings + outside</option><option value="out">has an OUTSIDE rival</option><option value="sib">siblings only</option></select>
+    <select id="fmf"><option value="">any format</option><option>can</option><option>bottle</option><option value="?">format UNKNOWN</option></select>
     <select id="ap"><option value="">any app</option><option>blinkit</option><option>instamart</option><option>zepto</option></select>
   </div>
   <div class="stats" id="stats"></div>
@@ -135,6 +140,7 @@ function card(r){
             ${v.t?`<span class="tag">${esc(v.t)}</span>`:''}
             ${v.f?`<span class="tag">${esc(v.f)}</span>`:''}
             ${v.s?`<span class="tag">${esc(v.s)}</span>`:''}
+            ${v.fm?`<span class="tag fmt">${esc(v.fm)}</span>`:'<span class="tag nof">form ?</span>'}
             ${v.ap.map(a=>`<span class="tag">${esc(a)}</span>`).join('')}
             ${v.sc?'<span class="tag sib">same company</span>':''}
           </div>
@@ -155,6 +161,7 @@ function card(r){
           ${r.t?`<span class="tag">${esc(r.t)}</span>`:''}
           ${r.f?`<span class="tag">${esc(r.f)}</span>`:''}
           ${r.s?`<span class="tag">${esc(r.s)}</span>`:''}
+          ${r.fm?`<span class="tag fmt">${esc(r.fm)}</span>`:'<span class="tag nof">form ?</span>'}
           ${r.ap.map(a=>`<span class="tag">${esc(a)}</span>`).join('')}
         </div>
       </div>
@@ -179,6 +186,9 @@ function passes(r){
   const sc=$('#sc').value;
   if(sc==='out'&&!r.rv.some(v=>!v.sc))return false;
   if(sc==='sib'&&!(r.rv.length&&r.rv.every(v=>v.sc)))return false;
+  const ff=$('#fmf').value;
+  if(ff==='?'&&r.fm)return false;
+  if(ff&&ff!=='?'&&r.fm!==ff)return false;
   if($('#ap').value && !r.ap.includes($('#ap').value))return false;
   return true;
 }
@@ -189,11 +199,13 @@ function render(){
   const pairs=vis.reduce((a,r)=>a+r.nr,0);
   const zero=vis.filter(r=>r.nr===0).length;
   const sibOnly=vis.filter(r=>r.rv.length&&r.rv.every(v=>v.sc)).length;
+  const noform=vis.filter(r=>!r.fm).length;
   $('#stats').innerHTML =
     `showing <b>${vis.length}</b> of <b>${DATA.length}</b> products`
    +` · <b>${pairs}</b> rival pairs`
    +` · <b>${zero}</b> with no rival`
-   +` · <b>${sibOnly}</b> siblings only`;
+   +` · <b>${sibOnly}</b> siblings only`
+   +` · <b>${noform}</b> format unknown`;
 }
 document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',render));
 render();

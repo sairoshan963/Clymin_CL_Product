@@ -162,3 +162,42 @@ fires the flag).
 consistent. A numbers-check proves consistency, NOT real-world correctness — a HUMAN eye caught the
 tin-vs-pouch card. Expect the consumer (the person reading the output) to surface what the producer
 (the gate checking itself) cannot see. When they do, fix the ROOT upstream, never patch the symptom.
+
+**L4 · CLIP reliability is SHELF-SPECIFIC — MEASURE it, don't inherit `trust_clip_form=true`.**
+Onboarding cookies with the default `trust_clip_form=true`, CLIP produced a box-heavy distribution.
+Measured against real photos: CLIP was ~71% accurate (~56% on "box") — flat laminated cookie pouches
+(RiteBite/Mom's Magic/Unibic) look box-like in busy marketing photos, so CLIP over-called box. Same
+failure class as ghee's look-alike jars. Fix = the ghee playbook: `trust_clip_form=false`, resolve
+form with Claude-vision (read 8/8 then a 8/8 batch spot-check; pouch recovered 40→139, held 125→24).
+Two lessons inside this one:
+  (a) **The engine already emits the signal — use it.** stage 2 prints "photo agreed with text : X%"
+      for shelves that HAVE text-form controls. On the SAME onboarding batch, **noodles = 56%**,
+      chocolates = 88%, milk = 87%. So distrust is data-driven: if control-agreement < ~90%, flip
+      `trust_clip_form=false` (cookies had 0 text controls, so it needed a by-eye measure instead).
+      PROPOSED guard (pending Roshan): make stage 2 flag/auto-flip when agreement < bar.
+  (b) **An aggregate count can hide a per-product error.** Vision ALSO landed ~175 box, so the box
+      count barely moved — the box-heaviness was REAL (premium cookies ship in cartons). CLIP's error
+      wasn't the total, it was WHICH ones (specific pouches → box). Don't validate a form field by its
+      histogram; validate by looking at individual photos.
+
+**L5 · A shelf can sell a form your vocab doesn't list — the vision agents will surface it.** Multiple
+cookie vision agents INDEPENDENTLY flagged rigid clear-plastic **jars/tubs/dip-cups** (Cookie Man jars,
+Biscoff & Go, Nova cookie-coins, ~10 products) that fit none of pouch/box/tin. They correctly returned
+`unsure` (blank beats wrong) → those land in HELD, not mislabelled. Signal to add a `jar` form to
+`forms_cookies.json`. (Surfaced to Roshan; not added without his call.)
+
+**L6 · A ratio test must be SYMMETRIC or A→B and B→A disagree (the false-single bug).** The size test
+was `1-δ <= o/me <= 1+δ` — DIRECTION-DEPENDENT (in ratio space the band isn't symmetric: 1/1.155≠0.845).
+So Britannia would list Unibic as a rival while Unibic said "only you" — a one-directional invented rival
+AND a false "only you" (the most expensive error). Measured one-directional edges: cookies 29 · chips 38 ·
+oil 94 · noodles 31 · ghee 2. → Fix: `max(a,b)/min(a,b) <= 1+δ` at all THREE sites (stage4_map `_slot_size`,
+stage5_gate G2, stage5_gate `_core`) — mirrors the price test, which was already symmetric. GUARD: gate G7
+now INDEPENDENTLY re-derives the "only you" claim (a real same-form rival ⇒ RED), so the gate genuinely
+guards "single must be earned". TEST: `tests/test_symmetric_size.py` (locks symmetry + the honest gate +
+reproduces the old bug). After the fix: all one-directional edges → 0 on all 9 shelves, all still GREEN,
+pairs dropped by exactly the invented count. Lesson: **when you write a comparison that decides a pair,
+check it gives the same answer both ways** — and let the GATE re-derive the claim, not just the pair.
+
+**Housekeeping (2026-07-23):** the old monolith trio (`rival_map.py` · `rival_gate.py` ·
+`make_rival_review.py`) was retired to `_deprecated/` — it wrote the SAME output paths as the staged
+pipeline (schema schism / "which gate ran?"). Live pipeline = stages 1–6 only. Nothing imports the trio.

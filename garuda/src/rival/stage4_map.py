@@ -93,8 +93,8 @@ def _slot_size(me, o):
         return False                                             # PACK exact
     if not me["_size"] or not o["_size"]:
         return False
-    if not (1 - DELTA <= o["_size"] / me["_size"] <= 1 + DELTA):
-        return False                                             # SIZE +/- band (data-derived)
+    if not (max(me["_size"], o["_size"]) / min(me["_size"], o["_size"]) <= 1 + DELTA):
+        return False                                             # SIZE ± band — SYMMETRIC (order-independent), mirrors the price test
     return True
 
 
@@ -153,7 +153,7 @@ def rival_view(me, o):
         "rival_brand": o["norm_brand"], "rival_company": o["company"],
         "same_company": bool(o["company"]) and o["company"].strip().lower() == (me["company"] or "#").strip().lower(),
         "rival_type": o["type"], "rival_flavour": o["flavour"], "rival_sugar": o["sugar"],
-        "rival_form": o["form"], "rival_size_ml_g": o["qty_ml_or_g"], "rival_pack_count": o["pack_count"],
+        "rival_form": o["form"], "rival_size_ml_g": o["qty_ml_or_g"], "rival_qty_unit": o.get("qty_unit", ""), "rival_pack_count": o["pack_count"],
         "rival_platforms": o["platforms"], "rival_price_by_app": o["price_by_app"], "rival_min_price": o["min_price"],
         "rival_mrp": o.get("mrp", ""),
     }
@@ -194,7 +194,7 @@ for me in prods:
         "cly_riv_id": me["cly_riv_id"], "product_name": me["product_name"],
         "norm_brand": me["norm_brand"], "company": me["company"],
         "type": me["type"], "flavour": me["flavour"], "form": me["form"], "sugar": me["sugar"],
-        "qty_ml_or_g": me["qty_ml_or_g"], "pack_count": me["pack_count"],
+        "qty_ml_or_g": me["qty_ml_or_g"], "qty_unit": me.get("qty_unit", ""), "pack_count": me["pack_count"],
         "platforms": me["platforms"], "price_by_app": me["price_by_app"], "min_price": me["min_price"],
         "n_rivals": len(riv), "bucket": bucket, "rivals": riv,
         "n_cross_tier": len(ct), "cross_tier": ct,

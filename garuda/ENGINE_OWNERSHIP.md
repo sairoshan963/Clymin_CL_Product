@@ -42,10 +42,11 @@ garuda-veda/brand_registry.json                 ← brand → company / sub-bran
 | Piece | File | Job |
 |---|---|---|
 | docs | `rival/README.md` | scope + settled definitions |
-| segment | `rival/rival_segment.py` *(to build)* | subcategory + TYPE + SIZE-BAND + TIER |
-| rivals | `rival/rival_map.py` *(to build)* | same segment + different brand + different company, pooled across apps |
-| gate | `rival/rival_gate.py` *(to build)* | freshness + sanity before rival output is shown |
-| runner | `run_rival_mapping.sh` *(to build)* | its own runner, never mixed with the engine runner |
+| enrich+band | `rival/stage2_enrich.py` · `stage3_5_bandsetter.py` | TYPE/flavour/form + data-derived SIZE-BAND + price tier (per shelf) |
+| rivals | `rival/stage4_map.py` | same segment + different brand, pooled across apps (SYMMETRIC size band) |
+| gate | `rival/stage5_gate.py` | freshness + sanity + re-derived 'only you' before rival output is shown |
+| review | `rival/stage5_review.py` · `stage6_review.py` | white review HTML + independent correctness audit |
+| (retired) | `rival/_deprecated/` | old monoliths `rival_map.py`/`rival_gate.py`/`make_rival_review.py` — DO NOT RUN |
 
 **Rival outputs (rival owns these, engine never touches):**
 ```

@@ -65,6 +65,30 @@ if len(low) >= 2:
 else:
     size_band = 0.15
 
+# ---------------- OPTIONAL agent advice (safe: advise -> CLAMP -> gate re-verifies) ----------------
+# The formula values are the FALLBACK. If a band-advisor agent wrote bands_advice.json (it read THIS
+# shelf's own distribution + reasoned about the category), use its recommendation — but CLAMPED, so a
+# bad/hallucinated band can never break the shelf. Missing/invalid -> formula. This keeps bands
+# per-category AND agent-tunable WITHOUT putting an unbounded AI on a rule that decides rivals:
+#   agent advises · rule CLAMPS · gate re-verifies · agent unsure -> formula (blank beats wrong).
+# The band-advisor agent reads THIS shelf's full price + size distribution and sets BOTH bands. The clamps
+# are a SANITY bound only (agent advises · rule bounds · gate verifies) — NOT an opinion on the value:
+#   SIZE [0.08, 0.30]  ·  PRICE [1.4, 4.0].
+# The agent finds the real price TIERS in the data and sets the cutoff to separate them — a mass product
+# must not be shown rivalling a 2–3× premium one. As TIGHT as the tier structure warrants (accuracy > coverage).
+SIZE_CLAMP, PRICE_CLAMP = (0.08, 0.30), (1.4, 4.0)
+_adv, band_source = {}, "formula"
+_advp = os.path.join(outdir, "bands_advice.json")
+if os.path.exists(_advp):
+    try:
+        _adv = json.load(open(_advp))
+    except Exception as e:
+        print(f"  ⚠ bands_advice.json unreadable ({e}) — using formula"); _adv = {}
+if _adv.get("size_delta") is not None:
+    _a = float(_adv["size_delta"])
+    size_band = max(SIZE_CLAMP[0], min(SIZE_CLAMP[1], _a))
+    band_source = "agent-advised (clamped)" + (f" [clamped from {_a}]" if not SIZE_CLAMP[0] <= _a <= SIZE_CLAMP[1] else "")
+
 # ---------------- PRICE band: conservative tier cutoff (max/min ratio) ----------------
 # look at the price ratios of CANDIDATE pairs (same slot, same size band, different brand) — the
 # would-be rivals. The tail of that distribution is the cross-tier outliers (mass vs premium).
@@ -103,10 +127,18 @@ if ratios:
 else:
     price_ratio, border = 3.0, 0
 
+if _adv.get("price_ratio") is not None:
+    _p = float(_adv["price_ratio"])
+    price_ratio = max(PRICE_CLAMP[0], min(PRICE_CLAMP[1], _p))
+    border = sum(1 for r in ratios if price_ratio <= r < price_ratio * 1.2)
+    band_source = "agent-advised (clamped)" + (f" [clamped from {_p}]" if not PRICE_CLAMP[0] <= _p <= PRICE_CLAMP[1] else "")
+
 bands = {
     "subcategory": SUB,
     "size_delta": round(size_band, 4),
     "price_ratio": round(price_ratio, 3),
+    "band_source": band_source,
+    "agent_reasoning": _adv.get("reasoning", ""),
     "_derivation": {
         "size_rungs": [int(r) for r in rungs],
         "size_gaps_pct": [round(100 * g) for g in gaps],
@@ -132,4 +164,7 @@ else:
     print(f"  price candidate pairs    : 0 (no same-slot cross-brand pairs)")
 print(f"  ->  PRICE tier cutoff    : {price_ratio:.2f}x   (rivals beyond this = cross-tier, dropped)")
 print(f"      smooth distribution (no valley) -> conservative cutoff · {border} borderline drops just above it")
+print(f"  ->  band source          : {band_source}")
+if _adv.get("reasoning"):
+    print(f"      agent: {_adv['reasoning'][:150]}")
 print(f"  ->  {os.path.relpath(RP.bands(SUB), RP.ROOT)}")
