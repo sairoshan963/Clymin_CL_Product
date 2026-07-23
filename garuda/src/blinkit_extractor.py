@@ -16,7 +16,7 @@ PINCODE = SC.PINCODE
 CATEGORY = C["category"]
 
 import sys
-_COLS_HDR = "platform,category,subcategory,source_id,name,brand,pack_text,price,mrp,in_stock,image_url,raw_ref,pincode\n"
+_COLS_HDR = "platform,category,subcategory,source_id,name,brand,pack_text,platform_type,platform_form,product_id,price,mrp,in_stock,image_url,raw_ref,pincode\n"
 RAW_DIRS = [d for d in (RAW_DIR if isinstance(RAW_DIR, list) else [RAW_DIR]) if d and os.path.isdir(d)]
 if not RAW_DIRS:   # Blinkit doesn't carry this subcategory
     json.dump([], open(os.path.join(OUT_DIR, "blinkit_clean.json"), "w"))
@@ -34,17 +34,43 @@ def to_int_price(text):
     return int(m[0].replace(",", ""))
 
 def iter_products(obj):
-    """Walk the widget tree; a product = a dict whose 'data' has name.text AND a price."""
+    """Walk the widget tree; a product = a dict whose 'data' has name.text AND a price.
+    Yield the SNIPPET (parent of 'data') so we can also read its sibling 'tracking' (carries ptype).
+    Same match condition as before -> identical product set, just more reach."""
     if isinstance(obj, dict):
         d = obj.get("data")
         if isinstance(d, dict) and isinstance(d.get("name"), dict) and d["name"].get("text") \
            and isinstance(d.get("normal_price"), dict):
-            yield d
+            yield obj
         for v in obj.values():
             yield from iter_products(v)
     elif isinstance(obj, list):
         for v in obj:
             yield from iter_products(v)
+
+
+# --- NEW (2026-07-23): mine the 3 signals the platform HANDS us instead of guessing them ---
+_FORMWORD = re.compile(r"\b(pouch|tetra ?pak|tetra|carton|bottle|can|jar|tin|box|packet|sachet|cup|tub|bar|blister)\b", re.I)
+
+def blinkit_ptype(prod):
+    """Blinkit's OWN product-type label (tracking.common_attributes.ptype) — e.g. 'Toned Milk'. ~100%."""
+    tr = prod.get("tracking") or {}
+    return ((tr.get("common_attributes") or {}).get("ptype") or "").strip()
+
+def blinkit_form(d):
+    """Packaging word the platform states in the variant-sheet HEADER (the card name usually drops it):
+    'Nandini Toned Milk Pouch' -> pouch. Present ~18-36%; blank otherwise (vision fills the gap downstream)."""
+    try:
+        snaps = d["group_actions"]["atc_actions"]["default"][0]["open_variant_bottom_sheet"]["data"]["response"]["snippets"]
+        for s in snaps:
+            t = ((s.get("data") or {}).get("title") or {}).get("text", "") or ""
+            m = _FORMWORD.search(t)
+            if m:
+                w = m.group(1).lower().replace(" ", "")
+                return "tetra" if w in ("tetra", "tetrapak") else w
+    except Exception:
+        pass
+    return ""
 
 records = {}          # source_id -> record (dedupe)
 raw_seen = 0
@@ -56,7 +82,8 @@ for path in sorted(p for d in RAW_DIRS for p in glob.glob(os.path.join(d, "page_
     except Exception as e:
         print(f"  ! skip {fname}: {e}")
         continue
-    for idx, d in enumerate(iter_products(data)):
+    for idx, prod in enumerate(iter_products(data)):
+        d = prod.get("data") or {}
         raw_seen += 1
         sid = str(d.get("identity", {}).get("id")) if isinstance(d.get("identity"), dict) else None
         if not sid:
@@ -80,6 +107,10 @@ for path in sorted(p for d in RAW_DIRS for p in glob.glob(os.path.join(d, "page_
             "image_url": d.get("image", {}).get("url") if isinstance(d.get("image"), dict) else None,
             "net_weight_g": None,          # blinkit feed carries no net weight
             "manufacturer": None,          # blinkit feed carries no manufacturer
+            # --- 3 signals extracted from the platform (2026-07-23) — read, don't guess ---
+            "platform_type": blinkit_ptype(prod),   # platform's own product-type label (~100%)
+            "platform_form": blinkit_form(d),        # packaging word from the variant header (~18-36%)
+            "product_id": sid,                       # stable id (blinkit's product id == source_id)
             "raw_ref": f"{TARGET}/{fname}#{idx}",
             "pincode": PINCODE,
         }
@@ -94,7 +125,7 @@ with open(json_path, "w") as f:
 
 # --- write CSV (for eyeballing) ---
 csv_path = os.path.join(OUT_DIR, "blinkit_clean.csv")
-cols = ["platform","category","subcategory","source_id","name","brand","pack_text","net_weight_g","manufacturer","price","mrp","in_stock","image_url","raw_ref","pincode"]
+cols = ["platform","category","subcategory","source_id","name","brand","pack_text","net_weight_g","manufacturer","platform_type","platform_form","product_id","price","mrp","in_stock","image_url","raw_ref","pincode"]
 with open(csv_path, "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
     w.writeheader()

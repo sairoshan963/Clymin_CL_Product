@@ -16,7 +16,7 @@ PINCODE = SC.PINCODE
 CATEGORY = C["category"]
 
 import sys
-_COLS_HDR = "platform,category,subcategory,source_id,name,brand,pack_text,price,mrp,in_stock,image_url,raw_ref,pincode\n"
+_COLS_HDR = "platform,category,subcategory,source_id,name,brand,pack_text,platform_type,platform_form,product_id,price,mrp,in_stock,image_url,raw_ref,pincode\n"
 RAW_FILES = [f for f in (RAW_FILE if isinstance(RAW_FILE, list) else [RAW_FILE]) if f and os.path.exists(f)]
 if not RAW_FILES:   # Zepto doesn't carry this subcategory
     json.dump([], open(os.path.join(OUT_DIR, "zepto_clean.json"), "w"))
@@ -56,6 +56,18 @@ def first_image(pv):
     if isinstance(f, dict): return f.get("path") or f.get("id")
     return str(f)
 
+# --- NEW (2026-07-23): the 3 signals the platform HANDS us instead of guessing ---
+_FORMWORD = re.compile(r"\b(pouch|tetra ?pak|tetra|carton|bottle|can|jar|tin|box|packet|sachet|cup|tub|bar|blister)\b", re.I)
+
+def zep_form(prod, pv):
+    """Packaging word Zepto states (only ~10%, inside the name/pack text); blank -> vision fills downstream."""
+    for src in ((prod.get("name") or ""), (pv.get("formattedPacksize") or "")):
+        m = _FORMWORD.search(src)
+        if m:
+            w = m.group(1).lower().replace(" ", "")
+            return "tetra" if w in ("tetra", "tetrapak") else w
+    return ""
+
 raw = "\n".join(open(f, encoding="utf-8", errors="ignore").read() for f in RAW_FILES)
 txt = raw.replace('\\"', '"')
 
@@ -91,6 +103,10 @@ for m in re.finditer(r'"baseProductId"', txt):
         "image_url": first_image(pv),
         "net_weight_g": pv.get("weightInGms"),      # net weight (matters for solids)
         "manufacturer": prod.get("manufacturerName"),  # who really makes it (brand-alias help)
+        # --- 3 signals extracted from the platform (2026-07-23) — read, don't guess ---
+        "platform_type": ((prod.get("l3CategoryDetails") or {}).get("name") or "").strip(),  # platform's type (~89%)
+        "platform_form": zep_form(prod, pv),                     # packaging word if stated (~10%)
+        "product_id": str(d.get("baseProductId") or sid),        # master product id (100%)
         "raw_ref": f"{TARGET}#{sid}",
         "pincode": PINCODE,
     }
@@ -102,7 +118,7 @@ json_path = os.path.join(OUT_DIR, "zepto_clean.json")
 json.dump(clean, open(json_path, "w"), indent=2, ensure_ascii=False)
 
 csv_path = os.path.join(OUT_DIR, "zepto_clean.csv")
-cols = ["platform","category","subcategory","source_id","name","brand","pack_text","net_weight_g","manufacturer","price","mrp","in_stock","image_url","raw_ref","pincode"]
+cols = ["platform","category","subcategory","source_id","name","brand","pack_text","net_weight_g","manufacturer","platform_type","platform_form","product_id","price","mrp","in_stock","image_url","raw_ref","pincode"]
 with open(csv_path, "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
     w.writeheader()
