@@ -111,6 +111,7 @@ main{padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fill,minma
 .none{color:var(--dim);font-style:italic;font-size:12.5px;padding:4px 0}
 .tag.held{background:#fdeceb;border-color:#f4b5ad;color:#b42318;font-weight:700}
 .none.held{color:#b42318;background:#fdeceb;border:1px solid #f4b5ad;border-radius:8px;padding:10px 12px;font-style:normal;font-weight:600;line-height:1.5}
+.none.miss{color:#7a5b00;background:#fef7e0;border:1px solid #f2d98a;border-radius:8px;padding:10px 12px;font-style:normal;font-weight:600;line-height:1.5}
 .lbl.ctlbl{color:#6941c6;margin-top:14px}
 .rv.ctrow{border-left:3px solid #b692f6;background:#faf8ff}
 .tag.ct{font-weight:700}
@@ -135,7 +136,7 @@ main{padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fill,minma
     <select id="fm"><option value="">all formats</option>@@FORMS@@</select>
     <select id="pk"><option value="">all packs</option>@@PACKS@@</select>
     <select id="rc"><option value="">any rival count</option><option value="1">has rivals</option><option value="0">no rivals</option></select>
-    <select id="st"><option value="">all statuses</option><option value="matched">has rivals</option><option value="uncontested">no rival found (provisional)</option><option value="held">form unconfirmed (held)</option><option value="crosstier">has different price tier</option></select>
+    <select id="st"><option value="">all statuses</option><option value="matched">has rivals</option><option value="uncontested">only you (uncontested)</option><option value="held">form unconfirmed (held)</option><option value="missing-data">missing data (multipack)</option><option value="crosstier">has different price tier</option></select>
     <span class="rng">rivals ≥ <b id="rval">0</b> <input type="range" id="rbar" min="0" max="@@MAXR@@" value="0" step="1"></span>
     <select id="sc"><option value="">siblings + outside</option><option value="out">has an OUTSIDE rival</option><option value="sib">siblings only</option></select>
     <select id="ap"><option value="">any platform</option><option>blinkit</option><option>instamart</option><option>zepto</option></select>
@@ -168,9 +169,11 @@ function card(r){
         </div>
         <div class="price">${prices(v.pr)}${mrp(v.mrp)}</div>
       </div></div>`).join('')
-    : (r.bk==='form-unconfirmed'
-        ? `<div class="none held">⚠ Form not confirmed — HELD. We could not read this pack's form (jar / tin / pouch / carton) from its name or photo, so we will NOT guess a rival. Shown separately until the form is confirmed — never mixed, never claimed "only you".</div>`
-        : `<div class="none held">⚠ No rival found — but NOT yet verified as "only you". Two normalizations are still being finalized — multipack pricing (per-pack vs per-unit) and this shelf's form rule — and either can hide a real competitor. Treat as provisional, not a confirmed unique position.</div>`);
+    : (r.bk==='missing-data'
+        ? `<div class="none miss">⚠ MISSING DATA — a multipack / bulk pack whose per-unit size &amp; price cannot be derived reliably from the current scrape (pack structure is captured inconsistently — units land in pack-count for some, baked into the size for others). NOT scored — held here until the pack data is collected correctly.</div>`
+        : r.bk==='form-unconfirmed'
+          ? `<div class="none held">⚠ Form not confirmed — HELD. We could not read this pack's form (jar / tin / pouch / carton) from its name or photo, so we will NOT guess a rival. Shown separately until the form is confirmed — never mixed, never claimed "only you".</div>`
+          : `<div class="none">✓ No direct rival — only you sell this at the same type / flavour / FORM / size / price tier on this shelf. (Other pack forms are tracked separately, per the form rule.)</div>`);
   const ct = r.ct && r.ct.length ? `<div class="lbl ctlbl">⚖ ${r.nct} in a DIFFERENT price tier (not a direct rival — kept visible)</div>` + r.ct.map(v=>`
     <div class="rv ctrow">${img(v.img)}
       <div style="min-width:0;flex:1">
@@ -217,6 +220,7 @@ function passes(r){
   if(st==='matched'&&r.bk!=='matched')return false;
   if(st==='uncontested'&&r.bk!=='uncontested')return false;
   if(st==='held'&&r.bk!=='form-unconfirmed')return false;
+  if(st==='missing-data'&&r.bk!=='missing-data')return false;
   if(st==='crosstier'&&!(r.nct>0))return false;
   if(r.nr < +$('#rbar').value)return false;
   const sc=$('#sc').value;
@@ -232,7 +236,8 @@ function render(){
   const held=vis.filter(r=>r.bk==='form-unconfirmed').length;
   const ctp=vis.reduce((a,r)=>a+(r.nct||0),0);
   const unc=vis.filter(r=>r.bk==='uncontested').length;
-  $('#stats').innerHTML=`showing <b>${vis.length}</b> of <b>${DATA.length}</b> products · <b>${pairs}</b> rival pairs · <b>${unc}</b> no-rival (provisional) ·<b>${held}</b> held (form) · <b>${ctp}</b> cross-tier (diff price)`;
+  const miss=vis.filter(r=>r.bk==='missing-data').length;
+  $('#stats').innerHTML=`showing <b>${vis.length}</b> of <b>${DATA.length}</b> products · <b>${pairs}</b> rival pairs · <b>${unc}</b> only-you · <b>${held}</b> held (form) · <b>${miss}</b> missing-data (multipack) · <b>${ctp}</b> cross-tier`;
 }
 $('#rbar').addEventListener('input',()=>{$('#rval').textContent=$('#rbar').value;});
 document.querySelectorAll('select,input').forEach(e=>e.addEventListener('input',render));

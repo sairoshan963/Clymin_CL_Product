@@ -81,6 +81,8 @@ def _slot_size(me, o):
     sugar-tier/pack, size within the derived band."""
     if o is me:
         return False
+    if not RP.data_reliable(me) or not RP.data_reliable(o):
+        return False                                             # multipack/unreliable per-unit basis → missing-data, never a rival
     if RP.same_family(me["product_name"], me["norm_brand"], me.get("company"),
                       o["product_name"], o["norm_brand"], o.get("company")):
         return False                                             # DIFFERENT brand (family+name+company — IMP-8b)
@@ -183,7 +185,9 @@ for me in prods:
     # cross-tier: same product + form, DIFFERENT price tier (the band dropped these — kept VISIBLE)
     ct = sorted((cross_tier_view(me, o) for o in prods if is_cross_tier(me, o)),
                 key=lambda r: (r["rival_min_price"] in ("", None), r["rival_min_price"]))
-    if riv:
+    if not RP.data_reliable(me):
+        bucket = "missing-data"        # multipack/bulk: per-unit size & price not reliably captured → don't score (Roshan 2026-07-23)
+    elif riv:
         bucket = "matched"
     elif has_unconf:
         bucket = "form-unconfirmed"
@@ -196,6 +200,7 @@ for me in prods:
         "norm_brand": me["norm_brand"], "company": me["company"],
         "type": me["type"], "flavour": me["flavour"], "form": me["form"], "sugar": me["sugar"],
         "qty_ml_or_g": me["qty_ml_or_g"], "qty_unit": me.get("qty_unit", ""), "pack_count": me["pack_count"],
+        "is_multipack": me.get("is_multipack", ""),
         "platforms": me["platforms"], "price_by_app": me["price_by_app"], "min_price": me["min_price"],
         "n_rivals": len(riv), "bucket": bucket, "rivals": riv,
         "n_cross_tier": len(ct), "cross_tier": ct,

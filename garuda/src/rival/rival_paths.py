@@ -87,6 +87,43 @@ def same_family(name_a, brand_a, co_a, name_b, brand_b, co_b):
     return len(small) >= 2 and small <= big
 
 
+_MULTIPACK_RE = re.compile(
+    r"\bpack of\b|\bpack-of\b|\b\d+\s*in\s*1\b|\bcombo\b|\bmulti[\s-]?pack\b|"
+    r"\bfamily pack\b|\b\d+\s*x\s*\d+\b|\b\d+\s*-\s*pack\b", re.I)
+
+
+def is_multipack_name(name):
+    """Does the NAME itself declare a multipack? Needed because pack_count is UNRELIABLE — a '12 in 1'
+    or 'Pack of 2' can carry pack_count=1 with the units baked into the size (qty=840g)."""
+    return bool(_MULTIPACK_RE.search(name or ""))
+
+
+def data_reliable(rec):
+    """True ONLY for a clean SINGLE we can score honestly. Multipacks are quarantined to the
+    'missing-data' bucket, because pack structure is encoded INCONSISTENTLY across the scrape — the same
+    12-pack shows up as qty=60g×pack12 (clean), qty=840g×pack1 (units baked into qty), and qty=840g×pack2
+    (hybrid) — so per-unit size AND price cannot be derived reliably. (Roshan 2026-07-23: 'single vs
+    single, multi vs multi — but FIRST collect the data correctly; if no data, leave it in a missing-data
+    section, don't guess.') Reliable = has a size + a positive price + a genuine single (pack_count==1,
+    not multipack-flagged, no multipack phrase in the name). When the scrape captures per-unit size +
+    pack count consistently, multipacks graduate out of missing-data and multi-vs-multi scoring turns on."""
+    if not str(rec.get("qty_ml_or_g") or "").strip():
+        return False                                   # no size → can't band
+    try:
+        if float(rec.get("min_price") or 0) <= 0:
+            return False                               # no price → can't tier
+    except (TypeError, ValueError):
+        return False
+    try:
+        if int(float(rec.get("pack_count") or 1)) != 1:
+            return False                               # multipack via pack_count
+    except (TypeError, ValueError):
+        return False
+    if str(rec.get("is_multipack") or "").strip().lower() in ("true", "1", "yes"):
+        return False                                   # multipack flagged upstream
+    return not is_multipack_name(rec.get("product_name") or rec.get("name") or "")  # hidden multipack in name
+
+
 def size_label(qty, unit):
     """Measure-aware size string — weight g→g/kg, volume ml→ml/L, count→pcs. NO pack suffix (the HTML
     adds ×N itself). Fixes the hardcoded 'ml' in the review/filter pages: a SOLID must read g/kg, not ml.

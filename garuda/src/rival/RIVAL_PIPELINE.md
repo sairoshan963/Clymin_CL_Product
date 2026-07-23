@@ -231,6 +231,24 @@ GUARD/TEST: `tests/test_same_family.py` locks the kill AND the over-block. META-
 with an INDEPENDENT signal, never the same predicate you changed** — and let a real CONSUMER (the AI
 review, reading names) grade it, not the gate (which re-derives from the same broken field).
 
+**L9 · When the DATA can't be scored, QUARANTINE it — don't guess (the `missing-data` bucket).** The
+stage-6 review found multipacks driving false "only you" and inverted price deltas (Pepsi 750ml single
+₹94 shown vs Coke 750ml pack-of-4 ₹155 — actually ~59% CHEAPER per bottle). Root: pack structure is
+encoded INCONSISTENTLY across the scrape — the same 12-pack appears as `qty=60g × pack12` (units in
+pack_count), `qty=840g × pack1` (units baked into the size), and `qty=840g × pack2` (hybrid) — so
+per-unit size AND price cannot be derived reliably. Roshan's call: single-vs-single & multi-vs-multi are
+the rules, but **collect the data correctly FIRST; if it isn't there, leave it in a `missing-data`
+section — don't guess** (accuracy first, blank beats wrong). → Fix: `data_reliable()` gates scoring to
+clean SINGLES (pack_count==1, not multipack-flagged, no multipack phrase in the name, has size + positive
+price); everything else → a 4th `missing-data` bucket, SHOWN (never silently dropped) but never a rival
+and never "only you". Wired into stage4_map (pairing + bucket) + stage5_gate (_core, G2) + a `missing-data`
+section in the review HTML. Measured quarantine: 5–46% per shelf (multipack-heavy shelves highest). When
+the scrape captures per-unit size + pack count CONSISTENTLY (Akash — a data-collection ask, not a maths
+fix), multipacks graduate out and multi-vs-multi scoring turns on. GUARD/TEST: `tests/test_missing_data.py`.
+NOTE: with multipacks quarantined, the `uncontested` claim is form/size/tier-scoped and honest again — the
+review HTML says "only you at the same type/flavour/FORM/size/price tier" (form stays a strict divide per
+Roshan; that's a DECISION, not a bug).
+
 **Housekeeping (2026-07-23):** the old monolith trio (`rival_map.py` · `rival_gate.py` ·
 `make_rival_review.py`) was retired to `_deprecated/` — it wrote the SAME output paths as the staged
 pipeline (schema schism / "which gate ran?"). Live pipeline = stages 1–6 only. Nothing imports the trio.

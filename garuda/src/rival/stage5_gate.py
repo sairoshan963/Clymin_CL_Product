@@ -84,8 +84,9 @@ for p in rj["products"]:
         if not o:
             broken.append(f"{p['cly_riv_id']} -> {v['rival_id']} (rival not a known product)"); continue
         why = None
-        if RP.same_family(p["product_name"], p["norm_brand"], p.get("company"),
-                          o["product_name"], o["norm_brand"], o.get("company")): why = "same brand/family"
+        if not RP.data_reliable(p) or not RP.data_reliable(o):                 why = "missing-data (multipack basis unreliable — should not pair)"
+        elif RP.same_family(p["product_name"], p["norm_brand"], p.get("company"),
+                            o["product_name"], o["norm_brand"], o.get("company")): why = "same brand/family"
         elif not p["type"] or p["type"] != o["type"]:                         why = "type"
         elif p["flavour"] != o["flavour"]:                                    why = "flavour"
         elif tier(p["sugar"]) != tier(o["sugar"]):                            why = "sugar tier"
@@ -134,6 +135,7 @@ check("G6. cly_riv_id unique", len(out_ids) == len(rj["products"]),
 plist = list(rj["products"])
 def _core(a, b):
     if a is b: return False
+    if not RP.data_reliable(a) or not RP.data_reliable(b): return False   # missing-data never a rival
     if RP.same_family(a["product_name"], a["norm_brand"], a.get("company"),
                       b["product_name"], b["norm_brand"], b.get("company")): return False
     if not a["type"] or a["type"] != b["type"]: return False
