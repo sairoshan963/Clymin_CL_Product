@@ -236,3 +236,9 @@ outp = os.path.join(outdir, "RIVAL_REVIEW.html")
 open(outp, "w").write(page)
 print(f"RIVAL REVIEW · {SUB}: {len(rows)} products · {sum(r['nr'] for r in rows)} rival pairs")
 print(f"  → {os.path.relpath(outp, RP.ROOT)}")
+
+# also (re)generate the FILTER PAGE — the foundation view (browse the shelf, NO rivals). Every shelf gets both.
+import subprocess
+subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "make_filter_page.py")],
+               env=dict(os.environ, GARUDA_SUBCAT=SUB), capture_output=True)
+print(f"  → {os.path.relpath(os.path.join(outdir, 'FILTER_PAGE.html'), RP.ROOT)}  (foundation filter view)")

@@ -78,7 +78,7 @@ def build():
                     "R3·group": has("rival_products.csv"), "R3.5·bands": has("bands.json"),
                     "R4·map": has("rivals.json"), "R5·gate": gate,
                     "R5·review_page": has("RIVAL_REVIEW.html"), "R6·review_agent": has("REVIEW_REPORT.md"),
-                    "review_HIGH": hi, "review_MED": md})
+                    "filter_page": has("FILTER_PAGE.html"), "review_HIGH": hi, "review_MED": md})
         rows.append(row)
 
     # grand TOTAL row across all subcategories (total listing count + rolled-up results)
@@ -92,7 +92,7 @@ def build():
             ["products", "collapsed", "rival_pairs", "uncontested", "held", "cross_tier",
              "M1·normalize", "M2·embed",
              "R1·extract", "R2·enrich", "R3·group", "R3.5·bands", "R4·map", "R5·gate",
-             "R5·review_page", "R6·review_agent", "review_HIGH", "review_MED"])
+             "R5·review_page", "R6·review_agent", "filter_page", "review_HIGH", "review_MED"])
     out = os.path.join(RP.RIVAL_INTEL, "DASHBOARD.csv")
     with open(out, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols)

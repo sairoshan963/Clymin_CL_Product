@@ -108,10 +108,13 @@ else (bands, grouping, pairing, gate) is automatic. That is what makes bulk onbo
 - The **pairing is RULES only** — it is definitional, so the gate re-deriving the rules IS the
   verification. No AI on the pairs.
 
-## Foundation view (separate from rivals)
+## Foundation view (separate from rivals) — EVERY shelf gets one
 
-`FILTER_PAGE.html` (from `make_filter_page.py`) = browse products by brand/type/flavour, NO rivals —
-the SQL-style foundation. `RIVAL_REVIEW.html` = the rivals. Two different files, never mixed.
+`FILTER_PAGE.html` (from `make_filter_page.py`) = browse the shelf's items by Type / Flavour / Brand /
+Form / Platform + search, NO rivals — the SQL-style foundation. GENERIC (no shelf-specific hardcoding:
+type titles auto-clean), so it works for any subcategory. Auto-generated in stage 5 (alongside
+`RIVAL_REVIEW.html`) — two different files, never mixed — and tracked by the dashboard's `filter_page`
+tick. `RIVAL_REVIEW.html` = the rivals.
 
 ## Verified state · soft-drinks (2026-07-22)
 
