@@ -1,0 +1,210 @@
+{
+ "subcategory": "ghee",
+ "n_products": 185,
+ "decisions": {
+  "form_matters": true,
+  "trust_clip_form": false,
+  "size_band": 0.1278,
+  "price_ratio": 3.005
+ },
+ "forms_present": [
+  "carton",
+  "jar",
+  "pouch",
+  "tin"
+ ],
+ "sample_rival_pairs": [
+  {
+   "product": "Amul Pure Ghee Pouch",
+   "p_form": "pouch",
+   "p_size": "500",
+   "p_price": "306.0",
+   "rival": "Nandini Pure Ghee | Pouch",
+   "r_form": "pouch",
+   "r_price": "327.0",
+   "type": "plain_ghee",
+   "flavour": "plain"
+  },
+  {
+   "product": "Akshayakalpa Organic Cow Ghee",
+   "p_form": "jar",
+   "p_size": "1000",
+   "p_price": "1692.0",
+   "rival": "Organic India Pure Cow Ghee",
+   "r_form": "jar",
+   "r_price": "1060.0",
+   "type": "cow_ghee",
+   "flavour": "plain"
+  },
+  {
+   "product": "Himalayan Natives Bilona Organic Ghee",
+   "p_form": "jar",
+   "p_size": "1000",
+   "p_price": "776.0",
+   "rival": "Nandini Ghee | Pet Jar",
+   "r_form": "jar",
+   "r_price": "680.0",
+   "type": "plain_ghee",
+   "flavour": "plain"
+  },
+  {
+   "product": "Heritage Cow Ghee | Pouch | Pure & Classic",
+   "p_form": "pouch",
+   "p_size": "1000",
+   "p_price": "644.0",
+   "rival": "Nandini Pure Cow Ghee (Pouch) (Hasuvina Tuppa)",
+   "r_form": "pouch",
+   "r_price": "649.0",
+   "type": "cow_ghee",
+   "flavour": "plain"
+  },
+  {
+   "product": "Haribol Desi Cow Gir A2 Ghee (A2 Tuppa)",
+   "p_form": "jar",
+   "p_size": "1000",
+   "p_price": "1628.0",
+   "rival": "Garh Ganga Farmers Desi Cow A2 Ghee",
+   "r_form": "jar",
+   "r_price": "1150.0",
+   "type": "a2_ghee",
+   "flavour": "plain"
+  },
+  {
+   "product": "Shreem Vrindavan Pure Cow Ghee",
+   "p_form": "jar",
+   "p_size": "500",
+   "p_price": "405.0",
+   "rival": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
+   "r_form": "jar",
+   "r_price": "325.0",
+   "type": "cow_ghee",
+   "flavour": "plain"
+  },
+  {
+   "product": "Gowardhan Pure Cow Ghee",
+   "p_form": "pouch",
+   "p_size": "1000",
+   "p_price": "705.0",
+   "rival": "Heritage Cow Ghee | Pouch | Pure & Classic",
+   "r_form": "pouch",
+   "r_price": "644.0",
+   "type": "cow_ghee",
+   "flavour": "plain"
+  },
+  {
+   "product": "Gowardhan Premium Cow Ghee (Hasuvina Tuppa)",
+   "p_form": "jar",
+   "p_size": "1000",
+   "p_price": "733.0",
+   "rival": "Organic India Pure Cow Ghee",
+   "r_form": "jar",
+   "r_price": "1060.0",
+   "type": "cow_ghee",
+   "flavour": "plain"
+  },
+  {
+   "product": "Hichkie Desi Cow A2 Ghee",
+   "p_form": "jar",
+   "p_size": "500",
+   "p_price": "699.0",
+   "rival": "Praakritik Desi A2 Gir Ghee (Cow) (A2 Gir Tuppa)",
+   "r_form": "jar",
+   "r_price": "1127.0",
+   "type": "a2_ghee",
+   "flavour": "plain"
+  },
+  {
+   "product": "Organic Tattva Organic Cow Ghee",
+   "p_form": "jar",
+   "p_size": "500",
+   "p_price": "821.0",
+   "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+   "r_form": "jar",
+   "r_price": "1800.0",
+   "type": "cow_ghee",
+   "flavour": "plain"
+  },
+  {
+   "product": "Nandini Ghee | Pet Jar",
+   "p_form": "jar",
+   "p_size": "1000",
+   "p_price": "680.0",
+   "rival": "Himalayan Natives Bilona Organic Ghee",
+   "r_form": "jar",
+   "r_price": "776.0",
+   "type": "plain_ghee",
+   "flavour": "plain"
+  },
+  {
+   "product": "Aashirvaad Svasti Pure Cow Ghee (Hasuvina Tuppa)",
+   "p_form": "jar",
+   "p_size": "200",
+   "p_price": "191.0",
+   "rival": "Amul High Aroma Cow Ghee (Hasuvina Tuppa)",
+   "r_form": "jar",
+   "r_price": "156.0",
+   "type": "cow_ghee",
+   "flavour": "plain"
+  }
+ ],
+ "sample_uncontested": [
+  "Dalda Vanaspati",
+  "GRB Buffalo Ghee (Tuppa)",
+  "Country Delight Desi Danedar Ghee",
+  "Dalda Vanaspati",
+  "Amul Pure Ghee (Tuppa)",
+  "Barosi Desi Cow A2 Ghee",
+  "Akshayakalpa Organic Cow Ghee",
+  "Suruchi Ghee Brown Ghee"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "AAREE Authentic Cow Ghee",
+   "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+   "ratio": 3.91,
+   "tier": "pricier"
+  },
+  {
+   "product": "Aashirvaad Svasti Low Cholesterol Cow Ghee (Hasuvina Tuppa)",
+   "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+   "ratio": 4.56,
+   "tier": "pricier"
+  },
+  {
+   "product": "Akshayakalpa Organic Cow Ghee",
+   "rival": "Desi Farms Cow Ghee",
+   "ratio": 3.14,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Amul High Aroma Cow Ghee (Hasuvina Tuppa)",
+   "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+   "ratio": 4.96,
+   "tier": "pricier"
+  },
+  {
+   "product": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+   "rival": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
+   "ratio": 5.54,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Desi Farms Cow Ghee",
+   "rival": "Akshayakalpa Organic Cow Ghee",
+   "ratio": 3.14,
+   "tier": "pricier"
+  },
+  {
+   "product": "Garh Ganga Farmers Desi Cow Ghee",
+   "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+   "ratio": 4.5,
+   "tier": "pricier"
+  },
+  {
+   "product": "Godrej Jersey Cow Ghee (Hasuvina Tuppa)",
+   "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+   "ratio": 5.39,
+   "tier": "pricier"
+  }
+ ]
+}
