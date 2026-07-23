@@ -1,0 +1,1572 @@
+{
+  "AROMA Almond Biscotti": {
+    "type": "cookie",
+    "flavour": "almond",
+    "confidence": "high"
+  },
+  "Amul Chocolate Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul Fresh Butter Cookies": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Anand Badamika Indian Almond Biscotti": {
+    "type": "cookie",
+    "flavour": "almond",
+    "confidence": "high"
+  },
+  "Bournvita Biscuit": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Britannia Good Day Butter Biscuit Family Pack": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Britannia Good Day Butter Biscuit Family Pack - Pack of 2": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Britannia Good Day Butter Cookies": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Britannia Good Day Butter Cookies | Trans Fat-free": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Britannia Good Day Butter Jeera Cookies": {
+    "type": "cookie",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "Britannia Good Day Cashew Biscuit": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Britannia Good Day Cashew Biscuit - Pack of 2": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Britannia Good Day Cashew Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Britannia Good Day Cashew Cookies Family Pack": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Britannia Good Day Cashew Cookies Family Pack - Pack of 2": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Britannia Good Day Cashew Cookies| Trans Fat-free": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Britannia Good Day Choco chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Britannia Good Day Choco chip Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Britannia Good Day Chunkies Choc Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Britannia Good Day Chunkies Chocochip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Britannia Good Day Chunkies Chocochip Cookies (75 g) - Pack of 2": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Britannia Good Day Chunkies Chocolate Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Britannia Good Day Chunkies Coconut Cookies": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "high"
+  },
+  "Britannia Good Day Chunkies Coconut Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "high"
+  },
+  "Britannia Good Day Fruit & Nut Cookies": {
+    "type": "cookie",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Britannia Good Day Pista Badam Biscuit": {
+    "type": "cookie",
+    "flavour": "badam_pista",
+    "confidence": "high"
+  },
+  "Britannia Good Day Pista Badam Biscuit - Pack of 2": {
+    "type": "cookie",
+    "flavour": "badam_pista",
+    "confidence": "high"
+  },
+  "Britannia Good Day Pista Badam Cookies | Trans Fat-free": {
+    "type": "cookie",
+    "flavour": "badam_pista",
+    "confidence": "high"
+  },
+  "Britannia Little Hearts Classic Crunch Biscuits": {
+    "type": "cookie",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Britannia Nice Time Biscuit | Coconut Flavoured Biscuit": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "high"
+  },
+  "Britannia Nutrichoice Oats Orange & Almond Biscuits | Maida-free and Trans Fat-free": {
+    "type": "cookie",
+    "flavour": "oats",
+    "confidence": "medium"
+  },
+  "Britannia Pure Magic Chocolush Choco Filled Cookies": {
+    "type": "cream_biscuit",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Britannia Tiger Krunch Choco chips Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Britannia Tiger Krunch Choco chips Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Cadbury Bournvita Biscuit | Biscuit Snack": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Cadbury Choc Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Cadbury Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Cadbury Chocobakes Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Cadbury Chocobakes Choco Chip Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Choko La Eggless Cocoa Almond Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "CookieMan Caramel Cashew Soft & Chewy Dessert Cookie": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "CookieMan Choco Chunk Soft & Chewy Dessert Cookie": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "CookieMan Double Choco Chip Soft & Chewy Dessert Cookie": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Cookieman Almond Finger Cookies": {
+    "type": "cookie",
+    "flavour": "almond",
+    "confidence": "high"
+  },
+  "Cookieman Brandy Snap Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Cookieman Butter Cashew Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Cookieman Caramel Cashew Soft & Chewy Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Cookieman Choc Chunk Chocolate Cookies Biscuits": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Cookieman Choc Chunk Soft & Chewy Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Cookieman Coconut Macaroon Cookies": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "high"
+  },
+  "Cookieman Dark Chocolate Chunk Cookies Biscuits": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Cookieman Double Chocolate Chunk Cookies Biscuits": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Cookieman Premium Choco Chunk Chocolate Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Cookieman Premium Chocolate Chunks Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Cookieman Premium Dark Chocolate Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Cookieman Premium Double Chocolate Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Cookieman Premium Millet Jaggery Australian Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Cookieman Premium Millet Jaggery Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Cookieman Premium Multigrain Protein Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Cookieman Sugar Free Cashew Cookies Biscuits": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Cookieman Sugar Free Multigrain Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Elite Rich Butter Cookies": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Flavours Of Calicut Crispy & Crunchy Rose Cookies / Achappam": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Grated Coconut Cookies by Sunfeast Baked Creations": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "high"
+  },
+  "Haldiram's Heaven Jeera Bakery Cookies": {
+    "type": "cookie",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "Haldiram's Heaven Kaju Bakery Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Haldiram's Heaven Kaju Pista Bakery Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Hide & Seek Choco & Almonds Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Hide & Seek Choco Chip & Coffee Chocolate Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Hide & Seek Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Hide & Seek Chocolate Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Hide & Seek Heart Beatz Biscuits Gift Pack": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Hide & Seek Milano Biscuit": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "medium"
+  },
+  "Hide & Seek Milano Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Hide & Seek Parle Chocolate Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Karachi Bakery Ajwain Biscuit": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Karachi Bakery Almond Shortbread Biscuit": {
+    "type": "cookie",
+    "flavour": "almond",
+    "confidence": "high"
+  },
+  "Karachi Bakery Butter Shortbread Biscuit": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Karachi Bakery Cashew Bakery Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Karachi Bakery Cashew Bakery Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Karachi Bakery Cashew Butterscotch Butter Bakery Biscuits": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Karachi Bakery Double Delight Cashew & Fruit Bakery Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Karachi Bakery Double Delight Cashew & Fruit Bakery Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Karachi Bakery Dubai Kunafe Chocolate Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Karachi Bakery Fruit Bakery Cookies": {
+    "type": "cookie",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Karachi Bakery Fruit Bakery Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Karachi Bakery Gluten Free Chocolate Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Karachi Bakery Gur Atta Biscuit": {
+    "type": "digestive",
+    "flavour": "digestive",
+    "confidence": "high"
+  },
+  "Karachi Bakery Osmania Bakery Cookies": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "medium"
+  },
+  "Karachi Bakery Osmania Bakery Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "medium"
+  },
+  "Karachi Bakery Osmania Chai Bakery Cookies": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "medium"
+  },
+  "Karachi Bakery Pistachios Bakery Cookies": {
+    "type": "cookie",
+    "flavour": "badam_pista",
+    "confidence": "medium"
+  },
+  "Karachi Bakery Thin & Crispy Butter Puff Palmiers": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "medium"
+  },
+  "Karachi Bakery Triple Delight Fruit, Cashew & Osmania Biscuit": {
+    "type": "cookie",
+    "flavour": "mixed_fruit",
+    "confidence": "low"
+  },
+  "Kilobeaters Almond Berry Dessert Cookies (Gluten Free)": {
+    "type": "cookie",
+    "flavour": "almond",
+    "confidence": "medium"
+  },
+  "Kilobeaters Sugar Free Chocolate Cookies (Pack of 6)": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Lal Classic Almond Stick Cookies": {
+    "type": "cookie",
+    "flavour": "almond",
+    "confidence": "high"
+  },
+  "Lal Classic Cashew Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Lal Classic Kaju Pista Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Let's Try Oats Coconut Cookies": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "medium"
+  },
+  "Let's Try Oats Seeds Cookies": {
+    "type": "cookie",
+    "flavour": "oats",
+    "confidence": "medium"
+  },
+  "Let's Try Ragi Kaju Pista Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Lo Foods Gluten Free Butter Millet Jaggery Cookies": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "medium"
+  },
+  "Lo Foods Gluten Free Cashew Millet Cookies (No Added Sugar)": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Lo Foods Gluten-Free Ragi Cookies (Elaichi)": {
+    "type": "cookie",
+    "flavour": "elaichi",
+    "confidence": "high"
+  },
+  "Lo Foods Keto Almond Cookies (No Added Sugar)": {
+    "type": "cookie",
+    "flavour": "almond",
+    "confidence": "high"
+  },
+  "Lo Foods Keto Jeera Biscuit (Sugar Free)": {
+    "type": "cookie",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "Loacker Classic Double Chocolate Wafer Cookies": {
+    "type": "other",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Loacker Quadratini Double Chocolate Wafers": {
+    "type": "other",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Loacker Quadratini Napolitaner Wafers": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Loacker Quadratini Napolitaner Wafers - Pack of 2": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Loacker Quadratini Vanilla Wafers": {
+    "type": "other",
+    "flavour": "vanilla",
+    "confidence": "high"
+  },
+  "Lotte Pepero Biscuit Sticks": {
+    "type": "other",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Lotte Pepero Crunchy Biscuit Sticks": {
+    "type": "other",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Lotte Pepero | Original | Biscuit Stick Snack": {
+    "type": "other",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Lotus Biscoff & GO Biscoff Spread and Breadsticks Snack": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Lotus Biscoff & Go": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Lotus Biscoff Biscuit": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Lotus Biscoff Caramelized Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Lotus Biscoff Caramelized Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Lotus Biscoff Caramelized Cookies - Pack of 3": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Lotus Biscoff Caramelized Snack Pack Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Lotus Biscoff Original Caramelized Cookie 75 gm": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Lotus Biscoff Original Caramelized Cookie Snack Pack": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Lotus Biscoff Original Caramelized Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Lotus Biscoff Original Caramelized Cookies - 225 g": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "McVitie's Hobnobs Hazelnut & Dark ChocoChip Oats Cookies": {
+    "type": "cookie",
+    "flavour": "oats",
+    "confidence": "medium"
+  },
+  "McVitie's Tasties Butter Jeera Cookies": {
+    "type": "cookie",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "McVitie's Tasties Coconut Cookies": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "high"
+  },
+  "Millet Bisco Coconut Cookies Family Pack": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "high"
+  },
+  "MomsMade Desi Ghee Gud Thekua Cookie (No Maida)": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "NOICE Handmade Cashew Cookies (Zero Palm Oil Biscuits)": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "NOICE Jam Filled Biscuits (Zero Palm Oil Cookies)": {
+    "type": "cream_biscuit",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "NOICE Rich Butter Cookies (Zero Palm Oil Biscuits)": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "NOICE Sweet & Salty Biscuits (Zero Palm Oil Cookies)": {
+    "type": "cookie",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Narad-G Gur Atta Biscuit": {
+    "type": "digestive",
+    "flavour": "digestive",
+    "confidence": "high"
+  },
+  "Nova Nova Huddlz- Cookie Sticks And Chocolate Dip": {
+    "type": "other",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Nova Nova Vanilla Choco Chip Cookie Coin Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "medium"
+  },
+  "Nutella Ferrero Biscuit": {
+    "type": "cream_biscuit",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Open Secret Celebration Chocolate Biscuits Gift Pack (Zero Maida)": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Open Secret Celebration Chocolate Biscuits Gift Pack (Zero Maida) - Pack of 2": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Open Secret Celebration Chocolate Biscuits Gift Pack (Zero Maida) - Pack of 3": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Open Secret No Maida Healthy Butter Biscuit Cookies": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Open Secret No Maida Healthy Butter Biscuit Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Open Secret No Maida Healthy Butter Biscuit Cookies - Pack of 3": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Open Secret No Maida Healthy Chocolate Biscuit Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Open Secret No Maida Healthy Chocolate Biscuit Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Open Secret No Maida Healthy Chocolate Biscuit Cookies - Pack of 3": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Open Secret No Maida Healthy Jeera Biscuit Cookies": {
+    "type": "cookie",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "Open Secret No Maida Healthy Jeera Biscuit Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "Open Secret No Maida Healthy Jeera Biscuit Cookies - Pack of 3": {
+    "type": "cookie",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "Open Secret Peanut Butter Protein Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Open Secret Peanut Butter Protein Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Open Secret Peanut Butter Protein Cookies - Pack of 3": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Open Secret Un-junked Butter Biscuit + Open Secret Un-junked Chocolate Biscuit Combo": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Open Secret Un-junked Butter Biscuit + Open Secret Un-junked Jeera Biscuit Combo": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Open Secret White Chocolate Cashew Protein Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Open Secret White Chocolate Cashew Protein Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Open Secret White Chocolate Cashew Protein Cookies - Pack of 3": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Open Secret Zero Maida Assorted Protein Cookies Gift Pack": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Open Secret Zero Maida Assorted Protein Cookies Gift Pack +  Khatta Meetha Millet Namkeen Snacks Combo": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Open Secret Zero Maida Assorted Protein Cookies Gift Pack - Pack of 2": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Open Secret Zero Maida Assorted Protein Cookies Gift Pack - Pack of 3": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Open Secret Zero Maida Chocolate Almond Cookies | Pack of 6 | Healthy Snacks | High Protein": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Open Secret Zero Maida Chocolate Almond Protein Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Open Secret Zero Maida Chocolate Almond Protein Cookies +  Khatta Meetha Millet Namkeen Snacks Combo": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Open Secret Zero Maida Chocolate Almond Protein Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Open Secret Zero Maida Chocolate Almond Protein Cookies - Pack of 3": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Open Secret Zero Maida Healthy Millet Biscuit - Chocolate +  Zero Maida Healthy Millet Biscuit - Butter +  Zero Maida Healthy Millet Biscuit - Jeera Combo": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Open Secret Zero Maida White Chocolate Protein Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Parle 20-20 Gold Cashew Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Parle 20-20 Gold Cashew Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Parle Happy Happy Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Parle Happy Happy Choco Chip Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Parle Hide & Seek Cafe Mocha Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Parle Hide & Seek Caffe Mocha Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Parle Hide & Seek Choco & Almond Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Parle Hide & Seek Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Parle Hide & Seek Choco Chip Cookies Combo": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Parle Hide & Seek Milano Centre Filled Cream Biscuits": {
+    "type": "cream_biscuit",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Parle Hide & Seek Milano Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Parle Hide & Seek Milano Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "medium"
+  },
+  "Parle Milano Hide & Seek Caffe Mocha Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Parle Milano Hide & Seek Milano Choco Chip Biscuit": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Parle Milano Hide & Seek Milano Choco Chip Biscuit - Pack of 2": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Patanjali Whole Wheat Nariyal Biscuit": {
+    "type": "digestive",
+    "flavour": "coconut",
+    "confidence": "medium"
+  },
+  "Peri's Bakehouse Gluten Free Biscuit": {
+    "type": "cookie",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Peri's Bakehouse Whole Wheat Jaggery Biscuit": {
+    "type": "digestive",
+    "flavour": "digestive",
+    "confidence": "medium"
+  },
+  "Pocky Chocolate Flavoured Biscuit Sticks": {
+    "type": "other",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Pocky Double Chocolate Covered Biscuit Sticks": {
+    "type": "other",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Pocky Matcha Flavoured Biscuit Sticks": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Pocky Strawberry Flavour Biscuit Sticks": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Protein Chef High Protein Oats Chocolate Chip Cookies Gluten Free": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "medium"
+  },
+  "Right Shift Jaggery Atta Cookies | No Palm Oil, 0% Maida, 0% Refined Sugar": {
+    "type": "digestive",
+    "flavour": "digestive",
+    "confidence": "medium"
+  },
+  "Right Shift Jaggery Oats Cookies, With almond and seeds": {
+    "type": "cookie",
+    "flavour": "oats",
+    "confidence": "medium"
+  },
+  "Right Shift Jaggery Ragi 0% Maida Cookies | 0% Refined Sugar | With Nuts and Seeds": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Right Shift Jaggery Ragi Cookies, With almond and seeds": {
+    "type": "cookie",
+    "flavour": "almond",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein Choco Chips Cookies +  Max Protein Cream & Onion Chips Combo": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "RiteBite Max Protein Choco Chips Cookies +  Max Protein Peri Peri Chips Combo": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "RiteBite Max Protein Chocolate Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "RiteBite Max Protein Daily Choco Almond Protein Bar + RiteBite Max Protein Choco Chips Cookies Combo": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein Daily Choco Classic Nutrition Bar +  Max Protein Choco Chips Cookies Combo": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein No Maida 7 Grains Choco Almond 12 g Protein Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein No Maida 7 Grains Choco Almond 12 g Protein Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein No Maida 7 Grains Choco Almond 12 g Protein Cookies - Pack of 3": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein No Maida 7 Grains Choco Chips 10 g Protein Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "RiteBite Max Protein No Maida 7 Grains Choco Chips 10 g Protein Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "RiteBite Max Protein No Maida 7 Grains Nuts & Seeds 10 g Protein Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein No Maida 7 Grains Nuts & Seeds 10 g Protein Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein No Maida 7 Grains Nuts & Seeds 10 g Protein Cookies - Pack of 3": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein No Maida 7 Grains Oats & Raisins 10 g Protein Cookies": {
+    "type": "cookie",
+    "flavour": "oats",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein No Maida 7 Grains Oats & Raisins 10 g Protein Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "oats",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein No Maida 7 Grains Oats & Raisins 10 g Protein Cookies - Pack of 3": {
+    "type": "cookie",
+    "flavour": "oats",
+    "confidence": "medium"
+  },
+  "Ritebite Max Protein Cookie Choco Chips, No Maida Multigrain Premium Biscuit Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Roasted Coconut Cookies by Sunfeast Baked Creations": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "high"
+  },
+  "Sapphire BisCrunch Belgian Speculoos Biscuit - Friends Edition": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Sapphire Butter Biscuits Gift Pack (Gold Collection)": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Sapphire Original Danish Biscuits Gift Pack": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "medium"
+  },
+  "Sapphire Original Danish Biscuits Gift Pack - Pack of 3": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "medium"
+  },
+  "Sapphire Original Danish Chocochip Biscuits Gift Pack": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Satvikveda Jowar Coconut Cookies Millet Biscuit": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "medium"
+  },
+  "Satvikveda Millet Jaggery Assorted Cookies Biscuits": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Satvikveda Ragi Almonds Cookies Millet Biscuit": {
+    "type": "cookie",
+    "flavour": "almond",
+    "confidence": "medium"
+  },
+  "Shines Glazed Butter Cookies by Sunfeast Mom's Magic": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Slurrp Farm Banana Oat Cookies": {
+    "type": "cookie",
+    "flavour": "oats",
+    "confidence": "medium"
+  },
+  "Slurrp Farm Banana Oat Cookies +  Choco Ragi Cookies +  Milky Choco Chip Cookies Combo": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Slurrp Farm Banana Oat Cookies +  Choco Ragi Cookies Combo": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Slurrp Farm Banana Oat Cookies - Buy 2 Get 1 Free": {
+    "type": "cookie",
+    "flavour": "oats",
+    "confidence": "medium"
+  },
+  "Slurrp Farm Banana Oat Cookies x 2 +  Choco Ragi Cookies Combo": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Slurrp Farm Banana Oat Cookies x 2 +  Milky Choco Chip Cookies Combo": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Slurrp Farm Choco Ragi Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Slurrp Farm Choco Ragi Cookies +  Milky Choco Chip Cookies Combo": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Slurrp Farm Choco Ragi Cookies - Buy 2 Get 1 Free": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Slurrp Farm Choco Ragi Cookies x 2 +  Banana Oat Cookies Combo": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Slurrp Farm Milky Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Slurrp Farm Milky Choco Chip Cookies - Buy 2 Get 1 Free": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Soul Bakes Double Choco-Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Suchali's Artisan Bakehouse Crispy Oatmeal & Cranberry Cookies": {
+    "type": "cookie",
+    "flavour": "oats",
+    "confidence": "medium"
+  },
+  "Suchali's Artisan Bakehouse Multiseed Millet Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Sunfeast Baked Creations Chewy Choco Chunk Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Sunfeast Baked Creations Coconut Cookies": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "high"
+  },
+  "Sunfeast Baked Creations Crunchy Fruit & Nut Cookies": {
+    "type": "cookie",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Sunfeast Baked Creations Golden Butter Cookies": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Sunfeast Baked Creations Nutty Cashew Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "Sunfeast Baked Creations Rich Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Sunfeast Baked Creations Rich Choco Chip Cookies - Pack of 3": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Sunfeast Baked Creations Roasted Coconut Cookies": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "high"
+  },
+  "Sunfeast Baked Creations Walnut & Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Sunfeast Dark Fantasy Choco Fill Cookies": {
+    "type": "cream_biscuit",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Sunfeast Dark Fantasy Choco Fills Chocolate Biscuit Pack": {
+    "type": "cream_biscuit",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Sunfeast Dark Fantasy Choco-Fills Cookies": {
+    "type": "cream_biscuit",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Sunfeast Farmlite Sugar Free Chocochip": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Sunfeast Farmlite Sugar Free Hazelnut & Oat": {
+    "type": "cookie",
+    "flavour": "oats",
+    "confidence": "medium"
+  },
+  "Sunfeast Mom's Magic Bakery Fruit & Nut Cookies": {
+    "type": "cookie",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Sunfeast Mom's Magic Biscuit - Cashew & Almond Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Sunfeast Mom's Magic Cashew & Almond Biscuits": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Sunfeast Mom's Magic Cashew & Almond Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Sunfeast Mom's Magic Cashew Almond, Ghee Roasted Nuts": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Sunfeast Mom's Magic Shines Butter Cookies": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Sunfeast Mom's Magic Shines Butter Cookies - Pack of 3": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "The Baker's Dozen Assorted Bakery Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "The Baker's Dozen Chocolate Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "The Baker's Dozen Chocolate Chip Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "The Baker's Dozen Christmas Gingerbread Man Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "The Baker's Dozen Coconut Oats Bakery Cookies (Zero Maida)": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "medium"
+  },
+  "The Baker's Dozen Coconut Oats Bakery Cookies (Zero Maida) - Pack of 2": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "medium"
+  },
+  "The Baker's Dozen Danish Style Butter Cookies Gift Pack": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "The Baker's Dozen Danish Style Butter Cookies Gift Pack - Pack of 2": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "The Baker's Dozen Dark Chocolate Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "The Baker's Dozen Dark Chocolate Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "The Baker's Dozen Dark Chocolate Cookies, 31% Pure Dark Chocolate": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "The Baker's Dozen High Protein Peanut Butter Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "The Baker's Dozen High Protein Peanut Butter Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "The Baker's Dozen Nankhatai Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "The Baker's Dozen Nankhatai Cookies - Pack of 2": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "The Baker's Dozen Peanut Butter High Protein Cookies, 28% Peanut Butter": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "The Baker's Dozen Pista Badam Bakery Cookies": {
+    "type": "cookie",
+    "flavour": "badam_pista",
+    "confidence": "high"
+  },
+  "The Baker's Dozen Stories Sweet Celebration Hamper Biscuits Gift Pack": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "The Cinnamon Kitchen Almond Flour & Cacao Protein Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "The Cinnamon Kitchen Berry, Cacao, Oat Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Theobroma Double Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Tiffany Digestive Wheat Biscuit": {
+    "type": "digestive",
+    "flavour": "digestive",
+    "confidence": "high"
+  },
+  "Troovy Healthy High Protein Butter Cookies": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "Troovy Healthy High Protein Chocolate Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "UNIBIC Biscot - Caramel Flavoured Biscuits": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "UNIBIC Butter Classic Cookies": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "UNIBIC Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "UNIBIC Choco Chip Flavoured Biscuits | Trans Fat-Free Combo": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "UNIBIC Choco Nut Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Unibic Assorted Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Unibic Assorted Cookies - Pack of 6": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Unibic Cashew Badam Cookies": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "medium"
+  },
+  "Unibic Choco Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Unibic Choco Ripple Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Unibic Chocolate Chip Cookies": {
+    "type": "cookie",
+    "flavour": "choco_chip",
+    "confidence": "high"
+  },
+  "Unibic Danish Coconut Cookies": {
+    "type": "cookie",
+    "flavour": "coconut",
+    "confidence": "high"
+  },
+  "Unibic Fruit & Nut Cookies": {
+    "type": "cookie",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Unibic Fruit and Nut Cookies": {
+    "type": "cookie",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Unibic Oats Digestive Cookies": {
+    "type": "digestive",
+    "flavour": "digestive",
+    "confidence": "high"
+  },
+  "Unibic Sugar Free Multigrain Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Unibic Sugar-Free Digestive Cookies (200 g)": {
+    "type": "digestive",
+    "flavour": "digestive",
+    "confidence": "high"
+  },
+  "Unibic Swaadesi Atta Biskut Bakery Cookies - No Maida, No Palm Oil": {
+    "type": "digestive",
+    "flavour": "digestive",
+    "confidence": "high"
+  },
+  "Unibic Swaadesi Jeera Biskut Bakery Cookies - No Maida, No Palm Oil": {
+    "type": "cookie",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "Unibic Swaadesi Kaju Bakery Biscuits - No Maida, No Palm Oil": {
+    "type": "cookie",
+    "flavour": "cashew",
+    "confidence": "high"
+  },
+  "WE (Win Everyday) 10 g High Whey Protein Cookies (Cocoa Cranberry)": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "WE (Win Everyday) 10 g High Whey Protein Cookies (Vanilla Almond)": {
+    "type": "cookie",
+    "flavour": "almond",
+    "confidence": "medium"
+  },
+  "WE (Win Everyday) Assorted High Protein Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Wheafree Gluten Free Cake Rusk (Eggless)": {
+    "type": "rusk",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Wheafree Gluten Free Elaichi Cookies": {
+    "type": "cookie",
+    "flavour": "elaichi",
+    "confidence": "high"
+  },
+  "Wheafree Gluten Free Jeera Cookies": {
+    "type": "cookie",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "Wheafree Gluten Free Sweet Butter Cookies": {
+    "type": "cookie",
+    "flavour": "butter",
+    "confidence": "high"
+  },
+  "early foods Millet Dry Fruits And Seeds Jaggery Cookies": {
+    "type": "cookie",
+    "flavour": "mixed_fruit",
+    "confidence": "low"
+  },
+  "early foods Millet Ragi And Chocolate Jaggery Cookies": {
+    "type": "cookie",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "early foods Multi-Grain Millet Jaggery Cookies": {
+    "type": "cookie",
+    "flavour": "other",
+    "confidence": "medium"
+  }
+}

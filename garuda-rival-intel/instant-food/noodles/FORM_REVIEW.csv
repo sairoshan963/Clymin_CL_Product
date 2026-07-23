@@ -1,0 +1,405 @@
+platform,source_id,name,size,text_form,vision_form,margin,final_form,source
+blinkit,429488,Wai Wai Ready To Eat Chicken Noodles,420,,,0.0,,
+blinkit,171258,Maggi Masala - 2 Minutes Instant Noodles Made With Quality Spices,300,,,0.0,,
+blinkit,483209,Maggi Masala - 2 Minutes Instant Noodles Made With Quality Spices - Pa,300,,,0.0,,
+blinkit,699111,Maggi Double Masala Instant Noodles,95,,,0.0,,
+blinkit,739372,Maggi Double Masala Instant Noodles - Pack of 3,95,,,0.0,,
+blinkit,739381,Maggi Double Masala Instant Noodles - Pack of 4,95,,,0.0,,
+blinkit,311097,Maggi Masala Cuppa Noodles,70,,,0.0,,
+blinkit,352315,Maggi 2 Minutes Instant Noodles Made With Quality Spices,420,,,0.0,,
+blinkit,484390,Maggi 2 Minutes Instant Noodles Made With Quality Spices - Pack of 2,420,,,0.0,,
+blinkit,488035,Samyang Ramen Instant Noodles - Carbo Hot Chicken Flavour,130,,,0.0,,
+blinkit,429487,Wai Wai Ready To Eat Veg Masala Noodles,420,,,0.0,,
+blinkit,383480,Maggi 2 - Minute Instant Noodles Made With Quality Spices,900,,,0.0,,
+blinkit,15410,Nissin Spiced Chicken Cup Noodles,70,cup,,0.0,cup,text
+blinkit,353273,Nissin Spiced Chicken Cup Noodles - Pack of 3,70,cup,,0.0,cup,text
+blinkit,17309,Yippee Magic Masala Instant Noodles with Added Veggies,290,,,0.0,,
+blinkit,377774,Yippee Magic Masala Instant Noodles with Added Veggies - Pack of 2,290,,,0.0,,
+blinkit,15409,Nissin Mazedar Masala Cup Noodles,70,cup,,0.0,cup,text
+blinkit,219863,Nissin Mazedar Masala Cup Noodles - Pack of 2,70,cup,,0.0,cup,text
+blinkit,549115,Maggi Spicy Cheesy Instant Noodles,304,,,0.0,,
+blinkit,179771,Maggi Nutrilicious Veg Atta Noodles Made with Only Atta Flour,290,,,0.0,,
+blinkit,538315,Samyang Buldak Carbonara Hot Chicken Ramen Cup Noodles,80,cup,,0.0,cup,text
+blinkit,15422,Nissin Veggi Manchow Cup Noodles,70,cup,,0.0,cup,text
+blinkit,353271,Nissin Veggi Manchow Cup Noodles - Pack of 3,70,cup,,0.0,cup,text
+blinkit,539436,Yopokki Jjajang Topokki Rice Cake,180,,,0.0,,
+blinkit,529113,Patanjali Chatpata Atta Noodles (Classic Family Pack),280,,,0.0,,
+blinkit,770572,2PM Mushroom Cheese Noodles,100,,,0.0,,
+blinkit,769711,Japanese Choice Shoyu Instant Cup Noodles,60,cup,,0.0,cup,text
+blinkit,482391,Sakura Udon Noodles,300,,,0.0,,
+blinkit,793809,Nissin Geki Carbonara Creamy Veg Korean Ramen Instant Noodles +  Geki ,80,,,0.0,,
+blinkit,735844,Wow! Korean Kimchi Veg Ramen,72,,,0.0,,
+blinkit,735828,Wow! Carbonara Cheese Ramen Instant Noodles,72,,,0.0,,
+blinkit,742699,Wow! Carbonara Cheese Ramen Instant Noodles - Pack of 2,72,,,0.0,,
+blinkit,748634,Wow! Carbonara Cheese Ramen Instant Noodles - Pack of 3,72,,,0.0,,
+blinkit,703483,Wok Tok by Veeba Schezwan Instant Noodles,66,,,0.0,,
+blinkit,735986,Wow! Hot & Spicy Chicken Ramen,72,,,0.0,,
+blinkit,591417,Maggi Kari Curry Instant Noodles,79,,,0.0,,
+blinkit,589363,Yu Chilli Cheese Korean Ramen Instant Noodles +  Creamy Hot Sauce Kore,100,,,0.0,,
+blinkit,728842,Ah-ssa Carbonara Ramen Cup Noodles,66,cup,,0.0,cup,text
+blinkit,488290,WickedGud Schezwan Instant Noodles,240,,,0.0,,
+blinkit,735834,Wow! Korean Hot & Spicy Veg Ramen,72,,,0.0,,
+blinkit,669196,Yu Creamy Hot Sauce Korean Ramen Instant Noodles +  Whole Wheat Instan,100,,,0.0,,
+blinkit,506482,Yu Butter Chicken Cup Noodles,70,cup,,0.0,cup,text
+blinkit,529259,Yu Butter Chicken Cup Noodles - Pack of 2,70,cup,,0.0,cup,text
+blinkit,561376,Yu Butter Chicken Cup Noodles - Pack of 3,70,cup,,0.0,cup,text
+blinkit,708473,Ching's Secret Kimchi Korean Ramen Soupy Noodles,112,,,0.0,,
+blinkit,570633,MasterChow Korean Masala Ramen Instant Noodles (K-Chow),94,,,0.0,,
+blinkit,588295,MasterChow Korean Masala Ramen Instant Noodles (K-Chow) - Pack of 2,94,,,0.0,,
+blinkit,640192,MasterChow Korean Masala Ramen Instant Noodles (K-Chow) - Pack of 3,94,,,0.0,,
+blinkit,92319,Wai Wai Chinese Hakka Egg Noodles,160,,,0.0,,
+blinkit,728097,Ah-ssa Extra Hot Ramen Cup Noodles,66,cup,,0.0,cup,text
+blinkit,728200,Ah-ssa Hot Ramen Cup Noodles,66,cup,,0.0,cup,text
+blinkit,576284,Wok Tok by Veeba Spicy Korean Cup Noodles (No Maida & Palm Oil),92,cup,,0.0,cup,text
+blinkit,770669,2PM Kimchi Ramen Instant Noodles,150,,,0.0,,
+blinkit,648327,Blue Dragon Fine Egg Noodles,300,,,0.0,,
+blinkit,735629,MasterChow K-Chow Korean Masala Ramen Instant Noodles +  K-chow Korean,94,,,0.0,,
+blinkit,477232,Nongshim Red Super Spicy Flavoured Instant Noodles,600,,,0.0,,
+blinkit,728279,Ah-ssa Carbonara Ramen Instant Noodles,135,,,0.0,,
+blinkit,781742,Yu Creamy Hot Sauce Korean Ramen Cup Noodles +  Red Hot Cheese Korean ,80,cup,,0.0,cup,text
+blinkit,732537,Patanjali Twisty Tasty Instant Noodles,280,,,0.0,,
+blinkit,628247,Knorr Korean Ramen Gochujang Chicken Instant Noodles,91,,,0.0,,
+blinkit,796677,Nissin Geki Carbonara Creamy Veg Korean Ramen Instant Noodles +  Geki ,80,,,0.0,,
+blinkit,561399,Yu Chilli Manchurian Instant Cup Noodles +  Zingy Masala Cup Noodles C,70,cup,,0.0,cup,text
+blinkit,532445,Yippee Magic With Millets Instant Noodles,280,,,0.0,,
+blinkit,648335,Blue Dragon Whole Wheat Noodles,300,,,0.0,,
+blinkit,728095,Ah-ssa Hot Ramen Instant Noodles,138,,,0.0,,
+blinkit,703482,Wok Tok by Veeba Spicy Veg Instant Noodles - Korean,66,,,0.0,,
+blinkit,781048,Blue Dragon Spicy Schezwan Cup Noodles + Mogu Mogu Lychee Fruit Drink ,56,cup,,0.0,cup,text
+blinkit,764832,Japanese Choice Traditional Wok Hakka Noodles,250,,,0.0,,
+blinkit,648860,Blue Dragon 3 Step Green Curry Mix,253,,,0.0,,
+blinkit,781079,Blue Dragon Spicy Schezwan Cup Noodles + Mogu Mogu Orange Fruit Drink ,56,cup,,0.0,cup,text
+blinkit,781066,Blue Dragon Spicy Schezwan Cup Noodles + Mogu Mogu Pineapple Fruit Dri,56,cup,,0.0,cup,text
+blinkit,786366,MasterChow Thai Rice Noodles +  Sichuan Chilli Oil Combo,250,,,0.0,,
+blinkit,775046,Maggi Veg Atta Instant Noodles,72,,,0.0,,
+blinkit,528796,Yu Whole Wheat Noodles (Zero Maida),150,,,0.0,,
+blinkit,530923,Yu Whole Wheat Noodles (Zero Maida) - Pack of 2,150,,,0.0,,
+blinkit,538042,Yu Whole Wheat Noodles (Zero Maida) - Pack of 3,150,,,0.0,,
+blinkit,775769,Yu Whole Wheat Noodles (Zero Maida) - Pack of 2,600,,,0.0,,
+blinkit,639795,Yu Whole Wheat Noodles (Zero Maida),600,,,0.0,,
+blinkit,477231,Nongshim Shin Red Super Spicy Noodles,68,,,0.0,,
+blinkit,765796,Nongshim Shin Red Super Spicy Noodles,68,,,0.0,,
+blinkit,704865,Indomie Special Chicken Instant Noodles,75,,,0.0,,
+blinkit,725943,Indomie Special Chicken Instant Noodles - Pack of 2,75,,,0.0,,
+blinkit,571681,Nongshim Chapagetti Instant Noodles,140,,,0.0,,
+blinkit,711411,Gimi Gimi Veg Carbonara - Korean Ramen Instant Noodles,135,,,0.0,,
+blinkit,499469,Keya Veg Hakka Noodles,150,,,0.0,,
+blinkit,713449,Moi Soi Thai Rice Stick Noodles - Made with Thai Rice,400,,,0.0,,
+blinkit,564700,Moi Soi Shirataki Udon Noodles - Keto Low Calorie,270,,,0.0,,
+blinkit,537515,Moi Soi Veg Hakka Noodles - Not Fried,500,,,0.0,,
+blinkit,482320,Urban Platter Shirataki Noodles,270,,,0.0,,
+blinkit,547329,Indomie Instant Noodles (Special Chicken),75,,,0.0,,
+blinkit,480571,"Ching's Secret Veg Hakka Instant Noodles (Not Fried, Air Dried)",560,,,0.0,,
+blinkit,503306,Kab's Jackpot Korean Ramyun Soup Noodles,100,,,0.0,,
+blinkit,559237,Ching's Secret Chowmein Noodles (with Free Masala Pouch),140,pouch,,0.0,pouch,text
+blinkit,532273,Kab's Jackpot 2X Chicken Schezwan Ramen Noodles,105,,,0.0,,
+blinkit,538938,Nissin Geki Hot & Spicy Korean Chicken Cup Noodles,70,cup,,0.0,cup,text
+blinkit,548875,Nissin Geki Hot & Spicy Korean Chicken Cup Noodles - Pack of 2,70,cup,,0.0,cup,text
+blinkit,554425,Yippee Korean Spicy Kimchi Instant Noodles,80,,,0.0,,
+blinkit,559675,Yippee Korean Spicy Kimchi Instant Noodles - Pack of 2,80,,,0.0,,
+blinkit,409398,Yippee Power up Atta Instant Noodles – Made with Aashirvaad Atta,299,,,0.0,,
+blinkit,436521,Yippee Power up Atta Instant Noodles – Made with Aashirvaad Atta - Pac,299,,,0.0,,
+blinkit,159823,Ching's Secret Schezwan Flavoured Instant Noodles,256,,,0.0,,
+blinkit,386170,Ching's Secret Schezwan Flavoured Instant Noodles - Pack of 2,256,,,0.0,,
+blinkit,731296,Nissin Geki Spicy Maxx Korean Ramen Noodles,80,,,0.0,,
+blinkit,554292,Nongshim Ansung Instant Noodles Soup,125,,,0.0,,
+blinkit,753364,Nongshim Soon Veggie Ramyun Instant Noodles,112,,,0.0,,
+blinkit,371844,Yippee Mood Masala Instant Noodles,290,,,0.0,,
+blinkit,409272,Yippee Mood Masala Instant Noodles - Pack of 2,290,,,0.0,,
+blinkit,709848,WickedGud Fiery 2X Spicy Korean Cup Noodles,69,cup,,0.0,cup,text
+blinkit,730048,WickedGud Fiery 2X Spicy Korean Cup Noodles - Pack of 2,69,cup,,0.0,cup,text
+blinkit,755739,WickedGud Fiery 2X Spicy Korean Cup Noodles - Pack of 3,69,cup,,0.0,cup,text
+blinkit,712984,Gimi Gimi Fiery Hot - Veg Korean Ramen Noodles,125,,,0.0,,
+blinkit,759578,Maggi Spicy Green Chilli Instant Noodles,248,,,0.0,,
+blinkit,748457,Yippee Yaki Udon Instant Noodles - Thick & Savoury,75,,,0.0,,
+blinkit,539434,Yopokki Cheese Topokki Rice Cake,180,,,0.0,,
+blinkit,769713,Japanese Choice Yakisoba Instant Cup Noodles,60,cup,,0.0,cup,text
+blinkit,480724,Koka Vegetable Noodles,85,,,0.0,,
+blinkit,660127,Wai Wai Dynamite Himalayan Hot Chicken Instant Noodles,110,,,0.0,,
+blinkit,488034,Samyang Ramen Instant Noodles - Hot Chicken Flavour,140,,,0.0,,
+blinkit,547326,Indomie Mi goreng Instant Noodles,400,,,0.0,,
+blinkit,355335,Maggi Chilly Chow Cuppa Noodles,70,,,0.0,,
+blinkit,538975,Samyang Hot Chicken Creamy Carbonara Ramen Noodles,140,,,0.0,,
+blinkit,488043,Samyang 2x Spicy Ramen Instant Noodles - Hot Chicken Flavour,140,,,0.0,,
+blinkit,480573,"Ching's Secret Hakka Noodles with Masala (Not Fried, Air Dried)",140,,,0.0,,
+blinkit,37210,Nongshim Shin Cup Noodles,68,cup,,0.0,cup,text
+blinkit,765794,Nongshim Shin Cup Noodles - Pack of 2,68,cup,,0.0,cup,text
+blinkit,37211,Nongshim Shin Ramyun Spicy Flavoured Instant Noodles,120,,,0.0,,
+blinkit,542251,Nongshim Shin Ramyun Spicy Flavoured Instant Noodles - Pack of 2,120,,,0.0,,
+blinkit,488036,Samyang Ramen Instant Noodles - Cheese Hot Chicken Flavour,140,,,0.0,,
+blinkit,556967,Samyang Hot Chicken Flavour Ramen Cup Noodles (Cheese),70,cup,,0.0,cup,text
+blinkit,733482,Nissin Geki Carbonara Veg Korean Ramen Noodles,80,,,0.0,,
+blinkit,764551,Maggi Spicy Cheesy Cup Noodles,72,cup,,0.0,cup,text
+blinkit,169815,Maggi Chicken Instant Noodles,304,,,0.0,,
+blinkit,484427,Maggi Chicken Instant Noodles - Pack of 2,304,,,0.0,,
+blinkit,521376,Maggi Spicy Garlic Instant Noodles,248,,,0.0,,
+blinkit,458200,Nissin Geki Spicy Veg Korean Ramen Noodles,80,,,0.0,,
+blinkit,528823,Nissin Geki Korean Ramen Spicy Veg Flavoured Instant Noodles - Pack of,80,,,0.0,,
+blinkit,513022,Nissin Geki Spicy Veg Korean Ramen Noodles,80,,,0.0,,
+blinkit,499681,Nissin Super Hot Chilli Cup Noodles,70,cup,,0.0,cup,text
+blinkit,527283,Nissin Super Hot Chilli Cup Noodles - Pack of 3,70,cup,,0.0,cup,text
+blinkit,571680,Nongshim Shin Ramyun Spicy Instant Noodles,114,,,0.0,,
+blinkit,108927,Top Ramen Curry Veg Noodles,280,,,0.0,,
+blinkit,24961,Wai Wai Ready To Eat Chicken Cup Noodles,70,cup,,0.0,cup,text
+blinkit,505306,Wai Wai Ready To Eat Chicken Cup Noodles - Pack of 2,70,cup,,0.0,cup,text
+blinkit,507542,Wai Wai Ready To Eat Chicken Cup Noodles - Pack of 3,70,cup,,0.0,cup,text
+blinkit,707005,Indomie Mi Goreng Fried Instant Noodles,80,,,0.0,,
+blinkit,725939,Indomie Mi Goreng Fried Instant Noodles - Pack of 2,80,,,0.0,,
+blinkit,759745,Indomie Mi Goreng Spicy Curry Instant Noodles,90,,,0.0,,
+blinkit,775635,Indomie Mi Goreng Spicy Curry Instant Noodles - Pack of 2,90,,,0.0,,
+blinkit,15407,Nissin Italiano Cup Noodles,70,cup,,0.0,cup,text
+blinkit,480717,Koka Chicken Noodles,85,,,0.0,,
+blinkit,481721,Yu Zingy Cheese Instant Cup Noodles,80,cup,,0.0,cup,text
+blinkit,496331,Yu Zingy Cheese Instant Cup Noodles - Pack of 2,80,cup,,0.0,cup,text
+blinkit,544235,Yu Zingy Cheese Instant Cup Noodles - Pack of 3,80,cup,,0.0,cup,text
+blinkit,439679,Maggi 2-Minute Special Masala Instant Noodles,70,,,0.0,,
+blinkit,484388,Maggi 2-Minute Special Masala Instant Noodles - Pack of 8,70,,,0.0,,
+blinkit,10761,Wai Wai Ready To Eat Veg Masala Cup Noodles,70,cup,,0.0,cup,text
+blinkit,484459,Wai Wai Ready To Eat Veg Masala Cup Noodles - Pack of 2,70,cup,,0.0,cup,text
+blinkit,507541,Wai Wai Ready To Eat Veg Masala Cup Noodles - Pack of 3,70,cup,,0.0,cup,text
+blinkit,596342,Jvapa Flat Rice Noodles (3 mm),350,,,0.0,,
+blinkit,538937,Nissin Geki Hot & Spicy Korean Veg Cup Noodles,70,cup,,0.0,cup,text
+blinkit,548876,Nissin Geki Hot & Spicy Korean Veg Cup Noodles - Pack of 2,70,cup,,0.0,cup,text
+blinkit,543560,Slurrp Farm Magic Masala Millet Instant Noodles,120,,,0.0,,
+blinkit,769897,Slurrp Farm Magic Masala Millet Instant Noodles - Buy 2 Get 1 Free,120,,,0.0,,
+blinkit,268724,Nongshim Kimchi Ramyun Noodles,120,,,0.0,,
+blinkit,765463,Nongshim Kimchi Ramyun Noodles - Pack of 2,120,,,0.0,,
+blinkit,478787,Otoki Jin Ramen Mild Noodles,120,,,0.0,,
+blinkit,488037,Samyang Ramen Instant Noodles - Jjajang Hot Chicken Flavour,140,,,0.0,,
+blinkit,497540,Yu Chilli Chicken Instant Cup Noodles,70,cup,,0.0,cup,text
+blinkit,519121,Yu Chilli Chicken Instant Cup Noodles - Pack of 2,70,cup,,0.0,cup,text
+blinkit,544238,Yu Chilli Chicken Instant Cup Noodles - Pack of 3,70,cup,,0.0,cup,text
+blinkit,503305,Kab's Jackpot 2x Hot & Spicy Instant Noodles,100,,,0.0,,
+blinkit,538936,Nissin Geki Spicy Kimchi Korean Ramen Noodles,80,,,0.0,,
+blinkit,546919,Nissin Geki Korean Ramen Spicy Kimchi Flavoured Instant Noodles - Pack,80,,,0.0,,
+blinkit,580100,Nissin Geki Spicy Kimchi Korean Ramen Noodles,400,,,0.0,,
+blinkit,704882,Nissin Paneer Butter Masala Cup Noodles,74,cup,,0.0,cup,text
+blinkit,477239,Nongshim Kimchi Shin Noodles,75,,,0.0,,
+blinkit,765795,Nongshim Kimchi Shin Noodles - Pack of 2,75,,,0.0,,
+blinkit,528318,Nongshim Stir Fry Shin Ramyun Noodles With Cheese,136,,,0.0,,
+blinkit,476527,Slurrp Farm Classic Masala Foxtail Millet Noodles,192,,,0.0,,
+blinkit,124894,Top Ramen Masala Noodles,240,,,0.0,,
+blinkit,280541,Top Ramen Masala Noodles,360,,,0.0,,
+blinkit,394670,Top Ramen Masala Noodles - Pack of 2,240,,,0.0,,
+blinkit,480727,Koka Lobster Flavour Noodles,85,,,0.0,,
+blinkit,769281,Maggi Spicy Garlic Instant Cup Noodles,70,cup,,0.0,cup,text
+blinkit,499682,Nissin Geki  Spicy Cheese Korean Ramen Noodles,80,,,0.0,,
+blinkit,477236,Nongshim Big Bowl Shin Kimchi Noodles,112,,,0.0,,
+blinkit,475630,Nongshim Shin Red Super Spicy Noodles,120,,,0.0,,
+blinkit,485770,Nongshim Shin Red Super Spicy Noodles - Pack of 2,120,,,0.0,,
+blinkit,367417,Yippee Magic Masala Instant Noodles with Added Veggies,436,,,0.0,,
+blinkit,422948,Yippee Magic Masala Instant Noodles,60,,,0.0,,
+blinkit,464097,Yippee Magic Masala Instant Noodles - Pack of 24,60,,,0.0,,
+blinkit,481720,Yu Chilli Manchurian Instant Cup Noodles,70,cup,,0.0,cup,text
+blinkit,496330,Yu Chilli Manchurian Instant Cup Noodles - Pack of 2,70,cup,,0.0,cup,text
+blinkit,528882,MasterChow Instant Cup Noodles (Chowmein Flavour) + Instant Cup Noodle,100,cup,,0.0,cup,text
+blinkit,513023,Nissin Geki Spicy Chicken Korean Ramen Noodles,80,,,0.0,,
+blinkit,458199,Nissin Geki Spicy Chicken Korean Ramen Noodles,80,,,0.0,,
+blinkit,633153,Nongshim Shin Ramyun Toomba Instant Noodles (Spicy & Creamy),137,,,0.0,,
+blinkit,682106,Nongshim Shin Ramyun Toomba Instant Noodles (Spicy & Creamy) - Pack of,137,,,0.0,,
+blinkit,478788,Otoki Jin Ramen Spicy Noodles,120,,,0.0,,
+blinkit,493433,Samyang Buldak Carbonara Hot Chicken Flavoured Instant Noodles / Ramen,650,,,0.0,,
+blinkit,521419,Yippee Magic Masala Instant Noodles,60,,,0.0,,
+blinkit,731819,Yippee Magic Masala Instant Noodles - Pack of 16,60,,,0.0,,
+blinkit,542969,Yu Red Hot Cheese Korean Cup Noodles,80,cup,,0.0,cup,text
+blinkit,544626,Yu Red Hot Cheese Korean Cup Noodles - Pack of 2,80,cup,,0.0,cup,text
+blinkit,554655,Yu Red Hot Cheese Korean Cup Noodles - Pack of 3,80,cup,,0.0,cup,text
+blinkit,474931,MasterChow Chinese Hakka Noodles,300,,,0.0,,
+blinkit,477916,MasterChow Chinese Hakka Noodles - Pack of 2,300,,,0.0,,
+blinkit,528319,Nongshim Shin Ramyun Spicy Chicken Noodles Soup,120,,,0.0,,
+blinkit,13497,Real Thai Rice Stick Pad Thai Noodles,375,,,0.0,,
+blinkit,576452,Wow! Hot & Spicy Korean Chicken Ramen Cup Noodles,95,cup,,0.0,cup,text
+blinkit,588728,Wow! Hot & Spicy Korean Chicken Ramen Cup Noodles - Pack of 2,95,cup,,0.0,cup,text
+blinkit,749302,Yu Creamy Hot Sauce Korean Ramen Cup Noodles,80,cup,,0.0,cup,text
+blinkit,769332,Yu Creamy Hot Sauce Korean Ramen Cup Noodles - Pack of 2,80,cup,,0.0,cup,text
+blinkit,769341,Yu Creamy Hot Sauce Korean Ramen Cup Noodles - Pack of 3,80,cup,,0.0,cup,text
+blinkit,707191,Indomie Chicken Flavour Noodles,70,,,0.0,,
+blinkit,739758,Indomie Chicken Flavour Noodles - Pack of 2,70,,,0.0,,
+blinkit,770302,Maggi Spicy Manchurian Instant Cup Noodles,70,cup,,0.0,cup,text
+blinkit,474932,MasterChow Whole Wheat Noodles,300,,,0.0,,
+blinkit,477917,MasterChow Whole Wheat Noodles - Pack of 2,300,,,0.0,,
+blinkit,612112,Nissin Geki Hot & Spicy Korean Kimchi Ramen Cup Noodles,70,cup,,0.0,cup,text
+blinkit,635510,Nissin Geki Hot & Spicy Korean Kimchi Ramen Cup Noodles - Pack of 2,70,cup,,0.0,cup,text
+blinkit,689102,Organic Wisdom Multi Millet Noodles,384,,,0.0,,
+blinkit,569626,Yu Creamy Hot Sauce Korean Ramen Instant Noodles,100,,,0.0,,
+blinkit,587594,Yu Creamy Hot Sauce Korean Ramen Instant Noodles - Pack of 2,100,,,0.0,,
+blinkit,611351,Yu Creamy Hot Sauce Korean Ramen Instant Noodles - Pack of 3,100,,,0.0,,
+blinkit,552736,Yu Zingy Masala Cup Noodles,80,cup,,0.0,cup,text
+blinkit,558568,Yu Zingy Masala Cup Noodles - Pack of 2,80,cup,,0.0,cup,text
+blinkit,561377,Yu Zingy Masala Cup Noodles - Pack of 3,80,cup,,0.0,cup,text
+blinkit,648321,Blue Dragon Spicy Schezwan Cup Noodles,56,cup,,0.0,cup,text
+blinkit,732779,Blue Dragon Spicy Schezwan Cup Noodles - Pack of 2,56,cup,,0.0,cup,text
+blinkit,704879,Indomie Vegitable Flavour Noodles,70,,,0.0,,
+blinkit,739760,Indomie Vegitable Flavour Noodles - Pack of 2,70,,,0.0,,
+blinkit,503307,Kab's Jackpot Schezwan Curry Noodles,105,,,0.0,,
+blinkit,532218,Knorr Korean Ramen Spicy Jjajangmyeon Flavoured Instant Noodles,110,,,0.0,,
+blinkit,532631,MAGGI Nutri-licious Masala Oats & Millet Noodles,298,,,0.0,,
+blinkit,729690,MasterChow Thai Rice Noodles,250,,,0.0,,
+blinkit,549458,Moi Soi Whole Wheat Hakka Noodles,150,,,0.0,,
+blinkit,781736,Nongshim Kimchi Shin Ramyun Stir Fry Instant Noodles,137,,,0.0,,
+blinkit,781738,Nongshim Kimchi Shin Ramyun Stir Fry Instant Noodles,137,,,0.0,,
+blinkit,475629,Nongshim Shin Ramyun Spicy Flavoured Instant Noodle Soup,120,,,0.0,,
+blinkit,781743,Nongshim Spicy Chicken Cup Noodles,68,cup,,0.0,cup,text
+blinkit,12035,Real Thai Rice Paper,100,,,0.0,,
+blinkit,792425,Real Thai Rice Paper - Pack of 2,100,,,0.0,,
+blinkit,774028,Real Thai Rice Paper - Buy 2 Get 1 Free,100,,,0.0,,
+blinkit,717895,Slurrp Farm Healthy Instant Noodles (Magic Masala),240,,,0.0,,
+blinkit,787635,Slurrp Farm Mild Masala Millet Hakka Noodles,96,,,0.0,,
+blinkit,476528,Slurrp Farm Mild Masala Millet Noodles,192,,,0.0,,
+blinkit,567875,Too Yumm Hot n Spicy Korean Ramen Instant Noodles,79,,,0.0,,
+blinkit,764395,Too Yumm Hot n Spicy Korean Ramen Instant Noodles - Pack of 5,79,,,0.0,,
+blinkit,570250,Too Yumm K-Bomb Ramen Hot n Spicy Instant Noodles - Pack of 2,79,,,0.0,,
+blinkit,570258,Too Yumm K-Bomb Ramen Hot n Spicy Instant Noodles - Pack of 3,79,,,0.0,,
+blinkit,539346,WickedGud Schezwan Nourishing No Maida & No Oil Instant Noodles,69,,,0.0,,
+blinkit,540658,WickedGud Schezwan Nourishing No Maida & No Oil Instant Noodles - Pack,69,,,0.0,,
+blinkit,540660,WickedGud Schezwan Nourishing No Maida & No Oil Instant Noodles - Pack,69,,,0.0,,
+blinkit,576448,Wow! Thukpa Veg Cup Noodles,55,cup,,0.0,cup,text
+blinkit,588725,Wow! Thukpa Veg Cup Noodles - Pack of 2,55,cup,,0.0,cup,text
+blinkit,554424,Yippee Korean Fiery Hot Instant Noodles,80,,,0.0,,
+blinkit,559674,Yippee Korean Fiery Hot Instant Noodles - Pack of 2,80,,,0.0,,
+blinkit,569898,Yu 100% Whole Wheat Jalapeno Cheese Instant Noodles,75,,,0.0,,
+blinkit,587595,Yu 100% Whole Wheat Jalapeno Cheese Instant Noodles - Pack of 2,75,,,0.0,,
+blinkit,669155,Yu 100% Whole Wheat Jalapeno Cheese Instant Noodles - Pack of 3,75,,,0.0,,
+blinkit,569625,Yu Chilli Cheese Korean Ramen Instant Noodles,100,,,0.0,,
+blinkit,587593,Yu Chilli Cheese Korean Ramen Instant Noodles - Pack of 2,100,,,0.0,,
+blinkit,611350,Yu Chilli Cheese Korean Ramen Instant Noodles - Pack of 3,100,,,0.0,,
+blinkit,552734,Yu Veg Hakka Noodles (Zero Oil),600,,,0.0,,
+blinkit,526010,Yu Veg Hakka Noodles (Zero Oil),150,,,0.0,,
+blinkit,539460,Yu Veg Hakka Noodles (Zero Oil) - Pack of 2,150,,,0.0,,
+blinkit,648324,Blue Dragon Medium Egg Noodles,300,,,0.0,,
+blinkit,732788,Blue Dragon Medium Egg Noodles - Pack of 2,300,,,0.0,,
+blinkit,708466,Ching's Secret Hot & Spicy Korean Ramen Soupy Noodles,112,,,0.0,,
+blinkit,709522,Ching's Secret Kimchi Korean Instant Noodles,80,,,0.0,,
+blinkit,159822,Ching's Secret Manchurian Flavoured Instant Noodles,256,,,0.0,,
+blinkit,386169,Ching's Secret Manchurian Flavoured Instant Noodles - Pack of 2,256,,,0.0,,
+blinkit,759746,Indomie Mi Goreng Spicy Curry Instant Noodles,450,,,0.0,,
+blinkit,569293,Indomie Vegetables Instant Noodles,350,,,0.0,,
+blinkit,789047,Koka Prawn Flavour Instant Noodles,85,,,0.0,,
+blinkit,512979,MasterChow Instant Cup Noodles (Korean 2X Spicy Flavour),100,cup,,0.0,cup,text
+blinkit,522363,MasterChow Instant Cup Noodles (Korean 2X Spicy Flavour) - Pack of 2,100,cup,,0.0,cup,text
+blinkit,531572,MasterChow Instant Cup Noodles (Korean 2X Spicy Flavour) - Pack of 3,100,cup,,0.0,cup,text
+blinkit,552862,MasterChow Korean Ramen Cheese Instant Noodles (K-chow),99,,,0.0,,
+blinkit,640191,MasterChow Korean Ramen Cheese Instant Noodles (K-chow) - Pack of 3,99,,,0.0,,
+blinkit,588293,MasterChow Korean Ramen Cheese Instant Noodles (K-chow) - Pack of 2,99,,,0.0,,
+blinkit,705520,Ottogi Stir Fry Cheese Ramen Instant Noodles,130,,,0.0,,
+blinkit,12036,Real Thai Rice Stick Noodles,375,,,0.0,,
+blinkit,706912,WickedGud Fiery 2X Spicy Korean Instant Noodles,67,,,0.0,,
+blinkit,730040,WickedGud Fiery 2X Spicy Korean Instant Noodles - Pack of 2,67,,,0.0,,
+blinkit,755741,WickedGud Fiery 2X Spicy Korean Instant Noodles - Pack of 3,67,,,0.0,,
+blinkit,576447,Wow! Chilli Chicken Cup Noodles,90,cup,,0.0,cup,text
+blinkit,588712,Wow! Chilli Chicken Cup Noodles - Pack of 2,90,cup,,0.0,cup,text
+blinkit,576451,Wow! Hot & Spicy Korean Ramen Cup Noodles,90,cup,,0.0,cup,text
+blinkit,588727,Wow! Hot & Spicy Korean Ramen Cup Noodles - Pack of 2,90,cup,,0.0,cup,text
+blinkit,539435,Yopokki Hot & Spicy Topokki Rice Cake,180,,,0.0,,
+blinkit,504519,Yu Zingy Cheese Instant Cup Noodles +  Chilli Chicken Instant Cup Nood,80,cup,,0.0,cup,text
+blinkit,539348,WickedGud Masala No Maida & No Oil Instant Noodles,69,,,0.0,,
+blinkit,540659,WickedGud Masala No Maida & No Oil Instant Noodles - Pack of 2,69,,,0.0,,
+blinkit,540661,WickedGud Masala No Maida & No Oil Instant Noodles - Pack of 3,69,,,0.0,,
+blinkit,521377,Maggi Spicy Manchurian Instant Noodles,244,,,0.0,,
+blinkit,612125,Nissin Pokemon Ramen Cup Noodles,45,cup,,0.0,cup,text
+blinkit,208638,Top Ramen Fiery Chilli Noodles,240,,,0.0,,
+blinkit,591227,Otoki Jin Ramen Mild Cup Noodles,65,cup,,0.0,cup,text
+blinkit,500853,WickedGud No Maida & No Oil Hakka Noodles,200,,,0.0,,
+blinkit,544583,WickedGud No Maida & No Oil Hakka Noodles - Pack of 2,200,,,0.0,,
+blinkit,114970,Top Ramen Atta Masala Noodles,280,,,0.0,,
+blinkit,484389,Top Ramen Atta Masala Noodles - Pack of 2,280,,,0.0,,
+blinkit,722417,Yu Korean Ramen Creamy Kimchi Instant Noodles Soup,100,,,0.0,,
+blinkit,722856,Yippee Gochujang Spicy & Tangy Korean Noodles,75,,,0.0,,
+blinkit,770276,Yippee Gochujang Spicy & Tangy Korean Noodles - Pack of 2,75,,,0.0,,
+blinkit,711311,Gimi Gimi Soulful Umami Veg Korean Ramen Noodles,125,,,0.0,,
+blinkit,507456,Naturally Yours Red Rice No Onion No Garlic Noodles,180,,,0.0,,
+blinkit,576304,Wok Tok by Veeba Masala Cup Noodles (No Maida & Palm Oil),92,cup,,0.0,cup,text
+blinkit,717721,Otoki Stir-Fry Cheesy Instant Noodles (Spicy Chilli Cheddar),120,,,0.0,,
+blinkit,660120,Wai Wai Masala Delight Instant Noodles,440,,,0.0,,
+blinkit,576288,Wok Tok by Veeba Manchurian Cup Noodles (No Maida & Palm Oil),92,cup,,0.0,cup,text
+blinkit,507457,Naturally Yours Soya No Onion No Garlic Noodles,180,,,0.0,,
+blinkit,512978,MasterChow Instant Cup Noodles (Chowmein Flavour),100,cup,,0.0,cup,text
+blinkit,522362,MasterChow Instant Cup Noodles (Chowmein Flavour) - Pack of 2,100,cup,,0.0,cup,text
+blinkit,531571,MasterChow Instant Cup Noodles (Chowmein Flavour) - Pack of 3,100,cup,,0.0,cup,text
+instamart,INM7BCUXWI,"MAGGI 2-Minute Instant Noodles, Made With Quality Spices",420,,,0.0,,
+instamart,C8RZS1JYI4,YiPPee! Gochujang Spicy And Tangy Korean Style Noodles 73g,73,,,0.0,,
+instamart,CY6K6TXLBX,Yippee Magic Masala Noodles- 12 in 1,840,,,0.0,,
+instamart,BP0CCZFUHO,"MAGGI 2-Minute Instant Noodles, Made With Quality Spices",300,,,0.0,,
+instamart,J7AMS4GFV3,WOW Noodles Korean Hot & Spicy Veg,72,,,0.0,,
+instamart,158XVN4YS3,Maggi Double Masala Instant Noodles,95,,,0.0,,
+instamart,2PZQGN5659,Maggi Double Masala Instant Noodles,95,,,0.0,,
+instamart,68FIT8LGF6,Maggi 2-Minute Instant Noodles Masala,70,,,0.0,,
+instamart,00NQBN9SF4,Yippee Magic Masala Noodles- 4 in 1,272,,,0.0,,
+instamart,PDYHR7GM38,"Maggi Spicy Cheesy Instant Noodles,Yummy Cheese Meets MAGGI Noodles",304,,,0.0,,
+instamart,UXC7QL9DCD,Slurrp Farm Magic Masala Instant Noodles (No Maida),57,,,0.0,,
+instamart,IFWOB1WX1G,Maggi Veg Atta Noodles,290,,,0.0,,
+instamart,F2Y4KNYRMR,Top Ramen Noodle Magic Masala,360,,,0.0,,
+instamart,NBB691BNN2,"MAGGI Nutri-licious Masala Veg Atta Noodles, Instant Noodles",72,,,0.0,,
+instamart,OWWVR1UX8T,"MAGGI Nutri-licious Masala Veg Atta Noodles, Instant Noodles",72,,,0.0,,
+instamart,CD4MWXZ2O7,Sunfeast Yippee Magic Masala Instant Noodles,70,,,0.0,,
+instamart,O48FNOG84O,Top Ramen Curry Saucy Flat Noodles,280,,,0.0,,
+instamart,TBRAH2M5CO,"MAGGI 2-Minute Instant Noodles, Made With Quality Spices",840,,,0.0,,
+instamart,Q93OAGDLYY,"MAGGI 2-Minute Instant Noodles, Made With Quality Spices",840,,,0.0,,
+instamart,BDZHI7KD5Y,Yu Creamy Hot Sauce - Korean Ramen Noodles,100,,,0.0,,
+instamart,18649P88U9,"Maggi 2-Minute Instant Noodles, Made With Quality Spices",600,,,0.0,,
+instamart,UFXC6B52J1,Maggi Chicken Instant Noodles,284,,,0.0,,
+instamart,CMBV0VMPKH,Maggi Chicken Instant Noodles,284,,,0.0,,
+instamart,83VQMGI8X0,Yu Creamy Hot Sauce Korean Cup Noodles,80,cup,,0.0,cup,text
+instamart,BSQRYPYYVZ,"MAGGI Nutri-licious Masala Veg Atta Noodles, Instant Noodles",435,,,0.0,,
+instamart,38XFT2OBA3,Yu Jalapeno Cheese -100% Whole Wheat Instant Noodles,70,,,0.0,,
+instamart,Z5AX1VSWNV,Wai Wai Ready To Eat Chicken Noodles,390,,,0.0,,
+instamart,53BONP6D5A,Nongshim Shin Ramyun Noodle Soup,120,,,0.0,,
+instamart,PG92CZJHG7,Nongshim Shin Ramyun Noodle Soup,120,,,0.0,,
+instamart,Q4X4CLUX31,YiPPee! Tom Yum Tangy Thai Style Flat Noodles 73 g,73,,,0.0,,
+instamart,AAIZNGFYI8,MAGGI Masala Cuppa Noodles,70,,,0.0,,
+instamart,8CB2YUDAT7,MAGGI Masala Cuppa Noodles,70,,,0.0,,
+instamart,F7G1S5OLK8,MAGGI Masala Cuppa Noodles,70,,,0.0,,
+instamart,ZJPRTJVJ48,Maggi Masala Instant Noodles,300,,,0.0,,
+instamart,2NBHFARRG1,Maggi Double Masala Instant Noodles,95,,,0.0,,
+instamart,XRITKKA3F3,Maggi 2-Minute Instant Noodles Masala,70,,,0.0,,
+instamart,I3D6DIRMYO,"Maggi Nutri-Licious Masala Veg Atta Noodles, Instant Noodles",290,,,0.0,,
+instamart,RTRRJ46FUR,Top Ramen Noodle Magic Masala,360,,,0.0,,
+instamart,PVJHGYF8QT,"Maggi 2-Minute Instant Noodles, Made With Quality Spices",600,,,0.0,,
+instamart,52LSA9UTPR,YiPPee! Tom Yum Tangy Thai Style Flat Noodles,73,,,0.0,,
+instamart,9R4B4XDG4F,YiPPee! Gochujang Spicy And Tangy Korean Style Noodles 73g,73,,,0.0,,
+instamart,JB4YMCOM6N,Sunfeast Yippee Magic Masala Noodles,840,,,0.0,,
+instamart,RS49RKUTAG,Maggi Double Masala Instant Noodles,95,,,0.0,,
+instamart,8RSY56YGCQ,Top Ramen Curry Saucy Flat Noodles,280,,,0.0,,
+instamart,M2J3F1Q6J9,Yu Creamy Hot Sauce - Korean Ramen Noodles,100,,,0.0,,
+instamart,UJIA6J89RN,Yu Jalapeno Cheese -100% Whole Wheat Instant Noodles,70,,,0.0,,
+instamart,AGT8Z1JYBT,Nongshim Shin Ramyun Noodle Soup,120,,,0.0,,
+instamart,8HTRBSLRWR,Maggi Masala Instant Noodles,300,,,0.0,,
+instamart,WAPCT9CJJ7,Yu Creamy Hot Sauce Korean Ramen,100,,,0.0,,
+instamart,TGAZ8V5V00,YiPPee! Tom Yum Tangy Thai Style Flat Noodles 73 g,73,,,0.0,,
+instamart,IBJZXBTZ5Q,YiPPee! Gochujang Spicy And Tangy Korean Style Noodles,73,,,0.0,,
+instamart,BC4Y39JC08,"MAGGI 2-Minute Instant Noodles, Made With Quality Spices",70,,,0.0,,
+instamart,RQ9TY519LN,Yu Jalapeno Cheese -100% Whole Wheat Instant Noodles,70,,,0.0,,
+instamart,UHQVRG76I3,MAGGI Double Masala Noodles,95,,,0.0,,
+instamart,UNQPXBL8FJ,Maggi 2-Minute Instant Masala Noodles,840,,,0.0,,
+zepto,42de1a28-56d4-5788-82f0-1ae356f1b5be,MAGGI 2-Minute Instant Noodles | Masala Noodles | Made With Quality Sp,280,,,0.0,,
+zepto,c87e4266-db86-5d71-89d6-5373a3307602,MAGGI 2-Minute Instant Noodles | Masala Noodles | Made With Quality Sp,70,,,0.0,,
+zepto,acd63dc2-593b-52a4-b5c7-c2b460a11a6d,Maggi Double Masala Instant Noodles,95,,,0.0,,
+zepto,a099eb26-a55a-5a15-aaac-27c5bd181490,Maggi Double Masala Instant Noodles Combo,95,,,0.0,,
+zepto,ea8939a3-24ae-5ca8-ba89-4c0be8744c66,Yippee Magic Masala Noodles,70,,,0.0,,
+zepto,9f4b2642-f022-5502-bf9b-3cc47c0e0a9e,MAGGI 2-Minute Instant Noodles | Masala Noodles | Made With Quality Sp,140,,,0.0,,
+zepto,d1c63854-c63f-5e4d-a2bf-768a65830220,"Wai Wai Ready to Eat Noodles, Chicken Masala Pack | 6 in 1",420,,,0.0,,
+zepto,89bda87f-3084-5902-bf5d-6322f33656cc,Nissin Cup Noodles Spiced Chicken,70,cup,,0.0,cup,text
+zepto,cbe4abd6-ea86-50bd-aa84-f55818896693,Samyang Korean Hot Chicken Ramen Carbonara Non Veg,130,,,0.0,,
+zepto,d70e455a-8c13-557b-ab45-592c70ad363d,Samyang Korean Hot Chicken Ramen Carbonara Non Veg Combo,130,,,0.0,,
+zepto,ea655198-8f28-50f0-ac23-1c715684df92,MAGGI 2-Minute Instant Noodles | Masala Noodles | Made With Quality Sp,420,,,0.0,,
+zepto,24739f50-2f6f-51c9-b5e6-b902909f314c,Maggi Veg Atta Noodles Made with Only Atta flour,290,,,0.0,,
+zepto,0d848075-b461-5f37-a38f-1ca102c3cf9d,MAGGI 2-Minute Instant Noodles | Masala Noodles | Made With Quality Sp,560,,,0.0,,
+zepto,34f55890-9f5e-5935-a82c-93f447a15d19,Maggi Chicken Instant Noodles,76,,,0.0,,
+zepto,ceb9ea0c-e602-5b14-823a-9c11d1f0bc41,Indomie Mi Goreng Fried Noodle Flavour,80,,,0.0,,
+zepto,aa953f5b-860b-576d-9f44-6eba0719b82c,Maggi Veg Atta Noodles Made with Only Atta flour,72,,,0.0,,
+zepto,cae73d72-7678-5f70-804d-e1adc6fc5bed,Nissin Cup Noodles Spiced Chicken Cup,45,cup,,0.0,cup,text
+zepto,62ca421d-ce04-5e95-9b2f-e7d44ab2cf7e,Nissin Cup Noodles Veggie Manchow,70,cup,,0.0,cup,text
+zepto,52820ed5-9960-5372-a25b-0f8ef1006d85,MTR Seviyan Vermicelli,850,,,0.0,,
+zepto,9b6d69f3-4114-5e9a-bfed-2e4e3dd00736,Top Ramen Masala Instant Noodles,240,,,0.0,,
+zepto,579dc3a2-0087-5cad-a330-339ed5ef92a4,Wickedgud Desi Manchow cup noodles,70,cup,,0.0,cup,text
+zepto,8358c5f4-3823-5b7f-a281-1867f56f2bd3,Top Ramen Curry Veg Instant Noodles,280,,,0.0,,
+zepto,ec12d8b8-b8d1-52a6-b4b7-890e6ba740d8,Wai Wai Ready to Eat Noodles | Veg | 6 in 1,390,,,0.0,,
+zepto,2e91f880-ca2c-5a6b-ac77-0b2746eba406,MAGGI 2-Minute Special Masala Instant Noodles,75,,,0.0,,
+zepto,69b09988-6ed9-50ee-8b62-57c88b01ad99,Slurrp Farm Instant Millet Noodles,60,,,0.0,,
+zepto,d340b129-7c1b-5cab-b5ae-9561d352f763,Maggi Masala Cuppa Noodles,70,,,0.0,,
+zepto,dbe96b1d-6c05-5319-9a73-7705c8b3c38d,Wickedgud Fiery 2X Spicy Korean Noodles,67,,,0.0,,
+zepto,224a4c54-db69-5168-bca1-be15f72175fd,Korean Samyang Hot Chicken Ramen Non Veg,140,,,0.0,,
+zepto,b2b19936-ec6f-596d-b350-bbae20648c82,Korean Nongshim Shin Ramyun Noodle Soup Veg,120,,,0.0,,
+zepto,87480b05-c6d0-59a4-af94-44900ee21c18,Nissin Geki - Hot and Spicy Korean Veg Flavoured Ramen Instant Noodles,80,,,0.0,,
+zepto,12b23bae-7a7d-5a70-a96b-9e0dfc46df85,MAGGI 2-Minute Instant Noodles | Masala Noodles | Made With Quality Sp,840,,,0.0,,
+zepto,9d3cad31-b35a-51bb-a053-cac0921c292f,MAGGI Spicy Cheesy Noodles,76,,,0.0,,

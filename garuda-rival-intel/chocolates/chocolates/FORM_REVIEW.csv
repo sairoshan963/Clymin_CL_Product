@@ -1,0 +1,376 @@
+platform,source_id,name,size,text_form,vision_form,margin,final_form,source
+blinkit,212722,Nestle KitKat 4 Fingers Choco Coated Wafer Bar,38,bar,bar,0.038,bar,text
+blinkit,229144,Nestle KitKat 4 Fingers Choco Coated Wafer Bar - Pack of 2,38,bar,bar,0.0332,bar,text
+blinkit,372216,Nestle KitKat 4 Fingers Choco Coated Wafer Bar - Pack of 3,38,bar,bar,0.0129,bar,text
+blinkit,706293,Cadbury Dairy Milk Milkinis Milk Chocolate Bar,34,bar,,0.0085,bar,text
+blinkit,707088,Cadbury Dairy Milk Milkinis Milk Chocolate Bar - Pack of 2,34,bar,,0.0064,bar,text
+blinkit,496297,Nestle Munch Max Choco Coated Crunchy Wafer Bar,38,bar,bar,0.0328,bar,text
+blinkit,518593,Nestle Munch Max Choco Coated Crunchy Wafer Chocolate - Pack of 2,38,,bar,0.0381,bar,vision
+blinkit,560,Snickers Peanut Nougat & Caramel Chocolate Filled Bar,40,bar,bar,0.0372,bar,text
+blinkit,424615,Cadbury Bournville Rich Cocoa 70% Dark Chocolate Bar,75,bar,,0.0096,bar,text
+blinkit,482856,Cadbury Bournville Rich Cocoa 70% Dark Chocolate Bar - Pack of 2,75,bar,bar,0.0143,bar,text
+blinkit,669065,Cadbury Dairy Milk Chocolate Bar,26,bar,bar,0.0208,bar,text
+blinkit,682128,Cadbury Dairy Milk Chocolate Bar,26,bar,,0.0038,bar,text
+blinkit,682129,Cadbury Dairy Milk Chocolate Bar,26,bar,,0.0027,bar,text
+blinkit,19825,Kinder Joy Spiderman 20g,20,,,0.0072,,
+blinkit,353817,Cadbury Dairy Milk Silk Oreo Milk Chocolate Bar,58,bar,pouch,0.0122,bar,text
+blinkit,372383,Cadbury Dairy Milk Silk Oreo Milk Chocolate Bar - Pack of 2,58,bar,pouch,0.0124,bar,text
+blinkit,733484,Nestle KitKat Choco-Coated Wafer Pops,32,,,0.0064,,
+blinkit,16779,Kinder Joy Tweety 20 g,20,,,0.0011,,
+blinkit,555,Cadbury Bournville Cranberry Dark Chocolate Bar,78,bar,bar,0.0171,bar,text
+blinkit,394681,Cadbury Bournville Cranberry Dark Chocolate Bar - Pack of 2,78,bar,,0.0095,bar,text
+blinkit,382050,Amul Sugar Free Dark Chocolate Bar,35,bar,bar,0.0111,bar,text
+blinkit,483022,Amul Sugar Free Dark Chocolate Bar - Pack of 2,35,bar,,0.0073,bar,text
+blinkit,636149,Nestle Munch Max Nuts Double Choco Coated Wafer Bar,38,bar,bar,0.0234,bar,text
+blinkit,19501,Amul 55% Cocoa Dark Chocolate Bar,150,bar,bar,0.0351,bar,text
+blinkit,328521,Amul 55% Cocoa Dark Chocolate Bar - Pack of 2,150,bar,bar,0.02,bar,text
+blinkit,544,Cadbury Dairy Milk Fruit & Nut Chocolate Bar Cricket Pack,36,bar,bar,0.0291,bar,text
+blinkit,379331,Cadbury Dairy Milk Fruit & Nut Small Milk Chocolate Bar - Pack of 2,36,bar,bar,0.0127,bar,text
+blinkit,376437,Cadbury Dairy Milk Fruit & Nut Small Milk Chocolate Bar - Pack of 3,36,bar,,0.002,bar,text
+blinkit,783190,Fabelle Kunafa Dark Chocolate Bar with Pistachio Creme,126,bar,bar,0.0155,bar,text
+blinkit,684433,Karachi Bakery Dubai Kunefe Hazelnut Milk Chocolate Bar,90,bar,,0.0083,bar,text
+blinkit,780953,Manam Chocolate Indian Origin Tablet No. 1 Milk Chocolate Bar,80,bar,bar,0.0317,bar,text
+blinkit,661912,Paancho Choco Paan Dates,50,,pouch,0.0137,pouch,vision
+blinkit,679812,The Select Aisle Milk Compound Chocolate Bar,150,bar,,0.0022,bar,text
+blinkit,614574,Tiffany Crunch N Cream Wafer Bar (Orange),65,bar,bar,0.0483,bar,text
+blinkit,659585,Unibic Qubz Assorted Wafer Chocolate,30,,,0.0052,,
+blinkit,713007,Hanuta Ferrero Crunchy Hazelnut Wafer Chocolate Biscuit,44,,bar,0.0276,bar,vision
+blinkit,755263,Skinny Choco Buttons Shaped Chocolates,20,,pouch,0.0156,pouch,vision
+blinkit,788146,Smoor Classic Fruit & Nut Dark Chocolate Bar,80,bar,,0.0008,bar,text
+blinkit,614573,Tiffany Crunch N Cream Wafer Bar (Hazelnut),65,bar,bar,0.0402,bar,text
+blinkit,749944,Yalla Delights Cotton Candy White Chocolate Bar,50,bar,bar,0.0352,bar,text
+blinkit,507409,Beanly Mighty Coffee Spread with Breadsticks,52,,,0.0077,,
+blinkit,614577,Tiffany Crunch N Cream Wafer Bar (Chocolate),65,bar,bar,0.0414,bar,text
+blinkit,543391,Loyka Choco Dates,48,,pouch,0.0238,pouch,vision
+blinkit,470362,Didier & Frank Sweet 50% Dark Chocolate Bar,80,bar,bar,0.01,bar,text
+blinkit,684948,Karachi Bakery Choco Almond Dates Shaped Chocolates,100,,,0.001,,
+blinkit,754304,Skinny Nutty Choco Wafer Chocolate,40,,bar,0.0557,bar,vision
+blinkit,488950,Ritter Sport Gourmet Mix Assorted Chocolate Pack,17,,bar,0.0227,bar,vision
+blinkit,614575,Tiffany Crunch N Cream Wafer Bar (Strawberry),65,bar,bar,0.0364,bar,text
+blinkit,576268,Choc Coin Silver Milk Chocolate Candy,50,,bar,0.0104,bar,vision
+blinkit,731093,Mr Beast Feastables Almond Milk Chocolate Bar,60,bar,bar,0.0322,bar,text
+blinkit,774027,The Select Aisle White Compound Chocolate Bar,500,bar,,0.004,bar,text
+blinkit,492315,E.Wedel Classic 64% Cocoa Dark Chocolate Bar,90,bar,,0.0088,bar,text
+blinkit,490805,Choko La 54% Sugar Free Dark Chocolate Bar,80,bar,bar,0.0177,bar,text
+blinkit,685336,Karachi Bakery Cookie Pop Shaped Chocolates,100,,pouch,0.0148,pouch,vision
+blinkit,490806,Choko La 75% Signature Noir Dark Chocolate Bar,80,bar,pouch,0.0112,bar,text
+blinkit,746845,Yalla Delights Filled & Coated Choco Dates,250,,,0.004,,
+blinkit,744423,Melted Joy Cashew N'Raisin Dark Nectar Chocolate Bar,16,bar,bar,0.0105,bar,text
+blinkit,749940,Yalla Delights Dates Kunafa Chocolate Bar,70,bar,,0.0068,bar,text
+blinkit,749938,Yalla Delights Biscoff Kunafa Chocolate Bar,70,bar,,0.0056,bar,text
+blinkit,749942,Yalla Delights Biscoff Caramel White Chocolate Bar,70,bar,bar,0.0234,bar,text
+blinkit,697929,Deseo Pistachio Kunafa Dark Chocolate Bar,85,bar,bar,0.047,bar,text
+blinkit,595149,Mr Beast Feastables Almond Milk Chocolate Bar,60,bar,bar,0.0199,bar,text
+blinkit,700302,Butlers Almond Praline Milk Chocolate Bar,75,bar,bar,0.0304,bar,text
+blinkit,684382,Karachi Bakery Cocoa Dusted Almond Shaped Chocolates,180,,,0.0006,,
+blinkit,696191,Butlers Caramel Crunch Milk Chocolate Bar,75,bar,bar,0.0222,bar,text
+blinkit,616921,Dukes Chocolate Flavoured Wafer Bar Creamy & Crunchy,360,bar,bar,0.0372,bar,text
+blinkit,545,Cadbury Dairy Milk Silk Milk Chocolate Bar,60,bar,bar,0.0228,bar,text
+blinkit,327859,Cadbury Dairy Milk Silk Milk Chocolate Bar - Pack of 2,60,bar,,0.009,bar,text
+blinkit,492467,Galaxy Smooth Milk Chocolate Bar,30,bar,bar,0.024,bar,text
+blinkit,436908,Sugar Free D'Lite Dark Chocolate Bar (Dark Crispy Quinoa & Roasted Alm,40,bar,,0.002,bar,text
+blinkit,449053,Cadbury 5 Star Oreo Chocolate Filled Bar,40,bar,bar,0.0254,bar,text
+blinkit,483021,Cadbury 5 Star Oreo Chocolate Filled Bar - Pack of 2,40,bar,bar,0.0232,bar,text
+blinkit,555855,Cadbury Dairy Milk Silk Desserts Brownie Milk Chocolate Bar,140,bar,,0.0057,bar,text
+blinkit,429269,Snickers Almond Filled Chocolate Bar,40,bar,bar,0.0456,bar,text
+blinkit,541457,Amul Velvett Milk Chocolate Bar,150,bar,bar,0.0229,bar,text
+blinkit,475879,Didier & Frank Crunchy Hazelnut Dark Chocolate Bar,80,bar,bar,0.0237,bar,text
+blinkit,80932,Lindt Excellence 90% Cocoa Supreme Dark Chocolate Bar,100,bar,,0.0019,bar,text
+blinkit,425621,Amul India Twilight Tryst Single Origin Milk Chocolate Bar,125,bar,bar,0.0256,bar,text
+blinkit,482870,Amul India Twilight Tryst Single Origin Milk Chocolate Bar - Pack of 2,125,bar,bar,0.0228,bar,text
+blinkit,567086,Delfi Twister Chocolate Cream Wafer Roll,320,,,0.0035,,
+blinkit,735558,Galaxy Smooth Milk Chocolate Bar,110,bar,bar,0.0215,bar,text
+blinkit,403538,Hershey's Creamy Milk Chocolate Bar,90,bar,bar,0.0176,bar,text
+blinkit,499739,Nestle KitKat Chunky Wafer Chocolate,40,,bar,0.0418,bar,vision
+blinkit,11022,Cadbury Dairy Milk Silk Milk Chocolate Bar,144,bar,,0.002,bar,text
+blinkit,702911,CARRA Sugar Free Rock Salt & Roasted Almonds Dark Chocolate Bar,50,bar,bar,0.0179,bar,text
+blinkit,409617,Amul Almondo Milk Chocolate Pack,200,,,0.0066,,
+blinkit,703490,CARRA Sea Salt & California Almonds Dark Chocolate Bar,50,bar,bar,0.0158,bar,text
+blinkit,779986,Manam Chocolate Almond Praline Clusters,200,,pouch,0.014,pouch,vision
+blinkit,436907,Sugar Free D'Lite Dark Chocolate Bar (Hazelnut & Roasted Almonds),40,bar,bar,0.0186,bar,text
+blinkit,669039,Amul Velvett Milk Chocolate Bar,35,bar,bar,0.0181,bar,text
+blinkit,588270,Lo Foods Sugar Free Dark Chocolate Bar (Hazelnut Heaven),40,bar,pouch,0.0114,bar,text
+blinkit,436905,Sugar Free D'Lite Rich Cocoa Dark Chocolate Bar (Naturally Sweetened),40,bar,,0.0013,bar,text
+blinkit,437646,Cadbury Dairy Milk Silk Mousse Milk Chocolate Bar,110,bar,,0.0038,bar,text
+blinkit,769934,Darkins Chocolates Citrus Blast Chocolate Pebbles,50,,,0.0016,,
+blinkit,480030,Galaxy Cookie Crumble Milk Chocolate Bar With Cookie Pieces,50,bar,bar,0.0145,bar,text
+blinkit,80933,Lindt Excellence Sea Salt Dark Chocolate Bar,100,bar,bar,0.0123,bar,text
+blinkit,114262,Amul Smooth & Creamy Milk Chocolate Bar,150,bar,bar,0.0301,bar,text
+blinkit,566929,Delfi Twister Black Wafer Roll With Vanilla Cream,320,,tin,0.0142,tin,vision
+blinkit,678592,Lindt Extra Creamy Dark Chocolate Bar,35,bar,bar,0.0177,bar,text
+blinkit,678587,Lindt Extra Creamy Smooth Dark Chocolate Bar,80,bar,,0.0008,bar,text
+blinkit,675974,Loyka Dubai Kunafa Chocolate Bar,89,bar,bar,0.0154,bar,text
+blinkit,780940,Manam Chocolate Origin Tablet No. 5 Dark Chocolate Bar,80,bar,bar,0.0262,bar,text
+blinkit,531637,Nestle KitKat Chunky Caramel Wafer Chocolate,42,,bar,0.0327,bar,vision
+blinkit,491386,E.Wedel Extra Milk Chocolate Bar with Hazelnuts,80,bar,bar,0.0361,bar,text
+blinkit,752331,Didier & Frank 75% Intense Dark Chocolate Bar,40,bar,bar,0.0207,bar,text
+blinkit,380141,KitKat Delights Caramel Coated Wafer Chocolate,50,,bar,0.0386,bar,vision
+blinkit,570649,Nestle Munch Max - Choco Coated Crunchy Wafer Chocolate,116,,bar,0.0403,bar,vision
+blinkit,557,Cadbury Bournville Fruit & Nut Dark Chocolate Bar,75,bar,bar,0.0341,bar,text
+blinkit,404236,Cadbury Bournville Fruit & Nut Dark Chocolate Bar - Pack of 2,75,bar,bar,0.027,bar,text
+blinkit,382044,Amul Sugar Free Dark Chocolate Bar,150,bar,bar,0.018,bar,text
+blinkit,487290,Amul Sugar Free Dark Chocolate Bar - Pack of 2,150,bar,bar,0.0135,bar,text
+blinkit,313400,Cadbury Dairy Milk Maha Pack Chocolate Bar Cricket Pack,46,bar,bar,0.0304,bar,text
+blinkit,402414,Cadbury Dairy Milk Milk Chocolate Bar - Pack of 2,46,bar,,0.0007,bar,text
+blinkit,400891,Nestle Milkybar Creamy Milky Treat,42,,bar,0.0365,bar,vision
+blinkit,410882,Nestle Milkybar Creamy Milky Treat - Pack of 3,42,,bar,0.021,bar,vision
+blinkit,483013,Nestle Milkybar Creamy Milky Treat - Pack of 2,42,,bar,0.0334,bar,vision
+blinkit,86669,Cadbury Dairy Milk Silk Bubbly Small Milk Chocolate Bar,46,bar,pouch,0.0178,bar,text
+blinkit,414387,Cadbury Dairy Milk Silk Bubbly Small Milk Chocolate Bar - Pack of 2,46,bar,pouch,0.0179,bar,text
+blinkit,248000,Cadbury 5 Star Chocolate Filled Bar,35,bar,bar,0.0562,bar,text
+blinkit,374402,Cadbury 5 Star Chocolate Filled Bar - Pack of 2,35,bar,bar,0.0538,bar,text
+blinkit,376439,Cadbury 5 Star Chocolate Filled Bar - Pack of 3,35,bar,bar,0.0443,bar,text
+blinkit,589249,Snickers Peanut Brownie Chocolate Filled Bar,45,bar,bar,0.0306,bar,text
+blinkit,110655,Cadbury Gems Duo Chocolates Pack,25,,pouch,0.0833,pouch,vision
+blinkit,606216,Cadbury Gems Duo Shaped Chocolates Pack - Pack of 3,25,,pouch,0.071,pouch,vision
+blinkit,526838,Cadbury Gems Duo Shaped Chocolates Pack - Pack of 2,25,,pouch,0.0536,pouch,vision
+blinkit,480029,Galaxy Smooth Milk Chocolate Bar with Goodness of Milk & Cocoa,56,bar,bar,0.0253,bar,text
+blinkit,555854,Cadbury Dairy Milk Silk Desserts Brownie Milk Chocolate Bar,70,bar,,0.0039,bar,text
+blinkit,156105,Cadbury Temptations Rum & Raisins Premium Milk Chocolate Bar,70,bar,pouch,0.0117,bar,text
+blinkit,541964,Cadbury Temptations Rum & Raisins Premium Milk Chocolate Bar - Pack of,70,bar,pouch,0.0128,bar,text
+blinkit,506339,Choki Choki Chocomilk Shaped Chocolates,225,,,0.0064,,
+blinkit,480011,Twix Cookie Caramel Chocolate Filled Bar,50,bar,bar,0.029,bar,text
+blinkit,483008,Twix Cookie Caramel Chocolate Filled Bar - Pack of 2,50,bar,bar,0.0214,bar,text
+blinkit,391812,Cadbury Dairy Milk Chocolate Bar Cricket Pack Family Pack,112,bar,bar,0.0153,bar,text
+blinkit,110016,Cadbury Dairy Milk Silk Fruit & Nut Small Milk Chocolate Bar,51,bar,pouch,0.0126,bar,text
+blinkit,414385,Cadbury Dairy Milk Silk Fruit & Nut Small Milk Chocolate Bar - Pack of,51,bar,pouch,0.0184,bar,text
+blinkit,543,Cadbury Dairy Milk Crackle Chocolate Bar Cricket Pack,36,bar,bar,0.0129,bar,text
+blinkit,376416,Cadbury Dairy Milk Crackle Milk Chocolate Bar - Pack of 2,36,bar,bar,0.0203,bar,text
+blinkit,405542,Cadbury Dairy Milk Crackle Milk Chocolate Bar - Pack of 3,36,bar,,0.0002,bar,text
+blinkit,488070,Kinder Joy Super Mario 20 g,20,,,0.0043,,
+blinkit,564750,KitKat Delights Dark Wafer Chocolate,50,,bar,0.0247,bar,vision
+blinkit,403491,Cadbury Dairy Milk Silk Roast Almond Milk Chocolate Bar,52,bar,,0.0003,bar,text
+blinkit,410872,Cadbury Dairy Milk Silk Roast Almond Milk Chocolate Bar - Pack of 2,52,bar,pouch,0.0144,bar,text
+blinkit,507408,Beanly Choco Hazelnut Spread with Breadsticks,52,,tin,0.0146,tin,vision
+blinkit,675830,Kinder Bueno Crispy Creamy Chocolate Bar,43,bar,bar,0.019,bar,text
+blinkit,553063,Nestle Munch Brownie Max Choco Coated Wafer Chocolate,38,,bar,0.0238,bar,vision
+blinkit,567173,Nestle Munch Brownie Max Choco Coated Wafer Chocolate - Pack of 2,38,,bar,0.033,bar,vision
+blinkit,567174,Nestle Munch Brownie Max Choco Coated Wafer Chocolate - Pack of 3,38,,bar,0.0313,bar,vision
+blinkit,570,Mars Premium Nougat & Caramel Chocolate Filled Bar,51,bar,bar,0.0325,bar,text
+blinkit,409311,Mars Premium Nougat & Caramel Chocolate Filled Bar - Pack of 2,51,bar,bar,0.0301,bar,text
+blinkit,440219,Cadbury Dairy Milk Crispello Milk Chocolate Bar,35,bar,bar,0.0162,bar,text
+blinkit,448588,Cadbury Dairy Milk Crispello Milk Chocolate Bar - Pack of 2,35,bar,bar,0.0246,bar,text
+blinkit,441546,Cadbury Dairy Milk Crispello Milk Chocolate Bar - Pack of 3,35,bar,,0.008,bar,text
+blinkit,380140,Nestle KitKat Delights Rich Wafer Bar,50,bar,bar,0.0345,bar,text
+blinkit,699148,TABS Dark Aphrodisiac Chocolate,20,,pouch,0.0101,pouch,vision
+blinkit,402691,Amul I Love You Fruit 'n' Nut Dark Chocolate Bar,150,bar,bar,0.0188,bar,text
+blinkit,556,Cadbury Bournville Rich Cocoa 50% Dark Chocolate Bar,75,bar,,0.0027,bar,text
+blinkit,394679,Cadbury Bournville Rich Cocoa 50% Dark Chocolate Bar - Pack of 2,75,bar,bar,0.0198,bar,text
+blinkit,557258,Sunfeast Dark Fantasy Rich Creme Filled Choco Wafer Roll,180,,bar,0.0348,bar,vision
+blinkit,762681,Cadbury Dairy Milk Limited Edition Milk Chocolate Bar,123,bar,bar,0.0127,bar,text
+blinkit,437645,Cadbury Dairy Milk Silk Mousse Milk Chocolate Bar,48,bar,,0.0038,bar,text
+blinkit,482890,Cadbury Dairy Milk Silk Mousse Milk Chocolate Bar - Pack of 2,48,bar,,0.0033,bar,text
+blinkit,542,Cadbury Dairy Milk Roast Almond Chocolate Bar Cricket Pack,36,bar,bar,0.0211,bar,text
+blinkit,379473,Cadbury Dairy Milk Roast Almond Milk Chocolate Bar - Pack of 2,36,bar,,0.0023,bar,text
+blinkit,405416,Cadbury Dairy Milk Roast Almond Milk Chocolate Bar - Pack of 3,36,bar,,0.0008,bar,text
+blinkit,593695,Cadbury Perk Plus Coated Wafer Chocolate Bar,40,bar,bar,0.0257,bar,text
+blinkit,613382,Cadbury Perk Plus Coated Wafer Chocolate Bar - Pack of 3,40,bar,bar,0.0296,bar,text
+blinkit,619862,Cadbury Perk Plus Coated Wafer Chocolate Bar - Pack of 4,40,bar,bar,0.0157,bar,text
+blinkit,436984,Kinder Creamy Milky & Crunchy,19,,,0.0016,,
+blinkit,732832,Nestle Munch Max Crunchies Chocolate Bar,45,bar,bar,0.031,bar,text
+blinkit,732085,Cadbury Bournville Intense Orange 70% Dark Chocolate Bar,75,bar,bar,0.0114,bar,text
+blinkit,740745,Cadbury Bournville Intense Orange 70% Dark Chocolate Bar - Pack of 2,75,bar,bar,0.0306,bar,text
+blinkit,403536,Hershey's Cookies n Creme White Chocolate Bar,38,bar,,0.0018,bar,text
+blinkit,546305,Morde Dark Compound Chocolate Bar,400,bar,bar,0.0482,bar,text
+blinkit,156106,Cadbury Temptations Almond Treat Premium Milk Chocolate Bar,70,bar,,0.0086,bar,text
+blinkit,533404,Cadbury Temptations Almond Treat Premium Milk Chocolate Bar - Pack of ,70,bar,box,0.0198,bar,text
+blinkit,425618,Amul 99% Cacao Dark Chocolate Bar,125,bar,bar,0.0106,bar,text
+blinkit,487246,Amul 99% Cacao Dark Chocolate Bar - Pack of 2,125,bar,bar,0.0166,bar,text
+blinkit,503768,Galaxy Fusions Dark Chocolate Bar with 70% Cocoa,56,bar,,0.0043,bar,text
+blinkit,18947,Cadbury Dairy Milk Fruit & Nut Chocolate Bar Cricket Pack,75,bar,bar,0.029,bar,text
+blinkit,11025,Cadbury Dairy Milk Silk Fruit & Nut Milk Chocolate Bar,129,bar,,0.0044,bar,text
+blinkit,614558,The Cinnamon Kitchen Sugar-Free Cacao & Berry Rocks Dark Chocolate,50,,pouch,0.0377,pouch,vision
+blinkit,27023,Amul Fruit & Nut Dark Chocolate Bar,150,bar,,0.0026,bar,text
+blinkit,731783,Cadbury Bournville Orange 50% Dark Chocolate Bar,75,bar,bar,0.013,bar,text
+blinkit,740744,Cadbury Bournville Orange 50% Dark Chocolate Bar - Pack of 2,75,bar,bar,0.0164,bar,text
+blinkit,336631,Cadbury Fuse Peanut & Caramel Chocolate Filled Bar,43,bar,bar,0.0307,bar,text
+blinkit,379337,Cadbury Fuse Peanut & Caramel Chocolate Filled Bar - Pack of 2,43,bar,bar,0.0284,bar,text
+blinkit,396629,Cadbury Dairy Milk Silk Hazelnut Small Milk Chocolate Bar,54,bar,pouch,0.0109,bar,text
+blinkit,410869,Cadbury Dairy Milk Silk Hazelnut Small Milk Chocolate Bar - Pack of 2,54,bar,,0.0035,bar,text
+blinkit,475488,Nutella Ferrero B-Ready Bar,132,bar,bar,0.025,bar,text
+blinkit,45524,Amul Bitter Dark Chocolate Bar,150,bar,bar,0.0242,bar,text
+blinkit,381902,Amul Dark Chocolate Bar,35,bar,,0.004,bar,text
+blinkit,353818,Cadbury Dairy Milk Silk Oreo Large Milk Chocolate Bar,124,bar,,0.0092,bar,text
+blinkit,524423,Hershey's Dark Chocolate Bar,90,bar,,0.0082,bar,text
+blinkit,521092,Kinder Joy Super Mario (Pack of 3) 60g,60,,,0.0091,,
+blinkit,530976,Nestle KitKat Delights Dark Wafer Bar,150,bar,bar,0.0258,bar,text
+blinkit,531424,Cadbury Bournville Rum & Raisin Dark Chocolate Bar,78,bar,bar,0.0117,bar,text
+blinkit,538547,Cadbury Bournville Rum & Raisin Dark Chocolate Bar - Pack of 2,78,bar,,0.0047,bar,text
+blinkit,525880,Cadbury Dairy Milk Silk Ganache Milk Chocolate Bar,54,bar,pouch,0.0122,bar,text
+blinkit,539814,Cadbury Dairy Milk Silk Ganache Milk Chocolate Bar - Pack of 2,54,bar,pouch,0.0154,bar,text
+blinkit,500398,Galaxy Fusions Dark Chocolate Bar with 70% Cocoa,110,bar,,0.0051,bar,text
+blinkit,733485,Nestle Milkybar Butterscotch Bite White Chocolate Bar,45,bar,bar,0.018,bar,text
+blinkit,490629,Darkins Chocolates Blueberry 70% Dark Chocolate,50,,pouch,0.0231,pouch,vision
+blinkit,403535,Hershey's Whole Almonds Milk Chocolate Bar,40,bar,,0.0025,bar,text
+blinkit,618383,Karachi Bakery Dubai Kunafa Chocolate Bar,90,bar,,0.0003,bar,text
+blinkit,35592,Lindt Excellence 70% Cocoa Dark Chocolate Bar,100,bar,bar,0.0158,bar,text
+blinkit,19527,Bounty Coconut Chocolate Filled Bar,50,bar,bar,0.0149,bar,text
+blinkit,409315,Bounty Coconut Chocolate Filled Bar - Pack of 2,50,bar,bar,0.0144,bar,text
+blinkit,81081,Cadbury Dairy Milk Silk Bubbly Milk Chocolate Bar,112,bar,,0.0082,bar,text
+blinkit,531509,Kinder Schoko Bons Crispy,22,,pouch,0.0164,pouch,vision
+blinkit,681669,KitKat Delights Hazelnut Wafer Chocolate Bar,120,bar,,0.0076,bar,text
+blinkit,78097,Loacker Quadratini Chocolate Wafers,125,,pouch,0.0184,pouch,vision
+blinkit,503769,Snickers Berry Whip Chocolate Filled Bar,40,bar,bar,0.0217,bar,text
+blinkit,400095,Amul 90% Bitter Dark Chocolate Bar,150,bar,bar,0.0355,bar,text
+blinkit,487289,Amul 90% Bitter Dark Chocolate Bar - Pack of 2,150,bar,bar,0.0241,bar,text
+blinkit,403492,Cadbury Dairy Milk Silk Roast Almond Milk Chocolate Bar,134,bar,,0.0003,bar,text
+blinkit,495829,Kinder Joy Pink (Pack of 3),,,,0.0078,,
+blinkit,425721,Nestle KitKat Share & Snap 2x3 Fingers Wafer Bar,57,bar,bar,0.0323,bar,text
+blinkit,663142,Nestlé Classic Fruit ‘N’ Nut with Almond & Raisins,65,,bar,0.0341,bar,vision
+blinkit,765325,Darkins Chocolates 70% Dark Chocolate Bar (Andhra Cacao),50,bar,bar,0.0443,bar,text
+blinkit,490630,Darkins Chocolates Almonds 70% Dark Chocolate,50,,,0.002,,
+blinkit,524801,Cadbury Dairy Milk Shots,186,,pouch,0.0291,pouch,vision
+blinkit,771557,Choki Choki Choco Creme Crunchy Stix,48,,,0.0085,,
+blinkit,396628,Cadbury Dairy Milk Silk Hazelnut Milk Chocolate Bar,134,bar,,0.0012,bar,text
+blinkit,554302,Didier & Frank Sweet - 50% Dark Dark Chocolate Bar,40,bar,bar,0.0331,bar,text
+blinkit,505095,Fabelle Intense 84% Dark Chocolate Centre Filled Bar,130,bar,,0.0014,bar,text
+blinkit,403537,Hershey's Cookies n Creme White Chocolate Bar 90 g,90,bar,bar,0.0224,bar,text
+blinkit,403539,Hershey's Whole Almonds Milk Chocolate Bar,90,bar,bar,0.0119,bar,text
+blinkit,108925,Lindt Excellence Caramel Sea Salt Dark Chocolate Bar,100,bar,,0.0061,bar,text
+blinkit,35594,Lindt Excellence Orange Intense Dark Chocolate Bar,100,bar,bar,0.0187,bar,text
+blinkit,546308,Morde Milk Compound Chocolate Bar,400,bar,bar,0.0572,bar,text
+blinkit,428864,Snickers Butterscotch Flavoured Chocolate Filled Bar,40,bar,bar,0.0442,bar,text
+blinkit,45745,Sunfeast Fantastik Mini Treats (Homepack) Wafer Roll,125,,,0.0018,,
+blinkit,525881,Cadbury Dairy Milk Silk Ganache Milk Chocolate Bar,137,bar,pouch,0.0122,bar,text
+blinkit,442668,Cadbury Gems Mini Treats Shaped Chocolate Pack,118,,pouch,0.1094,pouch,vision
+blinkit,495830,Kinder Joy Blue (Pack of 3) 60g,60,,bar,0.0112,bar,vision
+blinkit,780428,Manam Chocolate Dark Chocolate & Orange Clusters,200,,,0.0089,,
+blinkit,546307,Morde White Compound Chocolate Bar,400,bar,bar,0.0566,bar,text
+blinkit,570652,The Select Aisle Dark Compound Chocolate Bar,500,bar,bar,0.0215,bar,text
+blinkit,108643,Cadbury Gems Surprise Chocolates Ball,15,,pouch,0.0779,pouch,vision
+blinkit,333875,Cadbury Gems Surprise Shaped Chocolates Ball - Pack of 2,15,,pouch,0.0435,pouch,vision
+blinkit,669025,Fabelle Open Secret Milk Chocolate Bar,121,bar,box,0.017,bar,text
+blinkit,735077,Galaxy Fusions Dark Chocolate Bar with 70% Cocoa,28,bar,,0.0008,bar,text
+blinkit,472126,Lindt Excellence 85% Cocoa Dark Chocolate Bar,100,bar,bar,0.0229,bar,text
+blinkit,474418,Oreo Vanila Flavored Cream Wafer Chocolate,54,,,0.0056,,
+blinkit,41579,Tiffany Crunch n Cream Wafer Bar - Strawberry,135,bar,bar,0.0364,bar,text
+blinkit,425626,Amul Dark Compound Chocolate Bar,500,bar,bar,0.0115,bar,text
+blinkit,490634,Darkins Chocolates Orange 63% Dark Chocolate,50,,,0.0001,,
+blinkit,470360,Didier & Frank Wicked 85% Dark Chocolate Bar,80,bar,bar,0.0302,bar,text
+blinkit,505097,Fabelle Strawberry Cheesecake Handcrafted Centre Filled Milk Chocolate,131,bar,pouch,0.0138,bar,text
+blinkit,553072,Hershey's Dark 'N' Rich Coffee Dark Chocolate Bar,90,bar,bar,0.0119,bar,text
+blinkit,678577,Lindt Lindor Filled Milk Chocolate Bar,100,bar,,0.0085,bar,text
+blinkit,785109,Loyka Dubai Kunafa Chocolate Bar,40,bar,bar,0.0157,bar,text
+blinkit,531091,"Nova Nova Best Bite Chocolate Filled Waffle Cones -Belgian, Dark & Whi",100,,pouch,0.0371,pouch,vision
+blinkit,789150,Skinny Dark Chocolate Bar,40,bar,bar,0.039,bar,text
+blinkit,789048,Cadbury Dairy Milk Silk Dubai Kunafa Chocolate Bar,140,bar,,0.0088,bar,text
+blinkit,567087,Delfi Twister Wafer Roll With Cappuccino Flavoured Cream,320,,bar,0.0329,bar,vision
+blinkit,783314,Fabelle Kunafa Milk Chocolate Bar with Pistachio Creme,128,bar,,0.0065,bar,text
+blinkit,738427,Lindt Lindor Pistachio Milk Chocolate Bar,100,bar,,0.0008,bar,text
+blinkit,596593,Nova Nova Best Bite Chocolate Filled Waffle Cones - Dark Chocolate,50,,,0.0076,,
+blinkit,788046,Smoor True Classic 72% Dark Chocolate Bar,80,bar,bar,0.0228,bar,text
+blinkit,614557,"The Cinnamon Kitchen Cacao, Almond & Berry Rocks Dark Chocolate",50,,pouch,0.0164,pouch,vision
+blinkit,17152,Tiffany Crunch n Cream Wafer Bar - Chocolate,135,bar,bar,0.0337,bar,text
+blinkit,48209,Amul Tropical Orange Dark Chocolate Bar,150,bar,bar,0.0432,bar,text
+blinkit,428695,Amul Tropical Orange Dark Chocolate Bar - Pack of 2,150,bar,bar,0.0285,bar,text
+blinkit,381861,Cadbury 5 Star 3D Filled Bar,40,bar,bar,0.0595,bar,text
+blinkit,383679,Cadbury 5 Star 3D Filled Bar - Pack of 2,40,bar,bar,0.0551,bar,text
+instamart,KMF47CMF9C,Cadbury Dairy Milk Milkinis Duo Pack Chocolate Bar,34,bar,,0.0003,bar,text
+instamart,B2YM8HXMYK,Cadbury Dairy Milk Milkinis Chocolate Bar,17,bar,bar,0.0494,bar,text
+instamart,HTX76BBLZG,Cadbury Dairy Milk Chocolate,20,,bar,0.0128,bar,vision
+instamart,SQHZFB6K1N,SMOOR Nougat Bar Strawberry- Single,24,bar,,0.0006,bar,text
+instamart,36I7AXZOJ2,Sunfeast Fantastik! Roast Almond Chocolate,34,,,0.0017,,
+instamart,GPNUSU53SJ,Fabelle Luxury Chocolates Strawberry Cheesecake Box,131,box,,0.0077,box,text
+instamart,XO1MV76F26,Cadbury Dairy Milk Crackle Chocolate,36,,bar,0.0143,bar,vision
+instamart,NP26F5THC1,Sunfeast Fantastik! Fruit n Nut Chocolate,34,,bar,0.0176,bar,vision
+instamart,KH5UA1L6VO,"Nestle Milkybar, Yummy Creamy Treat, Made with Milk",21,,bar,0.0534,bar,vision
+instamart,7OLBDY28BW,Munch King Size Chocolate Coated Wafer Bar,17,bar,bar,0.0478,bar,text
+instamart,2VUPNLH024,Cadbury Shots Chocolate,16,,pouch,0.0201,pouch,vision
+instamart,BDTB8QP4SU,Cadbury Nutties Chocolate,30,,pouch,0.0152,pouch,vision
+instamart,4WAV5CFHMZ,Snickers Peanut Nougat Caramel Chocolate Bar,40,bar,bar,0.0196,bar,text
+instamart,56PYUBP4BD,Cadbury 5 Star Oreo Chocolate Bar,24,bar,bar,0.0342,bar,text
+instamart,YOOFLRZFSY,Cadbury 5 Star Oreo Chocolate Bar,24,bar,bar,0.014,bar,text
+instamart,J2VGNISIX0,Cadbury Dairy Milk Fruit & Nut Chocolate Bar Cricket Pack,36,bar,,0.0064,bar,text
+instamart,QVW8S0G9IC,Cadbury Temptations Almond Treat Chocolate,70,,bar,0.0166,bar,vision
+instamart,QZVZ5JUDYR,Hershey's Kisses Almond Chocolate,34,,pouch,0.0375,pouch,vision
+instamart,O4632J5C7B,Milkybar Moosha Caramel Nougat Bar,38,bar,bar,0.0482,bar,text
+instamart,GBA7MJ5YFH,Cadbury Dairy Milk Chocolate Mini Treats,140,,pouch,0.0306,pouch,vision
+instamart,1VZC0NAQ3I,Cadbury Dairy Milk Chocolate Mini Treats,140,,,0.0037,,
+instamart,WWO16ZOR4P,Cadbury Temptations Rum & Raisin Chocolate,70,,bar,0.0149,bar,vision
+instamart,NI0NWY2VXI,Cadbury Dairy Milk Roast Almond Chocolate Bar,36,bar,bar,0.0137,bar,text
+instamart,Q0N65PDU4V,Milkybar Choo Strawberry Flavour Treats,80,,bar,0.0397,bar,vision
+instamart,JB0Z96BTLH,Cadbury 5 Star,35,,bar,0.0508,bar,vision
+instamart,RQV9N8IB1Y,Cadbury 5 Star,35,,bar,0.0508,bar,vision
+instamart,7ISG5VKHUW,Snickers Nougat & Caramel Miniatures Filled Bar Chocolate Pack,104,bar,,0.0066,bar,text
+instamart,FLUP2MDWHC,Cadbury Dairy Milk Bites Almond Chocolate Pack,54,,pouch,0.0598,pouch,vision
+instamart,Y5XWH6ZAQP,Cadbury Dairy Milk Bites Almond Chocolate Pack,54,,pouch,0.0598,pouch,vision
+instamart,7HHBHH0GXF,Snickers Best of Minis Assorted Chocolate Pack,104,,pouch,0.0199,pouch,vision
+instamart,8SB5GGVDYF,Snickers Best of Minis Assorted Chocolate Pack,104,,pouch,0.0199,pouch,vision
+instamart,ORJ411M934,Cadbury Dairy Milk Milkinis Duo Pack Chocolate Bar 34g,34,bar,,0.0011,bar,text
+instamart,FTBCU5Q8FM,Cadbury Dairy Milk Milkinis Chocolate Bar 17g,17,bar,bar,0.038,bar,text
+instamart,S15F52OGGX,Cadbury Dairy Milk Chocolate,20,,bar,0.0126,bar,vision
+instamart,98RC2I0IDD,Cadbury Dairy Milk Silk Oreo Chocolate,58,,,0.0015,,
+instamart,9B72T10Y7I,Nestle KitKat 4F Choco Wafer Bar (Product May Vary),38,bar,bar,0.0243,bar,text
+instamart,XFK700XJDG,Nestle KitKat 4F Choco Wafer Bar (Product May Vary),38,bar,bar,0.04,bar,text
+instamart,9F92RGQDDA,Cadbury Dairy Milk Silk Roast Almond Chocolate Bar,52,bar,,0.0017,bar,text
+instamart,9CZ3H2ABDC,Cadbury Dairy Milk Silk Roast Almond Chocolate Bar,52,bar,pouch,0.016,bar,text
+instamart,K0PDDCZYG8,Cadbury Dairy Milk Silk Mousse Chocolate Bar,48,bar,,0.0004,bar,text
+instamart,CZMFVRDWZ0,Cadbury Dairy Milk Chocolate Bar Family Pack,112,bar,bar,0.0126,bar,text
+instamart,M8W3300LXQ,Cadbury Dairy Milk Silk Milk Chocolate Bar,40,bar,,0.0003,bar,text
+instamart,JTNLHKPB38,Cadbury Dairy Milk Silk Fruit and Nut Chocolate Bar,51,bar,pouch,0.0125,bar,text
+instamart,DXNOWS6IWH,Cadbury Dairy Milk Silk Bubbly Chocolate Bar,46,bar,,0.0051,bar,text
+instamart,G54H70GLD4,Cadbury Dairy Milk Silk Bubbly Chocolate Bar,46,bar,pouch,0.012,bar,text
+instamart,DU7ANQROZ8,Munch Max Choco Coated Crunchy Wafer Bar,38,bar,bar,0.0421,bar,text
+instamart,47YHH7ICYH,Cadbury Nutties Chocolate Mini Treats,54,,pouch,0.0327,pouch,vision
+instamart,7VIKMSQX7Q,Cadbury Dairy Milk Silk Chocolate Bar,60,bar,,0.0014,bar,text
+instamart,MA93PHDMMS,Cadbury Dairy Milk Silk Chocolate Bar,144,bar,,0.0025,bar,text
+instamart,2PNYRMO1B6,Hershey's Cookies N Creme Chocolate,38,,,0.0096,,
+instamart,A9DRHKPUY0,Cadbury Fuse Chocolate Bar,23,bar,bar,0.0318,bar,text
+instamart,JQ9M2Y7KBC,Sunfeast Fantastik! Fruit n Nut Chocolate,34,,bar,0.0207,bar,vision
+instamart,33D53RICUD,Cadbury Shots Chocolate,16,,pouch,0.0261,pouch,vision
+instamart,UWUVBK2O9F,Cadbury Dairy Milk Chocolate Bar Cricket Pack,20,bar,bar,0.0116,bar,text
+instamart,37930GIHJZ,Cadbury Dairy Milk Silk Oreo Chocolate Bar,58,bar,,0.0015,bar,text
+instamart,8NI78Y2FW8,Cadbury Dairy Milk Silk Oreo Chocolate Bar,58,bar,,0.0056,bar,text
+instamart,T6MSTKT5BF,Cadbury Dairy Milk Silk Mousse Chocolate Bar,48,bar,,0.0091,bar,text
+instamart,IOWSG29Y9G,Cadbury Dairy Milk Chocolate Bar Cricket Pack Family Pack,112,bar,bar,0.0169,bar,text
+instamart,H9B1FQQU2Q,Munch Max Choco Coated Crunchy Wafer Bar,38,bar,bar,0.0421,bar,text
+instamart,GISSGRXFBY,Cadbury Dairy Milk Silk Chocolate Bar,144,bar,,0.0014,bar,text
+instamart,2OXYDNMQO7,Hershey's Cookies 'N' Creme Chocolate,38,,bar,0.0354,bar,vision
+instamart,AY0PLM5G5Y,Cadbury Fuse Chocolate Bar,23,bar,bar,0.0318,bar,text
+instamart,788IO8G7HM,Cadbury Fuse Chocolate Bar,23,bar,bar,0.0336,bar,text
+instamart,WX9AL7OA2S,Cadbury Dairy Milk Crackle Chocolate Bar Cricket Pack,36,bar,bar,0.0143,bar,text
+instamart,2T2CBAL96C,Cadbury Dairy Milk Crackle Chocolate Bar Cricket Pack,36,bar,bar,0.0157,bar,text
+instamart,IMJUQC79I4,Nestle KitKat 4 Fingers Choco Coated Wafer Bar,38,bar,bar,0.0243,bar,text
+instamart,37LQK3TC1D,Cadbury Dairy Milk Silk Roast Almond Chocolate Bar,52,bar,,0.0017,bar,text
+instamart,DBGUUMPP04,Cadbury Nutties Chocolate Mini Treats,54,,pouch,0.0407,pouch,vision
+instamart,IFZOVOT66K,Cadbury Nutties Chocolate Mini Treats,54,,pouch,0.0407,pouch,vision
+instamart,RSCG9IQK4P,Munch Max Choco Coated Crunchy Wafer Bar,38,bar,bar,0.0421,bar,text
+instamart,RANGDAX6FJ,Hershey's Cookies 'N' Creme Chocolate,38,,bar,0.0354,bar,vision
+zepto,7c87be5a-5a21-57b3-88b5-745300abe097,Cadbury Dairy Milk Chocolate Bar Pack,20,bar,bar,0.0144,bar,text
+zepto,a93d0cd1-9a19-5930-98f2-c17d76504d6e,Nestle Kitkat 4 Fingers Choco Coated Wafer Chocolate Bar,38,bar,bar,0.0355,bar,text
+zepto,0a9c535e-c4a1-54c8-bfe3-b98f92e1ba43,Nestle MUNCH MAX Choco Coated Crunchy Wafer Bar,42,bar,bar,0.045,bar,text
+zepto,f9608c4e-6169-5c67-bc81-9ed94ba547b3,Nestle Munch Max Choco Coated Crunchy Wafer Bar Combo,38,bar,bar,0.0288,bar,text
+zepto,b75710d8-86ca-544f-8100-255bde8b7680,Cadbury Dairy Milk Shots Chocolate Balls,16,,pouch,0.0366,pouch,vision
+zepto,66d0728e-b0b7-5e9f-bdd1-340556c37620,Snickers Peanut Filled Chocolate,20,,bar,0.0264,bar,vision
+zepto,14ed1eb3-208c-5500-a126-172fc2a4ce15,"Nestle Milkybar, Yummy Creamy Treat, Made with Milk",21,,bar,0.0393,bar,vision
+zepto,79e1764c-4b01-542e-98e9-65977943804b,Amul 55% Cocoa Dark Chocolate Bar,35,bar,,0.0083,bar,text
+zepto,cea05796-1de0-5bd6-8f78-9905c663495e,Cadbury Dairy Milk Milkinis Chocolate Bar,17,bar,bar,0.0433,bar,text
+zepto,918cbea9-d173-5619-8239-bdf498cbd787,Farmley Choco Orange Chocolate Date Bites | No Added Sugar ,20,,pouch,0.02,pouch,vision
+zepto,d0645a95-1591-58f7-b167-1256ae5baf8a,Farmley Choco Orange Chocolate Date Bites | No Added Sugar  Combo,20,,,0.0031,,
+zepto,e05ae784-c234-5e4d-af71-fc22706a5632,Nestle MUNCH King Size Wafer Bar,10,bar,bar,0.0471,bar,text
+zepto,6e40e358-b704-5c50-a468-077dffc33861,Cadbury Dairy Milk Milkinis Chocolate Bar,34,bar,,0.0006,bar,text
+zepto,98e76eb5-4351-5575-88bc-3652c9f0f3a6,Cadbury Dairy Milk Milkinis Duo Pack Chocolate Bar Combo,34,bar,,0.0063,bar,text
+zepto,97fc28d9-42b4-537d-842f-cba3d67a2d2a,Superyou Chocolate Protein Wafer Bar,40,bar,bar,0.0403,bar,text
+zepto,b52f1914-de4d-5477-a05a-e788635045fb,Amul Dark Chocolate Bar | Rich in Cocoa,150,bar,bar,0.0221,bar,text
+zepto,9758038b-9850-5672-b71f-3e18ca1165e1,Cadbury Dairy Milk Roast Almond Chocolate Bar Pack,36,bar,,0.0092,bar,text
+zepto,868a66b1-7a80-5e2a-98b7-39c1440f128e,Cadbury Dairy Milk Roast Almond Chocolate Bar Combo  ,36,bar,bar,0.0488,bar,text
+zepto,61b5b3e7-49a1-5c74-92a6-4689057e3c08,Cadbury Dairy Milk Silk Chocolate Bar,55,bar,,0.001,bar,text
+zepto,688a151a-1c88-5b8b-a7dd-ed2e5539e8d7,Cadbury Dairy Milk Silk Oreo Chocolate Bar,58,bar,,0.0065,bar,text
+zepto,5371b421-19ec-5445-a4f9-8395360f9e62,Snickers Peanut Filled Chocolate,40,,bar,0.0227,bar,vision
+zepto,3443e111-def8-501a-9ec8-e082d53d04fb,Nestle Milkybar Strawberry Flavour Chocolate Sharebag,80,,bar,0.0363,bar,vision
+zepto,b0f891b4-e3d8-55f6-9923-7caccee9e432,Cadbury 5 Star Chocolate Bar,33,bar,bar,0.0486,bar,text
+zepto,f473dcf6-9298-5633-8c31-98bda9089dfe,Cadbury Bournville Rich Cocoa 70% Dark Chocolate Bar,75,bar,,0.0003,bar,text
+zepto,6820dbe3-b7de-53d0-ab9e-21be088b4b55,Cadbury Bournville Rich Cocoa 70% Dark Chocolate Bar Combo,75,bar,bar,0.0234,bar,text
+zepto,83f4b2a3-b1f6-5996-bb95-40719d3d9487,Nestle MUNCH MAX Brownie with Added Brownie Bits,38,,bar,0.0132,bar,vision
+zepto,a059d8cc-2bc4-5c1b-824a-d7e7fffefdc6,Amul Sugarfree Dark Chocolate,35,,bar,0.0299,bar,vision
+zepto,041db388-9d57-504e-9573-4953e355118c,Cadbury Dairy Milk Crispello Chocolate Bar,35,bar,bar,0.0272,bar,text
+zepto,88161cb1-9ec1-5595-959e-fcb57b8e3ffd,Nestle MUNCH MAX Nuts with Roasted Peanuts,38,,bar,0.014,bar,vision
+zepto,3143da0d-3b11-5a71-afde-c2e500ea9e16,Nestle MUNCH MAX Choco Coated Crunchy Wafer Bar,116,bar,bar,0.0134,bar,text
+zepto,1e6a99c1-4290-5a60-aa12-4811c6b43505,Amul Sugar Free Dark Chocolate | Guilt-Free Indulgence,150,,bar,0.0174,bar,vision
+zepto,5e155661-8b34-5b0e-8488-2726cba9f328,Cadbury Dairy Milk Chocolate Bar Pack,112,bar,bar,0.0102,bar,text
+zepto,34b5084b-f0ae-5246-b39c-fc7dca40ada4,Cadbury Dairy Milk Fruit & Nut Chocolate Bar Pack,36,bar,pouch,0.016,bar,text
+zepto,db27ead3-f0c5-59b1-95a5-41e4c79db0f6,Cadbury Dairy Milk Fruit & Nut Chocolate Bar Combo  ,36,bar,bar,0.0107,bar,text
+zepto,8f3a0ee5-8bc2-5d5d-942e-89eec18ea45e,Nestle KitKat Pops,32,,,0.0076,,
+zepto,e6441d76-b896-5ce8-8944-e9292311dfdb,Nestle Classic Rich and Creamy Milk Treat,28,,bar,0.0345,bar,vision
+zepto,4836627e-5e06-5cec-b00d-9c0f2996dfc3,Cadbury Dairy Milk Silk Bubbly Chocolate Bar,46,bar,pouch,0.0146,bar,text
+zepto,77ec6efa-f081-54ce-8fe1-ca032a0b2eee,Open Secret Zero Maida Chocolate Almond Cookies | Pack of 6 | Healthy ,12,,,0.0052,,

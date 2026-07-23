@@ -1,0 +1,209 @@
+{
+ "subcategory": "chips-wafers",
+ "n_products": 464,
+ "decisions": {
+  "form_matters": true,
+  "trust_clip_form": true,
+  "size_band": 0.15,
+  "price_ratio": 2.5
+ },
+ "forms_present": [
+  "box",
+  "can",
+  "pouch"
+ ],
+ "sample_rival_pairs": [
+  {
+   "product": "YELLOW DIAMOND Spicy Korean Chips",
+   "p_form": "pouch",
+   "p_size": "75",
+   "p_price": "47.0",
+   "rival": "Too Yumm! Naagin Sauce Smoking Hot Bhoot Chips",
+   "r_form": "pouch",
+   "r_price": "64.0",
+   "type": "potato_chips",
+   "flavour": "chilli"
+  },
+  {
+   "product": "DOKi Sea Salt Chicken Chips",
+   "p_form": "pouch",
+   "p_size": "30",
+   "p_price": "100.0",
+   "rival": "Akunka Salt & Pepper Floret Broccoli & Cauliflower Crisps",
+   "r_form": "pouch",
+   "r_price": "150.0",
+   "type": "other",
+   "flavour": "salted"
+  },
+  {
+   "product": "Bingo Original Style Salt Potato Chips",
+   "p_form": "pouch",
+   "p_size": "43",
+   "p_price": "19.0",
+   "rival": "Bingo! Yumitos Original Style | Salted | Crunchy & Classic",
+   "r_form": "pouch",
+   "r_price": "18.0",
+   "type": "potato_chips",
+   "flavour": "salted"
+  },
+  {
+   "product": "Lay's West Indies Hot n Sweet Chilli Flavour Potato Chips",
+   "p_form": "pouch",
+   "p_size": "58",
+   "p_price": "25.0",
+   "rival": "VS Mani & Co. Potato Hot Chips Chilli No Palm Oil",
+   "r_form": "pouch",
+   "r_price": "32.0",
+   "type": "potato_chips",
+   "flavour": "chilli"
+  },
+  {
+   "product": "Sweet Karam Coffee Tapioca Chips - Indian Masala",
+   "p_form": "pouch",
+   "p_size": "65",
+   "p_price": "59.0",
+   "rival": "Britannia 5050 Potazos Masti Masala Potato Biscuit",
+   "r_form": "pouch",
+   "r_price": "29.0",
+   "type": "other",
+   "flavour": "masala"
+  },
+  {
+   "product": "Fun Flips Baked & Crunchy Masala Puffs",
+   "p_form": "pouch",
+   "p_size": "82",
+   "p_price": "45.0",
+   "rival": "Crax Curls Chatpata Masala Puffs Snacks",
+   "r_form": "pouch",
+   "r_price": "30.0",
+   "type": "puffs",
+   "flavour": "masala"
+  },
+  {
+   "product": "Veerabhadra Banana Chips",
+   "p_form": "pouch",
+   "p_size": "100",
+   "p_price": "64.0",
+   "rival": "Beyond Snack Nendran Banana Chips Party Pack",
+   "r_form": "pouch",
+   "r_price": "72.0",
+   "type": "banana_chips",
+   "flavour": "salted"
+  },
+  {
+   "product": "Garden Yellow Banana Chips",
+   "p_form": "pouch",
+   "p_size": "150",
+   "p_price": "56.0",
+   "rival": "Chheda's Yellow Rock Salt Banana Chips",
+   "r_form": "pouch",
+   "r_price": "73.0",
+   "type": "banana_chips",
+   "flavour": "salted"
+  },
+  {
+   "product": "Kurkure Chilli Chatka Crisps",
+   "p_form": "pouch",
+   "p_size": "79",
+   "p_price": "20.0",
+   "rival": "Bingo Tedhe Medhe Xtraa Teekha Crisps",
+   "r_form": "pouch",
+   "r_price": "16.0",
+   "type": "finger_snack",
+   "flavour": "chilli"
+  },
+  {
+   "product": "Protein Chef Crunchy Coated Peanuts (Indian Masala)",
+   "p_form": "pouch",
+   "p_size": "50",
+   "p_price": "69.0",
+   "rival": "The Baker's Dozen Multigrain Protein Chips - Masala Mania",
+   "r_form": "pouch",
+   "r_price": "35.0",
+   "type": "other",
+   "flavour": "masala"
+  },
+  {
+   "product": "Lay's West Indies Hot 'n' Sweet Chilli | Potato Chips",
+   "p_form": "pouch",
+   "p_size": "48",
+   "p_price": "25.0",
+   "rival": "Too Yumm Smoking Hot Bhoot Potato Chips, No Palm Oil Healthy Spicy Chips, 35% Less Saturated Fats",
+   "r_form": "pouch",
+   "r_price": "16.0",
+   "type": "potato_chips",
+   "flavour": "chilli"
+  },
+  {
+   "product": "Bingo Original Style Chilli Potato Chips",
+   "p_form": "pouch",
+   "p_size": "43",
+   "p_price": "19.0",
+   "rival": "Too Yumm Smoking Hot Bhoot Potato Chips, No Palm Oil Healthy Spicy Chips, 35% Less Saturated Fats",
+   "r_form": "pouch",
+   "r_price": "16.0",
+   "type": "potato_chips",
+   "flavour": "chilli"
+  }
+ ],
+ "sample_uncontested": [
+  "4700BC Himalayan Salt Pretzels - Pack of 3",
+  "Bingo Popped Salt n Pepper Potato Chips - Pack of 2",
+  "BRB Pudina Punch Rice Popped Chips",
+  "4700BC Tangy Guacamole Nachos",
+  "Chheda's Golden Rock Salt Potato Wafers",
+  "Flavours Of Calicut Ripe Banana Chips",
+  "Tbh - To Be Honest Mixed Sweet Potato With Rock Salt & Pepper",
+  "Lay'S Magic Masala & Chilli Potato Combo"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "A2B Butter Murukku Namkeen",
+   "rival": "The Baker's Dozen High Protein Ragi Chips",
+   "ratio": 2.58,
+   "tier": "pricier"
+  },
+  {
+   "product": "Adukale Malnad Magic Masala Potato Chips",
+   "rival": "YELLOW DIAMOND Magic Masala Chips",
+   "ratio": 3.29,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Bikano Crunchy Munchy Sweet Chilli Namkeen",
+   "rival": "Natch Thai Rice Crisps (Sweet Chilli)",
+   "ratio": 10.04,
+   "tier": "pricier"
+  },
+  {
+   "product": "Bingo Mad Angles Achaari Masti Masala Crisps",
+   "rival": "Sweet Karam Coffee Tapioca Chips - Indian Masala - Pack of 3",
+   "ratio": 3.5,
+   "tier": "pricier"
+  },
+  {
+   "product": "Bingo Mad Angles Achaari Masti Masala Crisps",
+   "rival": "Sweet Karam Coffee Tapioca Chips - Indian Masala - Pack of 2",
+   "ratio": 3.35,
+   "tier": "pricier"
+  },
+  {
+   "product": "Bingo Mad Angles Achaari Masti Masala Crisps",
+   "rival": "Sweet Karam Coffee Tapioca Chips - Indian Masala",
+   "ratio": 3.28,
+   "tier": "pricier"
+  },
+  {
+   "product": "Bingo Potato Chips Knockin' Korean",
+   "rival": "Kettle Studio Air Fried Lime & Chilli Potato Chips",
+   "ratio": 3.0,
+   "tier": "pricier"
+  },
+  {
+   "product": "Bingo Potato Chips Hot & Spicy Korean Style",
+   "rival": "Kettle Studio Air Fried Lime & Chilli Potato Chips - Pack of 2",
+   "ratio": 2.71,
+   "tier": "pricier"
+  }
+ ]
+}

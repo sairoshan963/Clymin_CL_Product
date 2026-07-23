@@ -1,7 +1,9 @@
 {
  "subcategory": "soft-drinks",
- "size_delta": 0.1625,
- "price_ratio": 3.5,
+ "size_delta": 0.16,
+ "price_ratio": 2.5,
+ "band_source": "agent-advised (clamped)",
+ "agent_reasoning": "Size: gaps cluster through 12% (the single-serve can family) then break to 20%, so 0.16 merges 300/330ml rounding while keeping the step up to larger bottles apart. Price: same-size soft drinks are near price-identical (pair p50=1.07) with a far cross-tier tail at ~5x, so tightening to 2.5 loses no genuine same-tier rivals yet stops a mass drink pairing with a 3x+ premium/imported same-size one.",
  "_derivation": {
   "size_rungs": [
    160,
@@ -43,7 +45,7 @@
   "price_ratio_p95": 4.975,
   "price_ratio_p98": 5.103,
   "price_ratio_max": 5.237,
-  "price_border_drops": 1
+  "price_border_drops": 0
  },
  "_note": "DATA-DERIVED per shelf by stage3_5_bandsetter. size_delta = natural break in the size ladder; price_ratio = conservative TIER cutoff (rivals must have max/min price <= this, floored at 2x so moderate gaps stay). Deterministic \u2014 Yash sanity-checks these values."
 }

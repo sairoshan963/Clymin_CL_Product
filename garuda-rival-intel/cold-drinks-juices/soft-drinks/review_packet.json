@@ -4,8 +4,8 @@
  "decisions": {
   "form_matters": true,
   "trust_clip_form": true,
-  "size_band": 0.1625,
-  "price_ratio": 3.5
+  "size_band": 0.16,
+  "price_ratio": 2.5
  },
  "forms_present": [
   "bottle",

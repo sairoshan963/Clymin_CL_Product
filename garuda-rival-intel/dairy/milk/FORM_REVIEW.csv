@@ -1,0 +1,132 @@
+platform,source_id,name,size,text_form,vision_form,margin,final_form,source
+blinkit,37083,Nandini Toned Milk,500,,tetra,0.0183,tetra,vision
+blinkit,681082,Nandini Toned Milk,1000,,tetra,0.0107,tetra,vision
+blinkit,309921,Nandini Shubham Pasteurised Standardized Toned Milk,500,,pouch,0.0134,pouch,vision
+blinkit,681066,Nandini Shubham Pasteurised Standardized Toned Milk,1000,,tetra,0.0331,tetra,vision
+blinkit,309894,Nandini Goodlife Toned Milk,500,,,0.0005,,
+blinkit,26923,Nandini Goodlife Toned Milk,1000,,tetra,0.0275,tetra,vision
+blinkit,206314,Amul Lactose Free Milk,250,,tetra,0.0199,tetra,vision
+blinkit,127081,Heritage Daily Health Toned Milk,500,,tetra,0.0286,tetra,vision
+blinkit,603122,Heritage Daily Health Toned Milk,1000,,,0.0008,,
+blinkit,12872,Amul Gold Full Cream Milk,500,,pouch,0.0321,pouch,vision
+blinkit,176,Amul Taaza Homogenised Toned Milk,1000,,,0.0093,,
+blinkit,113945,Amul Taaza Toned Milk,200,,tetra,0.0196,tetra,vision
+blinkit,485113,Amul Taaza Toned Milk - Pack of 2,200,,tetra,0.0161,tetra,vision
+blinkit,478884,Akshayakalpa Organic Amrutha Organic Farm Fresh A2 Milk,500,,,0.0023,,
+blinkit,542051,Akshayakalpa Organic A2 Cow Milk (Pasteurized),500,,,0.0006,,
+blinkit,179,Amul Gold Milk,1000,,,0.0089,,
+blinkit,3471,Yakult Probiotic Drink,65,,,0.0,,
+blinkit,177181,Amul Slim 'n' Trim Skimmed Milk (Zero Cholesterol),1000,,tetra,0.029,tetra,vision
+blinkit,720182,Akshayakalpa Organic High Protein Cow Milk,250,,tetra,0.0395,tetra,vision
+blinkit,179137,Heritage Special Long Life Milk (90 Days Shelf Life),450,,pouch,0.0122,pouch,vision
+blinkit,34778,Amul Moti Toned Milk (90 Days Shelf Life),450,,,0.0071,,
+blinkit,163703,Arokya Full Cream Milk,500,,,0.003,,
+blinkit,518553,Sids Farm Buffalo A2 Milk,500,,pouch,0.013,pouch,vision
+blinkit,74690,Nestle a+ Slim Skimmed Milk,1000,,tetra,0.0501,tetra,vision
+blinkit,485651,Nestle a+ Slim Skimmed Milk - Pack of 3,1000,,tetra,0.059,tetra,vision
+blinkit,382243,Yakult Light Probiotic Drink,65,,,0.0001,,
+blinkit,478882,Akshayakalpa Organic Farm Fresh Cow Milk,500,,,0.0021,,
+blinkit,281456,Arokya Toned Milk,500,,tetra,0.0192,tetra,vision
+blinkit,748125,Nandini N Pro High Protein Milk,500,,,0.0048,,
+blinkit,547185,Amul Buffalo A2 Milk,1000,,tetra,0.0267,tetra,vision
+blinkit,138836,Nestle a+ Toned Milk,1000,,tetra,0.0455,tetra,vision
+blinkit,405568,Nestle a+ Toned Milk - Pack of 2,1000,,tetra,0.0194,tetra,vision
+blinkit,481259,Nestle a+ Toned Milk - Pack of 3,1000,,tetra,0.0164,tetra,vision
+blinkit,560720,Yakult Light Mango Probiotic Fermented Milk Drink,65,,,0.0053,,
+blinkit,547190,Amul Calci+ Calcium Rich High Protein Milk,1000,,tetra,0.0229,tetra,vision
+blinkit,547189,Amul Calci+ Calcium Rich High Protein Milk,250,,tetra,0.0222,tetra,vision
+blinkit,516951,Milky Mist UHT Sterilized Lactose Free Toned Milk,250,,tetra,0.0215,tetra,vision
+blinkit,207766,Mother Dairy FIT Life Homogenized Double Toned Milk (450 ml),450,,tetra,0.0173,tetra,vision
+blinkit,516948,Milky Mist Toned Milk,1000,,tetra,0.0389,tetra,vision
+blinkit,516949,Milky Mist Double Toned Milk,1000,,,0.0081,,
+blinkit,115774,Nandini Slim Skimmed Milk,1000,,,0.0071,,
+blinkit,32685,Mother Dairy Toned Milk,1000,,tetra,0.051,tetra,vision
+blinkit,478885,Akshayakalpa Organic Cow Milk (Pasteurized),500,,,0.0041,,
+blinkit,572383,Akshayakalpa Organic Cow Milk,1000,,,0.0021,,
+blinkit,19512,Amul Taaza Toned Milk,500,,pouch,0.021,pouch,vision
+blinkit,641570,Amul Gold Premium Full Cream Milk,1000,,,0.0047,,
+blinkit,572385,Akshayakalpa Organic Slim Milk,1000,,,0.0067,,
+blinkit,547184,Amul Cow Milk,1000,,tetra,0.0253,tetra,vision
+blinkit,522631,Sids Farm Pure Cow Milk,500,,pouch,0.0312,pouch,vision
+blinkit,678441,Sids Farm Toned Milk,500,,pouch,0.0423,pouch,vision
+blinkit,134358,Heritage Full Cream Milk,500,,,0.0094,,
+instamart,KODPLNLTUY,Arokya Full Cream Milk,500,,,0.0087,,
+instamart,RXUTRV9DG1,Nandini Pasteurised Toned Milk,500,,pouch,0.0165,pouch,vision
+instamart,BLOPZRQPWN,Nandini Pasteurised Toned Milk,500,,pouch,0.0165,pouch,vision
+instamart,QSOB8GY1X6,Nandini Pasteurised Toned Milk,500,,pouch,0.0153,pouch,vision
+instamart,HXVAL8J36P,Nandini Shubham Milk,500,,pouch,0.031,pouch,vision
+instamart,TUOZB03XOD,Nandini Shubham Milk,500,,pouch,0.031,pouch,vision
+instamart,85HS9WD8MR,Nandini Shubham Milk,500,,pouch,0.0321,pouch,vision
+instamart,80TSLYWQWN,Heritage Daily Health Toned Milk,500,,tetra,0.0136,tetra,vision
+instamart,TZ5G2CTHVO,Heritage Daily Health Toned Milk,500,,,0.0011,,
+instamart,YIX1UQJX4K,Amul Taaza Tetra,200,tetra,,0.0071,tetra,text
+instamart,3CADQTAN63,Nandini GoodLife Toned Milk,500,,,0.0082,,
+instamart,XQ1M5CM41C,Nandini GoodLife Toned Milk,500,,,0.0082,,
+instamart,YCKAU54SDK,Nandini GoodLife Toned Milk,500,,tetra,0.0285,tetra,vision
+instamart,V1Y369NGK6,Nandini Shubam Milk,1000,,pouch,0.0117,pouch,vision
+instamart,Y2ASBVT8IJ,Amul Moti Toned Milk,450,,pouch,0.0274,pouch,vision
+instamart,HS2KHX6B2Y,Amul Moti Toned Milk,450,,pouch,0.0286,pouch,vision
+instamart,3R2VOA1LIX,Nandini Pasteurised Toned Milk 500 ml + Nandini Curd 500 gm,500,,,0.001,,
+instamart,LKO62HWFR7,Akshayakalpa Amrutha Farm Fresh Organic Cow Milk,500,,,0.0012,,
+instamart,NC7F0MP7C5,Akshayakalpa Amrutha Farm Fresh Organic Cow Milk,500,,,0.0061,,
+instamart,Y3H9OHL9F5,Akshayakalpa Amrutha Farm Fresh Organic Cow Milk,500,,,0.0012,,
+instamart,YZHW3I9GV4,Nandini GoodLife Toned Milk,1000,,tetra,0.0153,tetra,vision
+instamart,DRCJXHL7O5,Heritage Special Milk,450,,pouch,0.0115,pouch,vision
+instamart,RVD77AJIIU,Heritage Special Milk,450,,pouch,0.0115,pouch,vision
+instamart,RXB79DLFDU,Heritage Special Milk,450,,pouch,0.0153,pouch,vision
+instamart,NT4L29B289,Amul Lactose Free Milk,250,,,0.0033,,
+instamart,IGHNKA3QSK,Amul Lactose Free Milk,250,,,0.0033,,
+instamart,IRNPFHZAQX,Nandini Toned Milk,1000,,,0.0039,,
+instamart,0JUD1W81RS,Amul Gold Pasteurised Full Cream Milk,500,,pouch,0.0499,pouch,vision
+instamart,0ZCRMBHUQ7,Amul Gold Pasteurised Full Cream Milk,500,,pouch,0.0406,pouch,vision
+instamart,OTIR2FMBJB,Heritage Organic Cow Milk,500,,,0.0,,
+instamart,MT1PQ3D79A,Heritage Happy Full Cream Milk,500,,tetra,0.0123,tetra,vision
+instamart,U35O0JJUI5,Heritage Happy Full Cream Milk,500,,tetra,0.0104,tetra,vision
+instamart,JKTNRH5BU7,Nandini GoodLife Slim Skimmed Milk,500,,,0.0013,,
+instamart,43QY4MIRX1,Nandini GoodLife Slim Skimmed Milk,500,,,0.0082,,
+instamart,NS1QO7MTCW,Nandini Pasteurised Cow Milk,500,,pouch,0.0109,pouch,vision
+instamart,W2T7ZTQPDV,Amul Taaza Toned Milk,1000,,tetra,0.022,tetra,vision
+instamart,H94XW6QZD0,Amul Taaza Toned Milk,1000,,,0.0083,,
+instamart,7ZLPDYZL4U,Milking  A2 pasteurised milk,500,,,0.0089,,
+instamart,5QG9DRYZZ1,Nandini GoodLife Toned Milk,500,,pouch,0.0222,pouch,vision
+instamart,KLN2RBTT4K,Amul Gold Homogenised Standardised Full Cream Milk,1000,,,0.0005,,
+instamart,W3YJWQ22XY,Amul Gold Homogenised Standardised Full Cream Milk,1000,,,0.0005,,
+instamart,6T6474R5M3,Amul Gold Homogenised Standardised Full Cream Milk,1000,,,0.0015,,
+instamart,9FT3Q3ALKS,"Sid's Farm Tested Cow Milk (No Antibiotics, No Hormones, No Preservati",500,,pouch,0.0253,pouch,vision
+instamart,RTUNJMIX97,Amul Slim n Trim UHT Skimmed Milk,1000,,,0.0069,,
+instamart,V11Q63BT2W,Amul Slim n Trim UHT Skimmed Milk,1000,,,0.0069,,
+instamart,3MNCPWGGDZ,Amul Slim n Trim UHT Skimmed Milk,1000,,,0.0005,,
+instamart,APZ2KF41TY,Amul Taaza Toned Milk,500,,,0.0058,,
+instamart,75MOVF7AG7,Amul Lactose Free Milk,250,,,0.0033,,
+instamart,FX9ZLAZKT9,Amul Taaza Toned Milk,1000,,tetra,0.022,tetra,vision
+instamart,6NCSO0AZ7X,Amul Slim n Trim UHT Skimmed Milk,1000,,,0.0069,,
+zepto,6f275e4e-8069-5e72-9265-14537a980ec6,Nandini Standardized Fresh Milk | Pouch,1000,pouch,pouch,0.0126,pouch,text
+zepto,c80cc321-8ea6-5c36-b76c-5712f6d0ba36,Heritage Toned Fresh Milk | Pouch,500,pouch,tetra,0.0143,pouch,text
+zepto,ec3d2ae0-8bc1-590b-8a58-8e2ea1fd81b4,Amul Gold Full Cream Fresh Milk | Pouch,500,pouch,pouch,0.042,pouch,text
+zepto,28fe5f17-14a3-510e-8d42-502e3d02e9a0,Nandini Toned Fresh Milk | Pouch,1000,pouch,,0.0045,pouch,text
+zepto,1a466b47-1524-5faa-8ecc-4bc9ce680cec,Arokya Toned Fresh Milk | Pouch,500,pouch,pouch,0.0198,pouch,text
+zepto,4a1e82b4-c94a-5b4d-b56a-4c0cae4e7652,Akshayakalpa Amrutha - A2 Farm Organic Cow Fresh Milk | Pouch,500,pouch,,0.0053,pouch,text
+zepto,cee01563-c3ed-5ab5-aac5-ef2a81c03b47,Nandini Goodlife Toned UHT Milk (Fino Pouch),500,pouch,pouch,0.0352,pouch,text
+zepto,431bd008-ac1b-5702-b503-faa10aa48e7b,Akshayakalpa Amrutha A2 Pasteurized Organic Fresh Milk | Pouch,500,pouch,,0.0096,pouch,text
+zepto,f1ba1346-09a5-5149-b9b7-80f272c30574,Heritage Full Cream Fresh Milk | Pouch,475,pouch,tetra,0.0104,pouch,text
+zepto,944641d5-ac5a-5ed2-a8fa-879282191a33,Akshayakalpa Organic Pasteurized Cow Fresh Milk | Pouch,500,pouch,,0.0074,pouch,text
+zepto,31354c05-dd72-5231-995d-afedf8c3eaac,Heritage Special Long Life Toned Milk (Pouch),450,pouch,pouch,0.0156,pouch,text
+zepto,00380e41-eb82-561f-9e96-1aa6332baad9,Godrej Jersey Full Cream Fresh Milk | Pouch,490,pouch,pouch,0.0247,pouch,text
+zepto,df581f12-2612-5a29-a586-26235a8815f7,Arokya Standardized Fresh Milk | Pouch,500,pouch,pouch,0.0253,pouch,text
+zepto,cec2ab8b-429e-5cc7-838c-1d3af2869bd7,Nandini Goodlife Milk UHT (Pouch Brik),500,pouch,,0.0059,pouch,text
+zepto,3157ea71-3734-5d45-b170-01d293ef24f7,Amul Moti Toned Milk | 90 Days Shelf life,450,,pouch,0.0242,pouch,vision
+zepto,15439c87-7042-5ac5-85ed-f7951ebca38b,Akshayakalpa - Organic Farm Fresh Milk | Pouch,500,pouch,,0.005,pouch,text
+zepto,a0258cd7-51fc-56fc-a434-b990d2933666,Country Delight Natural Fresh Cow Milk | 25g Protein | Pouch,450,pouch,pouch,0.0224,pouch,text
+zepto,51159303-782e-5cef-a578-7f29fb38bf8c,Sid's Farm Tested Cow Milk (No Antibiotics . No Hormones . No Preserva,500,,pouch,0.0373,pouch,vision
+zepto,92307545-6fa9-51f9-9627-7a7c756a958d,Nandini Goodlife Toned Milk UHT (Tetra Pack Brick),1000,tetra,,0.0059,tetra,text
+zepto,a3ac505a-40c4-5d85-9350-3d4a29156f55,Country Delight Cow Fresh Milk | Pouch,450,pouch,pouch,0.022,pouch,text
+zepto,ce9ab222-94c3-5550-b990-a2e8c7feb78e,Amul Taaza Homogenised Toned Milk (Tetra Pack),1000,tetra,,0.007,tetra,text
+zepto,e001f6c5-8acc-5b3e-88a5-e6f91ed94bfb,Amul Gold Homogenised Standardised Milk (Tetra Pack),1000,tetra,,0.0021,tetra,text
+zepto,ba707e4d-652e-5420-88bd-4f2e0aa0e10d,Country Delight Buffalo Fresh Milk | Pouch,450,pouch,pouch,0.0251,pouch,text
+zepto,0f90d6f3-5e55-5468-a54a-0ec028cff0ae,Nandini Goodlife Slim Skimmed Milk UHT (Tetra Pack Brik),1000,tetra,,0.0073,tetra,text
+zepto,66f9df78-f489-5cf5-9f46-8cd6f8bb3117,Nestle a+ Toned Milk,1000,,tetra,0.0584,tetra,vision
+zepto,793391bb-ec80-55f2-a262-86336cb27d6d,Nestle A+ Slim Milk (Tetra Pack),1000,tetra,tetra,0.0603,tetra,text
+zepto,f712409b-c88e-5c3c-b1ce-b5df23849926,Amulya Dairy Whitener (Pouch),500,pouch,pouch,0.0312,pouch,text
+zepto,b7805f91-da9b-590c-90ae-bdd50d9e7384,Amul Slim Trim Skimmed Milk (Tetra Pack),1000,tetra,tetra,0.0384,tetra,text
+zepto,443f38f3-2076-5391-a43d-9fefdcf0d79f,Milky Mist Double Toned Milk,1000,,,0.0096,,
+zepto,0f893847-9016-5d29-bd26-545ce425be1d,Heritage Nourish+ Fresh Milk | 18g Protein | Pouch,500,pouch,,0.0092,pouch,text

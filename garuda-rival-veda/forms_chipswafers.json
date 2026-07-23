@@ -1,0 +1,17 @@
+{
+ "subcategory": "chips-wafers",
+ "_note": "real chips-wafers packs; form_matters=true (default) \u2014 resolve via text/CLIP/vision, don't disable",
+ "forms": {
+  "pouch": [
+   "a photo of chips in a foil/plastic pouch",
+   "a bag of potato chips"
+  ],
+  "can": [
+   "a photo of chips in a rigid tube/can",
+   "a Pringles-style can of chips"
+  ],
+  "box": [
+   "a photo of chips in a cardboard box"
+  ]
+ }
+}

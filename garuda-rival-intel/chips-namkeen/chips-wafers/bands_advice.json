@@ -1,0 +1,5 @@
+{
+  "size_delta": 0.15,
+  "price_ratio": 2.5,
+  "reasoning": "Size: gaps are dense 1-13% then step up at 20%, so 0.15 sits in that valley, merging 45/50g rounding while keeping the 50->60g single-serve boundary apart. Price: chips are a mass shelf whose within-tier spread is cheaper-alternative pairs (p50=1.41), so 2.5 keeps 2-2.5x mass alternatives together while sending premium/imported packs (p95=3.25 tail) cross-tier."
+}

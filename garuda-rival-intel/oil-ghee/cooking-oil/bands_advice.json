@@ -1,0 +1,5 @@
+{
+  "size_delta": 0.20,
+  "price_ratio": 2.3,
+  "reasoning": "Size: the 1L-class rungs cluster within ~10-15% then break to 25%+ at the next size class, so 0.20 merges brand-specific odd sizes (810/820/825ml) and the 1740<->2000ml pair while keeping distinct volume classes apart. Price: within-tier refined oils are tight (p95=2.18) and premium olive/cold-pressed forms the 2.5-6x tail, so 2.3 sits in the p95-p98 gap, keeping same-tier refined-oil variation while cutting the premium tier."
+}

@@ -1,0 +1,16 @@
+{
+ "subcategory": "tea",
+ "_note": "real tea packs; form_matters=true (default) \u2014 resolve via text/CLIP/vision, don't disable",
+ "forms": {
+  "pouch": [
+   "a photo of loose tea in a pouch/pack",
+   "a laminated pack of tea leaves"
+  ],
+  "box": [
+   "a photo of tea bags in a cardboard box/carton"
+  ],
+  "tin": [
+   "a photo of premium tea in a metal tin/caddy"
+  ]
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "subcategory": "cookies",
+ "n_products": 302,
+ "decisions": {
+  "form_matters": true,
+  "trust_clip_form": false,
+  "size_band": 0.22,
+  "price_ratio": 2.0
+ },
+ "forms_present": [
+  "box",
+  "pouch",
+  "tin"
+ ],
+ "sample_rival_pairs": [
+  {
+   "product": "Britannia Pure Magic Chocolush Choco Filled Cookies",
+   "p_form": "box",
+   "p_size": "275",
+   "p_price": "137.0",
+   "rival": "Sunfeast Dark Fantasy Choco Fills Chocolate Biscuit Pack",
+   "r_form": "box",
+   "r_price": "97.0",
+   "type": "cream_biscuit",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Britannia Good Day Cashew Cookies Family Pack - Pack of 2",
+   "p_form": "pouch",
+   "p_size": "526",
+   "p_price": "164.0",
+   "rival": "Parle 20-20 Gold Cashew Cookies - Pack of 2",
+   "r_form": "pouch",
+   "r_price": "173.0",
+   "type": "cookie",
+   "flavour": "cashew"
+  },
+  {
+   "product": "The Baker's Dozen Chocolate Chip Cookies - Pack of 2",
+   "p_form": "pouch",
+   "p_size": "60",
+   "p_price": "119.0",
+   "rival": "RiteBite Max Protein No Maida 7 Grains Choco Chips 10 g Protein Cookies - Pack of 2",
+   "r_form": "pouch",
+   "r_price": "97.0",
+   "type": "cookie",
+   "flavour": "choco_chip"
+  },
+  {
+   "product": "Sunfeast Mom's Magic Shines Butter Cookies",
+   "p_form": "pouch",
+   "p_size": "128",
+   "p_price": "34.0",
+   "rival": "Britannia Good Day Butter Cookies | Trans Fat-free",
+   "r_form": "pouch",
+   "r_price": "23.0",
+   "type": "cookie",
+   "flavour": "butter"
+  },
+  {
+   "product": "Unibic Chocolate Chip Cookies",
+   "p_form": "pouch",
+   "p_size": "150",
+   "p_price": "50.0",
+   "rival": "Cadbury Chocobakes Choco Chip Cookies",
+   "r_form": "pouch",
+   "r_price": "60.0",
+   "type": "cookie",
+   "flavour": "choco_chip"
+  },
+  {
+   "product": "Sunfeast Dark Fantasy Choco Fills Chocolate Biscuit Pack",
+   "p_form": "box",
+   "p_size": "230",
+   "p_price": "97.0",
+   "rival": "Britannia Pure Magic Chocolush Choco Filled Cookies",
+   "r_form": "box",
+   "r_price": "137.0",
+   "type": "cream_biscuit",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Parle 20-20 Gold Cashew Cookies",
+   "p_form": "pouch",
+   "p_size": "562",
+   "p_price": "88.0",
+   "rival": "Sunfeast Mom's Magic Biscuit - Cashew & Almond Cookies",
+   "r_form": "pouch",
+   "r_price": "66.0",
+   "type": "cookie",
+   "flavour": "cashew"
+  },
+  {
+   "product": "Sunfeast Mom's Magic Cashew & Almond Cookies",
+   "p_form": "pouch",
+   "p_size": "183",
+   "p_price": "30.0",
+   "rival": "Britannia Good Day Cashew Biscuit",
+   "r_form": "pouch",
+   "r_price": "45.0",
+   "type": "cookie",
+   "flavour": "cashew"
+  },
+  {
+   "product": "Karachi Bakery Gur Atta Biscuit",
+   "p_form": "box",
+   "p_size": "300",
+   "p_price": "285.0",
+   "rival": "Tiffany Digestive Wheat Biscuit",
+   "r_form": "box",
+   "r_price": "196.0",
+   "type": "digestive",
+   "flavour": "digestive"
+  },
+  {
+   "product": "Britannia Good Day Chunkies Chocolate Chip Cookies",
+   "p_form": "box",
+   "p_size": "75",
+   "p_price": "37.0",
+   "rival": "Britannia Good Day Chunkies Chocochip Cookies",
+   "r_form": "box",
+   "r_price": "40.0",
+   "type": "cookie",
+   "flavour": "choco_chip"
+  },
+  {
+   "product": "Sunfeast Mom's Magic Bakery Fruit & Nut Cookies",
+   "p_form": "pouch",
+   "p_size": "438",
+   "p_price": "91.0",
+   "rival": "Unibic Fruit and Nut Cookies",
+   "r_form": "pouch",
+   "r_price": "119.0",
+   "type": "cookie",
+   "flavour": "mixed_fruit"
+  },
+  {
+   "product": "Haldiram's Heaven Kaju Pista Bakery Cookies",
+   "p_form": "box",
+   "p_size": "200",
+   "p_price": "100.0",
+   "rival": "Unibic Swaadesi Kaju Bakery Biscuits - No Maida, No Palm Oil",
+   "r_form": "box",
+   "r_price": "124.0",
+   "type": "cookie",
+   "flavour": "cashew"
+  }
+ ],
+ "sample_uncontested": [
+  "Sunfeast Baked Creations Rich Choco Chip Cookies - Pack of 3",
+  "Lo Foods Gluten Free Cashew Millet Cookies (No Added Sugar)",
+  "Britannia Good Day Cashew Cookies",
+  "Sapphire Original Danish Chocochip Biscuits Gift Pack",
+  "Open Secret Celebration Chocolate Biscuits Gift Pack (Zero Maida) - Pack of 2",
+  "Lal Classic Almond Stick Cookies",
+  "Sunfeast Dark Fantasy Choco Fill Cookies",
+  "Lotus Biscoff Caramelized Cookies"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "Amul Fresh Butter Cookies",
+   "rival": "Sunfeast Baked Creations Golden Butter Cookies",
+   "ratio": 2.33,
+   "tier": "pricier"
+  },
+  {
+   "product": "Amul Chocolate Cookies",
+   "rival": "The Baker's Dozen Dark Chocolate Cookies",
+   "ratio": 2.05,
+   "tier": "pricier"
+  },
+  {
+   "product": "Britannia Good Day Chunkies Chocolate Chip Cookies",
+   "rival": "Slurrp Farm Milky Choco Chip Cookies",
+   "ratio": 2.38,
+   "tier": "pricier"
+  },
+  {
+   "product": "Britannia Nutrichoice Oats Orange & Almond Biscuits | Maida-free and Trans Fat-free",
+   "rival": "McVitie's Hobnobs Hazelnut & Dark ChocoChip Oats Cookies",
+   "ratio": 2.13,
+   "tier": "pricier"
+  },
+  {
+   "product": "Britannia Good Day Chunkies Chocochip Cookies",
+   "rival": "Slurrp Farm Milky Choco Chip Cookies",
+   "ratio": 2.2,
+   "tier": "pricier"
+  },
+  {
+   "product": "Britannia Good Day Chunkies Chocochip Cookies (75 g) - Pack of 2",
+   "rival": "Slurrp Farm Milky Choco Chip Cookies - Buy 2 Get 1 Free",
+   "ratio": 2.44,
+   "tier": "pricier"
+  },
+  {
+   "product": "Britannia Good Day Chunkies Coconut Cookies",
+   "rival": "Cookieman Coconut Macaroon Cookies",
+   "ratio": 3.48,
+   "tier": "pricier"
+  },
+  {
+   "product": "Cookieman Butter Cashew Cookies",
+   "rival": "Let's Try Ragi Kaju Pista Cookies",
+   "ratio": 2.36,
+   "tier": "cheaper"
+  }
+ ]
+}

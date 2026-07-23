@@ -4,8 +4,8 @@
  "decisions": {
   "form_matters": true,
   "trust_clip_form": false,
-  "size_band": 0.1278,
-  "price_ratio": 3.005
+  "size_band": 0.13,
+  "price_ratio": 2.5
  },
  "forms_present": [
   "carton",
@@ -177,9 +177,27 @@
    "tier": "cheaper"
   },
   {
+   "product": "Akshayakalpa Organic Cow Ghee",
+   "rival": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
+   "ratio": 2.55,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Amul High Aroma Cow Ghee (Hasuvina Tuppa)",
+   "rival": "Pride of Cows Pure Cow Ghee - Single Origin (200 ml) (Hasuvina Tuppa)",
+   "ratio": 2.92,
+   "tier": "pricier"
+  },
+  {
    "product": "Amul High Aroma Cow Ghee (Hasuvina Tuppa)",
    "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
    "ratio": 4.96,
+   "tier": "pricier"
+  },
+  {
+   "product": "Barosi Cultured Cow Ghee (Hasuvina Tuppa)",
+   "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
+   "ratio": 2.72,
    "tier": "pricier"
   },
   {
@@ -187,24 +205,6 @@
    "rival": "Nandini Pure Cow Ghee 500 ml (Jar) (Hasuvina Tuppa)",
    "ratio": 5.54,
    "tier": "cheaper"
-  },
-  {
-   "product": "Desi Farms Cow Ghee",
-   "rival": "Akshayakalpa Organic Cow Ghee",
-   "ratio": 3.14,
-   "tier": "pricier"
-  },
-  {
-   "product": "Garh Ganga Farmers Desi Cow Ghee",
-   "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-   "ratio": 4.5,
-   "tier": "pricier"
-  },
-  {
-   "product": "Godrej Jersey Cow Ghee (Hasuvina Tuppa)",
-   "rival": "Curio Lifestyle Cow Ghee (Himalayan Badri)",
-   "ratio": 5.39,
-   "tier": "pricier"
   }
  ]
 }

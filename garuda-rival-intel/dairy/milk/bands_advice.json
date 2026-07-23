@@ -1,0 +1,5 @@
+{
+  "size_delta": 0.15,
+  "price_ratio": 2.5,
+  "reasoning": "Size: the only near pair is 450<->500ml (11%) and the next rung jump is 200<->250ml (25%), so 0.15 merges shrinkflation while keeping the regulated 200/500/1000ml rungs separate. Price: milk pricing is tight (p95=2.07) with a clean gap up to the cross-type outliers at p98=8.23, so 2.5 captures all within-tier pairs with margin while cutting the outliers."
+}

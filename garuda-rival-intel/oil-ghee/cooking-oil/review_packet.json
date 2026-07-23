@@ -4,8 +4,8 @@
  "decisions": {
   "form_matters": true,
   "trust_clip_form": true,
-  "size_band": 0.1997,
-  "price_ratio": 2.5
+  "size_band": 0.2,
+  "price_ratio": 2.3
  },
  "forms_present": [
   "bottle",
@@ -86,9 +86,9 @@
    "p_form": "bottle",
    "p_size": "500",
    "p_price": "444.0",
-   "rival": "NATUREWAY Agmark Wood Cold Pressed Unrefined Coconut Oil",
+   "rival": "Indic Wisdom Wood Cold Pressed Virgin Coconut Oil (Thengina Enne)",
    "r_form": "bottle",
-   "r_price": "188.0",
+   "r_price": "315.0",
    "type": "coconut_oil",
    "flavour": "plain"
   },
@@ -97,9 +97,9 @@
    "p_form": "pouch",
    "p_size": "1000",
    "p_price": "178.0",
-   "rival": "Daily Good Refined Sunflower Oil",
+   "rival": "Fortune Refined Sunflower Oil | Pouch",
    "r_form": "pouch",
-   "r_price": "146.0",
+   "r_price": "164.0",
    "type": "sunflower_oil",
    "flavour": "plain"
   },
@@ -119,9 +119,9 @@
    "p_form": "pouch",
    "p_size": "1000",
    "p_price": "177.0",
-   "rival": "Daily Good Refined Sunflower Oil",
+   "rival": "Fortune Refined Sunflower Oil | Pouch",
    "r_form": "pouch",
-   "r_price": "146.0",
+   "r_price": "164.0",
    "type": "sunflower_oil",
    "flavour": "plain"
   },
@@ -160,15 +160,39 @@
  ],
  "sample_cross_tier": [
   {
+   "product": "24 Mantra Organic Sunflower Oil, Cold Pressed",
+   "rival": "Sunpure Sunflower Oil",
+   "ratio": 2.4,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Anveshan Cold Pressed Coconut Oil",
+   "rival": "Karikku Pure Coconut Oil",
+   "ratio": 2.41,
+   "tier": "cheaper"
+  },
+  {
    "product": "Anveshan Extra Virgin Olive Oil | PET Bottle | Cold Pressed Extraction",
    "rival": "Jivo Extra Virgin Olive Oil",
    "ratio": 4.85,
    "tier": "cheaper"
   },
   {
+   "product": "Aroga Foods Mustard (Sarson) Cold Pressed Oil | Healthy Cooking Oil",
+   "rival": "Jivo Cold Press Kachi Ghani Mustard Oil",
+   "ratio": 2.36,
+   "tier": "cheaper"
+  },
+  {
    "product": "Borges Cold-Pressed Extra Virgin Olive Oil 1 l (Extra Virgin Olive Enne)",
    "rival": "Jivo Extra Virgin Olive Oil",
    "ratio": 3.79,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Conscious Food Groundnut Oil",
+   "rival": "GEM'S GOLD Cold Pressed Groundnut oil",
+   "ratio": 2.44,
    "tier": "cheaper"
   },
   {
@@ -182,30 +206,6 @@
    "rival": "Jivo Extra Virgin Olive Oil",
    "ratio": 3.28,
    "tier": "cheaper"
-  },
-  {
-   "product": "Figaro Extra Virgin Olive Oil (Extra Virgin Olive Enne)",
-   "rival": "Jivo Extra Virgin Olive Oil",
-   "ratio": 4.25,
-   "tier": "cheaper"
-  },
-  {
-   "product": "Fortune Premio Pomace Olive Oil",
-   "rival": "Anveshan Extra Virgin Olive Oil | PET Bottle | Cold Pressed Extraction",
-   "ratio": 2.63,
-   "tier": "pricier"
-  },
-  {
-   "product": "Gramiyaa Wood Cold Pressed Coconut Oil",
-   "rival": "Karikku Coconut Oil",
-   "ratio": 3.01,
-   "tier": "cheaper"
-  },
-  {
-   "product": "Jivo Extra Virgin Olive Oil",
-   "rival": "Borges Cold-Pressed Extra Virgin Olive Oil 1 l (Extra Virgin Olive Enne)",
-   "ratio": 3.79,
-   "tier": "pricier"
   }
  ]
 }

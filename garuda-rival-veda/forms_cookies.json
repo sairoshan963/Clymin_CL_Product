@@ -1,0 +1,18 @@
+{
+ "subcategory": "cookies",
+ "_note": "real cookies packs; form_matters=true (default) \u2014 resolve via text/CLIP/vision, don't disable",
+ "forms": {
+  "pouch": [
+   "a photo of biscuits in a plastic pouch/wrapper",
+   "a laminated slug pack of cookies"
+  ],
+  "box": [
+   "a photo of biscuits in a cardboard carton/box",
+   "a family-pack box of cookies"
+  ],
+  "tin": [
+   "a photo of biscuits in a metal tin",
+   "a festive tin of cookies"
+  ]
+ }
+}

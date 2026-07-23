@@ -1,0 +1,20 @@
+{
+ "subcategory": "chocolates",
+ "_note": "real chocolates packs; form_matters=true (default) \u2014 resolve via text/CLIP/vision, don't disable",
+ "forms": {
+  "bar": [
+   "a photo of a chocolate BAR in a wrapper",
+   "a rectangular chocolate bar"
+  ],
+  "pouch": [
+   "a photo of a pouch of small chocolates",
+   "a bag of chocolate pieces/gems"
+  ],
+  "box": [
+   "a photo of a chocolate gift box/assortment"
+  ],
+  "tin": [
+   "a photo of chocolates in a metal tin"
+  ]
+ }
+}

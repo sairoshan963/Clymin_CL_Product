@@ -1,0 +1,5 @@
+{
+  "size_delta": 0.14,
+  "price_ratio": 2.5,
+  "reasoning": "Size: near/noise gaps run <=11% then the first real step is at 15%, so 0.14 merges single-serve 60-75g rounding while keeping a single pack apart from 2x/multipack sizes. Price: within-tier spread is modest (p95=2.65), so 2.5 keeps mass same-tier pairs together while routing imported Rs50-150 packs cross-tier against Rs12-15 mass packs."
+}

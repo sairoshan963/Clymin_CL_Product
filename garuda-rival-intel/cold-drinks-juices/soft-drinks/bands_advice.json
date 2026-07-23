@@ -1,0 +1,5 @@
+{
+  "size_delta": 0.16,
+  "price_ratio": 2.5,
+  "reasoning": "Size: gaps cluster through 12% (the single-serve can family) then break to 20%, so 0.16 merges 300/330ml rounding while keeping the step up to larger bottles apart. Price: same-size soft drinks are near price-identical (pair p50=1.07) with a far cross-tier tail at ~5x, so tightening to 2.5 loses no genuine same-tier rivals yet stops a mass drink pairing with a 3x+ premium/imported same-size one."
+}

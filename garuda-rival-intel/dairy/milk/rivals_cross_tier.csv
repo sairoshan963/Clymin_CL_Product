@@ -1,0 +1,7 @@
+cly_riv_id,product_name,norm_brand,form,qty_ml_or_g,pack_count,price_by_app,rival_id,rival_name,rival_brand,rival_form,rival_size_ml_g,rival_pack_count,rival_price_by_app,price_ratio,tier,pincode,city,snapshot_date
+CLY-RIV-002106,Amulya Dairy Whitener (Pouch),amul,pouch,500,1,zepto:255,CLY-RIV-002043,Nandini N Pro High Protein Milk,nandini,pouch,500,1,blinkit:27|zepto:36,9.44,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-002106,Amulya Dairy Whitener (Pouch),amul,pouch,500,1,zepto:255,CLY-RIV-002107,Heritage Nourish+ Fresh Milk | 18g Protein | Pouch,heritage,pouch,500,1,zepto:29,8.79,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-002106,Amulya Dairy Whitener (Pouch),amul,pouch,500,1,zepto:255,CLY-RIV-002034,Heritage Special Milk,heritage,pouch,450,1,blinkit:32|instamart:31,8.23,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-002034,Heritage Special Milk,heritage,pouch,450,1,blinkit:32|instamart:31,CLY-RIV-002106,Amulya Dairy Whitener (Pouch),amul,pouch,500,1,zepto:255,8.23,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-002107,Heritage Nourish+ Fresh Milk | 18g Protein | Pouch,heritage,pouch,500,1,zepto:29,CLY-RIV-002106,Amulya Dairy Whitener (Pouch),amul,pouch,500,1,zepto:255,8.79,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-002043,Nandini N Pro High Protein Milk,nandini,pouch,500,1,blinkit:27|zepto:36,CLY-RIV-002106,Amulya Dairy Whitener (Pouch),amul,pouch,500,1,zepto:255,9.44,pricier,560001,Bangalore,2026-06-29

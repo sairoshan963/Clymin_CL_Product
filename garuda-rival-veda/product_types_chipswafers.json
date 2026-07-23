@@ -1,0 +1,2302 @@
+{
+  "4700BC Cheese & Herbs Corn Popped Chips +": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "4700BC Cheese & Herbs Corn Popped Chips + - Pack of 2": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "4700BC Cheese & Jalapeno Nachos": {
+    "type": "nachos",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "4700BC Cheese & Jalapeno Nachos - Pack of 2": {
+    "type": "nachos",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "4700BC Cheese & Jalapeno Nachos - Pack of 3": {
+    "type": "nachos",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "4700BC Himalayan Salt Pretzels": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "4700BC Himalayan Salt Pretzels - Pack of 2": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "4700BC Himalayan Salt Pretzels - Pack of 3": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "4700BC Pineapple Salsa Nachos": {
+    "type": "nachos",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "4700BC Pineapple Salsa Nachos - Pack of 2": {
+    "type": "nachos",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "4700BC Pineapple Salsa Nachos - Pack of 3": {
+    "type": "nachos",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "4700BC Sour Cream & Chives Pretzels Knots": {
+    "type": "other",
+    "flavour": "cream_onion",
+    "confidence": "low"
+  },
+  "4700BC Sour Cream & Chives Pretzels Knots - Pack of 2": {
+    "type": "other",
+    "flavour": "cream_onion",
+    "confidence": "low"
+  },
+  "4700BC Sour Cream & Chives Pretzels Knots - Pack of 3": {
+    "type": "other",
+    "flavour": "cream_onion",
+    "confidence": "low"
+  },
+  "4700BC Spicy Barbeque Pretzels": {
+    "type": "other",
+    "flavour": "barbeque",
+    "confidence": "high"
+  },
+  "4700BC Spicy Barbeque Pretzels - Pack of 2": {
+    "type": "other",
+    "flavour": "barbeque",
+    "confidence": "high"
+  },
+  "4700BC Spicy Barbeque Pretzels - Pack of 3": {
+    "type": "other",
+    "flavour": "barbeque",
+    "confidence": "high"
+  },
+  "4700BC Tangy Guacamole Nachos": {
+    "type": "nachos",
+    "flavour": "tangy",
+    "confidence": "medium"
+  },
+  "4700BC Tangy Guacamole Nachos - Pack of 2": {
+    "type": "nachos",
+    "flavour": "tangy",
+    "confidence": "medium"
+  },
+  "4700BC Tangy Guacamole Nachos - Pack of 3": {
+    "type": "nachos",
+    "flavour": "tangy",
+    "confidence": "medium"
+  },
+  "A2B Butter Murukku Namkeen": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Adukale Bangalore Classic Masala Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Adukale Malnad Magic Masala Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Adukale Mysore Curry Leaf Masala Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Adukale Pudina Masala Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "pudina",
+    "confidence": "high"
+  },
+  "Akunka Salt & Pepper Floret Broccoli & Cauliflower Crisps": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Akunka Spicy Broccoli & Cauliflower Floret Crisps": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "low"
+  },
+  "Akunka Unsalted Broccoli & Cauliflower Floret Crisps": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "BRB Classic Salted Rice Popped Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "BRB Classic Salted Rice Popped Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "BRB Classic Salted Rice Popped Chips - Pack of 3": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "BRB Potato Popped Chips (Spicy Chipotle Flavour)": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "BRB Potato Popped Chips (Spicy Chipotle Flavour) - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "BRB Potato Popped Chips (Spicy Chipotle Flavour) - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "BRB Pudina Punch Rice Popped Chips": {
+    "type": "other",
+    "flavour": "pudina",
+    "confidence": "medium"
+  },
+  "BRB Pudina Punch Rice Popped Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "pudina",
+    "confidence": "medium"
+  },
+  "BRB Pudina Punch Rice Popped Chips - Pack of 3": {
+    "type": "other",
+    "flavour": "pudina",
+    "confidence": "medium"
+  },
+  "BRB Rice Popped Chips Peri Peri Flavour": {
+    "type": "other",
+    "flavour": "peri_peri",
+    "confidence": "medium"
+  },
+  "Balaji Cream & Onion Wafers": {
+    "type": "wafers",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Balaji Crunchem Chaat Chaska Wafers": {
+    "type": "wafers",
+    "flavour": "tangy",
+    "confidence": "medium"
+  },
+  "Balaji Crunchem Cream & Onion Wafers": {
+    "type": "wafers",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Balaji Crunchem Masala Masti Wafers": {
+    "type": "wafers",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Balaji Crunchem Simply Salted Wafers": {
+    "type": "wafers",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Balaji Crunchem Tomato Twist Wafers": {
+    "type": "wafers",
+    "flavour": "tomato",
+    "confidence": "high"
+  },
+  "Balaji Crunchex Chili Tadka Wafers": {
+    "type": "wafers",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Balaji Crunchex Chilli Tadka Potato Wafers": {
+    "type": "wafers",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Balaji Rumbles Pudina Twist Potato Wafers": {
+    "type": "wafers",
+    "flavour": "pudina",
+    "confidence": "high"
+  },
+  "Balaji Tomato Wafers": {
+    "type": "wafers",
+    "flavour": "tomato",
+    "confidence": "high"
+  },
+  "Beyond Snack - Rock Salt Nendran Banana Chips - Pack of 2": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Beyond Snack Desi Masala Nendran Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Beyond Snack Desi Masala Nendran Banana Chips - Pack of 2": {
+    "type": "banana_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Beyond Snack Hot and Sweet Chilli Nendran Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Beyond Snack Hot and Sweet Chilli Nendran Banana Chips - Pack of 2": {
+    "type": "banana_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Beyond Snack Kerala Banana Chips | Original Style": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Beyond Snack Kerala-Original style Banana Chips - Pack of 2": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Beyond Snack Nendran Banana Chips Party Pack": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Beyond Snack Original Style Nendran Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Beyond Snack Original style Nendran Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Beyond Snack Peri Peri Nendran Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "peri_peri",
+    "confidence": "high"
+  },
+  "Beyond Snack Peri Peri Nendran Banana Chips - Pack of 2": {
+    "type": "banana_chips",
+    "flavour": "peri_peri",
+    "confidence": "high"
+  },
+  "Beyond Snack Rock Salt Nendran Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Bikano Crunchy Munchy Sweet Chilli Namkeen": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Bingo Baked No Rulz Masala Curlz Puffs": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo Baked No Rulz Masala Curlz Puffs - Pack of 2": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo Baked No Rulz Masala Curlz Puffs - Pack of 3": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo Bangin Butter & Garlic Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Bingo Cream & Onion Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Bingo Hot & Spicy Korean Style Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Bingo Hot & Spicy Korean Style Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Bingo Hot & Spicy Korean Style Potato Chips - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Bingo Mad Angles Achaari Masti Crisps": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Bingo Mad Angles Achaari Masti Crisps - Pack of 2": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Bingo Mad Angles Achaari Masti Crisps - Pack of 3": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Bingo Mad Angles Achaari Masti Crisps / Chips": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Bingo Mad Angles Achaari Masti Crisps / Chips - Pack of 3": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Bingo Mad Angles Achaari Masti Masala Crisps": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo Mad Angles Masala Madness Crisps": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo Mad Angles Masala Madness Crisps - Pack of 2": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo Mad Angles Masala Madness Crisps - Pack of 3": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo Mad Angles Tomato Madness Crisps": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "high"
+  },
+  "Bingo Mad Angles Tomato Madness Crisps - Pack of 2": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "high"
+  },
+  "Bingo Mad Angles Tomato Madness Crisps - Pack of 3": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "high"
+  },
+  "Bingo Masala Massacre Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo Original Hot & Spicy Korean Style Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Bingo Original Hot & Spicy Korean Style Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Bingo Original Hot & Spicy Korean Style Potato Chips - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Bingo Original Style Chilli Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Bingo Original Style Chilli Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Bingo Original Style Chilli Potato Chips - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Bingo Original Style Chilli Sprinkled Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Bingo Original Style Chilli Sprinkled Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Bingo Original Style Chilli Sprinkled Potato Chips - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Bingo Original Style Salt Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Bingo Original Style Salt Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Bingo Popped Chips Salt n Pepper": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Bingo Popped Chips Sour Cream & Herbs": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "medium"
+  },
+  "Bingo Popped Indian Spice Mix Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Bingo Popped Indian Spice Mix Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Bingo Popped Indian Spice Mix Potato Chips - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Bingo Popped Salt n Pepper Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Bingo Popped Salt n Pepper Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Bingo Popped Salt n Pepper Potato Chips - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Bingo Popped Sour Cream & Herbs Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "medium"
+  },
+  "Bingo Popped Sour Cream & Herbs Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "medium"
+  },
+  "Bingo Popped Sour Cream & Herbs Potato Chips - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "medium"
+  },
+  "Bingo Potato Chips Hot & Spicy Korean Style": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Bingo Potato Chips Knockin' Korean": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "low"
+  },
+  "Bingo Tedhe Medhe Masala Tadka Crisps": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo Tedhe Medhe Masala Tadka Crisps - Pack of 2": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo Tedhe Medhe Masala Tadka Crisps - Pack of 3": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo Tedhe Medhe Xtraa Teekha Crisps": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Bingo Tedhe Medhe Xtraa Teekha Crisps - Pack of 2": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Bingo Tedhe Medhe Xtraa Teekha Crisps - Pack of 3": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Bingo! Mad Angles Achaari Masti Crisps Combo": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Bingo! Mad Angles Achaari Masti Crisps | Crunchy & Tasty": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Bingo! Mad Angles Masala Madness Crisps Combo": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo! Mad Angles Masala Madness Crisps | Crunchy & Enjoyable": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo! Mad Angles Tomato Madness Combo": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "high"
+  },
+  "Bingo! Mad Angles Tomato Madness | Tangy & Crunchy": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "high"
+  },
+  "Bingo! Original Style Chilli Sprinkled | Flat Cut Spicy Potato Chips Pack for Snacks": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Bingo! Popped Chips Indian Spice Mix Combo": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Bingo! Popped Chips Indian Spice Mix | Light & Flavourful": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Bingo! Tedhe Medhe | Masala Tadka": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Bingo! Yumitos Original Style - Salted Combo": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Bingo! Yumitos Original Style | Salted | Crunchy & Classic": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Britannia 5050 Potazos Masti Masala Potato Biscuit": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Cheetos Cheese Puffs | Crunchy Corn Snacks": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Cheetos Crisps (Masala Balls)": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Cheetos Crisps (Masala Balls) - Buy 2 Get 1 Free": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Chheda's Cheese & Jalapeno Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Chheda's Cheese & Jalapeno Banana Chips - Buy 2 Get 1 Free": {
+    "type": "banana_chips",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Chheda's Cheese & Jalapeno Banana Chips - Pack of 2": {
+    "type": "banana_chips",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Chheda's Golden Rock Salt Potato Wafers": {
+    "type": "wafers",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Chheda's Long Masala Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Chheda's Long Masala Banana Chips - Pack of 2": {
+    "type": "banana_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Chheda's Peri Peri Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "peri_peri",
+    "confidence": "high"
+  },
+  "Chheda's Peri Peri Banana Chips - Buy 2 Get 1 Free": {
+    "type": "banana_chips",
+    "flavour": "peri_peri",
+    "confidence": "high"
+  },
+  "Chheda's Peri Peri Banana Chips - Pack of 2": {
+    "type": "banana_chips",
+    "flavour": "peri_peri",
+    "confidence": "high"
+  },
+  "Chheda's Yellow Rock Salt Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Chheda's Yellow Rock Salt Banana Chips - Pack of 3": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Crax Biggies Chilli Cheese Puff Snacks": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Crax Biggies Swiss Cheese Puffs Snacks": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Crax Biggies Swiss Cheese Puffs Snacks - Pack of 2": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Crax Biggies Swiss Cheese Puffs Snacks - Pack of 3": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Crax Biggies Swiss Cheese Puffs Snacks - Pack of 4": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Crax Cheese Balls Puff Snacks": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Crax Cheese Balls Puff Snacks | Crispy & Cheesy": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Crax Corn Rings Masala Mania Puffs": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Corn Rings Masala Mania Puffs Snacks with Super Toys": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Corn Rings Masala Mania Puffs Snacks with Super Toys - Pack of 2": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Corn Rings Masala Mania Puffs Snacks with Super Toys - Pack of 3": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Crunchy Noodle Puffs Chips Snacks": {
+    "type": "puffs",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Crax Crunchy Pipes Masala Puffs Snacks": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Crunchy Pipes Masala Puffs Snacks - Pack of 2": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Crunchy Pipes Masala Puffs Snacks - Pack of 3": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Crunchy Pipes Masala Puffs Snacks - Pack of 4": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Curls Chatpata Masala Puffs Snacks": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Curls Chatpata Masala Puffs Snacks - Pack of 2": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Curls Chatpata Masala Puffs Snacks - Pack of 3": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Curls Cheese Delight Corn Puffs Snacks": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Crax Fritts Cream & Onion Corn & Potato Stick": {
+    "type": "finger_snack",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Crax Fritts Cream & Onion Corn & Potato Stick - Pack of 2": {
+    "type": "finger_snack",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Crax Fritts Cream & Onion Corn & Potato Stick - Pack of 4": {
+    "type": "finger_snack",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Crax Fritts Peri Peri Corn & Potato Sticks": {
+    "type": "finger_snack",
+    "flavour": "peri_peri",
+    "confidence": "high"
+  },
+  "Crax Fryumms Classic Salted Puffs -  Ready to Eat": {
+    "type": "puffs",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Crax Korean Ramen Noodle Puffs Chips Snacks": {
+    "type": "puffs",
+    "flavour": "chilli",
+    "confidence": "low"
+  },
+  "Crax Masala Punch Potato Chips Snacks": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Masala Punch Potato Chips Snacks - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Masala Punch Potato Chips Snacks - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Masala Punch Potato Chips Snacks - Pack of 4": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Crax Natkhat Classic Wheat Puffs Snacks": {
+    "type": "puffs",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Crax Natkhat Classic Wheat Puffs Snacks - Pack of 2": {
+    "type": "puffs",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Crax Natkhat Classic Wheat Puffs Snacks - Pack of 4": {
+    "type": "puffs",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Crax Peri Peri Ragi Chips - Healthy Protein Snacks": {
+    "type": "other",
+    "flavour": "peri_peri",
+    "confidence": "medium"
+  },
+  "Crax Pudina Spice Treat Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "pudina",
+    "confidence": "high"
+  },
+  "Crax Ready to Eat Fryumms - Classic Salted Puffs - Pack of 2": {
+    "type": "puffs",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Crax Ready to Eat Fryumms - Classic Salted Puffs - Pack of 4": {
+    "type": "puffs",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Crax Truffle Fries (Black Truffle & Parmesan Cheese)": {
+    "type": "finger_snack",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Crax Zero Masala Potato Chips - No Palm Oil": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "DOKi Chicken Jerky (Korean Gochujang Flavour)": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "low"
+  },
+  "DOKi Karnataka Nati Chicken Jerky": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "DOKi Murg Mughlai Chicken Jerky for Humans": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "DOKi Sea Salt Chicken Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "DOKi Tokyo Teriyaki Chicken Jerky": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Farmley Makha Shaka - Achaari Stix": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Farmley Makha Shaka Achaari Sticks - Healthy Snacks - Pack of 2": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Farmley Makha Shaka Achaari Sticks - Healthy Snacks - Pack of 3": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Farmley Makha Shaka Crisps - Masala Stix Healthy Snacks": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Farmley Makha Shaka Crisps - Masala Stix Healthy Snacks - Pack of 2": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Farmley Makha Shaka Crisps - Masala Stix Healthy Snacks - Pack of 3": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Flavours Of Calicut Kerala Jackfruit Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Flavours Of Calicut Ripe Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "sweet",
+    "confidence": "medium"
+  },
+  "Flavours Of Calicut Tapioca Chips (Spicy)": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Fun Flips Baked & Crunchy Masala Puffs": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Fun Flips Baked & Crunchy Masala Puffs - Pack of 2": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Fun Flips Baked & Crunchy Masala Puffs - Pack of 3": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Fun Flips Baked & Crunchy Mocktail Curly Puffs": {
+    "type": "puffs",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Fun Flips Baked & Crunchy Mocktail Curly Puffs - Pack of 2": {
+    "type": "puffs",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Garden Yellow Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Haldiram's Classic Salted Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Haldiram's Nagpur Halke Fulke Salted Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Haldiram's Pudina Treat Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "pudina",
+    "confidence": "high"
+  },
+  "Haldiram's Takatak Chatpata Masala Stick Crisps": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Haldiram's Takatak | Crunchy Snack": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "low"
+  },
+  "Haldiram's Whoopies Cheese Balls Light & Crispy": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Herbolina Vegetable Crisps (Veggie Chips)": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "ITC Right Shift Roasted Khatta Meetha Millets Chana Mixture": {
+    "type": "other",
+    "flavour": "tangy",
+    "confidence": "medium"
+  },
+  "KAPPO Cassava Chips Dynamite": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "low"
+  },
+  "Kab's Jackpot Cheese Balls": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Kab's Jackpot Fiery and Crunchy Crisps": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "low"
+  },
+  "Kab's Jackpot Fire Balls Snack": {
+    "type": "puffs",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Kari Kari Chilli Garlic Snack": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Kettle Studio Air Fried Lime & Chilli Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Kettle Studio Air Fried Lime & Chilli Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Kettle Studio Air Fried Sweet & Smoky BBQ Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "barbeque",
+    "confidence": "high"
+  },
+  "Kettle Studio Air Fried Sweet & Smoky BBQ Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "barbeque",
+    "confidence": "high"
+  },
+  "Kettle Studio Black Truffle with Salt Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Kettle Studio Black Truffle with Salt Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Kettle Studio Crushed Peprika with Exotic Spices Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Kettle Studio Crushed Peprika with Exotic Spices Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Kettle Studio Himalayan Pink Salt Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Kettle Studio Himalayan Pink Salt Potato Chips - Pack of 4": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Kettle Studio Mature Cheddar & Red Onions Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Kettle Studio Mature Cheddar & Red Onions Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Kettle Studio Mature Cheddar & Red Onions Potato Chips - Pack of 4": {
+    "type": "potato_chips",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Kettle Studio Rock Sea Salt & English Vinegar Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "tangy",
+    "confidence": "medium"
+  },
+  "Kettle Studio Rock Sea Salt & English Vinegar Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "tangy",
+    "confidence": "medium"
+  },
+  "Kettle Studio Sharp Jalapenos & Cream Cheese Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Kettle Studio Sharp Jalapenos & Cream Cheese Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Kettle Studio Sharp Jalapenos & Cream Cheese Potato Chips - Pack of 4": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Kettle Studio Sweet Chilli With Lime & Basil Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Kettle Studio Sweet Chilli With Lime & Basil Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Kurkure Chilli Chatka Crisps": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Kurkure Chilli Chatka Crisps - Pack of 3": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Kurkure Green Chutney Crisps": {
+    "type": "finger_snack",
+    "flavour": "pudina",
+    "confidence": "medium"
+  },
+  "Kurkure Green Chutney Crisps - Pack of 3": {
+    "type": "finger_snack",
+    "flavour": "pudina",
+    "confidence": "medium"
+  },
+  "Kurkure Masala Munch Crisps": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Kurkure Masala Munch Crisps - Pack of 2": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Kurkure Masala Munch Crisps - Pack of 3": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Kurkure Namkeen Chilli Chataka | Crunchy Snacks": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Kurkure Namkeen Masala Munch | Crunchy Snacks": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Kurkure Namkeen Playz Puffcorn Yummy Cheese | Snacks": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Kurkure Naughty Tomato Crisps": {
+    "type": "finger_snack",
+    "flavour": "tomato",
+    "confidence": "high"
+  },
+  "Kurkure Puffcorn Yummy Cheese Puffs": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Kurkure Puffcorn Yummy Cheese Puffs - Pack of 3": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Kurkure Schezwan Chutney Crisps": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Lay'S Magic Masala & Chilli Potato Combo": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Lay's (American Style Cream & Onion Flavour) Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Lay's (India's Magic Masala) Crunchy Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Lay's American Cream & Onion Flavour | Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Lay's American Style Cream & Onion Chips": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Lay's American Style Cream & Onion Flavour Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Lay's American Style Cream & Onion Flavour Potato Chips - Buy 2 Get 1 Free": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Lay's American Style Cream & Onion Flavour Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Lay's American Style Cream & Onion Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Lay's Chile Limon Flavour Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Lay's Classic Salted Flavor Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Lay's Classic Salted Flavor Potato Chips - Buy 2 Get 1 Free": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Lay's Classic Salted Flavor Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Lay's Classic Salted Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Lay's Hot 'N' Sweet Chilli Potato Chips 80g & Lay's American Style Cream & Onion Chips 80 g & Lays Potato Chips - India's Magic Masala 80g": {
+    "type": "potato_chips",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Lay's India's Magic Masala Chips": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Lay's India's Magic Masala Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Lay's India's Magic Masala Potato Chips (143 g)": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Lay's India's Magic Masala Potato Chips (143 g) - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Lay's India's Magic Masala Potato Chips (143 g) - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Lay's India's Magic Masala Potato Chips - Buy 2 Get 1 Free": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Lay's India's Magic Masala | Crunchy Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Lay's Sizzling Hot Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Lay's Spanish Tomato Tango Flavour Chips": {
+    "type": "potato_chips",
+    "flavour": "tomato",
+    "confidence": "high"
+  },
+  "Lay's Wafer Style - Red Chilli Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Lay's West Indies Hot 'n' Sweet Chilli Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Lay's West Indies Hot 'n' Sweet Chilli Potato Chips - Buy 2 Get 1 Free": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Lay's West Indies Hot 'n' Sweet Chilli Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Lay's West Indies Hot 'n' Sweet Chilli | Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Lay's West Indies Hot n Sweet Chilli Flavour Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Let's Try Lite Snacks Rock Salt Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Let's Try Nendran Rock Salt Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Let's Try Nendran Rock Salt Banana Chips - Pack of 2": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Let's Try Rock Salt Potato Chips / Wafers": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Let's Try Vrat Mota Chips / Aloo Chips": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Let's try Potato Wafers | Vrat | Fasting Chips": {
+    "type": "wafers",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Let's try Vrat Potato Chips | Fasting Snack": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Lo Foods Gluten Free Millet Ragi Chips (No Palm Oil)": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Lo Foods Multigrain Puffs (High Protein, Gluten Free)": {
+    "type": "puffs",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Modern Kitchens Hot Chips Salted": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Modern Kitchens Hot Chips Salted - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Modern Kitchens Hot Chips Salted - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Modern Kitchens Hot Chips Spicy": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Modern Kitchens Hot Chips Spicy - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Modern Kitchens Hot Chips Spicy - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Modern Kitchens Roasted Chana": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Modern Kitchens Roasted Chana - Pack of 2": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Modern Kitchens Roasted Chana - Pack of 3": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Modern Kitchens Tapioca Sticks": {
+    "type": "finger_snack",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Modern Kitchens Tapioca Sticks - Pack of 2": {
+    "type": "finger_snack",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Modern Kitchens Tapioca Sticks - Pack of 3": {
+    "type": "finger_snack",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Modern Kitchens Wheel Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Modern Kitchens Wheel Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Modern Kitchens Wheel Chips - Pack of 3": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "NOICE Kerala Nendran Banana Chips (Made with Coconut Oil)": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "NOICE Ripe Nendran Banana Chips (Kerala Style Snacks)": {
+    "type": "banana_chips",
+    "flavour": "sweet",
+    "confidence": "medium"
+  },
+  "Natch Sesame Thai Rice Chips": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Natch Thai Rice Crisps (Sweet Chilli)": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Shrimp Flavoured Hot & Spicy Crackers Chips": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Open Secret Beetroot Veggie Healthy Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Open Secret Beetroot Veggie Healthy Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Open Secret Beetroot Veggie Healthy Chips - Pack of 3": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Open Secret Mix Veggie Healthy Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Open Secret Mix Veggie Healthy Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Open Secret Mix Veggie Healthy Chips - Pack of 3": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Open Secret Spinach Healthy Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Open Secret Spinach Healthy Chips - Pack of 3": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Open Secret Spinach Healthy Veggie Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Peppy Cheese Balls": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Peppy Cheese Balls - Pack of 2": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Peppy Cheese Balls - Pack of 4": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Peppy Cheese Balls | Crunchy Snack": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Peppy Tomato Disc | Crunchy Snack": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "medium"
+  },
+  "Peppy Tomato Discs Crisps": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "medium"
+  },
+  "Peppy Tomato Discs Crisps - Pack of 2": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "medium"
+  },
+  "Peppy Tomato Discs Crisps - Pack of 3": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "medium"
+  },
+  "Peppy Tomato Discs Crisps - Pack of 4": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "medium"
+  },
+  "Piknik Classic Tomato Chilli | Spicy Snack": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "low"
+  },
+  "Pringles Desi Masala Tadka Potato Chips - Crispy Snack": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Pringles Grab 'N' Go Desi Masala Tadka Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Pringles Grab 'N' Go Desi Masala Tadka Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Pringles Original Potato Chips - Crispy Snack": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Pringles Original Potato Chips - Crispy Snack - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Pringles Pizza Flavour Potato Chips - Crispy Snack": {
+    "type": "potato_chips",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Pringles Pizza Flavour Potato Chips - Crispy Snack - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Pringles Scorchin’ Potato Chips (Red Hot Chilli)": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Pringles Scorchin’ Potato Chips (Red Hot Chilli) - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Pringles Scorchin’ Red Hot Chilli Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Pringles Sour Cream & Onion Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Pringles Sour Cream & Onion Potato Chips (40 g)": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Pringles Sour Cream & Onion Potato Chips (40 g) - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Pringles Sour Cream & Onion Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Protein Chef Crunchy Coated Peanuts (Indian Masala)": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Red Rock Deli Baked Chips (Greek Salad) 40% Less Fat Snacks": {
+    "type": "potato_chips",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Red Rock Deli Baked Chips (Risotto) 40% Less Fat Snacks": {
+    "type": "potato_chips",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Red Rock Deli Baked Chips (Risotto) 40% Less Fat Snacks 53g": {
+    "type": "potato_chips",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Red Rock Deli Popped Chips (Buldak) No Palm Oil Snacks": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Red Rock Deli Popped Potato Chips (Cheese & Korean Buldak) - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Rice Cake Whole Grain Brown Rice Cake": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Right Shift 20g Protein Roasted Mix - Khatta Meetha": {
+    "type": "other",
+    "flavour": "tangy",
+    "confidence": "medium"
+  },
+  "Right Shift High Protein Roasted Navrattan Mixture": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "low"
+  },
+  "Right Shift Roasted Multigrain Navrattan Mixture": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "low"
+  },
+  "RiteBite Max Protein Cheese & Jalapeno 10 g Protein Multigrain Chips": {
+    "type": "other",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein Cheese & Jalapeno 10 g Protein Multigrain Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein Cheese & Jalapeno 10 g Protein Multigrain Chips - Pack of 3": {
+    "type": "other",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein Chinese Manchurian 10 g Protein Multigrain Chips": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein Chinese Manchurian 10 g Protein Multigrain Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein Chinese Manchurian 10 g Protein Multigrain Chips - Pack of 3": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "RiteBite Max Protein Peri Peri 10 g Protein Multigrain Chips": {
+    "type": "other",
+    "flavour": "peri_peri",
+    "confidence": "high"
+  },
+  "RiteBite Max Protein Peri Peri 10 g Protein Multigrain Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "peri_peri",
+    "confidence": "high"
+  },
+  "RiteBite Max Protein Peri Peri 10 g Protein Multigrain Chips - Pack of 3": {
+    "type": "other",
+    "flavour": "peri_peri",
+    "confidence": "high"
+  },
+  "RiteBite Max Protein Spanish Tomato 10 g Protein Multigrain Chips": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "high"
+  },
+  "RiteBite Max Protein Spanish Tomato 10 g Protein Multigrain Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "high"
+  },
+  "RiteBite Max Protein Spanish Tomato 10 g Protein Multigrain Chips - Pack of 3": {
+    "type": "other",
+    "flavour": "tomato",
+    "confidence": "high"
+  },
+  "Snack It Up Vacuum Roasted Mix Vegetable 8 in 1 Healthy Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Snackible Dipsters Piri Piri Ragi Chips with Cheesy Jalapeno Dip": {
+    "type": "other",
+    "flavour": "peri_peri",
+    "confidence": "medium"
+  },
+  "Snackible Peri Peri Ragi Chips": {
+    "type": "other",
+    "flavour": "peri_peri",
+    "confidence": "medium"
+  },
+  "SuperYou Multigrain Cheese & Tomato Chips": {
+    "type": "other",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "SuperYou Multigrain Cheese & Tomato Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "SuperYou Multigrain Pudina Chips": {
+    "type": "other",
+    "flavour": "pudina",
+    "confidence": "medium"
+  },
+  "SuperYou Multigrain Sour Cream & Onion Chips": {
+    "type": "other",
+    "flavour": "cream_onion",
+    "confidence": "medium"
+  },
+  "SuperYou Multigrain Super Masala Chips": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Sweet Karam Coffee Andhra Spicy Murukku (Chakli)": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Sweet Karam Coffee Andhra Spicy Murukku (Chakli) - Pack of 2": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Sweet Karam Coffee Andhra Spicy Murukku (Chakli) - Pack of 3": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Sweet Karam Coffee Butter Murukku Namkeen": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Sweet Karam Coffee Butter Murukku Namkeen - Pack of 2": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Sweet Karam Coffee Butter Murukku Namkeen - Pack of 3": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Sweet Karam Coffee Garlic Murukku Chakli/Crisp": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Sweet Karam Coffee Garlic Murukku Chakli/Crisp - Pack of 2": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Sweet Karam Coffee Garlic Murukku Chakli/Crisp - Pack of 3": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Sweet Karam Coffee Kerala Nendran Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Sweet Karam Coffee Kerala Nendran Banana Chips - Pack of 2": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Sweet Karam Coffee Kerala Nendran Banana Chips - Pack of 3": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "Sweet Karam Coffee Kerala Tapioca Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Sweet Karam Coffee Kerala Tapioca Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Sweet Karam Coffee Kerala Tapioca Chips - Pack of 3": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Sweet Karam Coffee Ragi Onion Murukku Chakli/Crisp": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Sweet Karam Coffee Ragi Onion Murukku Chakli/Crisp - Pack of 2": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Sweet Karam Coffee Ragi Onion Murukku Chakli/Crisp - Pack of 3": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Sweet Karam Coffee Tapioca Chips - Indian Masala": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Sweet Karam Coffee Tapioca Chips - Indian Masala - Pack of 2": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Sweet Karam Coffee Tapioca Chips - Indian Masala - Pack of 3": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Taali Masala Roasted Protein Puffs (Jowar & Corn)": {
+    "type": "puffs",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Tapioca (Maragenasu)": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "low"
+  },
+  "Tbh - To Be Honest Mixed Sweet Potato With Rock Salt & Pepper": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "The Baker's Dozen Grissini Baked Chilli Garlic Bread Sticks": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "The Baker's Dozen Grissini Baked Chilli Garlic Bread Sticks - Pack of 2": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "The Baker's Dozen High Protein Ragi Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "The Baker's Dozen High Protein Ragi Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "The Baker's Dozen Multigrain Protein Chips - Masala Mania": {
+    "type": "other",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "The Baker's Dozen Zero Maida Lavash Baked Flatbread Crisp for Dip": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "The Baker's Dozen Zero Maida Lavash Baked Flatbread Crisp for Dip - Pack of 2": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "The Cinnamon Kitchen Methi Millet Baked Crackers": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "The Healthy Binge Assorted Chips": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "To Be Honest Crispy Beetroot with Himalayan Rock Salt Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "To Be Honest Mixed Sweet Potato with Rock Salt & Pepper Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "To Be Honest Ripe Jackfruit Chips with Chilli Mango": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Too Yumm Baked Dahi Papdi Chaat Multigrain Chips": {
+    "type": "other",
+    "flavour": "tangy",
+    "confidence": "medium"
+  },
+  "Too Yumm Baked Dahi Papdi Chaat Multigrain Chips - Buy 2 Get 1 Free": {
+    "type": "other",
+    "flavour": "tangy",
+    "confidence": "medium"
+  },
+  "Too Yumm Baked Dahi Papdi Chaat Multigrain Chips - Pack of 2": {
+    "type": "other",
+    "flavour": "tangy",
+    "confidence": "medium"
+  },
+  "Too Yumm Bhoot Karare Spicy Chilli Crisps Snack - Pack of 2": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Too Yumm Bhoot Karare Spicy Chilli Crisps Snack - Pack of 3": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Too Yumm Bhoot Potato Chips Spicy Chilli Snacks - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Too Yumm Bhoot Potato Chips Spicy Chilli Snacks - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Too Yumm Bhoot Wafer Potato Chips - Spicy Jholokia Chilli": {
+    "type": "wafers",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Too Yumm Bhoot Wafers Spicy Jholokia Chilli Potato Chips - Pack of 2": {
+    "type": "wafers",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Too Yumm Bhoot Wafers Spicy Jholokia Chilli Potato Chips - Pack of 3": {
+    "type": "wafers",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Too Yumm Classic Salted Banana Chips (No Palm Oil)": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Too Yumm Classic Salted Banana Chips (No Palm Oil) - Buy 2 Get 1 Free": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Too Yumm Classic Salted Banana Chips (No Palm Oil) - Pack of 2": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Too Yumm Cornado Extra Cheesy Corn Puffs Chips": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Too Yumm Cornado Extra Cheesy Corn Puffs Chips - Pack of 2": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Too Yumm Cornado Extra Cheesy Corn Puffs Chips - Pack of 3": {
+    "type": "puffs",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Too Yumm Kashmiri Chilli Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Too Yumm Kashmiri Chilli Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Too Yumm Kashmiri Chilli Potato Chips - Pack of 3": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Too Yumm Munchy Masala Karare, 60% Less Saturated Fats, No Palm Oil Healthy Crisps Namkeen": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Too Yumm Smoking Hot Bhoot Karare Snack - Spicy Chilli": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Too Yumm Smoking Hot Bhoot Potato Chips - Spicy Chilli": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Too Yumm Smoking Hot Bhoot Potato Chips, No Palm Oil Healthy Spicy Chips, 35% Less Saturated Fats": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Too Yumm Sour Cream & Onion Veggie Stix": {
+    "type": "finger_snack",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Too Yumm Spicy Korean Banana Chips (No Palm Oil)": {
+    "type": "banana_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Too Yumm Spicy Korean Banana Chips (No Palm Oil) - Buy 2 Get 1 Free": {
+    "type": "banana_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Too Yumm Spicy Korean Banana Chips (No Palm Oil) - Pack of 2": {
+    "type": "banana_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Too Yumm Veggie Stix Chili Chataka Spicy Crisps": {
+    "type": "finger_snack",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Too Yumm Veggie Stix Sour Cream & Onion Crisps - Pack of 2": {
+    "type": "finger_snack",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Too Yumm Veggie Stix Sour Cream & Onion Crisps - Pack of 3": {
+    "type": "finger_snack",
+    "flavour": "cream_onion",
+    "confidence": "high"
+  },
+  "Too Yumm! Karare Munchy Masala | Spicy | No Palm Oil Crisps Combo": {
+    "type": "finger_snack",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Too Yumm! Naagin Sauce - Smoking Hot Bhoot Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Too Yumm! Naagin Sauce Smoking Hot Bhoot Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Troovy Healthy High Protein Mix Veggie Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Troovy Healthy High Protein Moong Dal Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Troovy Healthy High Protein Ragi Chips": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Troovy High Protein Makhana Krunchies": {
+    "type": "other",
+    "flavour": "salted",
+    "confidence": "low"
+  },
+  "Troovy High Protein Potato Chips - Lemon": {
+    "type": "potato_chips",
+    "flavour": "tangy",
+    "confidence": "medium"
+  },
+  "Troovy The Healthy High Protein Potato Chips - Masala": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Uncle Chipps Plain Salted Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Uncle Chipps Plain Salted Potato Chips - Buy 2 Get 1 Free": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Uncle Chipps Plain Salted Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Uncle Chipps Plain Salted | Crunchy Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Uncle Chipps Spicy Treat Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Uncle Chipps Spicy Treat Potato Chips - Buy 2 Get 1 Free": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Uncle Chipps Spicy Treat Potato Chips - Pack of 2": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Uncle Chipps Spicy Treat | Crunchy Potato Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "VS Mani & Co. Chilli Hot Potato Chips, No Palm Oil": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "VS Mani & Co. Hot Potato Chilli Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "VS Mani & Co. Potato Chips Chilli": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "VS Mani & Co. Potato Hot Chips Chilli No Palm Oil": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "VS Mani & Co. Potato Hot Chips Salt No Palm Oil": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "Veerabhadra Banana Chips": {
+    "type": "banana_chips",
+    "flavour": "salted",
+    "confidence": "medium"
+  },
+  "YELLOW DIAMOND Classic Salted Chips": {
+    "type": "potato_chips",
+    "flavour": "salted",
+    "confidence": "high"
+  },
+  "YELLOW DIAMOND Magic Masala Chips": {
+    "type": "potato_chips",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "YELLOW DIAMOND Spicy Korean Chips": {
+    "type": "potato_chips",
+    "flavour": "chilli",
+    "confidence": "medium"
+  }
+}

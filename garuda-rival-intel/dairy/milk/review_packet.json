@@ -1,0 +1,185 @@
+{
+ "subcategory": "milk",
+ "n_products": 91,
+ "decisions": {
+  "form_matters": true,
+  "trust_clip_form": true,
+  "size_band": 0.15,
+  "price_ratio": 2.5
+ },
+ "forms_present": [
+  "bottle",
+  "pouch",
+  "tetra"
+ ],
+ "sample_rival_pairs": [
+  {
+   "product": "Nandini Goodlife Toned Milk",
+   "p_form": "tetra",
+   "p_size": "500",
+   "p_price": "36.0",
+   "rival": "Nandini Toned Milk",
+   "r_form": "tetra",
+   "r_price": "24.0",
+   "type": "toned_milk",
+   "flavour": "plain"
+  },
+  {
+   "product": "Arokya Toned Fresh Milk | Pouch",
+   "p_form": "pouch",
+   "p_size": "500",
+   "p_price": "26.0",
+   "rival": "Nandini Pasteurised Toned Milk",
+   "r_form": "pouch",
+   "r_price": "24.0",
+   "type": "toned_milk",
+   "flavour": "plain"
+  },
+  {
+   "product": "Amul Taaza Toned Milk",
+   "p_form": "pouch",
+   "p_size": "500",
+   "p_price": "29.0",
+   "rival": "Nandini Pasteurised Toned Milk",
+   "r_form": "pouch",
+   "r_price": "24.0",
+   "type": "toned_milk",
+   "flavour": "plain"
+  },
+  {
+   "product": "Heritage Special Milk",
+   "p_form": "pouch",
+   "p_size": "450",
+   "p_price": "31.0",
+   "rival": "Nandini N Pro High Protein Milk",
+   "r_form": "pouch",
+   "r_price": "27.0",
+   "type": "other",
+   "flavour": "plain"
+  },
+  {
+   "product": "Heritage Daily Health Toned Milk",
+   "p_form": "tetra",
+   "p_size": "500",
+   "p_price": "27.0",
+   "rival": "Nandini Toned Milk",
+   "r_form": "tetra",
+   "r_price": "24.0",
+   "type": "toned_milk",
+   "flavour": "plain"
+  },
+  {
+   "product": "Nestle a+ Toned Milk",
+   "p_form": "tetra",
+   "p_size": "1000",
+   "p_price": "103.0",
+   "rival": "Nestle a+ Toned Milk",
+   "r_form": "tetra",
+   "r_price": "104.0",
+   "type": "toned_milk",
+   "flavour": "plain"
+  },
+  {
+   "product": "Amul Taaza Toned Milk",
+   "p_form": "tetra",
+   "p_size": "500",
+   "p_price": "40.0",
+   "rival": "Nandini Toned Milk",
+   "r_form": "tetra",
+   "r_price": "24.0",
+   "type": "toned_milk",
+   "flavour": "plain"
+  },
+  {
+   "product": "Godrej Jersey Full Cream Fresh Milk | Pouch",
+   "p_form": "pouch",
+   "p_size": "490",
+   "p_price": "35.0",
+   "rival": "Arokya Standardized Fresh Milk | Pouch",
+   "r_form": "pouch",
+   "r_price": "32.0",
+   "type": "full_cream_milk",
+   "flavour": "plain"
+  },
+  {
+   "product": "Heritage Full Cream Milk",
+   "p_form": "pouch",
+   "p_size": "500",
+   "p_price": "35.0",
+   "rival": "Arokya Standardized Fresh Milk | Pouch",
+   "r_form": "pouch",
+   "r_price": "32.0",
+   "type": "full_cream_milk",
+   "flavour": "plain"
+  },
+  {
+   "product": "Amul Cow Milk",
+   "p_form": "tetra",
+   "p_size": "1000",
+   "p_price": "78.0",
+   "rival": "Akshayakalpa Organic Cow Milk",
+   "r_form": "tetra",
+   "r_price": "135.0",
+   "type": "cow_milk",
+   "flavour": "plain"
+  },
+  {
+   "product": "Akshayakalpa Organic Cow Milk",
+   "p_form": "tetra",
+   "p_size": "1000",
+   "p_price": "135.0",
+   "rival": "Amul Cow Milk",
+   "r_form": "tetra",
+   "r_price": "78.0",
+   "type": "cow_milk",
+   "flavour": "plain"
+  },
+  {
+   "product": "Heritage Daily Health Toned Milk",
+   "p_form": "pouch",
+   "p_size": "500",
+   "p_price": "27.0",
+   "rival": "Nandini Pasteurised Toned Milk",
+   "r_form": "pouch",
+   "r_price": "24.0",
+   "type": "toned_milk",
+   "flavour": "plain"
+  }
+ ],
+ "sample_uncontested": [
+  "Nestle a+ Toned Milk - Pack of 2",
+  "Amul Lactose Free Milk",
+  "Heritage Special Milk",
+  "Amul Gold Homogenised Standardised Full Cream Milk",
+  "Amul Gold Homogenised Standardised Full Cream Milk",
+  "Nandini GoodLife Slim Skimmed Milk",
+  "Amul Lactose Free Milk",
+  "Yakult Light Probiotic Drink"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "Amulya Dairy Whitener (Pouch)",
+   "rival": "Nandini N Pro High Protein Milk",
+   "ratio": 9.44,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Heritage Special Milk",
+   "rival": "Amulya Dairy Whitener (Pouch)",
+   "ratio": 8.23,
+   "tier": "pricier"
+  },
+  {
+   "product": "Heritage Nourish+ Fresh Milk | 18g Protein | Pouch",
+   "rival": "Amulya Dairy Whitener (Pouch)",
+   "ratio": 8.79,
+   "tier": "pricier"
+  },
+  {
+   "product": "Nandini N Pro High Protein Milk",
+   "rival": "Amulya Dairy Whitener (Pouch)",
+   "ratio": 9.44,
+   "tier": "pricier"
+  }
+ ]
+}

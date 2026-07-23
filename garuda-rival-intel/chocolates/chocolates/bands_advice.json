@@ -1,0 +1,5 @@
+{
+  "size_delta": 0.14,
+  "price_ratio": 3.5,
+  "reasoning": "Size: dense near-gaps run 1-12% then the first real step is at 15%, so 0.14 keeps standard bars distinct from share/gift packs while merging rounding. Price: chocolate has a genuinely wide mainstream tier (mini bars to large bars) with the cross-tier tail clustering at p95=4.02/p98=4.42, so 3.5 sits just below that break, keeping mainstream premium-vs-mass pairs together while cutting only the imported super-premium top ~5%."
+}

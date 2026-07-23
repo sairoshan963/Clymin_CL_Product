@@ -1,0 +1,5 @@
+{
+ "size_delta": 0.22,
+ "price_ratio": 2.0,
+ "reasoning": "CLIENT-LENS (Roshan): a \u20b985 MASS butter cookie must not rival a \u20b9198 PREMIUM one (2.33\u00d7); 2.0\u00d7 cuts the mass\u2194premium leak the agent's data-only 2.5\u00d7 missed, while keeping ~1.5\u00d7 same-tier alternatives. Size: the gap ladder runs dense and continuous through 21% (the 18/20/21 near-cluster, e.g. 150g<->180g) then breaks hard to 32%, so 0.22 sits at that break, merging shrinkflation/rounding while keeping the step up to a larger pack class apart. Price: most candidate pairs are within-tier (pair p50=1.33) and the cross-tier tail begins at p95=3.13, so 2.5 keeps generous same-tier variation together yet routes mass-vs-premium pairs (e.g. Rs29 vs Rs99 = 3.4x) cross-tier."
+}

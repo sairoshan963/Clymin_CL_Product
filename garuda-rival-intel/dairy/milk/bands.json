@@ -1,0 +1,31 @@
+{
+ "subcategory": "milk",
+ "size_delta": 0.15,
+ "price_ratio": 2.5,
+ "band_source": "agent-advised (clamped)",
+ "agent_reasoning": "Size: the only near pair is 450<->500ml (11%) and the next rung jump is 200<->250ml (25%), so 0.15 merges shrinkflation while keeping the regulated 200/500/1000ml rungs separate. Price: milk pricing is tight (p95=2.07) with a clean gap up to the cross-type outliers at p98=8.23, so 2.5 captures all within-tier pairs with margin while cutting the outliers.",
+ "_derivation": {
+  "size_rungs": [
+   65,
+   200,
+   250,
+   450,
+   500,
+   1000
+  ],
+  "size_gaps_pct": [
+   11,
+   25,
+   80,
+   100,
+   208
+  ],
+  "n_candidate_pairs": 105,
+  "price_ratio_p50": 1.208,
+  "price_ratio_p95": 2.069,
+  "price_ratio_p98": 8.226,
+  "price_ratio_max": 9.444,
+  "price_border_drops": 0
+ },
+ "_note": "DATA-DERIVED per shelf by stage3_5_bandsetter. size_delta = natural break in the size ladder; price_ratio = conservative TIER cutoff (rivals must have max/min price <= this, floored at 2x so moderate gaps stay). Deterministic \u2014 Yash sanity-checks these values."
+}

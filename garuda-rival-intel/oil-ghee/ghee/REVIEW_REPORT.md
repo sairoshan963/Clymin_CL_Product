@@ -1,15 +1,16 @@
 # RIVAL REVIEW REPORT · ghee
 
-Independent correctness audit (stage 6) — read this BEFORE reviewing. 0 high · 1 medium.
+Independent correctness audit (stage 6) — read this BEFORE reviewing. 0 high · 2 medium.
 
 ## Deterministic audit (encoded rules + decisions)
 
+- 🟠 **price tier cutoff — borderline drops** — price cutoff 2.50x dropped 86 cross-tier pairs, but 46 (53%) are borderline (just above the cutoff)
+    → _the ratio is a PROXY sitting in a dense region; the real fix is the tier attribute (Yash-gated). Note before showing._
 - 🟠 **under-grouping (same name+size+pack split into >1 product)** — 6 exact duplicates (same name+size+pack) exist as >1 product; 0 have a copy shown 'uncontested' (a false single)
     → _same product not deduped across apps — a grouping-quality issue (POC-grade; production inherits the engine's verified grouping). e.g. aashirvaad svasti pure cow ghe; akshayakalpa organic cow ghee; godrej jersey cow ghee (hasuvi_
-- ℹ️ **per-shelf decisions (for your eyes)** — form_matters=True · trust_clip_form=False · size_band=±12% · price_tier<=3.00x (size rungs [10, 100, 195, 200, 250, 300, 350, 450, 490, 500, 700, 750, 1000])
+- ℹ️ **per-shelf decisions (for your eyes)** — form_matters=True · trust_clip_form=False · size_band=±13% · price_tier<=2.50x (size rungs [10, 100, 195, 200, 250, 300, 350, 450, 490, 500, 700, 750, 1000])
 - ✅ **form gate (no bottle/pouch/tin mixing)** — form_matters=TRUE · 0 matched pairs with mismatched/blank form (must be 0) · forms present: ['carton', 'jar', 'pouch', 'tin']
-- ✅ **price tier cutoff** — 3.00x · 40 cross-tier held out · 8 borderline (healthy)
-- ✅ **no silent drops (every product bucketed)** — 185 products = matched 146 + uncontested 39 + held 0 | cross-tier pairs kept VISIBLE: 40
+- ✅ **no silent drops (every product bucketed)** — 185 products = matched 146 + uncontested 39 + held 0 | cross-tier pairs kept VISIBLE: 86
 - ✅ **no self / same-brand rival** — 0 pairs (must be 0)
 - ✅ **'only you' (uncontested) is a claim — review the count** — 39 products claimed uncontested (21% of shelf)
 - ✅ **no false 'only you' (uncontested reconciled vs cross-tier)** — 0 products claimed uncontested yet appear as someone's cross-tier peer (must be 0)

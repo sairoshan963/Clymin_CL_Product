@@ -1,5 +1,5 @@
 {
-  "next": 8938,
+  "next": 8951,
   "map": {
     "soft-drinks|3 sisters|250|1|regular": "CLY0000001",
     "soft-drinks|7up|2250|1|lime+zerosugar": "CLY0000002",
@@ -8038,6 +8038,19 @@
     "noodles|yu|80|2|regular": "CLY0008934",
     "noodles|yu|80|3|cheese": "CLY0008935",
     "noodles|yu|80|3|masala": "CLY0008936",
-    "noodles|yu|80|3|regular": "CLY0008937"
+    "noodles|yu|80|3|regular": "CLY0008937",
+    "chocolates|munch max|38|3|chocolate": "CLY0008938",
+    "soda-mixers|absolut|250|1|apple+lime+mint": "CLY0008939",
+    "soda-mixers|absolut|250|1|lime+mint": "CLY0008940",
+    "soda-mixers|absolut|250|1|lime+mint+peach": "CLY0008941",
+    "hydration-drinks|prolyte|200|2|apple": "CLY0008942",
+    "hydration-drinks|prolyte|200|2|orange": "CLY0008943",
+    "coconut-water|None|1|1|regular": "CLY0008944",
+    "coconut-water|None|2200|1|regular": "CLY0008945",
+    "coconut-water|None|3|3|regular": "CLY0008946",
+    "coconut-water|None|6600|3|regular": "CLY0008947",
+    "chocolates|nestle classic|28|1|regular": "CLY0008948",
+    "cooking-oil|india gate uplife|810|1|light": "CLY0008949",
+    "cooking-oil|india gate uplife|810|1|regular": "CLY0008950"
   }
 }

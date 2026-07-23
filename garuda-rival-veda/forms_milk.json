@@ -1,0 +1,17 @@
+{
+ "subcategory": "milk",
+ "_note": "real milk packs; form_matters=true (default) \u2014 resolve via text/CLIP/vision, don't disable",
+ "forms": {
+  "pouch": [
+   "a photo of milk in a soft plastic pouch",
+   "a milk sachet"
+  ],
+  "tetra": [
+   "a photo of milk in a tetra-pak carton",
+   "a UHT milk carton"
+  ],
+  "bottle": [
+   "a photo of milk in a plastic or glass bottle"
+  ]
+ }
+}

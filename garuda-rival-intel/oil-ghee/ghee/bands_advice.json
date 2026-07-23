@@ -1,0 +1,5 @@
+{
+  "size_delta": 0.13,
+  "price_ratio": 2.5,
+  "reasoning": "Size: dense near-gaps run 2-9% (brand rounding like 195=200, 490=500ml) then break to 17%+, so 0.13 merges rounding while keeping the regulated 200/500/1000ml rungs apart. Price: within-tier ghee spread tops out near p95=2.45 and the premium A2/bilona tier forms the 2.5-5.5x tail, so 2.5 sits just above p95, keeping regional same-tier variation while cutting the premium tier."
+}

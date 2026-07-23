@@ -1,0 +1,657 @@
+{
+ "blinkit_37083": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0183
+ },
+ "blinkit_681082": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0107
+ },
+ "blinkit_309921": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0134
+ },
+ "blinkit_681066": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0331
+ },
+ "blinkit_26923": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0275
+ },
+ "blinkit_206314": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0199
+ },
+ "blinkit_127081": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0286
+ },
+ "blinkit_12872": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0321
+ },
+ "blinkit_113945": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0196
+ },
+ "blinkit_485113": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0161
+ },
+ "blinkit_177181": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.029
+ },
+ "blinkit_720182": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0395
+ },
+ "blinkit_179137": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0122
+ },
+ "blinkit_518553": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.013
+ },
+ "blinkit_74690": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0501
+ },
+ "blinkit_485651": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.059
+ },
+ "blinkit_281456": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0192
+ },
+ "blinkit_547185": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0267
+ },
+ "blinkit_138836": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0455
+ },
+ "blinkit_405568": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0194
+ },
+ "blinkit_481259": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0164
+ },
+ "blinkit_547190": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0229
+ },
+ "blinkit_547189": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0222
+ },
+ "blinkit_516951": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0215
+ },
+ "blinkit_207766": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0173
+ },
+ "blinkit_516948": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0389
+ },
+ "blinkit_32685": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.051
+ },
+ "blinkit_19512": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.021
+ },
+ "blinkit_547184": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0253
+ },
+ "blinkit_522631": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0312
+ },
+ "blinkit_678441": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0423
+ },
+ "instamart_RXUTRV9DG1": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0165
+ },
+ "instamart_BLOPZRQPWN": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0165
+ },
+ "instamart_QSOB8GY1X6": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0153
+ },
+ "instamart_HXVAL8J36P": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.031
+ },
+ "instamart_TUOZB03XOD": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.031
+ },
+ "instamart_85HS9WD8MR": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0321
+ },
+ "instamart_80TSLYWQWN": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0136
+ },
+ "instamart_YIX1UQJX4K": {
+  "form": "tetra",
+  "source": "text",
+  "margin": 0.0071
+ },
+ "instamart_YCKAU54SDK": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0285
+ },
+ "instamart_V1Y369NGK6": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0117
+ },
+ "instamart_Y2ASBVT8IJ": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0274
+ },
+ "instamart_HS2KHX6B2Y": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0286
+ },
+ "instamart_YZHW3I9GV4": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0153
+ },
+ "instamart_DRCJXHL7O5": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0115
+ },
+ "instamart_RVD77AJIIU": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0115
+ },
+ "instamart_RXB79DLFDU": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0153
+ },
+ "instamart_0JUD1W81RS": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0499
+ },
+ "instamart_0ZCRMBHUQ7": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0406
+ },
+ "instamart_MT1PQ3D79A": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0123
+ },
+ "instamart_U35O0JJUI5": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0104
+ },
+ "instamart_NS1QO7MTCW": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0109
+ },
+ "instamart_W2T7ZTQPDV": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.022
+ },
+ "instamart_5QG9DRYZZ1": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0222
+ },
+ "instamart_9FT3Q3ALKS": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0253
+ },
+ "instamart_FX9ZLAZKT9": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.022
+ },
+ "zepto_6f275e4e-8069-5e72-9265-14537a980ec6": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0126
+ },
+ "zepto_c80cc321-8ea6-5c36-b76c-5712f6d0ba36": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0143
+ },
+ "zepto_ec3d2ae0-8bc1-590b-8a58-8e2ea1fd81b4": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.042
+ },
+ "zepto_28fe5f17-14a3-510e-8d42-502e3d02e9a0": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0045
+ },
+ "zepto_1a466b47-1524-5faa-8ecc-4bc9ce680cec": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0198
+ },
+ "zepto_4a1e82b4-c94a-5b4d-b56a-4c0cae4e7652": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0053
+ },
+ "zepto_cee01563-c3ed-5ab5-aac5-ef2a81c03b47": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0352
+ },
+ "zepto_431bd008-ac1b-5702-b503-faa10aa48e7b": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0096
+ },
+ "zepto_f1ba1346-09a5-5149-b9b7-80f272c30574": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0104
+ },
+ "zepto_944641d5-ac5a-5ed2-a8fa-879282191a33": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0074
+ },
+ "zepto_31354c05-dd72-5231-995d-afedf8c3eaac": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0156
+ },
+ "zepto_00380e41-eb82-561f-9e96-1aa6332baad9": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0247
+ },
+ "zepto_df581f12-2612-5a29-a586-26235a8815f7": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0253
+ },
+ "zepto_cec2ab8b-429e-5cc7-838c-1d3af2869bd7": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0059
+ },
+ "zepto_3157ea71-3734-5d45-b170-01d293ef24f7": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0242
+ },
+ "zepto_15439c87-7042-5ac5-85ed-f7951ebca38b": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.005
+ },
+ "zepto_a0258cd7-51fc-56fc-a434-b990d2933666": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0224
+ },
+ "zepto_51159303-782e-5cef-a578-7f29fb38bf8c": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0373
+ },
+ "zepto_92307545-6fa9-51f9-9627-7a7c756a958d": {
+  "form": "tetra",
+  "source": "text",
+  "margin": 0.0059
+ },
+ "zepto_a3ac505a-40c4-5d85-9350-3d4a29156f55": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.022
+ },
+ "zepto_ce9ab222-94c3-5550-b990-a2e8c7feb78e": {
+  "form": "tetra",
+  "source": "text",
+  "margin": 0.007
+ },
+ "zepto_e001f6c5-8acc-5b3e-88a5-e6f91ed94bfb": {
+  "form": "tetra",
+  "source": "text",
+  "margin": 0.0021
+ },
+ "zepto_ba707e4d-652e-5420-88bd-4f2e0aa0e10d": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0251
+ },
+ "zepto_0f90d6f3-5e55-5468-a54a-0ec028cff0ae": {
+  "form": "tetra",
+  "source": "text",
+  "margin": 0.0073
+ },
+ "zepto_66f9df78-f489-5cf5-9f46-8cd6f8bb3117": {
+  "form": "tetra",
+  "source": "vision",
+  "margin": 0.0584
+ },
+ "zepto_793391bb-ec80-55f2-a262-86336cb27d6d": {
+  "form": "tetra",
+  "source": "text",
+  "margin": 0.0603
+ },
+ "zepto_f712409b-c88e-5c3c-b1ce-b5df23849926": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0312
+ },
+ "zepto_b7805f91-da9b-590c-90ae-bdd50d9e7384": {
+  "form": "tetra",
+  "source": "text",
+  "margin": 0.0384
+ },
+ "zepto_0f893847-9016-5d29-bd26-545ce425be1d": {
+  "form": "pouch",
+  "source": "text",
+  "margin": 0.0092
+ },
+ "blinkit_309894": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_603122": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_176": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_478884": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_542051": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_179": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_3471": {
+  "form": "bottle",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_34778": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_163703": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_382243": {
+  "form": "bottle",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_478882": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_748125": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_560720": {
+  "form": "bottle",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_516949": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_115774": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_478885": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_572383": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_641570": {
+  "form": "bottle",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_572385": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "blinkit_134358": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_KODPLNLTUY": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_TZ5G2CTHVO": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_3CADQTAN63": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_XQ1M5CM41C": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_3R2VOA1LIX": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_LKO62HWFR7": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_NC7F0MP7C5": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_Y3H9OHL9F5": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_NT4L29B289": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_IGHNKA3QSK": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_IRNPFHZAQX": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_OTIR2FMBJB": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_JKTNRH5BU7": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_43QY4MIRX1": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_H94XW6QZD0": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_7ZLPDYZL4U": {
+  "form": "pouch",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_KLN2RBTT4K": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_W3YJWQ22XY": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_6T6474R5M3": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_RTUNJMIX97": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_V11Q63BT2W": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_3MNCPWGGDZ": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_APZ2KF41TY": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_75MOVF7AG7": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "instamart_6NCSO0AZ7X": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ },
+ "zepto_443f38f3-2076-5391-a43d-9fefdcf0d79f": {
+  "form": "tetra",
+  "source": "claude-vision",
+  "margin": null
+ }
+}

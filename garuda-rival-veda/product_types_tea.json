@@ -1,0 +1,832 @@
+{
+  "1950 origins Assam CTC & Leaf Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "1950 origins Assam Whole Leaf Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "1950 origins Assam-Darjeeling Black Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "1950 origins Darjeeling Mist Long Leaf Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "3 Roses Dust Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "A TATA Product - Organic India Tulsi Green Tea - Classic (25 Tea Bags)": {
+    "type": "herbal_tea",
+    "flavour": "tulsi",
+    "confidence": "high"
+  },
+  "A TATA Product - Organic India Tulsi Green Tea - Honey Lemon (25 Tea Bags)": {
+    "type": "herbal_tea",
+    "flavour": "lemon",
+    "confidence": "medium"
+  },
+  "A TATA Product - Organic India Tulsi Green Tea - Lemon Ginger (25 Tea Bags)": {
+    "type": "herbal_tea",
+    "flavour": "ginger",
+    "confidence": "medium"
+  },
+  "A TATA Product - Organic India Tulsi Honey Chamomile Tea (25 Tea Bags)": {
+    "type": "herbal_tea",
+    "flavour": "honey",
+    "confidence": "medium"
+  },
+  "AVT Gold Cup Premium Dust Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "AVT Gold Cup Premium Dust Tea 100% Assam Blend": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "AVT Premium Garden Fresh CTC Dust Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "AVT Premium Garden Fresh CTC Dust Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "AVT Premium Garden Fresh Dust Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "AVT Premium Garden Fresh Dust Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Amyra Farms Masala Tea": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Avt Premium Dust Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Bagicha By Jay Shree Tea Assam 008 Tea Bags": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Bagicha By Jay Shree Tea Roasted Aromatic Darjeeling Black Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond 3 Roses 3 Natural Care Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond 3 Roses Dust Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond 3 Roses Dust Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond 3 Roses Natural Care Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond 3 Roses Natural Care Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond 3 Roses Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond 3 Roses Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond 3 Roses Top Star Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Red Label Masala Instant Tea Premix": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Brooke Bond Red Label Natural Care Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Red Label Natural Care Tea (Carton)": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Red Label Natural Care Tea (Pouch)": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Red Label Natural Care Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Red Label Red Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Red Label Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Red Label Tea - 250 g - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Red Label Tea - 500 g": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Red Label Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Red Label Tea - Pack of 4": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Taaza Tea 250 g": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Taaza Tea 250 g - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Taj Mahal Deccan Rose Tea": {
+    "type": "black_tea",
+    "flavour": "rose",
+    "confidence": "medium"
+  },
+  "Brooke Bond Taj Mahal Rich & Flavourful Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Taj Mahal Rich & Flavourful Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Taj Mahal Rich and Flavourful Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Taj Mahal Tea (Deccan Rose)": {
+    "type": "black_tea",
+    "flavour": "rose",
+    "confidence": "medium"
+  },
+  "Brooke Bond Taj Mahal Tea - Rich and Flavourful Chai": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Brooke Bond Taj Mahal Tea Bags": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Chaayos Adrak Elaichi Desi Tea": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Chaayos Adrak Elaichi Instant Tea Premix (Low Sugar)": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Chaayos Adrak Elaichi Instant Tea Premix (Low Sugar) - Pack of 2": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Chaayos Adrak Elaichi Tea": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Chaayos Adrak Elaichi Tea - Premium Desi Chai Patti for Authentic Masala Flavour": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Chaayos Cardamom Instant Tea Premix Regular Sugar": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "medium"
+  },
+  "Chaayos Cardamom Instant Tea Premix Regular Sugar - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "medium"
+  },
+  "Chaayos Desi Masala Tea": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Chaayos Desi Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Chaayos Instant Tea Premix (Ginger)": {
+    "type": "black_tea",
+    "flavour": "ginger",
+    "confidence": "medium"
+  },
+  "Chaayos Instant Tea Premix (Masala)": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Chaayos Masala Chai Tea Bags": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Chaayos Masala Instant Tea Premix Regular Sugar": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Chaayos Masala Instant Tea Premix Regular Sugar - Pack of 2": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Chaayos Masala Tea - Premium Chai Patti with 100% Natural Spices | Masala Chai Patti": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Chai Point Cardamom Instant Tea Premix": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "medium"
+  },
+  "Chai Point Ginger Instant Tea Premix": {
+    "type": "black_tea",
+    "flavour": "ginger",
+    "confidence": "medium"
+  },
+  "Chai Point Mixed Classics Instant Tea Premix": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "low"
+  },
+  "DHT Darjeeling Black Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Dabur Vedic Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Flurys Classic Assam Tea Bags": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Freshleaf Cardamom Spiced Masala Chai": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Girnar Masala Instant Tea Premix": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Girnar Masala Instant Tea Premix - Pack of 2": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Glenburn Darjeeling Muscatel Blend Tea Leaves": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Glenburn Darjeeling Whole Leaf Pyramid Tea Bags": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Heapwell Superfoods Japanese Matcha": {
+    "type": "green_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Hyvita Tea Flavoured Instant Tea Premix": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "low"
+  },
+  "Kesar 100% Assam Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Kesar Gold Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Koodi Tea Kadak Premium Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Lipton Darjeeling Long Leaf Loose Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Lipton Darjeeling Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Lipton Darjeeling Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Lipton Honey Lemon Green Tea (Tea Bags)": {
+    "type": "green_tea",
+    "flavour": "lemon",
+    "confidence": "high"
+  },
+  "Lipton Lemongrass Ginger I 25 Tea Bags I Tasty Green Tea I Reduce Bally Fat": {
+    "type": "green_tea",
+    "flavour": "ginger",
+    "confidence": "medium"
+  },
+  "Lipton Raspberry Mint I 25 Tea Bags I Tasty Green Tea I Reduce Bally Fat": {
+    "type": "green_tea",
+    "flavour": "mint",
+    "confidence": "medium"
+  },
+  "Marvel Premium Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Mathas Coffee Premium Tea Powder": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Morbagh Assam Black Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Reactive Organics 20 in 1 Assam Masala Chai": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Red Label Brooke Bond Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Red Label Natural Care Tea, with 5 Ayurvedic Ingredients": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Red Label Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sleepy Owl Classic Matcha Premix": {
+    "type": "green_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Sleepy Owl Vanilla Bean Matcha Premix": {
+    "type": "green_tea",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Sleepy Owl Vanilla Matcha Premix": {
+    "type": "green_tea",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Society Leaf Tea Pouch": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Society Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Society Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Society Tea Leaf Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Society Tea Masala Tea": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Taj Mahal Deccan Rose Tea": {
+    "type": "black_tea",
+    "flavour": "rose",
+    "confidence": "medium"
+  },
+  "Taj Mahal Rich and Flavourful Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Taj Mahal Tea | Rich and Flavourful Chai": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Agni Cardamom Tea": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "high"
+  },
+  "Tata Tea Agni Elaichi Flavoured Tea": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "high"
+  },
+  "Tata Tea Agni Elaichi Tea": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "high"
+  },
+  "Tata Tea Agni Elaichi Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "high"
+  },
+  "Tata Tea Agni Strong Leaf 10% Extra Strong Black Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Chakra Gold Elaichi Dust Tea": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "high"
+  },
+  "Tata Tea Chakra Gold Elaichi Dust Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "high"
+  },
+  "Tata Tea Chakra Gold Premium Dust Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Chakra Gold Premium Dust Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Chakra Gold Premium Leaf Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Chakra Gold Premium Leaf Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold All in 1 Instant Premix (Cardamom)": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "medium"
+  },
+  "Tata Tea Gold Black Tea, Assam Teas with Gently Rolled Aromatic Long Leaves": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold Care": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold Care - Pack Of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold Care Cardamom and Ginger Black Tea": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "medium"
+  },
+  "Tata Tea Gold Care Cardamom and Ginger Tea": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "medium"
+  },
+  "Tata Tea Gold Care Rich In Taste Goodness Of Elaichi Ginger Tulsi Brahmi & Mulethi": {
+    "type": "black_tea",
+    "flavour": "cardamom",
+    "confidence": "low"
+  },
+  "Tata Tea Gold Care Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold Care Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold Instant Premix (Masala Flavour)": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Tata Tea Gold Leaves Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold Premium Assam Tea Rich Taste & Irresistible Aroma": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold Tea (1.5 kg)": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold Tea, Rich Taste & Irresistible Aroma": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold Vita Care Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Gold Vita Care Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Kanan Devan Classic Black Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Kanan Devan Classic Pure & Natural": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Kanan Devan Classic Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Premium Purani Dilli Ki Mithai Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Tata Tea Premium Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Tea Premium Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Teabox Premium Kadak Chai From Assam": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Teamonk Global Malabari Sulaimani Black Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tetley Original Black - Tea Bags": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tetley Original Black - Tea Bags - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tetley Premium Black Leaf Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "The Divine Foods Iyal Kotagari Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Twinings Assam CTC Black Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Twinings Assam Second Flush Ctc Tea | Authentic Assam Tea| Premium Black Tea | Strong Flavour": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Twinings Classics Earl Grey Tea Bags": {
+    "type": "black_tea",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Twinings Darjeeling Tea Bags": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Twinings English Breakfast Tea Bags": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Twinings English Breakfast Tea Bags - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Twinings Lemon Tea Bags": {
+    "type": "lemon_tea",
+    "flavour": "lemon",
+    "confidence": "high"
+  },
+  "Twinings Mint Green Tea Bags": {
+    "type": "green_tea",
+    "flavour": "mint",
+    "confidence": "high"
+  },
+  "Twinings Origins Classic Assam Tea Bags": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Twinings The Silk Route Collection Tea Gift Set": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Wagh Bakri Navchetan Leaf Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Wagh Bakri Premium Assam Leaf Tea Bold, Aromatic Kadak Chai": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Wagh Bakri Premium Leaf Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Wagh Bakri Premium Leaf Tea (500 g)": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Wagh Bakri Premium Leaf Tea - Pack of 2": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Wagh Bakri Premium Leaf Tea Box Pack": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Wagh Bakri Premium Leaf Tea Pouch": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Wagh Bakri Premium Spiced Tea": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Wagh Bakri Royale Leaf Tea": {
+    "type": "black_tea",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Wagh Bakri Sipz Instant Tea Premix Elaichi + Ginger + Masala": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Wagh Bakri Sipz Instant Tea Premix Elaichi + Ginger + Masala - Pack of 2": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Wagh Bakri Spiced Tea": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Wagh Bakri Spiced Tea - Pack of 2": {
+    "type": "masala_tea",
+    "flavour": "masala",
+    "confidence": "high"
+  }
+}

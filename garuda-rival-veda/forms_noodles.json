@@ -1,0 +1,17 @@
+{
+ "subcategory": "noodles",
+ "_note": "real noodles packs; form_matters=true (default) \u2014 resolve via text/CLIP/vision, don't disable",
+ "forms": {
+  "pouch": [
+   "a photo of instant noodles in a packet/pouch",
+   "a noodle packet"
+  ],
+  "cup": [
+   "a photo of cup noodles in a cup/bowl",
+   "an instant noodle cup"
+  ],
+  "box": [
+   "a photo of noodles in a cardboard box/multipack"
+  ]
+ }
+}

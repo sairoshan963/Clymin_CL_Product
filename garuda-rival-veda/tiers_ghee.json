@@ -1,0 +1,15 @@
+{
+ "_what": "PRICE-TIER attribute for the GHEE shelf. How REAL competitive-intelligence works: a product's tier (mainstream vs premium) is an ATTRIBUTE of its positioning — the CLAIMS it makes and its brand — NOT a raw price ratio. Premium competes with premium BY DEFINITION, which is robust and explainable (no fragile 2.5x-vs-3x borderline).",
+ "_why": "Measured on ghee 2026-07-22: products carrying a premium claim run ~2x the per-unit price of mass ghee (₹160 vs ₹81 /100g). So the claim IS the tier signal. This replaces the price ratio as the PRIMARY tier separator; the conservative ratio stays only as a backstop for claim-less outliers.",
+ "_rule": "A product is 'premium' if its name carries any premium_claim OR its brand is listed premium in brand_tier; else 'mainstream'. Rivals must share a tier. Keep the list to REAL premium signals — 'desi' is generic (mass), 'A2/organic/bilona/gir/grass-fed/cultured' are premium.",
+ "subcategory": "ghee",
+ "premium_claims": [
+  "a2", "organic", "bilona", "gir", "grass fed", "grass-fed", "grassfed",
+  "cultured", "hand churned", "hand-churned", "handchurned", "pasture",
+  "sahiwal", "vedic", "heritage"
+ ],
+ "brand_tier": {
+  "_note": "optional per-brand overrides for positioning a photo/name can't show (e.g. a premium brand with no claim word). Empty for now — claims cover ghee well.",
+ },
+ "_super_premium_note": "binary mainstream/premium for POC. A future refinement can add 'super-premium' (e.g. Two Brothers Cultured at ₹355/100g) as a 3rd tier — deferred."
+}

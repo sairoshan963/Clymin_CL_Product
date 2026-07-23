@@ -1,7 +1,9 @@
 {
  "subcategory": "cooking-oil",
- "size_delta": 0.1997,
- "price_ratio": 2.5,
+ "size_delta": 0.2,
+ "price_ratio": 2.3,
+ "band_source": "agent-advised (clamped)",
+ "agent_reasoning": "Size: the 1L-class rungs cluster within ~10-15% then break to 25%+ at the next size class, so 0.20 merges brand-specific odd sizes (810/820/825ml) and the 1740<->2000ml pair while keeping distinct volume classes apart. Price: within-tier refined oils are tight (p95=2.18) and premium olive/cold-pressed forms the 2.5-6x tail, so 2.3 sits in the p95-p98 gap, keeping same-tier refined-oil variation while cutting the premium tier.",
  "_derivation": {
   "size_rungs": [
    100,
@@ -58,12 +60,12 @@
    100,
    100
   ],
-  "n_candidate_pairs": 1231,
-  "price_ratio_p50": 1.212,
+  "n_candidate_pairs": 1246,
+  "price_ratio_p50": 1.215,
   "price_ratio_p95": 2.182,
   "price_ratio_p98": 2.486,
   "price_ratio_max": 6.131,
-  "price_border_drops": 11
+  "price_border_drops": 31
  },
  "_note": "DATA-DERIVED per shelf by stage3_5_bandsetter. size_delta = natural break in the size ladder; price_ratio = conservative TIER cutoff (rivals must have max/min price <= this, floored at 2x so moderate gaps stay). Deterministic \u2014 Yash sanity-checks these values."
 }

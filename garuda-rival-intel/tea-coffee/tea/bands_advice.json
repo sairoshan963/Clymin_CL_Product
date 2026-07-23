@@ -1,0 +1,5 @@
+{
+  "size_delta": 0.12,
+  "price_ratio": 2.8,
+  "reasoning": "Size: the only noise gap is 3<->4g (7%) and the first real step is at 17%, so 0.12 keeps every 100/250/500/1000g rung apart while merging that noise. Price: the mainstream CTC tier spans only ~2.2x and a 3x+ pair is a CTC-vs-premium-leaf tier crossing (tail p95=3.48), so 2.8 separates mass from premium while keeping wide same-tier variation together."
+}

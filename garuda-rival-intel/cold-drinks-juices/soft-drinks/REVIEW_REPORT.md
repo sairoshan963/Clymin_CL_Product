@@ -4,9 +4,9 @@ Independent correctness audit (stage 6) — read this BEFORE reviewing. 0 high �
 
 ## Deterministic audit (encoded rules + decisions)
 
-- ℹ️ **per-shelf decisions (for your eyes)** — form_matters=True · trust_clip_form=True · size_band=±16% · price_tier<=3.50x (size rungs [160, 180, 200, 225, 250, 300, 320, 330, 400, 500, 600, 750, 1000, 1250, 2000, 2250])
+- ℹ️ **per-shelf decisions (for your eyes)** — form_matters=True · trust_clip_form=True · size_band=±16% · price_tier<=2.50x (size rungs [160, 180, 200, 225, 250, 300, 320, 330, 400, 500, 600, 750, 1000, 1250, 2000, 2250])
 - ✅ **form gate (no bottle/pouch/tin mixing)** — form_matters=TRUE · 0 matched pairs with mismatched/blank form (must be 0) · forms present: ['bottle', 'can']
-- ✅ **price tier cutoff** — 3.50x · 14 cross-tier held out · 2 borderline (healthy)
+- ✅ **price tier cutoff** — 2.50x · 14 cross-tier held out · 0 borderline (healthy)
 - ✅ **no silent drops (every product bucketed)** — 347 products = matched 97 + uncontested 246 + held 0 | cross-tier pairs kept VISIBLE: 14
 - ✅ **no self / same-brand rival** — 0 pairs (must be 0)
 - ✅ **'only you' (uncontested) is a claim — review the count** — 246 products claimed uncontested (71% of shelf)

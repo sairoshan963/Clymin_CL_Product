@@ -1,0 +1,1777 @@
+{
+  "2PM Kimchi Ramen Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "2PM Mushroom Cheese Noodles": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Ah-ssa Carbonara Ramen Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Ah-ssa Carbonara Ramen Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Ah-ssa Extra Hot Ramen Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Ah-ssa Hot Ramen Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Ah-ssa Hot Ramen Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Blue Dragon 3 Step Green Curry Mix": {
+    "type": "other",
+    "flavour": "curry",
+    "confidence": "medium"
+  },
+  "Blue Dragon Fine Egg Noodles": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Blue Dragon Medium Egg Noodles": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Blue Dragon Medium Egg Noodles - Pack of 2": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Blue Dragon Spicy Schezwan Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "schezwan",
+    "confidence": "high"
+  },
+  "Blue Dragon Spicy Schezwan Cup Noodles + Mogu Mogu Lychee Fruit Drink with Nata De Coco Combo": {
+    "type": "cup_noodles",
+    "flavour": "schezwan",
+    "confidence": "high"
+  },
+  "Blue Dragon Spicy Schezwan Cup Noodles + Mogu Mogu Orange Fruit Drink Combo": {
+    "type": "cup_noodles",
+    "flavour": "schezwan",
+    "confidence": "high"
+  },
+  "Blue Dragon Spicy Schezwan Cup Noodles + Mogu Mogu Pineapple Fruit Drink Combo": {
+    "type": "cup_noodles",
+    "flavour": "schezwan",
+    "confidence": "high"
+  },
+  "Blue Dragon Spicy Schezwan Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "schezwan",
+    "confidence": "high"
+  },
+  "Blue Dragon Whole Wheat Noodles": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Ching's Secret Chowmein Noodles (with Free Masala Pouch)": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Ching's Secret Hakka Noodles with Masala (Not Fried, Air Dried)": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Ching's Secret Hot & Spicy Korean Ramen Soupy Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Ching's Secret Kimchi Korean Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Ching's Secret Kimchi Korean Ramen Soupy Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Ching's Secret Manchurian Flavoured Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "manchurian",
+    "confidence": "high"
+  },
+  "Ching's Secret Manchurian Flavoured Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "manchurian",
+    "confidence": "high"
+  },
+  "Ching's Secret Schezwan Flavoured Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "schezwan",
+    "confidence": "high"
+  },
+  "Ching's Secret Schezwan Flavoured Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "schezwan",
+    "confidence": "high"
+  },
+  "Ching's Secret Veg Hakka Instant Noodles (Not Fried, Air Dried)": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Gimi Gimi Fiery Hot - Veg Korean Ramen Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Gimi Gimi Soulful Umami Veg Korean Ramen Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Gimi Gimi Veg Carbonara - Korean Ramen Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Indomie Chicken Flavour Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Indomie Chicken Flavour Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Indomie Instant Noodles (Special Chicken)": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Indomie Mi Goreng Fried Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Indomie Mi Goreng Fried Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Indomie Mi Goreng Fried Noodle Flavour": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Indomie Mi Goreng Spicy Curry Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "curry",
+    "confidence": "high"
+  },
+  "Indomie Mi Goreng Spicy Curry Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "curry",
+    "confidence": "high"
+  },
+  "Indomie Mi goreng Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Indomie Special Chicken Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Indomie Special Chicken Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Indomie Vegetables Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Indomie Vegitable Flavour Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Indomie Vegitable Flavour Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Japanese Choice Shoyu Instant Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Japanese Choice Traditional Wok Hakka Noodles": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Japanese Choice Yakisoba Instant Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Jvapa Flat Rice Noodles (3 mm)": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Kab's Jackpot 2X Chicken Schezwan Ramen Noodles": {
+    "type": "instant_noodles",
+    "flavour": "schezwan",
+    "confidence": "medium"
+  },
+  "Kab's Jackpot 2x Hot & Spicy Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Kab's Jackpot Korean Ramyun Soup Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Kab's Jackpot Schezwan Curry Noodles": {
+    "type": "instant_noodles",
+    "flavour": "schezwan",
+    "confidence": "medium"
+  },
+  "Keya Veg Hakka Noodles": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Knorr Korean Ramen Gochujang Chicken Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Knorr Korean Ramen Spicy Jjajangmyeon Flavoured Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Koka Chicken Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Koka Lobster Flavour Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Koka Prawn Flavour Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Koka Vegetable Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Korean Nongshim Shin Ramyun Noodle Soup Veg": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Korean Samyang Hot Chicken Ramen Non Veg": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "MAGGI 2-Minute Instant Noodles | Masala Noodles | Made With Quality Spices": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "MAGGI 2-Minute Instant Noodles, Made With Quality Spices": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "MAGGI 2-Minute Special Masala Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "MAGGI Double Masala Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "MAGGI Masala Cuppa Noodles": {
+    "type": "cup_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "MAGGI Nutri-licious Masala Oats & Millet Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "MAGGI Nutri-licious Masala Veg Atta Noodles, Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "MAGGI Spicy Cheesy Noodles": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "MTR Seviyan Vermicelli": {
+    "type": "vermicelli",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Maggi 2 - Minute Instant Noodles Made With Quality Spices": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi 2 Minutes Instant Noodles Made With Quality Spices": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi 2 Minutes Instant Noodles Made With Quality Spices - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi 2-Minute Instant Masala Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi 2-Minute Instant Noodles Masala": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi 2-Minute Instant Noodles, Made With Quality Spices": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi 2-Minute Special Masala Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi 2-Minute Special Masala Instant Noodles - Pack of 8": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi Chicken Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Maggi Chicken Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Maggi Chilly Chow Cuppa Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Maggi Double Masala Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi Double Masala Instant Noodles - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi Double Masala Instant Noodles - Pack of 4": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi Double Masala Instant Noodles Combo": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi Kari Curry Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "curry",
+    "confidence": "high"
+  },
+  "Maggi Masala - 2 Minutes Instant Noodles Made With Quality Spices": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi Masala - 2 Minutes Instant Noodles Made With Quality Spices - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi Masala Cuppa Noodles": {
+    "type": "cup_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi Masala Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi Nutri-Licious Masala Veg Atta Noodles, Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Maggi Nutrilicious Veg Atta Noodles Made with Only Atta Flour": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Maggi Spicy Cheesy Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Maggi Spicy Cheesy Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Maggi Spicy Cheesy Instant Noodles,Yummy Cheese Meets MAGGI Noodles": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Maggi Spicy Garlic Instant Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "garlic",
+    "confidence": "high"
+  },
+  "Maggi Spicy Garlic Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "garlic",
+    "confidence": "high"
+  },
+  "Maggi Spicy Green Chilli Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Maggi Spicy Manchurian Instant Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "manchurian",
+    "confidence": "high"
+  },
+  "Maggi Spicy Manchurian Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "manchurian",
+    "confidence": "high"
+  },
+  "Maggi Veg Atta Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Maggi Veg Atta Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Maggi Veg Atta Noodles Made with Only Atta flour": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "MasterChow Chinese Hakka Noodles": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "MasterChow Chinese Hakka Noodles - Pack of 2": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "MasterChow Instant Cup Noodles (Chowmein Flavour)": {
+    "type": "cup_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "MasterChow Instant Cup Noodles (Chowmein Flavour) + Instant Cup Noodles (Korean 2X Spicy Flavour) Combo": {
+    "type": "cup_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "MasterChow Instant Cup Noodles (Chowmein Flavour) - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "MasterChow Instant Cup Noodles (Chowmein Flavour) - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "MasterChow Instant Cup Noodles (Korean 2X Spicy Flavour)": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "MasterChow Instant Cup Noodles (Korean 2X Spicy Flavour) - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "MasterChow Instant Cup Noodles (Korean 2X Spicy Flavour) - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "MasterChow K-Chow Korean Masala Ramen Instant Noodles +  K-chow Korean Ramen Cheese Instant Noodles Combo": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "MasterChow Korean Masala Ramen Instant Noodles (K-Chow)": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "MasterChow Korean Masala Ramen Instant Noodles (K-Chow) - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "MasterChow Korean Masala Ramen Instant Noodles (K-Chow) - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "MasterChow Korean Ramen Cheese Instant Noodles (K-chow)": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "MasterChow Korean Ramen Cheese Instant Noodles (K-chow) - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "MasterChow Korean Ramen Cheese Instant Noodles (K-chow) - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "MasterChow Thai Rice Noodles": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "MasterChow Thai Rice Noodles +  Sichuan Chilli Oil Combo": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "MasterChow Whole Wheat Noodles": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "MasterChow Whole Wheat Noodles - Pack of 2": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Moi Soi Shirataki Udon Noodles - Keto Low Calorie": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Moi Soi Thai Rice Stick Noodles - Made with Thai Rice": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Moi Soi Veg Hakka Noodles - Not Fried": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Moi Soi Whole Wheat Hakka Noodles": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Naturally Yours Red Rice No Onion No Garlic Noodles": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Naturally Yours Soya No Onion No Garlic Noodles": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Nissin Cup Noodles Spiced Chicken": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Nissin Cup Noodles Spiced Chicken Cup": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Nissin Cup Noodles Veggie Manchow": {
+    "type": "cup_noodles",
+    "flavour": "manchurian",
+    "confidence": "medium"
+  },
+  "Nissin Geki  Spicy Cheese Korean Ramen Noodles": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Nissin Geki - Hot and Spicy Korean Veg Flavoured Ramen Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nissin Geki Carbonara Creamy Veg Korean Ramen Instant Noodles +  Geki Korean Ramen Spicy Kimchi Flavoured Instant Noodles Combo": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nissin Geki Carbonara Creamy Veg Korean Ramen Instant Noodles +  Geki Korean Ramen Spicy Veg Flavoured Instant Noodles Combo": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nissin Geki Carbonara Veg Korean Ramen Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nissin Geki Hot & Spicy Korean Chicken Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Nissin Geki Hot & Spicy Korean Chicken Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Nissin Geki Hot & Spicy Korean Kimchi Ramen Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nissin Geki Hot & Spicy Korean Kimchi Ramen Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nissin Geki Hot & Spicy Korean Veg Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nissin Geki Hot & Spicy Korean Veg Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nissin Geki Korean Ramen Spicy Kimchi Flavoured Instant Noodles - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nissin Geki Korean Ramen Spicy Veg Flavoured Instant Noodles - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nissin Geki Spicy Chicken Korean Ramen Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Nissin Geki Spicy Kimchi Korean Ramen Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nissin Geki Spicy Maxx Korean Ramen Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nissin Geki Spicy Veg Korean Ramen Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nissin Italiano Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nissin Mazedar Masala Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Nissin Mazedar Masala Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Nissin Paneer Butter Masala Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Nissin Pokemon Ramen Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Nissin Spiced Chicken Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Nissin Spiced Chicken Cup Noodles - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Nissin Super Hot Chilli Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Nissin Super Hot Chilli Cup Noodles - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Nissin Veggi Manchow Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "manchurian",
+    "confidence": "medium"
+  },
+  "Nissin Veggi Manchow Cup Noodles - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "manchurian",
+    "confidence": "medium"
+  },
+  "Nongshim Ansung Instant Noodles Soup": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nongshim Big Bowl Shin Kimchi Noodles": {
+    "type": "cup_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nongshim Chapagetti Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nongshim Kimchi Ramyun Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nongshim Kimchi Ramyun Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nongshim Kimchi Shin Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nongshim Kimchi Shin Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nongshim Kimchi Shin Ramyun Stir Fry Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nongshim Red Super Spicy Flavoured Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Shin Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Shin Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Shin Ramyun Noodle Soup": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Shin Ramyun Spicy Chicken Noodles Soup": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Nongshim Shin Ramyun Spicy Flavoured Instant Noodle Soup": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Shin Ramyun Spicy Flavoured Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Shin Ramyun Spicy Flavoured Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Shin Ramyun Spicy Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Shin Ramyun Toomba Instant Noodles (Spicy & Creamy)": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Shin Ramyun Toomba Instant Noodles (Spicy & Creamy) - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Shin Red Super Spicy Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Shin Red Super Spicy Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Nongshim Soon Veggie Ramyun Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nongshim Spicy Chicken Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Nongshim Stir Fry Shin Ramyun Noodles With Cheese": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Organic Wisdom Multi Millet Noodles": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Otoki Jin Ramen Mild Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Otoki Jin Ramen Mild Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Otoki Jin Ramen Spicy Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Otoki Stir-Fry Cheesy Instant Noodles (Spicy Chilli Cheddar)": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Ottogi Stir Fry Cheese Ramen Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Patanjali Chatpata Atta Noodles (Classic Family Pack)": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Patanjali Twisty Tasty Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "low"
+  },
+  "Real Thai Rice Paper": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Real Thai Rice Paper - Buy 2 Get 1 Free": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Real Thai Rice Paper - Pack of 2": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Real Thai Rice Stick Noodles": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Real Thai Rice Stick Pad Thai Noodles": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Sakura Udon Noodles": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Samyang 2x Spicy Ramen Instant Noodles - Hot Chicken Flavour": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Samyang Buldak Carbonara Hot Chicken Flavoured Instant Noodles / Ramen": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Samyang Buldak Carbonara Hot Chicken Ramen Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Samyang Hot Chicken Creamy Carbonara Ramen Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Samyang Hot Chicken Flavour Ramen Cup Noodles (Cheese)": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Samyang Korean Hot Chicken Ramen Carbonara Non Veg": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Samyang Korean Hot Chicken Ramen Carbonara Non Veg Combo": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Samyang Ramen Instant Noodles - Carbo Hot Chicken Flavour": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Samyang Ramen Instant Noodles - Cheese Hot Chicken Flavour": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Samyang Ramen Instant Noodles - Hot Chicken Flavour": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Samyang Ramen Instant Noodles - Jjajang Hot Chicken Flavour": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Slurrp Farm Classic Masala Foxtail Millet Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Slurrp Farm Healthy Instant Noodles (Magic Masala)": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Slurrp Farm Instant Millet Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "low"
+  },
+  "Slurrp Farm Magic Masala Instant Noodles (No Maida)": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Slurrp Farm Magic Masala Millet Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Slurrp Farm Magic Masala Millet Instant Noodles - Buy 2 Get 1 Free": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Slurrp Farm Mild Masala Millet Hakka Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Slurrp Farm Mild Masala Millet Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Sunfeast Yippee Magic Masala Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Sunfeast Yippee Magic Masala Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Too Yumm Hot n Spicy Korean Ramen Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Too Yumm Hot n Spicy Korean Ramen Instant Noodles - Pack of 5": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Too Yumm K-Bomb Ramen Hot n Spicy Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Too Yumm K-Bomb Ramen Hot n Spicy Instant Noodles - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Top Ramen Atta Masala Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Top Ramen Atta Masala Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Top Ramen Curry Saucy Flat Noodles": {
+    "type": "instant_noodles",
+    "flavour": "curry",
+    "confidence": "high"
+  },
+  "Top Ramen Curry Veg Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "curry",
+    "confidence": "high"
+  },
+  "Top Ramen Curry Veg Noodles": {
+    "type": "instant_noodles",
+    "flavour": "curry",
+    "confidence": "high"
+  },
+  "Top Ramen Fiery Chilli Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "high"
+  },
+  "Top Ramen Masala Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Top Ramen Masala Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Top Ramen Masala Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Top Ramen Noodle Magic Masala": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Urban Platter Shirataki Noodles": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "WOW Noodles Korean Hot & Spicy Veg": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Wai Wai Chinese Hakka Egg Noodles": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Wai Wai Dynamite Himalayan Hot Chicken Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Wai Wai Masala Delight Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Wai Wai Ready To Eat Chicken Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Wai Wai Ready To Eat Chicken Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Wai Wai Ready To Eat Chicken Cup Noodles - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Wai Wai Ready To Eat Chicken Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "high"
+  },
+  "Wai Wai Ready To Eat Veg Masala Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Wai Wai Ready To Eat Veg Masala Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Wai Wai Ready To Eat Veg Masala Cup Noodles - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Wai Wai Ready To Eat Veg Masala Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Wai Wai Ready to Eat Noodles | Veg | 6 in 1": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Wai Wai Ready to Eat Noodles, Chicken Masala Pack | 6 in 1": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "WickedGud Fiery 2X Spicy Korean Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "WickedGud Fiery 2X Spicy Korean Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "WickedGud Fiery 2X Spicy Korean Cup Noodles - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "WickedGud Fiery 2X Spicy Korean Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "WickedGud Fiery 2X Spicy Korean Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "WickedGud Fiery 2X Spicy Korean Instant Noodles - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "WickedGud Masala No Maida & No Oil Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "WickedGud Masala No Maida & No Oil Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "WickedGud Masala No Maida & No Oil Instant Noodles - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "WickedGud No Maida & No Oil Hakka Noodles": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "WickedGud No Maida & No Oil Hakka Noodles - Pack of 2": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "WickedGud Schezwan Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "schezwan",
+    "confidence": "high"
+  },
+  "WickedGud Schezwan Nourishing No Maida & No Oil Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "schezwan",
+    "confidence": "high"
+  },
+  "WickedGud Schezwan Nourishing No Maida & No Oil Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "schezwan",
+    "confidence": "high"
+  },
+  "WickedGud Schezwan Nourishing No Maida & No Oil Instant Noodles - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "schezwan",
+    "confidence": "high"
+  },
+  "Wickedgud Desi Manchow cup noodles": {
+    "type": "cup_noodles",
+    "flavour": "manchurian",
+    "confidence": "medium"
+  },
+  "Wickedgud Fiery 2X Spicy Korean Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Wok Tok by Veeba Manchurian Cup Noodles (No Maida & Palm Oil)": {
+    "type": "cup_noodles",
+    "flavour": "manchurian",
+    "confidence": "high"
+  },
+  "Wok Tok by Veeba Masala Cup Noodles (No Maida & Palm Oil)": {
+    "type": "cup_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Wok Tok by Veeba Schezwan Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "schezwan",
+    "confidence": "high"
+  },
+  "Wok Tok by Veeba Spicy Korean Cup Noodles (No Maida & Palm Oil)": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Wok Tok by Veeba Spicy Veg Instant Noodles - Korean": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Wow! Carbonara Cheese Ramen Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Wow! Carbonara Cheese Ramen Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Wow! Carbonara Cheese Ramen Instant Noodles - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Wow! Chilli Chicken Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Wow! Chilli Chicken Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Wow! Hot & Spicy Chicken Ramen": {
+    "type": "instant_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Wow! Hot & Spicy Korean Chicken Ramen Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Wow! Hot & Spicy Korean Chicken Ramen Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Wow! Hot & Spicy Korean Ramen Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Wow! Hot & Spicy Korean Ramen Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Wow! Korean Hot & Spicy Veg Ramen": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Wow! Korean Kimchi Veg Ramen": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Wow! Thukpa Veg Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Wow! Thukpa Veg Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "YiPPee! Gochujang Spicy And Tangy Korean Style Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "YiPPee! Gochujang Spicy And Tangy Korean Style Noodles 73g": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "YiPPee! Tom Yum Tangy Thai Style Flat Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "YiPPee! Tom Yum Tangy Thai Style Flat Noodles 73 g": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Yippee Gochujang Spicy & Tangy Korean Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yippee Gochujang Spicy & Tangy Korean Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yippee Korean Fiery Hot Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yippee Korean Fiery Hot Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yippee Korean Spicy Kimchi Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Yippee Korean Spicy Kimchi Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Yippee Magic Masala Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Yippee Magic Masala Instant Noodles - Pack of 16": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Yippee Magic Masala Instant Noodles - Pack of 24": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Yippee Magic Masala Instant Noodles with Added Veggies": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Yippee Magic Masala Instant Noodles with Added Veggies - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Yippee Magic Masala Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Yippee Magic Masala Noodles- 12 in 1": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Yippee Magic Masala Noodles- 4 in 1": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Yippee Magic With Millets Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Yippee Mood Masala Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Yippee Mood Masala Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Yippee Power up Atta Instant Noodles – Made with Aashirvaad Atta": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Yippee Power up Atta Instant Noodles – Made with Aashirvaad Atta - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "masala",
+    "confidence": "medium"
+  },
+  "Yippee Yaki Udon Instant Noodles - Thick & Savoury": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Yopokki Cheese Topokki Rice Cake": {
+    "type": "other",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yopokki Hot & Spicy Topokki Rice Cake": {
+    "type": "other",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yopokki Jjajang Topokki Rice Cake": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Yu 100% Whole Wheat Jalapeno Cheese Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yu 100% Whole Wheat Jalapeno Cheese Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yu 100% Whole Wheat Jalapeno Cheese Instant Noodles - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yu Butter Chicken Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Yu Butter Chicken Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Yu Butter Chicken Cup Noodles - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Yu Chilli Cheese Korean Ramen Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yu Chilli Cheese Korean Ramen Instant Noodles +  Creamy Hot Sauce Korean Ramen Instant Noodles Combo": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yu Chilli Cheese Korean Ramen Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yu Chilli Cheese Korean Ramen Instant Noodles - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yu Chilli Chicken Instant Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Yu Chilli Chicken Instant Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Yu Chilli Chicken Instant Cup Noodles - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "chicken",
+    "confidence": "medium"
+  },
+  "Yu Chilli Manchurian Instant Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "manchurian",
+    "confidence": "medium"
+  },
+  "Yu Chilli Manchurian Instant Cup Noodles +  Zingy Masala Cup Noodles Combo": {
+    "type": "cup_noodles",
+    "flavour": "manchurian",
+    "confidence": "medium"
+  },
+  "Yu Chilli Manchurian Instant Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "manchurian",
+    "confidence": "medium"
+  },
+  "Yu Creamy Hot Sauce - Korean Ramen Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yu Creamy Hot Sauce Korean Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yu Creamy Hot Sauce Korean Ramen": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yu Creamy Hot Sauce Korean Ramen Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yu Creamy Hot Sauce Korean Ramen Cup Noodles +  Red Hot Cheese Korean Cup Noodles Combo": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yu Creamy Hot Sauce Korean Ramen Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yu Creamy Hot Sauce Korean Ramen Cup Noodles - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yu Creamy Hot Sauce Korean Ramen Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yu Creamy Hot Sauce Korean Ramen Instant Noodles +  Whole Wheat Instant Noodles Jalapeno Cheese Combo": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yu Creamy Hot Sauce Korean Ramen Instant Noodles - Pack of 2": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yu Creamy Hot Sauce Korean Ramen Instant Noodles - Pack of 3": {
+    "type": "instant_noodles",
+    "flavour": "chilli",
+    "confidence": "medium"
+  },
+  "Yu Jalapeno Cheese -100% Whole Wheat Instant Noodles": {
+    "type": "instant_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yu Korean Ramen Creamy Kimchi Instant Noodles Soup": {
+    "type": "instant_noodles",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Yu Red Hot Cheese Korean Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yu Red Hot Cheese Korean Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yu Red Hot Cheese Korean Cup Noodles - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yu Veg Hakka Noodles (Zero Oil)": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Yu Veg Hakka Noodles (Zero Oil) - Pack of 2": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Yu Whole Wheat Noodles (Zero Maida)": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Yu Whole Wheat Noodles (Zero Maida) - Pack of 2": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Yu Whole Wheat Noodles (Zero Maida) - Pack of 3": {
+    "type": "hakka_noodles",
+    "flavour": "plain",
+    "confidence": "medium"
+  },
+  "Yu Zingy Cheese Instant Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Yu Zingy Cheese Instant Cup Noodles +  Chilli Chicken Instant Cup Noodles Combo": {
+    "type": "cup_noodles",
+    "flavour": "cheese",
+    "confidence": "medium"
+  },
+  "Yu Zingy Cheese Instant Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Yu Zingy Cheese Instant Cup Noodles - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "cheese",
+    "confidence": "high"
+  },
+  "Yu Zingy Masala Cup Noodles": {
+    "type": "cup_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Yu Zingy Masala Cup Noodles - Pack of 2": {
+    "type": "cup_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  },
+  "Yu Zingy Masala Cup Noodles - Pack of 3": {
+    "type": "cup_noodles",
+    "flavour": "masala",
+    "confidence": "high"
+  }
+}

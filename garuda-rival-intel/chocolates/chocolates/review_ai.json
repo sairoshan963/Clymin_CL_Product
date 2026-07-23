@@ -1,0 +1,44 @@
+[
+  {
+    "severity": "HIGH",
+    "issue": "Same-brand, same-product multipack matched as its own rival (multipack self-rival)",
+    "detail": "Half the sample rival pairs pit a 'Pack of N' SKU against the single unit of the IDENTICAL product: 'Cadbury Dairy Milk Silk Oreo ... Bar - Pack of 2' (Rs189) vs 'Cadbury Dairy Milk Silk Oreo Chocolate' (Rs164); 'Cadbury 5 Star Chocolate Filled Bar - Pack of 2' (Rs39) vs 'Cadbury 5 Star' (Rs33) AND the reverse pair; 'Cadbury Dairy Milk Roast Almond ... Bar - Pack of 3' (Rs139) vs 'Cadbury Dairy Milk Roast Almond Chocolate Bar' (Rs129); 'Cadbury Dairy Milk Crackle ... Bar - Pack of 3' (Rs139) vs 'Cadbury Dairy Milk Crackle Chocolate' (Rs144). A Pack-of-N of a product IS the client's own product, not a competitor. Root cause is almost certainly per-unit size normalization: pack-of-2/3 sizes (35/36/58) look identical to the single, so they pass the 0.14 size band instead of being ~2-3x apart and getting rejected.",
+    "recommendation": "Collapse multipack variants to their base single SKU BEFORE rival mapping (dedup base product), or add a guard: same normalized brand+product name differing only by 'Pack of N' => never a rival. Verify size is stored as total pack weight, not per-unit, so multipacks fall outside the size band."
+  },
+  {
+    "severity": "HIGH",
+    "issue": "Identical product surfaced as its own rival (dedup / mapping miss)",
+    "detail": "'Nestle MUNCH MAX Choco Coated Crunchy Wafer Bar' (bar, 42g, Rs20) is matched as a rival to 'Munch Max Choco Coated Crunchy Wafer Bar' (bar, Rs17). Same brand, same product, same size, name differs only by the 'Nestle' prefix - this is one product listed twice (two platforms/prices), not two competitors. The mapping engine should have merged these upstream; rival then shows a product competing with itself.",
+    "recommendation": "Fix at the root: the mapping/dedup stage must merge these two listings into one product before rival mapping runs. Rival must never emit a product against a match of itself."
+  },
+  {
+    "severity": "HIGH",
+    "issue": "False 'only you' - a 70% dark bar cannot be uncontested when other 70% darks are in the same dataset",
+    "detail": "'Galaxy Fusions Dark Chocolate Bar with 70% Cocoa' is listed as uncontested ('only you'), but 'Cadbury Bournville Rich Cocoa 70% Dark Chocolate Bar' is present in this very dataset (it appears in sample_cross_tier), alongside Amul Dark, Lindt Dark, Manam and Fabelle dark bars. A mainstream 70% dark bar having zero competitors is not believable. Likely a tier/price-band or cocoa%-gating miss that isolated it. False 'only you' is the most expensive error - the client is told 'only you' when a direct rival exists.",
+    "recommendation": "Re-check the dark-chocolate grouping/tier gating for Galaxy Fusions 70%; Bournville 70% (and other ~70% darks) should surface as rivals. Add a guard that flags any single-origin/cocoa-% dark tagged uncontested when another dark of comparable cocoa% exists."
+  },
+  {
+    "severity": "MED",
+    "issue": "Probable missed competitors in the uncontested set (type/form over-split)",
+    "detail": "'Cadbury Fuse Chocolate Bar' (peanut-caramel-nougat filled bar - the direct Snickers-class product) is tagged uncontested, yet this shelf clearly carries filled caramel/peanut bars (Cadbury 5 Star, Milkybar Moosha appear as filled_chocolate rivals). 'Hershey's Cookies N Creme Chocolate' (cookies_cream) is tagged uncontested, but cookies_cream products exist here - the 'Cadbury Dairy Milk Silk Oreo' items are typed flavour cookies_cream. These 'only you' calls look like type/form gating (white vs milk, peanut-filled vs caramel-filled) over-splitting real competitors.",
+    "recommendation": "Verify Fuse against Snickers/5 Star Crunchy-class filled bars and Hershey's Cookies N Creme against Silk Oreo; if a genuine sub-type gap is intended, confirm with Yash, otherwise loosen the gate so these match. Do not ship as 'only you' until checked."
+  },
+  {
+    "severity": "MED",
+    "issue": "Form mislabel drives a weak cross-shop (novelty candy tagged 'bar')",
+    "detail": "'Choc Coin Silver Milk Chocolate Candy' is tagged form 'bar' and matched to 'Cadbury Dairy Milk Silk Bubbly Chocolate Bar' (Rs150 vs Rs100). Chocolate coins are a foil-wrapped novelty/gifting candy, not a bar; a shopper is unlikely to cross-shop coins against a premium aerated bar. The form label is wrong, which is what let it rival standard bars.",
+    "recommendation": "Correct the form taxonomy so coins/novelty/gifting are their own form (not 'bar'), preventing spurious bar rivals. Re-run to confirm the Silk Bubbly pair drops."
+  },
+  {
+    "severity": "LOW",
+    "issue": "Same-brand intra-range variants surfaced as rivals (portfolio, not competition)",
+    "detail": "'Cadbury Dairy Milk Silk Ganache' vs 'Cadbury Dairy Milk Silk Mousse' (Rs100 vs Rs100), and cross_tier 'Cadbury Shots' vs 'Cadbury Gems Surprise ... Ball'. These are different products so not strictly self-rivals, but both sides are Cadbury - if the client is Cadbury these read as 'competing with myself.' Judgment call, not a mechanical bug.",
+    "recommendation": "Confirm with Yash whether intra-brand variants should count as rivals or be grouped as own-portfolio; encode the chosen policy as a rule."
+  },
+  {
+    "severity": "LOW",
+    "issue": "Flavour label flattening reduces discriminative power",
+    "detail": "'Silk Ganache' and 'Silk Mousse' are both tagged flavour 'plain' despite distinct fillings/textures; several filled bars are collapsed to 'plain'. Not wrong per se (both are milk-chocolate base), but flattening filling types into 'plain' weakens the flavour gate and can pass unlike products.",
+    "recommendation": "Consider a filling/texture facet (ganache/mousse/bubbly/crackle) separate from base flavour so the flavour gate stays meaningful; low priority."
+  }
+]

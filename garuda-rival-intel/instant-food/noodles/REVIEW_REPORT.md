@@ -1,0 +1,40 @@
+# RIVAL REVIEW REPORT · noodles
+
+Independent correctness audit (stage 6) — read this BEFORE reviewing. 0 high · 4 medium.
+
+## Deterministic audit (encoded rules + decisions)
+
+- 🟠 **price tier cutoff — borderline drops** — price cutoff 2.50x dropped 50 cross-tier pairs, but 36 (72%) are borderline (just above the cutoff)
+    → _the ratio is a PROXY sitting in a dense region; the real fix is the tier attribute (Yash-gated). Note before showing._
+- 🟠 **under-grouping (same name+size+pack split into >1 product)** — 1 exact duplicates (same name+size+pack) exist as >1 product; 0 have a copy shown 'uncontested' (a false single)
+    → _same product not deduped across apps — a grouping-quality issue (POC-grade; production inherits the engine's verified grouping). e.g. maggi masala cuppa noodles_
+- 🟠 **label confidence (type/flavour are AI labels)** — confidence: {'high': 174, 'medium': 227, 'low': 3} · 230 low/medium
+    → _AI labels are not web-verified; the AI pass should spot-check a sample_
+- 🟠 **grouping vs engine (POC-grade check)** — ours 324 · engine 372 (diff 48)
+    → _our attribute grouping diverges from the engine's; POC-grade — production should inherit the engine's verified grouping_
+- ℹ️ **per-shelf decisions (for your eyes)** — form_matters=True · trust_clip_form=False · size_band=±14% · price_tier<=2.50x (size rungs [45, 55, 56, 60, 66, 67, 68, 69, 70, 72, 73, 75, 76, 79, 80, 85, 90, 92, 94, 95, 99, 100, 110, 112, 120, 125, 130, 135, 137, 140, 150, 180, 200, 240, 248, 250, 256, 270, 280, 284, 290, 299, 300, 304, 350, 360, 390, 400, 420, 560, 600, 840])
+- ✅ **form gate (no bottle/pouch/tin mixing)** — form_matters=TRUE · 0 matched pairs with mismatched/blank form (must be 0) · forms present: ['box', 'cup', 'pouch']
+- ✅ **no silent drops (every product bucketed)** — 324 products = matched 199 + uncontested 114 + held 1 | cross-tier pairs kept VISIBLE: 50
+- ✅ **no self / same-brand rival** — 0 pairs (must be 0)
+- ✅ **'only you' (uncontested) is a claim — review the count** — 114 products claimed uncontested (35% of shelf)
+- ✅ **no false 'only you' (uncontested reconciled vs cross-tier)** — 0 products claimed uncontested yet appear as someone's cross-tier peer (must be 0)
+- ✅ **brand-slot sanity (brand appears in the name)** — 1/324 products whose norm_brand's first word isn't in the name
+    → _sample these — a brand that isn't in the name may be a slot/normalisation error (check G)_
+- ✅ **form coverage (no silent regression)** — 100% resolved · high-water 100%
+
+## AI review (thinks like skeptical Yash)
+
+- 🔴 **Product listed as its own rival (self-match / Sprite-vs-Sprite)** — "Maggi Chicken Instant Noodles" (CLY-RIV-002224, maggi/Nestle, 304g, blinkit Rs.80) has as its ONLY rival "Maggi Chicken Instant Noodles" (CLY-RIV-002391, maggi/Nestle, 284g, instamart Rs.80), same_company=True, n_rivals=1. These are two q-commerce listings of the identical SKU, not competitors. This exact pair is also in the packet sample_rival_pairs (same name, Rs.80 vs Rs.80). A product cannot compete with itself.
+    → _Root-fix upstream: cross-platform listings of one SKU must be deduped to a single product BEFORE rival matching. As a guard, drop any pair where norm_brand + flavour match and the name is near-identical, and never emit same_company self-pairs._
+- 🔴 **Same-manufacturer SKUs emitted as rivals (brand-slot bug)** — Nestle's own products are matched against each other. "MAGGI 2-Minute ... Masala" (CLY-RIV-002415) is given rivals "Maggi Nutri-Licious Masala Veg Atta Noodles" (CLY-RIV-002402) and "MAGGI Nutri-licious Masala Oats & Millet" (CLY-RIV-002306) - all Nestle, same_company=True. Packet sample_rival_pairs shows the same ("MAGGI Nutri-licious Masala Veg Atta" -> "MAGGI 2-Minute"). 8 maggi->maggi matched rows exist. The engine flags same_company=True but still keeps the row. A client tracking Maggi does not want Maggi listed as Maggi's competitor.
+    → _Exclude same_company pairs from rivals_matched (they are already flagged True - just filter them out). Encode as a rule + regression test so no future category emits same-company rivals._
+- 🔴 **False 'only you': India's three most crowded masala pouch leaders each shown as UNCONTESTED** — "MAGGI 2-Minute Instant Noodles, Made With Quality Spices" (CLY-RIV-002417/002404/002116...), "Yippee Magic Masala Instant Noodles" (CLY-RIV-002272/002282/002283), and "Top Ramen Masala Noodles" (CLY-RIV-002267/002403) all appear in rivals_uncontested.csv. Masala instant pouch is the most contested shelf in the country and these three are each other's #1 rivals - calling any of them 'only you' is absurd and directly damaging to a stakeholder. ROOT CAUSE: the qty_ml_or_g field mixes UNIT weight with PACK-TOTAL - Yippee Magic Masala is stored as 60 (g/unit) x pack 12/24, while Maggi 2-Minute is stored as 140/280/600/840 (pack totals). The +/-14% size band therefore never lines them up. Proof: the one Maggi 2-Minute SKU stored as ~280 (total) DID match ~280-300g rivals, while the 140/600/840 SKUs fell into uncontested.
+    → _Normalize qty to a consistent basis before matching: derive per-UNIT grams (total / pack_count) and match on that, keeping total as a separate field. Re-run masala and verify Maggi 2-Minute, Yippee Magic Masala and Top Ramen Masala mutually rival before anything is shown._
+- 🟠 **Segment cross-contamination: regular maida masala matched to ATTA / MILLET health variants** — "MAGGI 2-Minute ... Masala" (regular maida) is matched to health-premium SKUs: "Yippee Magic With Millets" (CLY-RIV-002167), "Yippee Power up Atta ... Made with Aashirvaad Atta" (CLY-RIV-002199), "MAGGI Nutri-licious Masala Oats & Millet" (CLY-RIV-002306), "Top Ramen Atta Masala" (CLY-RIV-002363). Atta / millet / no-maida is a deliberate health sub-segment usually priced 1.5-2x; a shopper buying a mass maida Maggi is not cross-shopping a premium atta/millet noodle. The type label 'instant_noodles' does not capture the maida-vs-atta/millet distinction.
+    → _Add a maida vs atta/millet/health facet to the type label so regular and health noodles do not rival each other; alternatively gate these by price tier._
+- 🟠 **Flavour catch-all 'other' merges distinct flavours; kimchi rivals mismatched or missed** — Packet pair: "Ching's Secret Kimchi Korean Instant Noodles" (flavour=other, Rs.49) rivalled to "Indomie Vegitable Flavour Noodles" (flavour=other, Rs.20) - kimchi (fermented-spicy Korean) and plain vegetable are different profiles both dumped into 'other', with a 2.45x price gap sitting right at the tier boundary. Meanwhile "Nongshim Kimchi Shin Noodles" sits in rivals_uncontested even though a genuine kimchi counterpart (Ching's Kimchi) exists in the data.
+    → _Give kimchi/korean-spicy its own flavour tag instead of 'other'; verify kimchi products rival each other rather than mismatching to plain vegetable._
+- 🟠 **Premium-import Korean noodle rivalled to cheap mass noodle just under the price-tier cutoff** — Packet pairs: "Nissin Geki Spicy Chicken Korean Ramen" (Rs.55) vs "Indomie Special Chicken" (Rs.23) at 2.39x; "Maggi Chilly Chow Cuppa" (Rs.55) vs "Nongshim Shin Cup" (Rs.120) at 2.18x. Both sit just below the 2.5 cross-tier cutoff, so an imported premium Korean product is presented as a same-tier rival of a cheap mass Indian/Indonesian noodle inside the broad 'chicken'/'chilli' buckets.
+    → _Tighten price_ratio for noodles (2.5 is generous when unit prices span Rs.20-Rs.150) or add a premium-import vs mass-market facet._
+- 🟠 **Cross-tier flavour mismatches (exploratory bucket, lower stakes)** — rivals_cross_tier: "Indomie Vegitable Flavour Noodles" <-> "YiPPee! Tom Yum Tangy Thai Style Flat Noodles" (vegetable vs tom-yum, 2.85-2.92x); "Ah-ssa Carbonara Ramen" <-> "Gimi Gimi Soulful Umami Veg Korean Ramen" (carbonara vs umami). Cross-tier is looser by design, but the flavour family still does not line up.
+    → _Even in the cross-tier bucket, keep the flavour family consistent - vegetable<->tom-yum and carbonara<->umami should not pair._

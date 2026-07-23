@@ -1,13 +1,13 @@
 {
- "generated_at": 1784631809.5420496,
- "source_newest_mtime": 1784631809.2976115,
- "product_records": 8901,
- "distinct_products": 7699,
+ "generated_at": 1784648771.0160496,
+ "source_newest_mtime": 1784646299.4595714,
+ "product_records": 8899,
+ "distinct_products": 7697,
  "merged_duplicates": 1202,
  "counts": {
-  "matched": 769,
+  "matched": 771,
   "held": 31,
-  "single": 6899
+  "single": 6895
  },
  "products": [
   {
@@ -678,6 +678,45 @@
    ]
   },
   {
+   "master_id": "CLY0000299",
+   "cat": "cold-drinks-juices",
+   "sub": "soft-drinks",
+   "name": "Sprite Lemon Plus + Zero Sugar · 320 ml",
+   "brand": "sprite",
+   "company": "Coca-Cola",
+   "variant": "lemon+zerosugar",
+   "qty_ml_or_g": 320,
+   "pack_count": 1,
+   "n_platforms": 2,
+   "type": "matched",
+   "confidence": 0.95,
+   "flag_reason": null,
+   "listings": [
+    {
+     "platform": "blinkit",
+     "source_id": "676596",
+     "price": 189,
+     "mrp": 220,
+     "name": "Sprite Lemon Plus + Zero Sugar Soft Drink"
+    },
+    {
+     "platform": "zepto",
+     "source_id": "bcd49448-3806-5870-9dc2-d176dd4ddab5",
+     "price": 189,
+     "mrp": 200,
+     "name": "Sprite Lemon Plus Zero Sugar"
+    }
+   ],
+   "shelves": [
+    "cold-drinks-juices/soft-drinks"
+   ],
+   "n_shelves": 1,
+   "platforms": [
+    "blinkit",
+    "zepto"
+   ]
+  },
+  {
    "master_id": "CLY0000355",
    "cat": "cold-drinks-juices",
    "sub": "soft-drinks",
@@ -1017,6 +1056,45 @@
      "price": 160,
      "mrp": 160,
      "name": "Coca-Cola Zero Sugar Soft Drink | Low-Calorie Refreshment"
+    }
+   ],
+   "shelves": [
+    "cold-drinks-juices/soft-drinks"
+   ],
+   "n_shelves": 1,
+   "platforms": [
+    "blinkit",
+    "zepto"
+   ]
+  },
+  {
+   "master_id": "CLY0000383",
+   "cat": "cold-drinks-juices",
+   "sub": "soft-drinks",
+   "name": "Fanta Tutti Frutti Zero Sugar · 250 ml",
+   "brand": "fanta",
+   "company": "Coca-Cola",
+   "variant": "frutti+zerosugar",
+   "qty_ml_or_g": 250,
+   "pack_count": 1,
+   "n_platforms": 2,
+   "type": "matched",
+   "confidence": 0.95,
+   "flag_reason": null,
+   "listings": [
+    {
+     "platform": "blinkit",
+     "source_id": "680546",
+     "price": 220,
+     "mrp": null,
+     "name": "Fanta Tutti Frutti Soft Drink Zero Sugar"
+    },
+    {
+     "platform": "zepto",
+     "source_id": "99433c15-9d3b-515a-ac87-8886a8bff177",
+     "price": 220,
+     "mrp": 220,
+     "name": "Fanta Tutti Frutti Zero Sugar"
     }
    ],
    "shelves": [
@@ -6326,37 +6404,6 @@
    ]
   },
   {
-   "master_id": "CLY0000299",
-   "cat": "cold-drinks-juices",
-   "sub": "soft-drinks",
-   "name": "Sprite Lemon Plus + Zero Sugar · 320 ml",
-   "brand": "sprite",
-   "company": "Coca-Cola",
-   "variant": "lemon+zerosugar",
-   "qty_ml_or_g": 320,
-   "pack_count": 1,
-   "n_platforms": 1,
-   "type": "single",
-   "confidence": null,
-   "flag_reason": null,
-   "listings": [
-    {
-     "platform": "blinkit",
-     "source_id": "676596",
-     "price": 189,
-     "mrp": 220,
-     "name": "Sprite Lemon Plus + Zero Sugar Soft Drink"
-    }
-   ],
-   "shelves": [
-    "cold-drinks-juices/soft-drinks"
-   ],
-   "n_shelves": 1,
-   "platforms": [
-    "blinkit"
-   ]
-  },
-  {
    "master_id": "CLY0000365",
    "cat": "cold-drinks-juices",
    "sub": "soft-drinks",
@@ -6478,37 +6525,6 @@
    "n_shelves": 1,
    "platforms": [
     "blinkit"
-   ]
-  },
-  {
-   "master_id": "CLY0000062",
-   "cat": "cold-drinks-juices",
-   "sub": "soft-drinks",
-   "name": "Sprite Lemon Plus Zero Sugar · 320 ml",
-   "brand": "coca-cola",
-   "company": "Coca-Cola",
-   "variant": "lemon+zerosugar",
-   "qty_ml_or_g": 320,
-   "pack_count": 1,
-   "n_platforms": 1,
-   "type": "single",
-   "confidence": null,
-   "flag_reason": null,
-   "listings": [
-    {
-     "platform": "zepto",
-     "source_id": "bcd49448-3806-5870-9dc2-d176dd4ddab5",
-     "price": 189,
-     "mrp": 200,
-     "name": "Sprite Lemon Plus Zero Sugar"
-    }
-   ],
-   "shelves": [
-    "cold-drinks-juices/soft-drinks"
-   ],
-   "n_shelves": 1,
-   "platforms": [
-    "zepto"
    ]
   },
   {
@@ -8901,37 +8917,6 @@
    ]
   },
   {
-   "master_id": "CLY0000383",
-   "cat": "cold-drinks-juices",
-   "sub": "soft-drinks",
-   "name": "Fanta Tutti Frutti Zero Sugar · 250 ml",
-   "brand": "fanta",
-   "company": "Coca-Cola",
-   "variant": "frutti+zerosugar",
-   "qty_ml_or_g": 250,
-   "pack_count": 1,
-   "n_platforms": 1,
-   "type": "single",
-   "confidence": null,
-   "flag_reason": null,
-   "listings": [
-    {
-     "platform": "blinkit",
-     "source_id": "680546",
-     "price": 220,
-     "mrp": null,
-     "name": "Fanta Tutti Frutti Soft Drink Zero Sugar"
-    }
-   ],
-   "shelves": [
-    "cold-drinks-juices/soft-drinks"
-   ],
-   "n_shelves": 1,
-   "platforms": [
-    "blinkit"
-   ]
-  },
-  {
    "master_id": "CLY0000412",
    "cat": "cold-drinks-juices",
    "sub": "soft-drinks",
@@ -10576,37 +10561,6 @@
    "n_shelves": 1,
    "platforms": [
     "instamart"
-   ]
-  },
-  {
-   "master_id": "CLY0000352",
-   "cat": "cold-drinks-juices",
-   "sub": "soft-drinks",
-   "name": "Fanta Tutti Frutti Zero Sugar · 250 ml",
-   "brand": "coca-cola",
-   "company": "Coca-Cola",
-   "variant": "frutti+zerosugar",
-   "qty_ml_or_g": 250,
-   "pack_count": 1,
-   "n_platforms": 1,
-   "type": "single",
-   "confidence": null,
-   "flag_reason": null,
-   "listings": [
-    {
-     "platform": "zepto",
-     "source_id": "99433c15-9d3b-515a-ac87-8886a8bff177",
-     "price": 220,
-     "mrp": 220,
-     "name": "Fanta Tutti Frutti Zero Sugar"
-    }
-   ],
-   "shelves": [
-    "cold-drinks-juices/soft-drinks"
-   ],
-   "n_shelves": 1,
-   "platforms": [
-    "zepto"
    ]
   },
   {
@@ -44087,11 +44041,11 @@
    ]
   },
   {
-   "master_id": "CLY0001307",
+   "master_id": "CLY0008939",
    "cat": "cold-drinks-juices",
    "sub": "soda-mixers",
    "name": "Absolut Mixers Cocktail Mix (Lime & Mint) + Xclamation Apple Harmony (Toddy) Mocktail & Cocktail Mix · 250 ml",
-   "brand": "jameson",
+   "brand": "absolut",
    "company": "Pernod Ricard",
    "variant": "apple+lime+mint",
    "qty_ml_or_g": 250,
@@ -44118,11 +44072,11 @@
    ]
   },
   {
-   "master_id": "CLY0001308",
+   "master_id": "CLY0008940",
    "cat": "cold-drinks-juices",
    "sub": "soda-mixers",
    "name": "Absolut Mixers Cocktail Mix (Lime & Mint) + Xclamation Citrus Zing (Screwdriver) Mocktail & Cocktail Mix · 250 ml",
-   "brand": "jameson",
+   "brand": "absolut",
    "company": "Pernod Ricard",
    "variant": "lime+mint",
    "qty_ml_or_g": 250,
@@ -44149,11 +44103,11 @@
    ]
   },
   {
-   "master_id": "CLY0001309",
+   "master_id": "CLY0008941",
    "cat": "cold-drinks-juices",
    "sub": "soda-mixers",
    "name": "Absolut Mixers Cocktail Mix (Lime & Mint) + Xclamation Peach Iced Tea (LIIT) Mocktail & Cocktail Mix · 250 ml",
-   "brand": "jameson",
+   "brand": "absolut",
    "company": "Pernod Ricard",
    "variant": "lime+mint+peach",
    "qty_ml_or_g": 250,
@@ -49255,12 +49209,12 @@
    ]
   },
   {
-   "master_id": "CLY0001519",
+   "master_id": "CLY0008943",
    "cat": "cold-drinks-juices",
    "sub": "hydration-drinks",
    "name": "Prolyte Ors Orange Tetra · 200 ml (Pack of 2)",
-   "brand": "cofsils",
-   "company": "Cipla Health",
+   "brand": "prolyte",
+   "company": "Cipla Health Ltd",
    "variant": "orange",
    "qty_ml_or_g": 200,
    "pack_count": 2,
@@ -49286,12 +49240,12 @@
    ]
   },
   {
-   "master_id": "CLY0001601",
+   "master_id": "CLY0008942",
    "cat": "cold-drinks-juices",
    "sub": "hydration-drinks",
    "name": "Prolyte Ors Apple Tetra · 200 ml (Pack of 2)",
-   "brand": "naselin",
-   "company": "Cipla Health Limited",
+   "brand": "prolyte",
+   "company": "Cipla Health Ltd",
    "variant": "apple",
    "qty_ml_or_g": 200,
    "pack_count": 2,
@@ -55020,11 +54974,11 @@
    ]
   },
   {
-   "master_id": "CLY0008323",
+   "master_id": "CLY0008947",
    "cat": "cold-drinks-juices",
    "sub": "coconut-water",
    "name": "Tender Coconut (Elaneer) · 6.6 kg (Pack of 3)",
-   "brand": "fruits and vegetables",
+   "brand": null,
    "company": "",
    "variant": "regular",
    "qty_ml_or_g": 6600,
@@ -55051,11 +55005,11 @@
    ]
   },
   {
-   "master_id": "CLY0008321",
+   "master_id": "CLY0008945",
    "cat": "cold-drinks-juices",
    "sub": "coconut-water",
    "name": "Tender Coconut (Elaneer) · 2.2 kg",
-   "brand": "fruits and vegetables",
+   "brand": null,
    "company": "",
    "variant": "regular",
    "qty_ml_or_g": 2200,
@@ -56477,11 +56431,11 @@
    ]
   },
   {
-   "master_id": "CLY0008322",
+   "master_id": "CLY0008946",
    "cat": "cold-drinks-juices",
    "sub": "coconut-water",
    "name": "Small Tender Coconut (Elaneer) · 3 g (Pack of 3)",
-   "brand": "fruits and vegetables",
+   "brand": null,
    "company": "",
    "variant": "regular",
    "qty_ml_or_g": 3,
@@ -56508,11 +56462,11 @@
    ]
   },
   {
-   "master_id": "CLY0008320",
+   "master_id": "CLY0008944",
    "cat": "cold-drinks-juices",
    "sub": "coconut-water",
    "name": "Small Tender Coconut (Elaneer) · 1 g",
-   "brand": "fruits and vegetables",
+   "brand": null,
    "company": "",
    "variant": "regular",
    "qty_ml_or_g": 1,
@@ -139509,11 +139463,11 @@
    ]
   },
   {
-   "master_id": "CLY0004478",
+   "master_id": "CLY0008938",
    "cat": "chocolates",
    "sub": "chocolates",
    "name": "Munch Max Choco Coated Crunchy Wafer Bar · 38 g (Pack of 3)",
-   "brand": "nestle",
+   "brand": "munch max",
    "company": "Nestle",
    "variant": "chocolate",
    "qty_ml_or_g": 38,
@@ -140532,11 +140486,11 @@
    ]
   },
   {
-   "master_id": "CLY0004422",
+   "master_id": "CLY0008948",
    "cat": "chocolates",
    "sub": "chocolates",
    "name": "Nestle Classic Rich and Creamy Milk Treat · 28 g",
-   "brand": "kit-kat",
+   "brand": "nestle classic",
    "company": "Nestle",
    "variant": "regular",
    "qty_ml_or_g": 28,
@@ -208181,12 +208135,12 @@
    ]
   },
   {
-   "master_id": "CLY0007559",
+   "master_id": "CLY0008950",
    "cat": "oil-ghee",
    "sub": "cooking-oil",
    "name": "India Gate Uplife Go Less Weight Watchers Blended Cooking Oil · 810 g",
-   "brand": "fast&up",
-   "company": "Fast&Up",
+   "brand": "india gate uplife",
+   "company": "",
    "variant": "regular",
    "qty_ml_or_g": 810,
    "pack_count": 1,
@@ -208212,12 +208166,12 @@
    ]
   },
   {
-   "master_id": "CLY0007559",
+   "master_id": "CLY0008950",
    "cat": "oil-ghee",
    "sub": "cooking-oil",
    "name": "India Gate Uplife Go Less Gut Pro Blended Cooking Oil · 810 g",
-   "brand": "fast&up",
-   "company": "Fast&Up",
+   "brand": "india gate uplife",
+   "company": "",
    "variant": "regular",
    "qty_ml_or_g": 810,
    "pack_count": 1,
@@ -208243,12 +208197,12 @@
    ]
   },
   {
-   "master_id": "CLY0007558",
+   "master_id": "CLY0008949",
    "cat": "oil-ghee",
    "sub": "cooking-oil",
    "name": "India Gate Uplife Lite -Weight Management Blended Cooking Oil · 810 g",
-   "brand": "fast&up",
-   "company": "Fast&Up",
+   "brand": "india gate uplife",
+   "company": "",
    "variant": "light",
    "qty_ml_or_g": 810,
    "pack_count": 1,
