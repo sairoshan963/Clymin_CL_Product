@@ -1,0 +1,802 @@
+{
+  "Amul Cookie Crunch Delight Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Amul Cookie Crunch Delight Ice Cream Cone Combo": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Amul Gold Chocolate Tricone Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul Gold Chocolate Tricone Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul Gold Chocolate Tricone Ice Cream Cone - Pack of 5": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul Gold Coffee Tricone Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Amul Gold Coffee Tricone Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Amul Gold Coffee Tricone Ice Cream Cone - Pack of 5": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Amul Gold TriCone Butterscotch Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Amul Gold TriCone Chocolate Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul Gold Tricone Butterscotch Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Amul Gold Tricone Butterscotch Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Amul Gold Tricone Butterscotch Ice Cream Cone - Pack of 5": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Amul Gold Tricone Chocolate Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul IC Gold Tricone Chocolate": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul IC Tricone Dark Chocolate": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul Tricone Belgian Chocolate Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul Tricone Belgian Chocolate Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul Tricone Belgian Chocolate Ice Cream Cone - Pack of 4": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul Tricone Black Currant Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Amul Tricone Cookie Crunch Delight Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Amul Tricone Cookie Crunch Delight Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Amul Tricone Dark Chocolate Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul Tricone Dark Chocolate Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul Tricone Dark Chocolate Ice Cream Cone - Pack of 4": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Amul Tricone Two In One Ice Cream": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Amul Vanilla Ice Cream Tricone": {
+    "type": "ice_cream",
+    "flavour": "vanilla",
+    "confidence": "high"
+  },
+  "Arun Butterscotch Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Arun Butterscotch Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Arun Double Chocolate Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Arun Double Chocolate Icone Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Arun Double Chocolate Icone Ice Cream Cone Combo ": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Arun Icecream Double Chocolate Icone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Arun Vanilla Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "vanilla",
+    "confidence": "high"
+  },
+  "Arun Vanilla Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "vanilla",
+    "confidence": "high"
+  },
+  "Baskin Robbins Bavarian Chocolate Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Baskin Robbins Bavarian Chocolate Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Baskin Robbins Bavarian Chocolate Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Baskin Robbins Butterscotch Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Baskin Robbins Butterscotch Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Baskin Robbins Butterscotch Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Baskin Robbins Butterscotch Ice Cream Cone Cone": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Baskin Robbins Cookies n Cream Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Baskin Robbins Cookies n Cream Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Baskin Robbins Cotton Candy Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Baskin Robbins Hazelnut Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Baskin Robbins Hazelnut Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Baskin Robbins Hazelnut Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Baskin Robbins Hazelnut Ice Cream Cone | Creamy & Indulgent": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Baskin Robbins Pistachio & Caramel Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "medium"
+  },
+  "Cream Bell Cotton Candy Frozen Dessert Cone - Pack of 2": {
+    "type": "frozen_dessert",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Cream Bell Maxxum Choco Brownie Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Cream Bell Maxxum Choco Brownie Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Cream Bell Maxxum Choco Hazelnut Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Cream Bell Maxxum Choco Hazelnut Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Dairy Day Belgian Chocolate Frozen Dessert Cone - Pack of 4": {
+    "type": "frozen_dessert",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Dairy Day Belgian Chocolate Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Dairy Day Blackcurrant Cone": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Dairy Day Blackcurrant Frozen Dessert Cone": {
+    "type": "frozen_dessert",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Dairy Day Blackcurrant Frozen Dessert Cone - Pack of 3": {
+    "type": "frozen_dessert",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Dairy Day Blackcurrant Frozen Dessert Cone - Pack of 5": {
+    "type": "frozen_dessert",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Dairy Day Blackcurrant Ice Cream Cone | Fruity & Creamy": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Dairy Day Butterscotch Ice Cream Cone | Crunchy & Creamy": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Dairy Day Double Blackcurrant Strawberry Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Dairy Day Double Blackcurrant Strawberry Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Dairy Day Double Blackcurrant Strawberry Ice Cream Cone - Pack of 4": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Dairy Day Mango Vanilla Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Dairy Day Mango Vanilla Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Dairy Day Mango Vanilla Ice Cream Cone - Pack of 4": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Dairy Day Red Velvet Ice Cream Cone | Creamy & Chocolatey": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Dairy Day Senior Butterscotch Frozen Dessert Cone - Pack of 4": {
+    "type": "frozen_dessert",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Get-A-Way Choco Brownie Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Get-A-Way Choco Brownie Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Get-A-Way Chocolate Brownie Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Get-A-Way Dark Chocolate Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Get-A-Way Dark Chocolate Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Get-A-Way Dark Chocolate Ice Cream Cone | Zero Added Sugar": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Go Zero Butterscotch Caramel Guilt Free Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Go Zero Butterscotch Caramel Guilt Free Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Go Zero Butterscotch Caramel Guilt Free Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Go Zero Death By Chocolate Guilt Free Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Go Zero Death By Chocolate Guilt Free Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Go Zero Death by Chocolate Guilt Free Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Go Zero Vanilla Choco Fudge Guilt Free Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "choco_vanilla",
+    "confidence": "medium"
+  },
+  "Go Zero Vanilla Choco Fudge Guilt Free Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "choco_vanilla",
+    "confidence": "medium"
+  },
+  "Go Zero Vanilla Choco Fudge Guilt Free Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "choco_vanilla",
+    "confidence": "medium"
+  },
+  "Hangyo Belgian Chocolate Cone | Smooth & Creamy": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Hangyo Belgian Chocolate Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Hangyo Belgian Chocolate Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Hangyo Butterscotch Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Hangyo Butterscotch Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Havmor Cookie N Cream Cone | Crunchy Cone Treat": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Havmor Dark Chocolate Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Havmor Dark Chocolate Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Havmor Dark Chocolate Ice Cream Cone - Pack of 4": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Havmor Dark Chocolate Ice Cream Cone | Rich & Creamy": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Havmor Swiss Choco Brownie Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Hocco Chillo Dark Chocolate Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Hocco Chillo Dark Chocolate Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Hocco Chillo Dark Chocolate Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Hocco Cookies & Cream Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Hocco Cookies & Cream Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Hocco Cookies & Cream Ice Cream Cone | Crunchy & Creamy": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Hocco Cookies and Cream Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Hocco Hazelnut Mudslide Cone Ice Cream": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Hocco Hazelnut Mudslide Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Hocco Hazelnut Mudslide Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Hocco Hazelnut Mudslide Ice Cream Cone | Creamy & Indulgent": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Hocco Nutty Chocolate Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Hocco Nutty Chocolate Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Hocco Nutty Chocolate Oh Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Huber & Holly Belgian Chocolate Cone Multipack": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Huber & Holly Belgian Chocolate Mini Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Huber & Holly Biscotti Cone Multipack": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Huber & Holly Hazelnut Mudslide Mini Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Almond Crunch Frozen Dessert Cone": {
+    "type": "frozen_dessert",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Almond Crunch Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Almond Crunch Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Almond Crunch Ice Cream Cone - Pack of 5": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Black Currant Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Butterscotch Cone": {
+    "type": "ice_cream",
+    "flavour": "butterscotch",
+    "confidence": "medium"
+  },
+  "Kwality Wall's Cornetto Butterscotch Frozen Dessert Cone": {
+    "type": "frozen_dessert",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Butterscotch Frozen Dessert Cone - Pack of 3": {
+    "type": "frozen_dessert",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Butterscotch Frozen Dessert Cone - Pack of 5": {
+    "type": "frozen_dessert",
+    "flavour": "butterscotch",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Choco Brownie": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Kwality Wall's Cornetto Choco Brownie Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Kwality Wall's Cornetto Choco Brownie Frozen Dessert Cone": {
+    "type": "frozen_dessert",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Choco Brownie Frozen Dessert Cone - Pack of 3": {
+    "type": "frozen_dessert",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Choco Brownie Frozen Dessert Cone - Pack of 5": {
+    "type": "frozen_dessert",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Double Chocolate Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Kwality Wall's Cornetto Double Chocolate Frozen Dessert Cone": {
+    "type": "frozen_dessert",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Double Chocolate Frozen Dessert Cone - Pack of 3": {
+    "type": "frozen_dessert",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Double Chocolate Frozen Dessert Cone - Pack of 5": {
+    "type": "frozen_dessert",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Oreo Cone | Crunchy & Chocolatey": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "medium"
+  },
+  "Kwality Wall's Cornetto Oreo Frozen Dessert Cone": {
+    "type": "frozen_dessert",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Oreo Frozen Dessert Cone - Pack of 3": {
+    "type": "frozen_dessert",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Oreo Frozen Dessert Cone - Pack of 5": {
+    "type": "frozen_dessert",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Kwality Wall's Cornetto Strawberry Vanilla Cone": {
+    "type": "ice_cream",
+    "flavour": "strawberry",
+    "confidence": "medium"
+  },
+  "Kwality Wall's Cornetto Strawberry Vanilla Frozen Dessert Cone - Pack of 3": {
+    "type": "frozen_dessert",
+    "flavour": "strawberry",
+    "confidence": "medium"
+  },
+  "Kwality Wall's Magnum Almond Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Kwality Wall's Magnum Almond Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Kwality Wall's Magnum Almond Ice Cream Cone - Pack of 5": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Lotte World Cone Double Belgian Choco Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Mercelys Ice Cream Merrycone Chocolate": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Milky Mist Vanilla Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "vanilla",
+    "confidence": "high"
+  },
+  "Mimo Black Currant Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Mimo Black Currant Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Mimo Black Currant Ice Cream Cone - Pack of 4": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Mimo Rich Chocochips Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Mimo Rich Chocochips Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Mimo Rich Chocochips Ice Cream Cone - Pack of 4": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Minus Thirty Chocolate Hazelnut Mini Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Minus Thirty Chocolate Hazelnut Mini Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Mother Dairy Choco Brownie Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Mother Dairy Disk Cookie Crunch Ice Cream Cone - Pack of 2": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Mother Dairy Disk Cookie Crunch Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "cookies_cream",
+    "confidence": "high"
+  },
+  "Mother Dairy Filter Coffee Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Mother Dairy Filter Coffee Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Mother Dairy Pistachio Ice Cream Cone": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  },
+  "Mother Dairy Pistachio Ice Cream Cone - Pack of 3": {
+    "type": "ice_cream",
+    "flavour": "nuts",
+    "confidence": "high"
+  }
+}

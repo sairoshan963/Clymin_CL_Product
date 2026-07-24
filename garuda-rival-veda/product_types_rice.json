@@ -1,0 +1,1297 @@
+{
+  "24 Mantra Organic Brown Sonamasuri Rice": {
+    "type": "brown_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "24 Mantra Organic Low GI Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "24 Mantra Organic Puffed Rice": {
+    "type": "other_rice",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "24 Mantra Organic White Sonamasuri Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "921 Everyday Long Grain Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "regular",
+    "confidence": "low"
+  },
+  "921 Rozana Broken Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Aazol Unpolished Indrayani Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Aishwarya Diabetic Friendly Low GI Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Aishwarya Hand Pound Sonamasuri Rice (Short Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Amul Organic Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Anand Boiled Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "BestValue Kolam Raw Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "BestValue Sona Masoori Raw Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Better Nutrition Brown Rice - 2X Nutrition": {
+    "type": "brown_rice",
+    "flavour": "brown",
+    "confidence": "high"
+  },
+  "Bhagyalakshmi BNI Premium RNR Kolam Rice (Short Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Bhagyalakshmi BNI Super Premium Raw Sonamasuri Rice (Long Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Bhagyalakshmi Dosa Rice (Dose Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "dosa",
+    "confidence": "high"
+  },
+  "Bhagyalakshmi Gold Raw Sonamasuri Rice (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Bhagyalakshmi Idli Rice (Idli Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "idli",
+    "confidence": "high"
+  },
+  "Charminar Long Grain Everyday Rice (Long Grain) (Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "regular",
+    "confidence": "low"
+  },
+  "Colonel KUSHWAHA'S Golden Sela Basmati Rice (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Conscious Food Long Grain Organic Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Cookd Ambur Biryani Kit (Short Grain)": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Cookd Ambur Biryani Kit (serves 3 people)": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Cookd Dindigul Biryani Kit (serves 3 people)": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Cookd WeddingBhai Biryani Kit (serves 3 people)": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "DAAWAT Basmati Rice - Rozana Super (Packaging Might Vary)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "DAAWAT Super Long Grain Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Basmati Rice - Rozana Super": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Basmati Rice - Super": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Biryani Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Biryani Kit Kolkata (Extra Long Grain)": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Daawat Biryani Kit Kolkata (Extra Long Grain) - Pack of 2": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Daawat Biryani Rice (Extra Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Biryani Rice (Extra Long Grain) - Pack of 2 (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Brown Basmati Rice (Long Grain) (Kempu Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "brown",
+    "confidence": "high"
+  },
+  "Daawat Delight Basmati Rice - Superior Flavour Absorption (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Govindo Bhog Rice 1 Kg": {
+    "type": "non_basmati_rice",
+    "flavour": "gobindobhog",
+    "confidence": "high"
+  },
+  "Daawat Green Thai Kit": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Daawat I'm Organic Basmati Rice (Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat I'm Organic Sonamasuri Rice (Rice)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Daawat Jeerajashala / Kaima Jeerakasala Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "jeera",
+    "confidence": "medium"
+  },
+  "Daawat Lachkari Wada Kolam Rice (Medium Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Daawat Lucknowi Biryani Kit (Extra Long Grain)": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Daawat Lucknowi Biryani Kit (Extra Long Grain) - Pack of 2": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Daawat Premium Sona Masoori Rice | Medium Grain": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Daawat Pulav Basmati Rice (Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Pulav Basmati Rice (Long Grain) - Pack of 2 (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Quick Cooking Black Rice (Kappu Akki)": {
+    "type": "brown_rice",
+    "flavour": "black",
+    "confidence": "high"
+  },
+  "Daawat Raw Sonamasuri Rice (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Daawat Rozana Gold Basmati Rice Tibar (Medium Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Rozana Gold Tibar Basmati Rice (Medium Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Rozana Mini Mogra Basmati Rice (Short Grain) (Mogra Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Rozana Mini Mogra Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Rozana Mogra Basmati Rice (Medium Grain) (Mogra Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Rozana Mogra Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Rozana Super Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Rozana Super Basmati Rice (Medium Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Rozana Super Basmati Rice | Medium Grain": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Rozana-Super Basmati Rice (Medium Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Rozana-Super Basmati Rice (Medium Grain) - Pack of 2 (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Sehat Mini Mogra Basmati Rice (Short Grain) (Mogra Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Sona Masoori/ Sonamasuri Rice (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Daawat Super Basmati Rice (Extra Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Super Basmati Rice (Extra Long Grain) - Pack of 2 (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daawat Thai Green Curry Rice Kit": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Daawat Traditional Basmati Rice (Extra Long Grain) - Pack of 2 (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Daily Good Dosa Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "dosa",
+    "confidence": "high"
+  },
+  "Daily Good Idli Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "idli",
+    "confidence": "high"
+  },
+  "Daily Good Sona Masoori Raw Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Daily Good Sona Masoori Steam Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Daily Good Sona Masoori Steam Rice | Bullet Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Devaaya Basmati Rice | Aromatic | Long And Fluffy | Medium Grain": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Devaaya Biryani Rice (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "medium"
+  },
+  "Devaaya Everyday Basmati Rice (Medium Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Devaaya Premium Everyday Rice (Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "DiabeSmart Low GI Rice for Diabetic -Sugar Free Sona Masoori": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Double Horse Broken Matta Rice (Matta Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "matta",
+    "confidence": "high"
+  },
+  "Double Horse Jyothi Vadi Matta Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "matta",
+    "confidence": "high"
+  },
+  "Double Horse Palakkadan Matta Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "matta",
+    "confidence": "high"
+  },
+  "Double Horse Palakkadan Matta Rice (Matta Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "matta",
+    "confidence": "high"
+  },
+  "Double Horse Palakkadan Short Grain Matta Rice (Matta Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "matta",
+    "confidence": "high"
+  },
+  "Double Horse Vadi Matta Rice (Matta Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "matta",
+    "confidence": "high"
+  },
+  "Earth Story Farms Tulaipanji Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Fortune Everyday Basmati Rice (Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Fortune Everyday Full Grain Basmati Rice (Extra Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Fortune Hamesha Mini Dubar Basmati Rice (Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Fortune Regular Sonamasuri Rice (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Fortune Rozana Gold Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Fortune Rozana Super Basmati Rice (Medium Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Fortune Rozana-Gold Basmati Rice (Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Fortune Sona Masoori Supreme Raw Aged Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Fortune Sona Masoori Supreme Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Fortune Special Extra Long Grain Biryani Rice (Extra Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Fortune Supreme Sonamasuri Rice (Long Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "GTS Kolam Rice (1 kg) (Long Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "GTS Kolam Rice (Long Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "GTS ORIGINAL Bullet Kolam Raw Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "GTS Original Kolam Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "GTS Super Vada - Kolam Rice (Long Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "GTS Super Vada Kolam Rice (Long Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Golden Grain Classic Basmati Rice (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Golden Grain Premium Basmati Rice (Extra Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Golden Grain Rozana Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Hasyaras 24Carat Premium Basmati Rice (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Herbs&Heaven Basmati Rice (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate All Rounder Feast Rozzana Basmati Rice | Aged Rice | Fluffy and Non-Sticky": {
+    "type": "basmati_rice",
+    "flavour": "aged",
+    "confidence": "high"
+  },
+  "India Gate Basmati Rice - Dubar": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Basmati Rice Dubar Long Grain Basmati": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Basmati Rice Feast Rozzana": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Biryani Gold Standard Biryani Rice (Extra Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Biryani Gold Standard Biryani Rice (Extra Long Grain) - Pack of 2 (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Classic Gold Standard Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Classic Gold Standard Basmati Rice (Extra Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Daily Premium Basmati Rice (Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Dubar Basmati Rice (Long Grain) (Dubar Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Dubar Basmati Rice | Long Slender Grains": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Everyday Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Everyday Basmati Rice (Medium Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Everyday Basmati Rice (Medium Grain) - Pack of 2 (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Everyday Basmati Rice | Fluffy Medium Grains": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Feast Rozana Basmati Rice (Medium Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Govindo Bhog Rice (1 kg) (Govindo Bhog Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "gobindobhog",
+    "confidence": "high"
+  },
+  "India Gate Jeera Rice (Jeerige Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "India Gate Jeera Rice | Short Grain": {
+    "type": "non_basmati_rice",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "India Gate Mini Mogra Basmati Rice (Short Grain) (Mogra Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Mogra Basmati Rice 5 Kg (Short Grain) (Mogra Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Pulav Basmati Rice (Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Pulav Basmati Rice (Long Grain) - Pack of 2 (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Raw Sonamasuri Rice (24 Months, Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "India Gate Raw Sonamasuri Rice (Medium Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "India Gate Raw Sonamasuri Rice (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "India Gate Raw Sonamasuri Rice (Medium Grain) - Pack of 2": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "India Gate Rozzana Lite Basmati Rice (Medium Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Sona Masoori Raw And Aged Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "India Gate Super Basmati Rice (1 kg + 500 g) (Extra Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Super Basmati Rice (Extra Long Grain) (Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "India Gate Uplife Lite Everyday Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "India Gate Uplife Lite Everyday Rice - Pack of 2": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "India Gate Uplife Weight Watchers Brown Rice (Kempu Akki)": {
+    "type": "brown_rice",
+    "flavour": "brown",
+    "confidence": "high"
+  },
+  "India Gate Uplife Weight Watchers Brown Rice - Pack of 2 (Kempu Akki)": {
+    "type": "brown_rice",
+    "flavour": "brown",
+    "confidence": "high"
+  },
+  "Keshar Kali Wada Kolam Rice (Short Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Kharif Aromatic Basmati Rice (Extra Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Kharif Supreme Aromatic Basmati Rice (Extra Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Kohinoor Brown Basmati Rice (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "brown",
+    "confidence": "high"
+  },
+  "Kohinoor Lucknowi Biryani Kit": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Kohinoor Mini Mogra Rice (Short Grain) (Mogra Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Konjac Ready to Eat Natural And Healthy": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Krishnaveni BPT Sonamasuri Rice (Medium Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Krishnaveni HMT Kolam Rice (Medium Grain) (Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Krishnaveni JSR Lachkari Kolam Rice (Long Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Kumaun Hills Basmati Rice (Extra Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Langhar Gold BPT Boiled Rice (Medium Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Langhar Gold Malli Boiled Rice (Medium Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Langhar Gold Premium Raw Everyday Rice (Long Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "regular",
+    "confidence": "low"
+  },
+  "MAAGAANI Low GI White rice": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "MAAGAANI Single Polish Low GI Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Matta Naad Vadi Matta Rice (Long Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "matta",
+    "confidence": "high"
+  },
+  "Native Again Heritage Black Rice": {
+    "type": "brown_rice",
+    "flavour": "black",
+    "confidence": "high"
+  },
+  "Native Again Heritage Brown Rice": {
+    "type": "brown_rice",
+    "flavour": "brown",
+    "confidence": "high"
+  },
+  "Native Again Heritage Indrayani Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Native Again Heritage Red Rice": {
+    "type": "brown_rice",
+    "flavour": "red",
+    "confidence": "high"
+  },
+  "Native Forever Rajamudi Red Rice": {
+    "type": "brown_rice",
+    "flavour": "red",
+    "confidence": "high"
+  },
+  "Natureland Organics Murmure Organic Murmura": {
+    "type": "other_rice",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Organic Tattva - Organic Biryani Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Organic Tattva Brown Organic Sonamasuri Rice": {
+    "type": "brown_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Organic Tattva Organic Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Organic Tattva Organic Biryani Basmati Rice (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Organic Tattva Organic Brown Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "brown",
+    "confidence": "high"
+  },
+  "Organic Tattva Organic Red Rice": {
+    "type": "brown_rice",
+    "flavour": "red",
+    "confidence": "high"
+  },
+  "Organic Tattva Organic Sonamasuri Rice 1 kg": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Organic Tattva Traditional Organic Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Organic Tattva White Organic Sonamasuri Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Parambaryam Premium Boiled Ponni Rice (Long Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "ponni",
+    "confidence": "high"
+  },
+  "Parry's Boiled Ponni Rice Manachanallur (Medium Grain) (Ponni Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "ponni",
+    "confidence": "high"
+  },
+  "Parry's Madurai Idli Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "idli",
+    "confidence": "high"
+  },
+  "Parry's Raw Sonamasuri Rice (Medium Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Popular Essentials Brown Sona Masuri Rice (Kempu Sona Masuri Akki)": {
+    "type": "brown_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Popular Essentials Bullet Surti Kolam Rice (Raw) (Short Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Popular Essentials Bullet Wada Kolam Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Popular Essentials Bullet Wada Kolam Rice (Short Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Popular Essentials Gold Raw Sonamasuri Rice (Medium Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Popular Essentials Idli Rice (Idli Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "idli",
+    "confidence": "high"
+  },
+  "Popular Essentials Premium Jeera Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "Popular Essentials Premium Jeera Rice (Jeerige Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "Popular Essentials Rozana Raw Sonamasuri Rice (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Popular Essentials Select Raw Sonamasuri Rice (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Popular Essentials Sona Masoori Steam Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Popular Essentials Steam Sonamasuri Rice (Medium Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Popular Essentials Steam Sonamasuri Rice (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Popular Essentials Tamil Boiled Ponni Rice (Medium Grain) (Ponni Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "ponni",
+    "confidence": "high"
+  },
+  "Popular Essentials Tamil Ponni Boiled Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "ponni",
+    "confidence": "high"
+  },
+  "Pro Nature Organic Sonamasuri Rice (Brown)": {
+    "type": "brown_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Rajdhani Puffed Rice": {
+    "type": "other_rice",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Ramajeyam Manachanallur Boiled Ponni Rice (Medium Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "ponni",
+    "confidence": "high"
+  },
+  "Ramajeyam Nei Kitchadi Boiled Ponni Rice (Medium Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "ponni",
+    "confidence": "high"
+  },
+  "Ramajeyam Premium Idli Rice (Medium Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "idli",
+    "confidence": "high"
+  },
+  "Ramajeyam Steam Sona Masoori Sonamasuri Rice (Medium Grain)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Red Rose 1121 Everyday Basmati Rice (Short Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Red Rose Classic Basmati Rice (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Red Rose Delight Basmati Rice (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Red Rose Premium Basmati Rice (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Red Rose Royal XXXL Basmati Rice (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Royal Bullet Sona Masuri Steamed Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Royal Bullet Steam Sonamasuri Rice (Extra Long Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Safe Harvest Pesticide-Free Puffed Rice": {
+    "type": "other_rice",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Safe Harvest Pesticide-Free Raw Sonamasuri Rice 12 Months Old": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Shree Akshara Premium Sona Masoori Rice | Raw": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Shree Akshara Premium Sona Masoori Rice | Steam": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Shree Akshara Premium Steam Sona Masoori Rice | Polished": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Sona Masoori Economy Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Sri Lalitha HMT Kolam Rice (26 kg) (Short Grain) (Hmt Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Sri Lalitha HMT Kolam Rice (Short Grain) (Hmt Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Sri Lalitha Idli Rava - Small Cut (Rave)": {
+    "type": "other_rice",
+    "flavour": "idli",
+    "confidence": "high"
+  },
+  "Sri Lalitha Premium Quality HMT Kolam Rice (Short Grain) (Hmt Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Sri R K Lachkari Kolam Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Sugar Watchers Low GI Rice (Low Gi Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Supreme Harvest Kurnool Sona Masoori Raw Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Supreme Harvest Ponni Boiled Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "ponni",
+    "confidence": "high"
+  },
+  "Supreme Harvest Sona Masoori Raw Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Taj Mahal Basmati Rice (Extra Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Taj Mahal Basmati Rice Relish Basmati Rice (Long Grain)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Tenali Double Horse Premium Idly Rava (Rave)": {
+    "type": "other_rice",
+    "flavour": "idli",
+    "confidence": "high"
+  },
+  "Tilda Grand Biriyani Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Tilda Pure Original Basmati Rice": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Town Grocer Raw Ponni Rice (Medium Grain) (Hasi Ponni Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "ponni",
+    "confidence": "high"
+  },
+  "Udhaiyam Idli Rice (Idli Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "idli",
+    "confidence": "high"
+  },
+  "Urban Platter Thai Jasmine Thai Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Vijay Idli Rava (Rave)": {
+    "type": "other_rice",
+    "flavour": "idli",
+    "confidence": "high"
+  },
+  "Vijay Murmura Puffed Rice (Kallepuri)": {
+    "type": "other_rice",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Boiled Ponni Rice (Medium Grain) (Ponni Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "ponni",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Broken Mogra Basmati Rice (Short Grain) (Mogra Basmati Akki)": {
+    "type": "basmati_rice",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery HMT Steam Kolam Rice (Short Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Idli Rice (Idli Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "idli",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Jeera Rice (Jeerige Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "jeera",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Khichdi Mix": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Long Grain Parmal Rice (Parmal Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Rajabhogam Boiled Ponni Rice/Puzhungal Arisi (Long Grain) (Ponni Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "ponni",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Raw Broken Rice (Nucchu Akki)": {
+    "type": "other_rice",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Raw HMT Kolam Rice (Short Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Raw Sonamasuri Rice (6-12 Months) (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Raw Sonamasuri Rice (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Steam Sonamasuri Rice (6-12 Months) (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Whole Farm Grocery Steam Sonamasuri Rice (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Boiled Ponni Rice (Medium Grain) (Ponni Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "ponni",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Brown Rice (Kempu Akki)": {
+    "type": "brown_rice",
+    "flavour": "brown",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Bullet Raw Kolam Rice/Wada/Lachkari (Short Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Dosa Rice (Dose Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "dosa",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Idli Rice (Idli Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "idli",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Kolam Rice/Bullet Raw Wada / Lachkari (Short Grain) (Kolam Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "kolam",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Puffed Rice - Muri (Kallepuri)": {
+    "type": "other_rice",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Raichur Raw Sonamasuri Rice (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Raw Sonamasuri Rice (12-15 months old) (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Raw Sonamasuri Rice (16-24 months old) (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Red Matta Rice": {
+    "type": "non_basmati_rice",
+    "flavour": "matta",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Red Matta Rice (Matta Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "matta",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Steam Sonamasuri Rice (12-15 Months Old) (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "Whole Farm Premium Steam Sonamasuri Rice (12-15 Months) (Medium Grain) (Sonamasuri Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "sona_masoori",
+    "confidence": "high"
+  },
+  "YES Premium Raw Ponni Rice (Medium Grain) (Hasi Ponni Akki)": {
+    "type": "non_basmati_rice",
+    "flavour": "ponni",
+    "confidence": "high"
+  }
+}

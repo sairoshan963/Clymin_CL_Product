@@ -1,0 +1,39 @@
+{
+ "subcategory": "dates",
+ "size_delta": 0.1964,
+ "price_ratio": 3.247,
+ "band_source": "formula",
+ "agent_reasoning": "",
+ "_derivation": {
+  "size_rungs": [
+   20,
+   40,
+   45,
+   60,
+   180,
+   200,
+   250,
+   350,
+   400,
+   500
+  ],
+  "size_gaps_pct": [
+   11,
+   12,
+   14,
+   25,
+   25,
+   33,
+   40,
+   100,
+   200
+  ],
+  "n_candidate_pairs": 170,
+  "price_ratio_p50": 1.258,
+  "price_ratio_p95": 2.454,
+  "price_ratio_p98": 3.247,
+  "price_ratio_max": 11.129,
+  "price_border_drops": 1
+ },
+ "_note": "DATA-DERIVED per shelf by stage3_5_bandsetter. size_delta = natural break in the size ladder; price_ratio = conservative TIER cutoff (rivals must have max/min price <= this, floored at 2x so moderate gaps stay). Deterministic \u2014 Yash sanity-checks these values."
+}

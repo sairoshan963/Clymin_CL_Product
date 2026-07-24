@@ -52,6 +52,14 @@
    "form_matters": false,
    "_note": "PROVISIONAL (2026-07-24): form OFF for spreads (jar/pouch not a competitive tier). Same rationale as tomato-ketchup. CONFIRM with Yash."
   },
+  "peanut-butter":   {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (jar/pouch not a competitive tier)."},
+  "dates":           {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (pack not a tier)."},
+  "corn-flakes":     {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (box/pouch not a tier)."},
+  "muesli-granola":  {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (pack not a tier)."},
+  "atta":            {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (bag/pouch not a tier)."},
+  "rice":            {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (bag not a tier)."},
+  "ice-cream-tubs":  {"form_matters": false, "_note": "batch 2026-07-24: subcat IS the format (tubs) -> form pre-isolated by the split, no form-gate needed."},
+  "ice-cream-cones": {"form_matters": false, "_note": "batch 2026-07-24: subcat IS the format (cones) -> form pre-isolated by the split."},
   "tea": {
    "_note": "Phase-1 shelf (2026-07-23); defaults (form_matters=true, trust_clip_form=true) \u2014 forms visually distinct enough for CLIP"
   }

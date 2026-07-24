@@ -1,0 +1,737 @@
+{
+  "Al Barakah Kimia Dates": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Al asal Kimia Soft Premium Gold Dates": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Aladdin Dates Premium Black Kimia Dates": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Apis Classic Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "BDF Kimia Dates (Kharjoora)": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Bolas Seedless Dates": {
+    "type": "dates",
+    "flavour": "seeded",
+    "confidence": "high"
+  },
+  "Chocolate Fudge Protein Laddu by Eat Better Co": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Coffee & Almond Sugar Free Laddu Eat Better Co": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Coffee Almond Sugar-Free Laddu by Eat Better Co": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Date Crown Fard Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Dates Laddu by Sweet Karam Coffee (No Added Sugar)": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Dates Laddu by Sweet Karam Coffee (No Added Sugar) - Pack of 2": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Dates Laddu by Sweet Karam Coffee (No Added Sugar) - Pack of 3": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Del Monte Royal Arabian Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Dry Fruit & Dates Laddu (Assorted) by Eat Better Co": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Fabeato Premium Omani Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmkin Ajwa Dates": {
+    "type": "dates",
+    "flavour": "ajwa",
+    "confidence": "high"
+  },
+  "Farmley Apple Pie Date Bites": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Apple Pie Date Bites (No Added Sugar)": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Apple Pie Date Bites - Pack of 2": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Apple Pie Date Bites - Pack of 3": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Assorted Date Bites": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Assorted Date Bites Gift Pack": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Classic Delight Date Bites Dry Fruit Burfi| No Added Sugar Mithai Box": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Classic Delight Dates Bites - No Added Sugar": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Classic Delight Dates Bites - No Added Sugar - Pack of 2": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Classic Delight Dates Bites - No Added Sugar - Pack of 3": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Coffee Rush Date Bites": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Coffee Rush Date Bites - Pack of 3": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Dark Choco Orange Date Bites Dessert": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Dark Choco Orange Date Bites Dessert (No Added Sugar)": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Dark Choco Orange Date Bites Dessert | No Added Sugar": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Date Bites Dark Choco-Orange": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Date Bites No Added Sugar Dry Fruit Burfi": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Date Powder - Natural Sugar (Karjura Pudi)": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Farmley Fard Omani Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Farmley Kalmi Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "safawi",
+    "confidence": "medium"
+  },
+  "Fruitri Ajwa Dates": {
+    "type": "dates",
+    "flavour": "ajwa",
+    "confidence": "high"
+  },
+  "Fruitri Premium Kalmi Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "safawi",
+    "confidence": "medium"
+  },
+  "Happilo Ajwa Dates": {
+    "type": "dates",
+    "flavour": "ajwa",
+    "confidence": "high"
+  },
+  "Happilo Arabian Dates, Natural Premium Khajur": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo Assorted Date Bites Gift Pack": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo Date Bites": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo Dry Fruit Sweets Bites": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Happilo Golden Royal Zahidi Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo International King Medjoul Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "medjool",
+    "confidence": "high"
+  },
+  "Happilo Kimia Dates": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Happilo Kimia Dates, Natural Premium Khajur": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Happilo Omani Dates, Natural Premium Khajur": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo Pista & Orange Fusion Stuffed Dates": {
+    "type": "dates",
+    "flavour": "stuffed",
+    "confidence": "high"
+  },
+  "Happilo Premium Arabian Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo Premium Cranberry Date Bites": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo Premium Date Bites": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo Premium Fard Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo Premium International Arabian Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo Premium International Omani Dates 250g": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo Premium Omani Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo Premium Original Date Bites": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Happilo Premium Queen Kalmi Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "safawi",
+    "confidence": "medium"
+  },
+  "Happilo Premium Super Soft Kimia Dates  500g": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Happilo Zesty Orange Date Bites": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Hazelnut & Chocolate Sugar-Free Laddu Eat Better Co": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Hazelnut & Chocolate Sugar-Free Laddu by Eat Better Co": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Khari Foods Dates & Nuts Dry Fruit Snack Bar": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Khari Foods Kimia Gold Dates / Khajoor, High Fibre Dry Fruit": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Khari Foods Premium Black Afghan Dates / Khajur": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Khari Foods Premium Royal Dates / Khajur (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Khari Foods Royal Seedless Dates / Deseeded Khajur": {
+    "type": "dates",
+    "flavour": "seeded",
+    "confidence": "high"
+  },
+  "Khetika Premium Fard Dates Khajoor, Khajur Rich in Fibre No Added Sugar": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Kimia Dates Original Black Soft Wet Dates": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Kimia Dates Original Black Wet Dates": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Lion Date Powder": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Lion Dates Nut Bites": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Lion Deseeded Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "seeded",
+    "confidence": "high"
+  },
+  "Lion Desert King Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Lion Desert King Dried Dates (Ona Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Lion Desert Queen Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Lion Diamond Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Lion Dry Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Lion Kimia Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Lion Layina/Arabian Dates - Buy 1 Get 1 Free (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Lion Qyno Dates - Buy 1 Get 1 Free (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Lion Qyno Seeded Dates - Buy 1 Get 1 Free (Kharjura)": {
+    "type": "dates",
+    "flavour": "seeded",
+    "confidence": "high"
+  },
+  "Lion Refill Deseeded Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "seeded",
+    "confidence": "high"
+  },
+  "Lion Sultan Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Livyor Premium Medjoul Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "medjool",
+    "confidence": "high"
+  },
+  "Livyor Premium Saudi Ajwa Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "ajwa",
+    "confidence": "high"
+  },
+  "Markstor Original Kimia Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Mevo Medjool Jumbo Dates (Khajur)": {
+    "type": "dates",
+    "flavour": "medjool",
+    "confidence": "high"
+  },
+  "Mishriq Kimia Gold Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "NOICE Medjool Dates (Extra Big, Extra Juicy Premium Dates)": {
+    "type": "dates",
+    "flavour": "medjool",
+    "confidence": "high"
+  },
+  "Nature's Choice Omani Seedless Dates": {
+    "type": "dates",
+    "flavour": "seeded",
+    "confidence": "medium"
+  },
+  "Nature's Choice Premium Quality Royal Ajwa Dates": {
+    "type": "dates",
+    "flavour": "ajwa",
+    "confidence": "high"
+  },
+  "Nutnberry Medjool Dates (Khajur)": {
+    "type": "dates",
+    "flavour": "medjool",
+    "confidence": "high"
+  },
+  "Nutnberry Safawi Dates": {
+    "type": "dates",
+    "flavour": "safawi",
+    "confidence": "high"
+  },
+  "Nutraj Kimia Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Nutraj Nutty Date Bites": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Nutraj Premium Arabian Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Nutraj Premium Arabian Dates 500g": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Nutty Gritties Kalmi Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "safawi",
+    "confidence": "medium"
+  },
+  "Nutty Gritties Medjool Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "medjool",
+    "confidence": "high"
+  },
+  "Open Secret Arabian Ramzan Seeded Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "seeded",
+    "confidence": "high"
+  },
+  "Open Secret Arabian Ramzan Seeded Dates - Pack of 2 (Kharjura)": {
+    "type": "dates",
+    "flavour": "seeded",
+    "confidence": "high"
+  },
+  "Open Secret Arabian Ramzan Seeded Dates - Pack of 3 (Kharjura)": {
+    "type": "dates",
+    "flavour": "seeded",
+    "confidence": "high"
+  },
+  "Open Secret Unjunked Dates (Khajur) - High Protein, Healthy Snacks": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Orange & Chocolate Laddu by Eat Better Co": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Original Kimia Dates By STC | Black Soft Wet Dates (Khajoorr) | Rich in Fibre | Perfect for Snacking": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Original Kimia Dates By STC | Black Soft Wet Dates (Khajur) | Rich in Fibre | Perfect for Snacking": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Peanut Chocolate No Added Sugar Laddu by Eat Better Co": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Peanut Chocolate Sugar-Free Laddu by Eat Better Co": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Peanut Cranberry Protein Laddu by Eat Better Co": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Popular Fit Eats Kalmi (Safawi) Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "safawi",
+    "confidence": "high"
+  },
+  "Popular Fit Eats Khalas Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Popular Fit Eats Kimia Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "ProV Arabian Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Soully Almond Brew, Date & Nut Bites (No Added Sugar)": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Supreme Harvest Dry Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Tata Sampann Premium Kalmi Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "safawi",
+    "confidence": "medium"
+  },
+  "Tata Sampann Premium Kalmi Dates/Khajoor, Rich In Fibre, Naturally Sweet, Naturally Low-Fat Food": {
+    "type": "dates",
+    "flavour": "safawi",
+    "confidence": "medium"
+  },
+  "Tata Sampann Royal Arabian Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Tauffa Black Pearl Dates (Khajur)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Tauffa Bumaan Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Tauffa Premium Zahidi Dates (Khajur)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Vanilla & Chocolate Laddu by Eat Better Co (No Added Sugar)": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Vanilla Chocolate Sugar-Free Laddu by Eat Better Co": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Whole Farm Premium Dried Dates (Ona Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Wonderland Foods Ajwa Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "ajwa",
+    "confidence": "high"
+  },
+  "Wonderland Foods Arabian Dates": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Wonderland Foods Arabian Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Wonderland Foods Arabian Dates - Pack of 2 (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Wonderland Foods Arabian Dates Khajoor": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Wonderland Foods Date and Dry Fruits Bites Delight": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Wonderland Foods Date and Dry Fruits Bites Delight - Pack of 2": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Wonderland Foods Dates & Dry Fruits Bites": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Wonderland Foods Dates & Dry Fruits Bites - Pack of 2": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Wonderland Foods Dates & Dry Fruits Bites - Pack of 3": {
+    "type": "date_snack",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Wonderland Foods Dry Dates Chuara": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Wonderland Foods Kalmi Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "safawi",
+    "confidence": "medium"
+  },
+  "Wonderland Foods Kimia Dates": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Wonderland Foods Kimia Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Wonderland Foods Kimia Dates - Pack of 2 (Kharjura)": {
+    "type": "dates",
+    "flavour": "kimia",
+    "confidence": "high"
+  },
+  "Wonderland Foods Mazafati Black Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Wonderland Foods Medjool Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "medjool",
+    "confidence": "high"
+  },
+  "Wonderland Foods Medjool Dates Khajoor": {
+    "type": "dates",
+    "flavour": "medjool",
+    "confidence": "high"
+  },
+  "Wonderland Foods Nuts & Seeds Protein Bites": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Wonderland Foods Premium Medjool Dates (Kharjura)": {
+    "type": "dates",
+    "flavour": "medjool",
+    "confidence": "high"
+  },
+  "Wonderland Foods Premium Medjool Dates - Pack of 2 (Kharjura)": {
+    "type": "dates",
+    "flavour": "medjool",
+    "confidence": "high"
+  }
+}

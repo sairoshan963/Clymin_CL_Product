@@ -1,0 +1,547 @@
+{
+  "24 Mantra Organic 7 Grain Atta": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "24 Mantra Organic 7 Grain Organic Atta": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "24 Mantra Organic Premium Whole Wheat Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "24 Mantra Organic Whole Wheat Atta (Organic Hittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Aashirvaad Atta High Protein": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "high"
+  },
+  "Aashirvaad Atta with Millets (Godihittu)": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Aashirvaad Chakki Khapli Wheat Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Aashirvaad High Fibre Atta with Multigrains - 1 kg (Siri Daanya Hittu)": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Aashirvaad High Fibre Atta with Multigrains - 10 kg (Siri Daanya Hittu)": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Aashirvaad High Fibre Atta with Multigrains - 5 kg (Siri Daanya Hittu)": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Aashirvaad High Fibre Atta with Multigrains | 3 Rotis fulfil 35% Daily Fibre": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Aashirvaad High Protein Atta": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "high"
+  },
+  "Aashirvaad Low GI Atta | Sugar Release Control, Diabetic Friendly": {
+    "type": "atta",
+    "flavour": "low_gi",
+    "confidence": "high"
+  },
+  "Aashirvaad Low GI Sugar Release Control Atta (Sugar Release Control Hittu)": {
+    "type": "atta",
+    "flavour": "low_gi",
+    "confidence": "high"
+  },
+  "Aashirvaad Multigrains Atta": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Aashirvaad Organic Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Aashirvaad Organic Whole Wheat Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Aashirvaad Select 100% MP Sharbati Atta (Sharbati Hittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Aashirvaad Select Sharbati Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Aashirvaad Select | Pure MP Sharbati Wheat Atta for Soft Makhmali Rotis": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Aashirvaad Superior MP Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Aashirvaad Superior MP Atta, 100 % Whole Wheat Flour, 0% Maida": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Aashirvaad Superior MP Chakki Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Aashirvaad Superior MP Chakki Atta (100% Atta, 0% Maida) (10 kg) (Godihittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Aashirvaad Superior MP Chakki Atta (100% Atta, 0% Maida) (Godihittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Aashirvaad Superior MP Chakki Atta - l kg (Godihittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Alokam Sattvam Multigrain Atta": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Amul Organic Atta (Whole Wheat)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Annapurna Chakki Whole Wheat Atta | No Maida | 10 Kg ": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Annapurna Chakki Whole Wheat Atta/ Pure Whole Wheat, No Maida": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "BestValue Wheat Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Better Nutrition Wheat Chakki Atta – 2X Nutrition (Godihittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "medium"
+  },
+  "Better Nutrition Wheat Chakki Atta – 2X Nutrition - Pack of 2 (Godihittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "medium"
+  },
+  "DiabeSmart Diabetic Multigrain Atta (Low GI)": {
+    "type": "atta",
+    "flavour": "low_gi",
+    "confidence": "high"
+  },
+  "Diabexy Low GI Atta Sugar Control for Diabetes": {
+    "type": "atta",
+    "flavour": "low_gi",
+    "confidence": "medium"
+  },
+  "Everyday Protein 17gm Protein Atta": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "high"
+  },
+  "Fortune Chakki Fresh Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Fortune Fresh (100% Atta, 0% Maida) Chakki Atta (Godihittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Fortune Fresh Chakki Atta (0% Maida) (Godihittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Fortune Multigrain Atta": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Fortune Premium MP Sharbati Atta (Sharbati Hittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Fortune Premium MP Sharbati Atta | Upto 12 Hours Softness | Slow Chakki Process": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "High Protein Low GI Multigrain Atta | Right Shift": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "medium"
+  },
+  "ITC Right Shift Multigrain+ Atta 1kg | 30% MORE Protein | High Fibre | Soft Rotis": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "medium"
+  },
+  "ITC Right Shift Multigrain+ Atta, 5Kg | 0% Maida| High Protein Flour | High Fibre Atta | Low GI Atta | 30% More Protein | Multigrain Atta | Oats Atta | Chana Atta": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "medium"
+  },
+  "Jus Amazin Gluten Free Atta 1 kg, For Fluffy Chapatis, Lab Certified Gluten Free": {
+    "type": "other_flour",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Lo Foods Gluten Free Millet Atta (Bajra, Jowar, Ragi Flour) (Godihittu)": {
+    "type": "millet_flour",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Lo Foods Ultra Lo Carb Keto Atta (High Fibre)": {
+    "type": "other_flour",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Maagaani Khapli Multi Millet Multigrain Atta": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "medium"
+  },
+  "Manna Low GI Atta": {
+    "type": "atta",
+    "flavour": "low_gi",
+    "confidence": "high"
+  },
+  "Manna Multi Millet Atta": {
+    "type": "millet_flour",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Manna Multi Millet Atta (Godhi Hittu)": {
+    "type": "millet_flour",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Mill'D High Protein Atta": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "high"
+  },
+  "MillD High Protein Atta": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "high"
+  },
+  "NOICE Freshly Ground Sharbati Atta (Whole Wheat Flour)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Naga Whole Wheat Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Native Again Heritage Khapli Wheat Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Natureland Organics Fresh Chakki Organic Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Natureland Organics Whole Wheat Flour": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Natureland Organics Whole Wheat Organic Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Nutroactive Keto Low Carb Atta": {
+    "type": "other_flour",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Nutroactive Keto Ultra Low Carb Atta / Flour": {
+    "type": "other_flour",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Organic Tattva Multigrain Flour | 25% Multigrain, 75% Whole Wheat": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Organic Tattva Multigrain Organic Atta": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Organic Tattva Organic Multigrain Flour": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Organic Tattva Wheat Organic Atta - 1 kg": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Organic Tattva Wheat Organic Atta - 5 kg": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Organic Tattva Whole Wheat Flour (Chakki Atta)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Patanjali Traditional Whole Wheat Chakki Atta (with Bran) (Godihittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Patanjali Wheat Flour Atta With Bran Traditional Chakki Gehu Atta For Soft and Fluffy Roti": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Patanjali Wheat Flour Atta With Bran | Traditional Chakki Gehu Atta | For Soft and Fluffy Roti": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Patanjali Whole Wheat Chakki Atta (with Bran) (Godihittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Pillsbury Atta With Multigrains": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Pillsbury Atta/Godihittu - Chakki Fresh": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Pillsbury Chakki Fresh Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Pillsbury Fresh Chakki Atta (100% atta, 0% Maida)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Pillsbury Fresh Chakki Atta (100% atta, 0% Maida) (Godihittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Pillsbury Fresh Superior-Quality Chakki Atta (100% atta, 0% Maida) (Godihittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Pillsbury Gold Sharbati Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Pillsbury Gold Sharbati Atta (Sharbati Hittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Pillsbury High Fibre Multigrain Atta (1 kg) (Siri Daanya Hittu)": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Pillsbury High Fibre Multigrain Atta (Siri Daanya Hittu)": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Pillsbury Multigrain Atta - 7 Grain Blend, High Fibre, 6 Hour Softness, High Protein Aata": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Praakritik Natural Organic Khapli Wheat Atta - 1 Kg": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Praakritik Organic Khapli Wheat Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Prakruti Gold No Wheat Multigrain Atta": {
+    "type": "other_flour",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Pro Nature Whole Wheat Organic Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Protein Chef 50% More Protein Sharbati Atta (Premium Flour)": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "high"
+  },
+  "Protein Chef Sharbati Atta (50% More-Protein, No Maida MP Grain)": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "high"
+  },
+  "Right Shift Multigrain Atta (High Protein, Low GI)": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "medium"
+  },
+  "Right Shift Multigrain Atta (High Protein, Low GI) (Siri Daanya Hittu)": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "medium"
+  },
+  "Sugar Watchers 7-Grain Low GI Atta (Godihittu)": {
+    "type": "atta",
+    "flavour": "low_gi",
+    "confidence": "high"
+  },
+  "Sunpure Swaad Chakki Atta | Truly Premium Wheat Flour": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Superior MP Wheat Atta, 0% Maida | Aashirvaad": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Supreme Harvest Wheat Flour (Atta)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Swabhoj 7 Grain Multigrain Atta Stone-Ground & High Fibre": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "The Very Grain Sugar Control Multigrain Atta": {
+    "type": "atta",
+    "flavour": "low_gi",
+    "confidence": "high"
+  },
+  "True Story Organic Khapli Wheat Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "True Story Whole Wheat Organic Atta (Godhi Hittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Two Brothers High Protein Khapli Wheat Atta": {
+    "type": "atta",
+    "flavour": "high_protein",
+    "confidence": "high"
+  },
+  "Two Brothers Jaggery Powder Sugarcane Crushed Granular (Bella Pudi)": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Two Brothers Khapli Multigrain Atta": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Two Brothers Khapli Multigrain Atta (8 grains)": {
+    "type": "atta",
+    "flavour": "multigrain",
+    "confidence": "high"
+  },
+  "Two Brothers Khapli Wheat Atta, Stoneground": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Two Brothers Khapli Wheat Atta, Stoneground (Organic Khapli Godhi Hittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Udhaiyam Whole Weat Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Whole Farm Chakki Atta (100% Atta, 0% Maida)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Whole Farm Chakki Atta (100% Atta, 0% Maida) (Godihittu)": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  },
+  "Whole Wheat Chakki Atta": {
+    "type": "atta",
+    "flavour": "whole_wheat",
+    "confidence": "high"
+  }
+}

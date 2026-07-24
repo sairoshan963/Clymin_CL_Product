@@ -1,0 +1,39 @@
+{
+ "subcategory": "rice",
+ "size_delta": 0.2,
+ "price_ratio": 2.633,
+ "band_source": "formula",
+ "agent_reasoning": "",
+ "_derivation": {
+  "size_rungs": [
+   200,
+   334,
+   400,
+   500,
+   1000,
+   2000,
+   5000,
+   10000,
+   26000,
+   30000
+  ],
+  "size_gaps_pct": [
+   15,
+   20,
+   25,
+   67,
+   100,
+   100,
+   100,
+   150,
+   160
+  ],
+  "n_candidate_pairs": 539,
+  "price_ratio_p50": 1.224,
+  "price_ratio_p95": 2.183,
+  "price_ratio_p98": 2.633,
+  "price_ratio_max": 2.985,
+  "price_border_drops": 11
+ },
+ "_note": "DATA-DERIVED per shelf by stage3_5_bandsetter. size_delta = natural break in the size ladder; price_ratio = conservative TIER cutoff (rivals must have max/min price <= this, floored at 2x so moderate gaps stay). Deterministic \u2014 Yash sanity-checks these values."
+}

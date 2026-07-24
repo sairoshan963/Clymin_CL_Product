@@ -8,20 +8,21 @@ fill in the shelf path + any edge case. This file is committed after each subcat
 different account always sees the true state. A switch MID-subcat costs at most **re-doing that ONE subcat** —
 completed shelves are never lost.
 
-**STATUS:** 🔄 RUNNING — 2/10 done (tomato-ketchup, jam-spreads). Recipe proven + corrected (3 gaps fixed:
-pack_resolver step, its ORDER after stage3_group, and the matched>0 guard). Resume from row 3 (dates).
+**STATUS:** ✅ COMPLETE — 10/10 done, all GREEN, all matched>0, all published to INDEX.html (hub now 19 shelves:
+9 Phase-1 + 10 new). Matches spot-checked same-type+same-flavour. Recipe proven + corrected (3 gaps fixed).
+Remaining decisions for Yash: form_matters on these shelves (C6), price-tier width (C7), platform over-scope (D5).
 
 | # | subcat | raw category | status | shelf | notes |
 |---|--------|--------------|--------|-------|-------|
 | 1 | tomato-ketchup | sauces-spreads | ✅ done | sauces-spreads/tomato-ketchup | 77 prod · 53 matched · 21 only-you · GREEN. Found 2 recipe gaps (below). form_matters=false (provisional). Zepto/Blinkit over-scope → 46 ketchup + 31 other sauces (type-gate separates). |
 | 2 | jam-spreads | sauces-spreads | ✅ done | sauces-spreads/jam-spreads | 169 prod · 71 matched · 92 only-you · GREEN. HEAVY over-scope (only 52/171 jam; 45 mayo, +choc/nut/PB/honey) — type-gate separates. form_matters=false. Hit the pack_resolver ORDER bug (fixed). |
-| 3 | dates | dry-fruits-cereals | ⬜ pending | — | |
-| 4 | atta | atta-rice-dal | ⬜ pending | — | |
-| 5 | peanut-butter | sauces-spreads | ⬜ pending | — | protein% name-facet |
-| 6 | corn-flakes | dry-fruits-cereals | ⬜ pending | — | |
-| 7 | rice | atta-rice-dal | ⬜ pending | — | basmati grade |
-| 8 | muesli-granola | dry-fruits-cereals | ⬜ pending | — | |
-| 9 | ice-cream tubs | ice-creams-more | ⬜ pending | — | ml/L + flavour |
-| 10 | ice-cream cones | ice-creams-more | ⬜ pending | — | count-based multipacks |
+| 3 | dates | dry-fruits-cereals | ✅ done | dry-fruits-cereals/dates | 123 prod · 94 matched · GREEN. Zepto lumps dates+seeds → 48 date_snack, type-gate separates. |
+| 4 | atta | atta-rice-dal | ✅ done | atta-rice-dal/atta | 97 prod · 83 matched · GREEN. whole-wheat/multigrain/high-protein/low-gi flavours. |
+| 5 | peanut-butter | sauces-spreads | ✅ done | sauces-spreads/peanut-butter | 86 prod · 61 matched · GREEN. creamy/crunchy/chocolate/unsweetened; 4 PB-powder as own type. |
+| 6 | corn-flakes | dry-fruits-cereals | ✅ done | dry-fruits-cereals/corn-flakes | 87 prod · 51 matched · GREEN. corn_flakes vs flakes_other. |
+| 7 | rice | atta-rice-dal | ✅ done | atta-rice-dal/rice | 198 prod · 165 matched · GREEN. basmati vs non-basmati vs brown; variety flavours. |
+| 8 | muesli-granola | dry-fruits-cereals | ✅ done | dry-fruits-cereals/muesli-granola | 125 prod · 79 matched · GREEN. muesli/granola/oats; fruit_nut/chocolate. |
+| 9 | ice-cream tubs | ice-creams | ✅ done | ice-creams/ice-cream-tubs | 102 prod · 72 matched · GREEN. form pre-isolated by tubs split; ice_cream vs frozen_dessert. |
+| 10 | ice-cream cones | ice-creams | ✅ done | ice-creams/ice-cream-cones | 166 prod · 132 matched · GREEN. form=cone constant; flavour-driven. |
 
 Legend: `⬜ pending` · `🔄 in-progress` · `✅ done` · `⚠ needs-setup` · `🔎 edge-case-surfaced`

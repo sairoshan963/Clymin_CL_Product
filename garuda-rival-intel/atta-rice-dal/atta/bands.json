@@ -1,0 +1,27 @@
+{
+ "subcategory": "atta",
+ "size_delta": 0.15,
+ "price_ratio": 3.5,
+ "band_source": "formula",
+ "agent_reasoning": "",
+ "_derivation": {
+  "size_rungs": [
+   1000,
+   2000,
+   5000,
+   10000
+  ],
+  "size_gaps_pct": [
+   100,
+   100,
+   150
+  ],
+  "n_candidate_pairs": 363,
+  "price_ratio_p50": 1.286,
+  "price_ratio_p95": 3.821,
+  "price_ratio_p98": 4.527,
+  "price_ratio_max": 5.459,
+  "price_border_drops": 21
+ },
+ "_note": "DATA-DERIVED per shelf by stage3_5_bandsetter. size_delta = natural break in the size ladder; price_ratio = conservative TIER cutoff (rivals must have max/min price <= this, floored at 2x so moderate gaps stay). Deterministic \u2014 Yash sanity-checks these values."
+}

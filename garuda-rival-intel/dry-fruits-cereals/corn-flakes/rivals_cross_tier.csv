@@ -1,0 +1,5 @@
+cly_riv_id,product_name,norm_brand,form,qty_ml_or_g,pack_count,price_by_app,rival_id,rival_name,rival_brand,rival_form,rival_size_ml_g,rival_pack_count,rival_price_by_app,price_ratio,tier,pincode,city,snapshot_date
+CLY-RIV-003520,Little Joys Millet Chocos Crunch | No Maida,little joys,,250,1,blinkit:299|zepto:299,CLY-RIV-003530,Sundrop Choco Fills Multigrain Kids Cereal,sundrop,,300,1,blinkit:99,3.02,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-003507,Slurrp Farm Choco Crunch Breakfast Cereal for Kids,slurrp farm,,300,1,blinkit:299|zepto:299,CLY-RIV-003530,Sundrop Choco Fills Multigrain Kids Cereal,sundrop,,300,1,blinkit:99,3.02,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-003530,Sundrop Choco Fills Multigrain Kids Cereal,sundrop,,300,1,blinkit:99,CLY-RIV-003520,Little Joys Millet Chocos Crunch | No Maida,little joys,,250,1,blinkit:299|zepto:299,3.02,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-003530,Sundrop Choco Fills Multigrain Kids Cereal,sundrop,,300,1,blinkit:99,CLY-RIV-003507,Slurrp Farm Choco Crunch Breakfast Cereal for Kids,slurrp farm,,300,1,blinkit:299|zepto:299,3.02,pricier,560001,Bangalore,2026-06-29

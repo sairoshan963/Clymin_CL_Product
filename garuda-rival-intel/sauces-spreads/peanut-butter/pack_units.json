@@ -1,0 +1,690 @@
+{
+ "CLY-RIV-003347": {
+  "unit_size": 1000.0,
+  "unit_count": 1,
+  "unit_price": 432.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003374": {
+  "unit_size": 400.0,
+  "unit_count": 1,
+  "unit_price": 188.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003337": {
+  "unit_size": 400.0,
+  "unit_count": 1,
+  "unit_price": 174.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003296": {
+  "unit_size": 1000.0,
+  "unit_count": 1,
+  "unit_price": 377.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003329": {
+  "unit_size": 300.0,
+  "unit_count": 1,
+  "unit_price": 110.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003333": {
+  "unit_size": 300.0,
+  "unit_count": 1,
+  "unit_price": 110.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003311": {
+  "unit_size": 350.0,
+  "unit_count": 1,
+  "unit_price": 218.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003312": {
+  "unit_size": 800.0,
+  "unit_count": 1,
+  "unit_price": 449.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003309": {
+  "unit_size": 350.0,
+  "unit_count": 1,
+  "unit_price": 210.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003310": {
+  "unit_size": 800.0,
+  "unit_count": 1,
+  "unit_price": 398.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003318": {
+  "unit_size": 400.0,
+  "unit_count": 1,
+  "unit_price": 199.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003339": {
+  "unit_size": 400.0,
+  "unit_count": 1,
+  "unit_price": 339.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003353": {
+  "unit_size": 350.0,
+  "unit_count": 1,
+  "unit_price": 125.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003369": {
+  "unit_size": 924.0,
+  "unit_count": 1,
+  "unit_price": 275.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003372": {
+  "unit_size": 350.0,
+  "unit_count": 1,
+  "unit_price": 99.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003363": {
+  "unit_size": 924.0,
+  "unit_count": 1,
+  "unit_price": 225.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003371": {
+  "unit_size": 1000.0,
+  "unit_count": 1,
+  "unit_price": 249.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003321": {
+  "unit_size": 375.0,
+  "unit_count": 1,
+  "unit_price": 887.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003345": {
+  "unit_size": 750.0,
+  "unit_count": 1,
+  "unit_price": 884.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003317": {
+  "unit_size": 350.0,
+  "unit_count": 1,
+  "unit_price": 349.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003316": {
+  "unit_size": 750.0,
+  "unit_count": 1,
+  "unit_price": 599.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003314": {
+  "unit_size": 350.0,
+  "unit_count": 1,
+  "unit_price": 349.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003315": {
+  "unit_size": 750.0,
+  "unit_count": 1,
+  "unit_price": 599.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003343": {
+  "unit_size": 750.0,
+  "unit_count": 1,
+  "unit_price": 177.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003302": {
+  "unit_size": 375.0,
+  "unit_count": 1,
+  "unit_price": 139.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003301": {
+  "unit_size": 750.0,
+  "unit_count": 1,
+  "unit_price": 177.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003332": {
+  "unit_size": 1000.0,
+  "unit_count": 1,
+  "unit_price": 209.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003320": {
+  "unit_size": 1000.0,
+  "unit_count": 1,
+  "unit_price": 349.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003355": {
+  "unit_size": 200.0,
+  "unit_count": 1,
+  "unit_price": 420.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003295": {
+  "unit_size": 200.0,
+  "unit_count": 1,
+  "unit_price": 399.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003344": {
+  "unit_size": 350.0,
+  "unit_count": 1,
+  "unit_price": 215.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003364": {
+  "unit_size": 350.0,
+  "unit_count": 1,
+  "unit_price": 112.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003303": {
+  "unit_size": 350.0,
+  "unit_count": 1,
+  "unit_price": 150.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003365": {
+  "unit_size": 1250.0,
+  "unit_count": 1,
+  "unit_price": 502.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003243": {
+  "unit_size": 227.0,
+  "unit_count": 1,
+  "unit_price": 130.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003352": {
+  "unit_size": 227.0,
+  "unit_count": 2,
+  "unit_price": 130.0,
+  "is_multi": true,
+  "source": "reconcile",
+  "resolved": true
+ },
+ "CLY-RIV-003307": {
+  "unit_size": 510.0,
+  "unit_count": 1,
+  "unit_price": 245.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003334": {
+  "unit_size": 900.0,
+  "unit_count": 1,
+  "unit_price": 425.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003304": {
+  "unit_size": 510.0,
+  "unit_count": 1,
+  "unit_price": 281.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003366": {
+  "unit_size": 510.0,
+  "unit_count": 1,
+  "unit_price": 262.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003335": {
+  "unit_size": 510.0,
+  "unit_count": 1,
+  "unit_price": 239.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003338": {
+  "unit_size": 510.0,
+  "unit_count": 1,
+  "unit_price": 281.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003346": {
+  "unit_size": 230.0,
+  "unit_count": 1,
+  "unit_price": 224.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003319": {
+  "unit_size": 400.0,
+  "unit_count": 1,
+  "unit_price": 349.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003305": {
+  "unit_size": 230.0,
+  "unit_count": 1,
+  "unit_price": 224.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003306": {
+  "unit_size": 400.0,
+  "unit_count": 1,
+  "unit_price": 349.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003350": {
+  "unit_size": 250.0,
+  "unit_count": 1,
+  "unit_price": 149.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003362": {
+  "unit_size": 250.0,
+  "unit_count": 1,
+  "unit_price": 99.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003359": {
+  "unit_size": 250.0,
+  "unit_count": 1,
+  "unit_price": 119.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003326": {
+  "unit_size": 200.0,
+  "unit_count": 1,
+  "unit_price": 369.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003327": {
+  "unit_size": 200.0,
+  "unit_count": 2,
+  "unit_price": 360.5,
+  "is_multi": true,
+  "source": "packtext-NxM",
+  "resolved": true
+ },
+ "CLY-RIV-003211": {
+  "unit_size": 1000.0,
+  "unit_count": 1,
+  "unit_price": 417.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003143": {
+  "unit_size": 350.0,
+  "unit_count": 1,
+  "unit_price": 164.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003212": {
+  "unit_size": 350.0,
+  "unit_count": 2,
+  "unit_price": 161.0,
+  "is_multi": true,
+  "source": "packtext-NxM",
+  "resolved": true
+ },
+ "CLY-RIV-003219": {
+  "unit_size": 510.0,
+  "unit_count": 1,
+  "unit_price": 312.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003308": {
+  "unit_size": 500.0,
+  "unit_count": 1,
+  "unit_price": 200.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003330": {
+  "unit_size": 500.0,
+  "unit_count": 1,
+  "unit_price": 200.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003340": {
+  "unit_size": 510.0,
+  "unit_count": 1,
+  "unit_price": 305.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003341": {
+  "unit_size": 510.0,
+  "unit_count": 2,
+  "unit_price": 297.5,
+  "is_multi": true,
+  "source": "packtext-NxM",
+  "resolved": true
+ },
+ "CLY-RIV-003298": {
+  "unit_size": 1000.0,
+  "unit_count": 1,
+  "unit_price": 383.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003297": {
+  "unit_size": 350.0,
+  "unit_count": 1,
+  "unit_price": 153.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003351": {
+  "unit_size": 350.0,
+  "unit_count": 2,
+  "unit_price": 151.5,
+  "is_multi": true,
+  "source": "reconcile",
+  "resolved": true
+ },
+ "CLY-RIV-003322": {
+  "unit_size": 925.0,
+  "unit_count": 1,
+  "unit_price": 569.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003370": {
+  "unit_size": 350.0,
+  "unit_count": 1,
+  "unit_price": 119.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003313": {
+  "unit_size": 500.0,
+  "unit_count": 1,
+  "unit_price": 149.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003356": {
+  "unit_size": 300.0,
+  "unit_count": 1,
+  "unit_price": 94.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003299": {
+  "unit_size": 462.0,
+  "unit_count": 1,
+  "unit_price": 135.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003300": {
+  "unit_size": 924.0,
+  "unit_count": 1,
+  "unit_price": 265.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003323": {
+  "unit_size": 462.0,
+  "unit_count": 1,
+  "unit_price": 115.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003324": {
+  "unit_size": 924.0,
+  "unit_count": 1,
+  "unit_price": 265.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003368": {
+  "unit_size": 300.0,
+  "unit_count": 1,
+  "unit_price": 87.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003331": {
+  "unit_size": 340.0,
+  "unit_count": 1,
+  "unit_price": 99.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003325": {
+  "unit_size": 924.0,
+  "unit_count": 1,
+  "unit_price": 249.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003373": {
+  "unit_size": 924.0,
+  "unit_count": 1,
+  "unit_price": 249.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003348": {
+  "unit_size": null,
+  "unit_count": 2,
+  "unit_price": null,
+  "is_multi": false,
+  "source": "unresolved",
+  "resolved": false
+ },
+ "CLY-RIV-003349": {
+  "unit_size": 75.0,
+  "unit_count": 1,
+  "unit_price": 105.0,
+  "is_multi": false,
+  "source": "single",
+  "resolved": true
+ },
+ "CLY-RIV-003342": {
+  "unit_size": 454.0,
+  "unit_count": 1,
+  "unit_price": 399.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003336": {
+  "unit_size": 325.0,
+  "unit_count": 1,
+  "unit_price": 295.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003357": {
+  "unit_size": 325.0,
+  "unit_count": 3,
+  "unit_price": 279.33,
+  "is_multi": true,
+  "source": "reconcile",
+  "resolved": true
+ },
+ "CLY-RIV-003358": {
+  "unit_size": 325.0,
+  "unit_count": 2,
+  "unit_price": 289.0,
+  "is_multi": true,
+  "source": "reconcile",
+  "resolved": true
+ },
+ "CLY-RIV-003294": {
+  "unit_size": 325.0,
+  "unit_count": 1,
+  "unit_price": 221.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003360": {
+  "unit_size": 325.0,
+  "unit_count": 3,
+  "unit_price": 209.33,
+  "is_multi": true,
+  "source": "reconcile",
+  "resolved": true
+ },
+ "CLY-RIV-003361": {
+  "unit_size": 325.0,
+  "unit_count": 2,
+  "unit_price": 216.5,
+  "is_multi": true,
+  "source": "reconcile",
+  "resolved": true
+ },
+ "CLY-RIV-003328": {
+  "unit_size": 325.0,
+  "unit_count": 1,
+  "unit_price": 197.0,
+  "is_multi": false,
+  "source": "packtext-single",
+  "resolved": true
+ },
+ "CLY-RIV-003354": {
+  "unit_size": 325.0,
+  "unit_count": 2,
+  "unit_price": 193.0,
+  "is_multi": true,
+  "source": "reconcile",
+  "resolved": true
+ },
+ "CLY-RIV-003367": {
+  "unit_size": 325.0,
+  "unit_count": 3,
+  "unit_price": 186.33,
+  "is_multi": true,
+  "source": "reconcile",
+  "resolved": true
+ }
+}

@@ -1,0 +1,31 @@
+cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,pincode,city,snapshot_date
+CLY-RIV-004091,Amul Gold Cookies & Cream Ice Cream Tub | Smooth & Indulgent,amul,GCMMF,ice_cream,cookies_cream,,regular,1000,1,zepto,zepto:259,560001,Bangalore,2026-06-29
+CLY-RIV-004072,Amul Cheese & Cherry Sundae Ice Cream Tub,amul,GCMMF,ice_cream,fruit,,regular,1000,1,blinkit,blinkit:300,560001,Bangalore,2026-06-29
+CLY-RIV-004059,Amul Rajbhog Ice Cream Tub,amul,GCMMF,ice_cream,kesar_pista,,regular,1000,1,blinkit,blinkit:300,560001,Bangalore,2026-06-29
+CLY-RIV-004092,Amul Gold King Alphonso Ice Cream Tub | Rich & Creamy,amul,GCMMF,ice_cream,mango,,regular,1000,1,zepto,zepto:260,560001,Bangalore,2026-06-29
+CLY-RIV-004011,Amul Fruit N Nut Fantasy Ice Cream Tub,amul,GCMMF,ice_cream,nuts,,regular,1000,1,blinkit|zepto,blinkit:230|zepto:230,560001,Bangalore,2026-06-29
+CLY-RIV-004029,Amul Strawberry Magic Sundae Ice Cream Tub,amul,GCMMF,ice_cream,strawberry,,regular,1000,1,blinkit,blinkit:215,560001,Bangalore,2026-06-29
+CLY-RIV-004061,Amul Gold Tiramisu Ice Cream Tub,amul gold,,ice_cream,coffee,,regular,1000,1,blinkit,blinkit:350,560001,Bangalore,2026-06-29
+CLY-RIV-004027,Amul Gold Cookies n Cream Ice Cream Tub,amul gold,,ice_cream,cookies_cream,,regular,1000,1,blinkit,blinkit:260,560001,Bangalore,2026-06-29
+CLY-RIV-004088,Amul Gold Kaju Draksh Ice Cream Tub,amul gold,,ice_cream,nuts,,regular,1000,1,blinkit,blinkit:300,560001,Bangalore,2026-06-29
+CLY-RIV-004025,Amul Tru Lovely Litchi Ice Cream Tub,amul tru,,ice_cream,fruit,,regular,1000,1,blinkit,blinkit:270,560001,Bangalore,2026-06-29
+CLY-RIV-004039,Amul Tru Strawberry Crush Ice Cream Tub,amul tru,,ice_cream,strawberry,,regular,1000,1,blinkit,blinkit:270,560001,Bangalore,2026-06-29
+CLY-RIV-004019,Baskin Robbins Mississippi Mud Ice Cream Tub,baskin robbins,,ice_cream,chocolate,,regular,450,1,blinkit|zepto,blinkit:390|zepto:370,560001,Bangalore,2026-06-29
+CLY-RIV-004099,Baskin Robbins Cotton Candy Ice Cream Tub,baskin robbins,,ice_cream,other,can,regular,450,1,zepto,zepto:370,560001,Bangalore,2026-06-29
+CLY-RIV-004030,Baskin Robbins Vanilla Ice Cream Tub,baskin robbins,,ice_cream,vanilla,,regular,450,1,blinkit,blinkit:295,560001,Bangalore,2026-06-29
+CLY-RIV-004097,Cream Pot Chocolate Tub | Frozen Dessert Tub,cream pot,,frozen_dessert,chocolate,,regular,1000,1,zepto,zepto:189,560001,Bangalore,2026-06-29
+CLY-RIV-004098,Cream Pot Black Current Tub | Frozen Dessert Tub,cream pot,,frozen_dessert,fruit,,regular,1000,1,zepto,zepto:224,560001,Bangalore,2026-06-29
+CLY-RIV-004095,Cream Pot Rajbhog Tub | Frozen Dessert Tub,cream pot,,frozen_dessert,kesar_pista,,regular,1000,1,zepto,zepto:222,560001,Bangalore,2026-06-29
+CLY-RIV-004074,Cream Pot Mango Bliss Frozen Dessert Tub,cream pot,,frozen_dessert,mango,,regular,1000,1,blinkit|zepto,blinkit:172|zepto:172,560001,Bangalore,2026-06-29
+CLY-RIV-004103,Cream Pot American Nuts Tub | Frozen Dessert Tub,cream pot,,frozen_dessert,nuts,can,regular,1000,1,zepto,zepto:224,560001,Bangalore,2026-06-29
+CLY-RIV-004100,Cream Pot Strawberry Tub | Frozen Dessert Tub,cream pot,,frozen_dessert,strawberry,,regular,1000,1,zepto,zepto:189,560001,Bangalore,2026-06-29
+CLY-RIV-004087,Go Zero Belgian Dark Chocolate Guilt Free Ice Cream Tub,go zero,,ice_cream,chocolate,,zero,500,1,blinkit,blinkit:342,560001,Bangalore,2026-06-29
+CLY-RIV-004075,Go Zero Mad Over Mango Guilt Free Ice Cream Tub,go zero,,ice_cream,mango,,zero,500,1,blinkit,blinkit:342,560001,Bangalore,2026-06-29
+CLY-RIV-004062,Go Zero French Vanilla Guilt Free Ice Cream Tub,go zero,,ice_cream,vanilla,,zero,500,1,blinkit,blinkit:342,560001,Bangalore,2026-06-29
+CLY-RIV-004044,Hocco Blueberry Cheesecake Ice Cream Tub,hocco,,ice_cream,fruit,,regular,750,1,blinkit,blinkit:288,560001,Bangalore,2026-06-29
+CLY-RIV-004080,Kwality Wall's Cadbury Crackle Frozen Dessert Tub,kwality wall's,,frozen_dessert,chocolate,,regular,700,1,blinkit,blinkit:379,560001,Bangalore,2026-06-29
+CLY-RIV-004018,Kwality Wall's Oreo & Cream Frozen Dessert Tub,kwality wall's,,frozen_dessert,cookies_cream,,regular,700,1,blinkit,blinkit:290,560001,Bangalore,2026-06-29
+CLY-RIV-004054,Mimo Strawberry Rush Ice Cream Tub,mimo,,ice_cream,strawberry,,regular,750,1,blinkit,blinkit:192,560001,Bangalore,2026-06-29
+CLY-RIV-004064,Mother Dairy Coffee Walnut Ice Cream Tub,mother dairy,Mother Dairy,ice_cream,coffee,,regular,500,1,blinkit,blinkit:128,560001,Bangalore,2026-06-29
+CLY-RIV-004057,Mother Dairy Dietz No Added Sugar Vanilla Ice Cream Tub,mother dairy,Mother Dairy,ice_cream,vanilla,,regular,500,1,blinkit,blinkit:128,560001,Bangalore,2026-06-29
+CLY-RIV-004094,"NOTO Vanilla Sugar Free, Guilt Free Tub",noto,,ice_cream,vanilla,,zero,1000,1,zepto,zepto:250,560001,Bangalore,2026-06-29

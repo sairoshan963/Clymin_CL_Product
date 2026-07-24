@@ -1,0 +1,702 @@
+{
+  "Alpino 25g High Protein Super Oats Chocolate with Almonds & Raisins | No Added Sugar & Salt": {
+    "type": "oats",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Alpino 27g High Protein Oats Dark Chocolate with Dry Fruit Nut & Seed Mix | No Refined Sugar & Salt": {
+    "type": "oats",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Alpino Strawberry & Nuts Super Muesli": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Bagrry'S Granola with Belgian Dark Chocolate & Almonds (100% Natural cocoa)": {
+    "type": "granola",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Bagrry's Belgian Dark Chocolate & Almonds Granola": {
+    "type": "granola",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Bagrry's Chocolate Muesli With Whey Protein, Almonds & Oats": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Bagrry's Chocolate Whey Protein With Almond Muesli": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Bagrry's Crunchy Muesli 30% Fruit & Nut with Cranberries": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Bagrry's Exotic Fruits with Cranberries & Almonds Granola": {
+    "type": "granola",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Bagrry's Healthy Crunch Nutty Fruity Muesli": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Bagrry's Healthy Crunch Nutty Fruity Muesli With Seeds, Nuts & Berries Pouch": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Bagrry's No Added Sugar Muesli (Fruits, Nuts & Seeds)": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Bagrry's No Added Sugar Muesli Fruits, Nuts and Seeds | Whole Grain Breakfast Cereal": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Bagrry's White Oats (Made From Pure Whole Grain)": {
+    "type": "oats",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Doctor's Choice Chocolate Fudge Muesli": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Elevate Cocoa & Almond High protein Granola": {
+    "type": "granola",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Fitness Friends High Protein Fruit & Nut Muesli": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Kellogg's 0% Added Sugar Muesli": {
+    "type": "muesli",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Kellogg's 0% Added Sugar Muesli - Pack of 2": {
+    "type": "muesli",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Kellogg's Choco Millet Muesli": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kellogg's Choco Millet Muesli 78% Fruit, Seeds & Multigrain|Power Breakfast|No Palm Oil": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kellogg's Chocolate Muesli": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kellogg's Chocolate Muesli|12 In 1 Power Breakfast |No Maida No Palm Oil": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kellogg's Crunchy Almond Berry Crumble Granola": {
+    "type": "granola",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Kellogg's Crunchy Almond Berry Crumble Granola - Pack of 2": {
+    "type": "granola",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Kellogg's Crunchy Chocolate Cookie Crumble Granola": {
+    "type": "granola",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kellogg's Crunchy Muesli Granola Cereal (Almonds, Strawberries & Pumpkin Seeds)": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Kellogg's Crunchy Muesli Granola Cereal (Almonds, Strawberries & Pumpkin Seeds) - Pack of 2": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Kellogg's Fruit, Nut & Seeds Muesli": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Kellogg's Fruit, Nut & Seeds Muesli - Pack of 2": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Kellogg's Millet Breakfast Cereal Muesli": {
+    "type": "muesli",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Kellogg's Millet Muesli  with 84% Fruit, Seed and Multigrain|Power Breakfast|No Maida No Palm Oil": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Kellogg's Millet Muesli with 84% Fruit, Seed & Multigrain | High in Fibre": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Kellogg's Millet Muesli with 84% Fruit, Seed & Multigrain|Power Breakfast|No Palm Oil": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Kellogg's Millet Muesli with 84% Fruit, Seeds & Multigrain": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Kellogg's Muesli 0% Added Sugar | High Protein | 12 in 1 Power Breakfast": {
+    "type": "muesli",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Kellogg's Muesli Fruit Magic": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Kellogg's Muesli Fruit Magic - Pack of 2": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Kellogg's Muesli Fruit Nut & Seeds|12 In 1 Power Breakfast | No Maida No Palm Oil": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Kellogg's Muesli Fruit Nut and Seeds | 12 In 1 Power Breakfast | No Maida No Palm Oil": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Kellogg's Muesli Fruit, Nut & Seeds": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Kellogg's Muesli Fruit, Nut & Seeds - Pack of 2": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Kellogg's Muesli Nuts & Seeds Crunch Muesli": {
+    "type": "muesli",
+    "flavour": "nutty",
+    "confidence": "high"
+  },
+  "Kellogg's Muesli Nuts and Seeds Crunch | 12-in-1 Power Breakfast": {
+    "type": "muesli",
+    "flavour": "nutty",
+    "confidence": "high"
+  },
+  "Kellogg’s Crunchy Almond Berry Crumble Granola|12-In-1 Power Breakfast | No Maida No Palm Oil": {
+    "type": "granola",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Kellogg’s Muesli Nuts & Seeds Crunch | 12-in-1 Power Breakfast": {
+    "type": "muesli",
+    "flavour": "nutty",
+    "confidence": "high"
+  },
+  "Kibi Kibi Banana Cinnamon Super Granola": {
+    "type": "granola",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Kibi Kibi Chunky Chocolate Granola": {
+    "type": "granola",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kibi Kibi Classic Fruit & Nut Granola": {
+    "type": "granola",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Kilobeaters Apple Cinnamon Granola Muesli (High Protein)": {
+    "type": "granola",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Kilobeaters Clusters Berry Muesli": {
+    "type": "muesli",
+    "flavour": "berries",
+    "confidence": "high"
+  },
+  "Kilobeaters Clusters Raw Cacao Muesli": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Kwality 25g High Protein Muesli": {
+    "type": "muesli",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Kwality Crunchy Muesli Almond, Raisins & Honey": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Kwality Crunchy Muesli Fruit, Nut & Seeds": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Kwality Muesli Fruit N Nut Multigrain": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Kwality Muesli with Fruit, Nut & Seeds": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "MuscleBlaze Fit High Protein Muesli (Dark Chocolate & Cranberry)": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "MuscleBlaze Fit High Protein Oats (Dark Chocolate, 1kg) | 22g Protein": {
+    "type": "oats",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "MuscleBlaze High Protein Muesli (Dark Chocolate & Cranberry)": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Parle ASAP Badamilk Muesli": {
+    "type": "muesli",
+    "flavour": "nutty",
+    "confidence": "medium"
+  },
+  "Parle ASAP Muesli Fruitz": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Pintola High Protein Fruit & Nut Muesli 25 g Protein": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Pintola High Protein Muesli Dark Chocolate & Cranberry Protein High Fibre Fruit Nuts and Seeds": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Pintola High Protein Muesli Dark Chocolate & Cranberry, No Refined Sugar": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Pintola High Protein Muesli With Dark Chocolate & Cranberry 24g Protein, No Refined Sugar": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Pintola High Protein Muesli With Dark Chocolate and Cranberry 25g Protein, No Refined Sugar": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Pintola High Protein Oats Dark Chocolate With Almonds Raisin Pumpkin And Chia Seeds": {
+    "type": "oats",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Quaker Multigrain Rolled Oats | High Fiber Breakfast Cereal": {
+    "type": "oats",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Quaker Rolled Instant Oats | High Protein Breakfast Cereal": {
+    "type": "oats",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Saffola Masala Oats | Veggie Twist | Anytime Snack | Ready in 3 mins | Millets Goodness |1kg": {
+    "type": "oats",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Saffola Masala Oats |Classic Masala | Anytime Snack | Ready in 3 mins | Millets Goodness": {
+    "type": "oats",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Saffola Masala Oats |Classic Masala | Anytime Snack | Ready in 3 mins | Millets Goodness Combo": {
+    "type": "oats",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Saffola Muesli Berry Crunch": {
+    "type": "muesli",
+    "flavour": "berries",
+    "confidence": "high"
+  },
+  "Saffola Muesli Berry Crunch (No Added Sugar)": {
+    "type": "muesli",
+    "flavour": "berries",
+    "confidence": "high"
+  },
+  "Saffola Muesli Choco Crunch with Flavour Pops": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Saffola Muesli Fruit & Nut Berry Crunch": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "medium"
+  },
+  "Saffola Natural Instant Oats +  Muesli Berry Crunch Combo": {
+    "type": "other",
+    "flavour": "berries",
+    "confidence": "low"
+  },
+  "Saffola Oats, Instant Rolled Oats, Soft & Creamy Oats, Power of Protein, Iron & Fibre": {
+    "type": "oats",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Soulfull Hi-Protein Millet Muesli": {
+    "type": "muesli",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Tata Soulfull Millet Muesli With 0% Added Sugar, 97% Wholegrains Cereal": {
+    "type": "muesli",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Tata Soulfull Millet Muesli With 90% Fruits, Nut & Wholegrain Cereal": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Tata Soulfull Millet Muesli, Crunchy, Almonds & Raisins Breakfast Cereal": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Tata Soulfull Probiotic Millet Muesli": {
+    "type": "muesli",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Tata Soulfull Slim Care Millet Muesli": {
+    "type": "muesli",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Tata Soulfull Ultimate Millet Muesli Hi-Protein, Chocolate Almond & Cranberry, 24g Protein, High Fibre Breakfast Cereal": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "The Whole Truth Choco Fruit Crunch Breakfast Muesli": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "True Elements Baked Granola Almonds And Dark Chocolate": {
+    "type": "granola",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "True Elements Dark Chocolate Granola": {
+    "type": "granola",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "True Elements Dark Chocolate High Protein Muesli": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "True Elements Fruit & Nut Crunch Muesli": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "True Elements Fruit & Nut Crunch Muesli - Pack of 2": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "True Elements Fruits, Nuts & Seeds Muesli": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "True Elements Healthy Muesli & Granola Breakfast Combo": {
+    "type": "other",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "True Elements High Protein Fruit, Nuts & Seeds Muesli": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "True Elements Muesli Dark Chocolate": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "True Elements Rolled Oats": {
+    "type": "oats",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "True Elements Wholegrain Premium Quinoa": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "True Elements Wholegrain Premium Quinoa - Pack of 2": {
+    "type": "other",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Unifit Oats | High Fiber and Protein | Healthy Breakfast Choice": {
+    "type": "oats",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Wild Date Hazelnut Choco Granola": {
+    "type": "granola",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Yoga Bar 0% Added Sugar Super Muesli (400 g)": {
+    "type": "muesli",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Yoga Bar 0% Added Sugar Super Muesli (400 g) - Pack of 2": {
+    "type": "muesli",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Yoga Bar 0% Added Sugar Super Muesli (700 g)": {
+    "type": "muesli",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Yoga Bar 0% Added Sugar Super Muesli (700 g) - Pack of 2": {
+    "type": "muesli",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Yoga Bar 23g High Protein Muesli Choco Almond & Cranberry, Added Probiotics, Fibre Rich, Omega - 3": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar 23g High Protein Muesli Choco Almond & Cranberry,  Added Probiotics, Fibre Rich": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar 26% High Protein Oats Filter Coffee, No Added Sugar, High Fibre, Added Probiotics": {
+    "type": "oats",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Yoga Bar 26% High Protein Oats Kesar Pista, No Added Sugar, High Fibre, Added Probiotics": {
+    "type": "oats",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Yoga Bar 26% High Protein Oats, Dark Chocolate, No Added Sugar, High Fibre, Added Probiotics": {
+    "type": "oats",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar Chocolate & Cranberry Super Muesli": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar Chocolate & Cranberry Super Muesli - Pack of 2": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar Chocolate & Cranberry Super Muesli - Pack of 3": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar Dark Chocolate & Cranberry Muesli": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar Dark Chocolate & Cranberry Muesli - Pack of 2": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar Dark Chocolate & Cranberry Muesli - Pack of 3": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar Dark Chocolate + Cranberry & Fruit + Nuts & Seeds Muesli": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Yoga Bar Dark Chocolate + Cranberry & Fruit + Nuts & Seeds Muesli - Pack of 2": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Yoga Bar Dark Chocolate Oats, High Protein and Fibre, Raisins, Pumpkin, Chia Seeds, Rich in Omega -3": {
+    "type": "oats",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar Fruits + Nuts & Seeds Muesli": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Yoga Bar Fruits + Nuts & Seeds Muesli - Pack of 2": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Yoga Bar Fruits + Nuts & Seeds Super Muesli": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Yoga Bar Fruits + Nuts & Seeds Super Muesli - Pack of 3": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Yoga Bar High Protein Muesli (Choco Almond & Cranberry) with Probiotics": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar High Protein Muesli (Choco Almond & Cranberry) with Probiotics - Pack of 2": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar High Protein Muesli Choco Almond & Cranberry with Probiotics": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar High Protein Muesli Choco Almond & Cranberry with Probiotics - Pack of 2": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar High Protein Oats Mum's Masala | 26g Protein": {
+    "type": "oats",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Yoga Bar Muesli Dark Chocolate + Cranberry, Omega - 3, Nuts & Seeds, Fibre Rich": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar Muesli Dark Chocolate + Cranberry,  Omega - 3, Nuts & Seeds, Fibre Rich": {
+    "type": "muesli",
+    "flavour": "chocolate",
+    "confidence": "high"
+  },
+  "Yoga Bar Muesli Fruits, Nuts & Seeds, Protein Rich, Millets, Strawberry & Raisins": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Yoga Bar Muesli Nuts and Seeds Crunch, Protein and Fibre Rich, Omega - 3, No Refined Sugar": {
+    "type": "muesli",
+    "flavour": "nutty",
+    "confidence": "high"
+  },
+  "Yoga Bar Premium Golden Rolled Oats, Dietary Fibre, Protein Rich, Gluten Free, Whole Grain": {
+    "type": "oats",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Yoga Bar Protein Muesli Fruits-Nuts & Seeds": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Yoga Bar Protein Muesli Fruits-Nuts & Seeds - Pack of 2": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Yoga Bar Rolled Oats 1 kg Jar | Premium Golden Rolled Oats, Gluten Free with High Fibre, Non GMO": {
+    "type": "oats",
+    "flavour": "plain",
+    "confidence": "high"
+  },
+  "Yogabar Muesli Fruits, Nuts & Seeds, Crunchy Protein Breakfast Cereal": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Yogabar Muesli Fruits, Nuts & Seeds, Crunchy Protein Breakfast Cereal ": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Yogabar Protein Muesli Fruit + Nuts and Seeds": {
+    "type": "muesli",
+    "flavour": "fruit_nut",
+    "confidence": "high"
+  },
+  "Yummy Valley Millet Muesli Almond Milk Delight Cereal": {
+    "type": "muesli",
+    "flavour": "nutty",
+    "confidence": "medium"
+  }
+}

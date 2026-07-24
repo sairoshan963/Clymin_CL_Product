@@ -110,6 +110,17 @@ def _ze_ss(n): return os.path.join(DATA_ROOT, "zepto_56001", "breakfast-sauces",
 def _ss(bl, ins, ze):
     return {"category": "sauces-spreads", "blinkit_dir": _bl_ss(bl), "instamart_dir": _in_ss(ins), "zepto_file": _ze_ss(ze)}
 
+# --- GENERIC per-subcat paths (2026-07-24 FMCG batch) — platforms diverge per subcat, so give explicit
+#     tuple paths from each platform root. bl/ins = dir components, ze = file components. None = platform skip. ---
+_BLR = os.path.join(DATA_ROOT, "Blinkit_raw_responses_560001", "raw_responsessssssss")
+_INR = os.path.join(DATA_ROOT, "Instamart_raw_responses_560001", "raw_responses")
+_ZER = os.path.join(DATA_ROOT, "zepto_56001")
+def _gen(cat, bl, ins, ze):
+    return {"category": cat,
+            "blinkit_dir":   os.path.join(_BLR, *bl) if bl else None,
+            "instamart_dir": os.path.join(_INR, *ins) if ins else None,
+            "zepto_file":    os.path.join(_ZER, *ze) if ze else None}
+
 # Subcategories of Cold Drinks & Juices (folder names aligned across platforms;
 # None = that platform doesn't have this subcategory → extractor yields empty, pipeline uses fewer platforms).
 # The 14 REAL product buckets. Merchandising/overlap shelves are deliberately EXCLUDED (they'd double-count
@@ -178,6 +189,15 @@ CONFIG = {
     # --- SAUCES & SPREADS (2026-07-24, FMCG batch rollout — SMALL batch pilot) ---
     "tomato-ketchup": _ss("tomato-ketchup", "tomato-ketchup", "ketchup-sauces"),
     "jam-spreads":    _ss("jam-spreads",    "jams",            "honey-spreads"),
+    # --- FMCG batch small-batch subcats 3-10 (2026-07-24) ---
+    "peanut-butter":   _gen("sauces-spreads",    ("sauces-spreads","peanut-butter"),        ("grocery-kitchen","cereals-and-breakfast","peanut-butters"), ("breakfast-sauces","breakfast-sauces_peanut-butter.html")),
+    "dates":           _gen("dry-fruits-cereals",("dry-fruits-cereals","dates"),            ("snacks-drinks","dry-fruits-and-seeds-mix","dates"),          ("breakfast-sauces","breakfast-sauces_dates-seeds.html")),
+    "corn-flakes":     _gen("dry-fruits-cereals",("dry-fruits-cereals","corn-flakes-kids-cereals"), ("grocery-kitchen","cereals-and-breakfast","flakes"),   ("breakfast-sauces","breakfast-sauces_breakfast-cereals.html")),
+    "muesli-granola":  _gen("dry-fruits-cereals",("dry-fruits-cereals","muesli-granola"),   ("grocery-kitchen","cereals-and-breakfast","muesli-granola"), ("breakfast-sauces","breakfast-sauces_muesli-oats.html")),
+    "atta":            _gen("atta-rice-dal",     ("atta-rice-dal","atta"),                  ("grocery-kitchen","atta-rice-and-dal","atta"),               ("atta-rice-oil-dals","atta-rice-oil-dals_atta.html")),
+    "rice":            _gen("atta-rice-dal",     ("atta-rice-dal","rice"),                  ("grocery-kitchen","atta-rice-and-dal","rice"),               ("atta-rice-oil-dals","atta-rice-oil-dals_rice-more.html")),
+    "ice-cream-tubs":  _gen("ice-creams",        ("ice-creams-more","tubs"),                None,                                                         ("ice-creams-more","ice-creams-more_tubs.html")),
+    "ice-cream-cones": _gen("ice-creams",        ("ice-creams-more","cones"),               ("snacks-drinks","ice-creams-and-frozen-desserts","cones"),   ("ice-creams-more","ice-creams-more_cones.html")),
 }
 
 def cfg():

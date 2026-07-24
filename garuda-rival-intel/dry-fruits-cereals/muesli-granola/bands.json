@@ -1,0 +1,51 @@
+{
+ "subcategory": "muesli-granola",
+ "size_delta": 0.1714,
+ "price_ratio": 2.5,
+ "band_source": "formula",
+ "agent_reasoning": "",
+ "_derivation": {
+  "size_rungs": [
+   38,
+   65,
+   160,
+   200,
+   240,
+   315,
+   350,
+   400,
+   450,
+   460,
+   500,
+   700,
+   750,
+   850,
+   950,
+   1000
+  ],
+  "size_gaps_pct": [
+   2,
+   5,
+   7,
+   9,
+   11,
+   12,
+   12,
+   13,
+   14,
+   20,
+   25,
+   31,
+   40,
+   71,
+   146
+  ],
+  "n_candidate_pairs": 180,
+  "price_ratio_p50": 1.23,
+  "price_ratio_p95": 1.91,
+  "price_ratio_p98": 2.06,
+  "price_ratio_max": 3.115,
+  "price_border_drops": 0
+ },
+ "_note": "DATA-DERIVED per shelf by stage3_5_bandsetter. size_delta = natural break in the size ladder; price_ratio = conservative TIER cutoff (rivals must have max/min price <= this, floored at 2x so moderate gaps stay). Deterministic \u2014 Yash sanity-checks these values."
+}
