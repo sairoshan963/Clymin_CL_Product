@@ -393,10 +393,10 @@
  },
  "CLY-RIV-000336": {
   "unit_size": 2000.0,
-  "unit_count": 1,
-  "unit_price": 144.0,
-  "is_multi": false,
-  "source": "single",
+  "unit_count": 8,
+  "unit_price": 18.0,
+  "is_multi": true,
+  "source": "reconcile",
   "resolved": true
  },
  "CLY-RIV-000039": {

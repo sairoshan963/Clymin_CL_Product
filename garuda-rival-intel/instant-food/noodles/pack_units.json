@@ -96,12 +96,12 @@
   "resolved": true
  },
  "CLY-RIV-002192": {
-  "unit_size": 560.0,
+  "unit_size": null,
   "unit_count": 1,
-  "unit_price": 105.0,
+  "unit_price": null,
   "is_multi": false,
-  "source": "packtext-single",
-  "resolved": true
+  "source": "unresolved-oversize",
+  "resolved": false
  },
  "CLY-RIV-002333": {
   "unit_size": 112.0,
@@ -544,12 +544,12 @@
   "resolved": true
  },
  "CLY-RIV-002421": {
-  "unit_size": 560.0,
+  "unit_size": null,
   "unit_count": 1,
-  "unit_price": 108.0,
+  "unit_price": null,
   "is_multi": false,
-  "source": "single",
-  "resolved": true
+  "source": "unresolved-oversize",
+  "resolved": false
  },
  "CLY-RIV-002404": {
   "unit_size": 70.0,
@@ -624,12 +624,12 @@
   "resolved": true
  },
  "CLY-RIV-002388": {
-  "unit_size": 840.0,
+  "unit_size": null,
   "unit_count": 1,
-  "unit_price": 162.0,
+  "unit_price": null,
   "is_multi": false,
-  "source": "single",
-  "resolved": true
+  "source": "unresolved-oversize",
+  "resolved": false
  },
  "CLY-RIV-002414": {
   "unit_size": 70.0,
@@ -640,12 +640,12 @@
   "resolved": true
  },
  "CLY-RIV-002119": {
-  "unit_size": 900.0,
+  "unit_size": null,
   "unit_count": 1,
-  "unit_price": 162.0,
+  "unit_price": null,
   "is_multi": false,
-  "source": "packtext-single",
-  "resolved": true
+  "source": "unresolved-oversize",
+  "resolved": false
  },
  "CLY-RIV-002111": {
   "unit_size": 95.0,
@@ -736,12 +736,12 @@
   "resolved": true
  },
  "CLY-RIV-002389": {
-  "unit_size": 600.0,
+  "unit_size": null,
   "unit_count": 1,
-  "unit_price": 107.0,
+  "unit_price": null,
   "is_multi": false,
-  "source": "single",
-  "resolved": true
+  "source": "unresolved-oversize",
+  "resolved": false
  },
  "CLY-RIV-002223": {
   "unit_size": 71.5,
@@ -952,12 +952,12 @@
   "resolved": true
  },
  "CLY-RIV-002425": {
-  "unit_size": 850.0,
+  "unit_size": null,
   "unit_count": 1,
-  "unit_price": 80.0,
+  "unit_price": null,
   "is_multi": false,
-  "source": "single",
-  "resolved": true
+  "source": "unresolved-oversize",
+  "resolved": false
  },
  "CLY-RIV-002369": {
   "unit_size": 180.0,
@@ -1296,12 +1296,12 @@
   "resolved": true
  },
  "CLY-RIV-002161": {
-  "unit_size": 600.0,
+  "unit_size": null,
   "unit_count": 1,
-  "unit_price": 499.0,
+  "unit_price": null,
   "is_multi": false,
-  "source": "packtext-single",
-  "resolved": true
+  "source": "unresolved-oversize",
+  "resolved": false
  },
  "CLY-RIV-002180": {
   "unit_size": 68.0,
@@ -1520,12 +1520,12 @@
   "resolved": true
  },
  "CLY-RIV-002281": {
-  "unit_size": 650.0,
+  "unit_size": null,
   "unit_count": 1,
-  "unit_price": 750.0,
+  "unit_price": null,
   "is_multi": false,
-  "source": "packtext-single",
-  "resolved": true
+  "source": "unresolved-oversize",
+  "resolved": false
  },
  "CLY-RIV-002252": {
   "unit_size": 120.0,
@@ -2480,12 +2480,12 @@
   "resolved": true
  },
  "CLY-RIV-002179": {
-  "unit_size": 600.0,
+  "unit_size": null,
   "unit_count": 1,
-  "unit_price": 87.0,
+  "unit_price": null,
   "is_multi": false,
-  "source": "packtext-single",
-  "resolved": true
+  "source": "unresolved-oversize",
+  "resolved": false
  },
  "CLY-RIV-002144": {
   "unit_size": 100.0,

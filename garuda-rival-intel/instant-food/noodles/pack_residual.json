@@ -1,1 +1,65 @@
-[]
+[
+ {
+  "cly_riv_id": "CLY-RIV-002192",
+  "name": "Ching's Secret Veg Hakka Instant Noodles (Not Fried, Air Dried)",
+  "image_url": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775107293742-1138.png",
+  "qty": "560",
+  "pack_count": "1"
+ },
+ {
+  "cly_riv_id": "CLY-RIV-002421",
+  "name": "MAGGI 2-Minute Instant Noodles | Masala Noodles | Made With Quality Spices",
+  "image_url": "https://cdn.zeptonow.com/production/cms/product_variant/c1d7f99c-e22b-44d8-b0aa-6ede83bc831e.jpeg",
+  "qty": "560",
+  "pack_count": "1"
+ },
+ {
+  "cly_riv_id": "CLY-RIV-002388",
+  "name": "MAGGI 2-Minute Instant Noodles, Made With Quality Spices",
+  "image_url": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/15/f1e4481a-33af-4cc5-b9ac-90b56aea3fdd_mn_bg_removed_AL8_aa1a48e4-b098-4f8a-bbb3-fdf55cfb192f.png",
+  "qty": "840",
+  "pack_count": "1"
+ },
+ {
+  "cly_riv_id": "CLY-RIV-002119",
+  "name": "Maggi 2 - Minute Instant Noodles Made With Quality Spices",
+  "image_url": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781696808777-14.png",
+  "qty": "900",
+  "pack_count": "1"
+ },
+ {
+  "cly_riv_id": "CLY-RIV-002389",
+  "name": "Maggi 2-Minute Instant Noodles, Made With Quality Spices",
+  "image_url": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/5/20/757b7aa5-7973-4722-b9b0-5945e610e211_84_1.png",
+  "qty": "600",
+  "pack_count": "1"
+ },
+ {
+  "cly_riv_id": "CLY-RIV-002425",
+  "name": "MTR Seviyan Vermicelli",
+  "image_url": "https://cdn.zeptonow.com/production/cms/product_variant/f3fab90a-add6-4ff0-97cf-73accede44a0.jpeg",
+  "qty": "850",
+  "pack_count": "1"
+ },
+ {
+  "cly_riv_id": "CLY-RIV-002161",
+  "name": "Nongshim Red Super Spicy Flavoured Instant Noodles",
+  "image_url": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771305481383-1938.png",
+  "qty": "600",
+  "pack_count": "1"
+ },
+ {
+  "cly_riv_id": "CLY-RIV-002281",
+  "name": "Samyang Buldak Carbonara Hot Chicken Flavoured Instant Noodles / Ramen",
+  "image_url": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771305481383-2720.png",
+  "qty": "650",
+  "pack_count": "1"
+ },
+ {
+  "cly_riv_id": "CLY-RIV-002179",
+  "name": "Yu Whole Wheat Noodles (Zero Maida)",
+  "image_url": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1782704175232-483.png",
+  "qty": "600",
+  "pack_count": "1"
+ }
+]
