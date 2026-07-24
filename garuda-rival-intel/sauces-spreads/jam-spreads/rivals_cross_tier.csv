@@ -1,0 +1,11 @@
+cly_riv_id,product_name,norm_brand,form,qty_ml_or_g,pack_count,price_by_app,rival_id,rival_name,rival_brand,rival_form,rival_size_ml_g,rival_pack_count,rival_price_by_app,price_ratio,tier,pincode,city,snapshot_date
+CLY-RIV-003251,Darbo Forest Berries Fruit Jam,darbo,,450,1,blinkit:556,CLY-RIV-003265,Surabhi Mix Fruit Jam,surabhi,,500,1,instamart:119,4.67,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-003125,Kissan Mixed Fruit Jam,kissan,,200,1,blinkit:90|instamart:78|zepto:90,CLY-RIV-003134,The Gourmet Jar Raspberry Strawberry Preserve,the gourmet jar,,230,1,blinkit:349|instamart:349,4.47,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-003190,Repeat Gud Vegan Mayonnaise,repeat gud,,180,1,blinkit:235,CLY-RIV-003279,Wingreens Farms Veg Mayo,wingreens,,180,1,zepto:46,5.11,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-003190,Repeat Gud Vegan Mayonnaise,repeat gud,,180,1,blinkit:235,CLY-RIV-003139,Wingreens Farms Premium Veg Mayonnaise,wingreens farms,,180,1,blinkit:46,5.11,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-003174,Repeat Gud Tandoori Mayonnaise,repeat gud,,180,1,blinkit:255,CLY-RIV-003236,Wingreens Farms Tandoori Flavoured Mayonnaise +  Thousand Island Salad Dressing Combo,wingreens farms,,180,1,blinkit:67,3.81,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-003265,Surabhi Mix Fruit Jam,surabhi,,500,1,instamart:119,CLY-RIV-003251,Darbo Forest Berries Fruit Jam,darbo,,450,1,blinkit:556,4.67,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-003134,The Gourmet Jar Raspberry Strawberry Preserve,the gourmet jar,,230,1,blinkit:349|instamart:349,CLY-RIV-003125,Kissan Mixed Fruit Jam,kissan,,200,1,blinkit:90|instamart:78|zepto:90,4.47,cheaper,560001,Bangalore,2026-06-29
+CLY-RIV-003279,Wingreens Farms Veg Mayo,wingreens,,180,1,zepto:46,CLY-RIV-003190,Repeat Gud Vegan Mayonnaise,repeat gud,,180,1,blinkit:235,5.11,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-003139,Wingreens Farms Premium Veg Mayonnaise,wingreens farms,,180,1,blinkit:46,CLY-RIV-003190,Repeat Gud Vegan Mayonnaise,repeat gud,,180,1,blinkit:235,5.11,pricier,560001,Bangalore,2026-06-29
+CLY-RIV-003236,Wingreens Farms Tandoori Flavoured Mayonnaise +  Thousand Island Salad Dressing Combo,wingreens farms,,180,1,blinkit:67,CLY-RIV-003174,Repeat Gud Tandoori Mayonnaise,repeat gud,,180,1,blinkit:255,3.81,pricier,560001,Bangalore,2026-06-29

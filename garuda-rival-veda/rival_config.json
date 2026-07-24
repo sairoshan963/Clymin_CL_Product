@@ -48,6 +48,10 @@
    "form_matters": false,
    "_note": "PROVISIONAL (2026-07-24 batch pilot): form OFF for sauces - ketchup competes on brand/type/size/price; pack shape (bottle/pouch/squeeze) is not a competitive tier (unlike oil pouch-vs-tin). CONFIRM with Yash. If form SHOULD gate, run the form-vision step (forms_<sub>.json vocab + embeddings + CLIP + Claude-vision)."
   },
+  "jam-spreads": {
+   "form_matters": false,
+   "_note": "PROVISIONAL (2026-07-24): form OFF for spreads (jar/pouch not a competitive tier). Same rationale as tomato-ketchup. CONFIRM with Yash."
+  },
   "tea": {
    "_note": "Phase-1 shelf (2026-07-23); defaults (form_matters=true, trust_clip_form=true) \u2014 forms visually distinct enough for CLIP"
   }

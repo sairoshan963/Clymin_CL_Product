@@ -177,6 +177,7 @@ CONFIG = {
     "noodles":       _if("noodles", "noodles-pasta-vermicelli", "noodles-vermicelli"),
     # --- SAUCES & SPREADS (2026-07-24, FMCG batch rollout — SMALL batch pilot) ---
     "tomato-ketchup": _ss("tomato-ketchup", "tomato-ketchup", "ketchup-sauces"),
+    "jam-spreads":    _ss("jam-spreads",    "jams",            "honey-spreads"),
 }
 
 def cfg():

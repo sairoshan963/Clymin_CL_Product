@@ -1,0 +1,857 @@
+{
+  "A TATA Product - Organic India Himalayan Multi Floral Honey | Rich in Nutrients | Antioxidants": {
+    "type": "honey",
+    "flavour": "raw",
+    "confidence": "high"
+  },
+  "Akshayakalpa Organic Multifloral Raw Honey": {
+    "type": "honey",
+    "flavour": "raw",
+    "confidence": "high"
+  },
+  "Amul Hazelnut Chocolate Spread": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Beanly Choco Hazelnut Spread with Breadsticks": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Beanly Choco Hazelnut Spread with Pretzel Sticks": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Beanly Dark Chocolate Spread with Breadsticks": {
+    "type": "chocolate_spread",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Beanly Mighty Coffee Spread with Breadsticks": {
+    "type": "chocolate_spread",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Beeza Pistachio Kunafa Spread": {
+    "type": "other_spread",
+    "flavour": "pistachio",
+    "confidence": "high"
+  },
+  "Bonne Maman Apricot Preserve Marmalade Fruit Jam": {
+    "type": "jam",
+    "flavour": "apricot",
+    "confidence": "high"
+  },
+  "Bonne Maman Raspberry Preserve Marmalade Fruit Jam": {
+    "type": "jam",
+    "flavour": "raspberry",
+    "confidence": "high"
+  },
+  "Chabaa Blueberry Fruit Jam": {
+    "type": "jam",
+    "flavour": "blueberry",
+    "confidence": "high"
+  },
+  "Chabaa Mixed Berry Fruit Jam": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Chabaa Mixed Fruit Jam": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Chabaa Strawberry Fruit Jam": {
+    "type": "jam",
+    "flavour": "strawberry",
+    "confidence": "high"
+  },
+  "Conscious Food Natural Forest Honey": {
+    "type": "honey",
+    "flavour": "raw",
+    "confidence": "high"
+  },
+  "Dabur Honey Squeezy | Totally Pure | World's No.1 Honey Brand | Buy 1 Get 1 Free": {
+    "type": "honey",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Dabur Honey | Totally Pure | World's No.1 Honey Brand | No Sugar Adulteration": {
+    "type": "honey",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Darbo Apricot Jam": {
+    "type": "jam",
+    "flavour": "apricot",
+    "confidence": "high"
+  },
+  "Darbo Apricot Reduced sugar jam": {
+    "type": "jam",
+    "flavour": "apricot",
+    "confidence": "high"
+  },
+  "Darbo Bitter Orange Marmalade": {
+    "type": "jam",
+    "flavour": "orange",
+    "confidence": "high"
+  },
+  "Darbo Blueberry Jam": {
+    "type": "jam",
+    "flavour": "blueberry",
+    "confidence": "high"
+  },
+  "Darbo Forest Berries Fruit Jam": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Darbo Forest berries fruit spread": {
+    "type": "fruit_spread",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "Darbo Garden Strawberry Jam": {
+    "type": "jam",
+    "flavour": "strawberry",
+    "confidence": "high"
+  },
+  "Darbo Strawberry Reduced Sugar Jam": {
+    "type": "jam",
+    "flavour": "strawberry",
+    "confidence": "high"
+  },
+  "Del Monte Eggless Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Dr. Oetker Fun Foods Veg Mayonnaise Original": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Dr. Oetker FunFoods Burger Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "medium"
+  },
+  "Dr. Oetker FunFoods Chocolate Milk Spread": {
+    "type": "chocolate_spread",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Dr. Oetker FunFoods Egg Mayonnaise Classic": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Dr. Oetker FunFoods Egg Mayonnaise Classic - Pack of 2": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Dr. Oetker FunFoods Tandoori Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "tandoori",
+    "confidence": "high"
+  },
+  "Dr. Oetker FunFoods Veg Cheese & Chilli Sandwich Spread": {
+    "type": "sandwich_spread",
+    "flavour": "cheese_chilli",
+    "confidence": "high"
+  },
+  "Dr. Oetker FunFoods Veg Cucumber & Carrot Sandwich Spread": {
+    "type": "sandwich_spread",
+    "flavour": "cucumber_carrot",
+    "confidence": "high"
+  },
+  "Dr. Oetker FunFoods Veg Cucumber & Carrot Sandwich Spread - Pack of 2": {
+    "type": "sandwich_spread",
+    "flavour": "cucumber_carrot",
+    "confidence": "high"
+  },
+  "Dr. Oetker FunFoods Veg Garlic Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "garlic",
+    "confidence": "high"
+  },
+  "Dr. Oetker FunFoods Veg Mayonnaise Original": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Dr. Oetker FunFoods Veg Thousand Island Sandwich Spread": {
+    "type": "sandwich_spread",
+    "flavour": "thousand_island",
+    "confidence": "high"
+  },
+  "Dr. Oetker Funfoods Veg Mayonnaise De'lite": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Earth Story Farms Nolen Jaggery Spread": {
+    "type": "other_spread",
+    "flavour": "jaggery",
+    "confidence": "high"
+  },
+  "Earthen Story Gulkand": {
+    "type": "other_spread",
+    "flavour": "rose",
+    "confidence": "high"
+  },
+  "Earthen Story Organic Gulkand": {
+    "type": "other_spread",
+    "flavour": "rose",
+    "confidence": "high"
+  },
+  "Eatopia Healthy Mixed Berry Honey Jam (No Refined Sugar & Preservatives )": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "Eatopia Honey Mixed Berry Jam (No Refined Sugar)": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "Eatopia Honey Mulberry Jam (No Refined Sugar)": {
+    "type": "jam",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Eatopia Honey Strawberry Jam (No Refined Sugar)": {
+    "type": "jam",
+    "flavour": "strawberry",
+    "confidence": "medium"
+  },
+  "Eatopia Mixedberry & Strawberry Honey Jam": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "Eatopia Mixedberry Honey Jam | No Added Sugar": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "Eatopia Mulberry Honey Jam | No Added Sugar": {
+    "type": "jam",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Eatopia Strawberry Honey Jam | No Added Sugar": {
+    "type": "jam",
+    "flavour": "strawberry",
+    "confidence": "medium"
+  },
+  "Gladful Crunchy Chocolate Spread": {
+    "type": "chocolate_spread",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Gladful Hazelnut Almond Chocolate Spread": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "medium"
+  },
+  "Hellmann's Cheesy Jalapeno Burst Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "jalapeno",
+    "confidence": "high"
+  },
+  "Hellmann's Cheezy Jalapeno Burst Mayo": {
+    "type": "mayonnaise",
+    "flavour": "jalapeno",
+    "confidence": "high"
+  },
+  "Hellmann's Creamy Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Hellmann's Creamy Mayonnaise - Pack of 3": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Hellmann's Eggless Mayonnaise World's No.1 Mayonnaise Brand": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Hellmann's Real Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Hellmann's Roasted Garlic Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "garlic",
+    "confidence": "high"
+  },
+  "Hellmann's Smoky Tandoori Mayo": {
+    "type": "mayonnaise",
+    "flavour": "tandoori",
+    "confidence": "high"
+  },
+  "Hellmann's Smoky Tandoori Veg Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "tandoori",
+    "confidence": "high"
+  },
+  "Hellmann's Veg Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Hershey's Cocoa Chocolate Spread": {
+    "type": "chocolate_spread",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Hershey's Cocoa with Almond Chocolate Spread": {
+    "type": "chocolate_spread",
+    "flavour": "almond",
+    "confidence": "high"
+  },
+  "Hershey's Cocoa with Cookies Crunchy Chocolate Spread": {
+    "type": "chocolate_spread",
+    "flavour": "regular",
+    "confidence": "medium"
+  },
+  "Hershey's Spread - Cocoa Jar": {
+    "type": "chocolate_spread",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Hershey's Spread - Cocoa With Almond Jar": {
+    "type": "chocolate_spread",
+    "flavour": "almond",
+    "confidence": "high"
+  },
+  "Jus'Amazin Creamy Unsweetened Almond Butter": {
+    "type": "nut_spread",
+    "flavour": "almond",
+    "confidence": "high"
+  },
+  "Kapiva Organic Gulkand": {
+    "type": "other_spread",
+    "flavour": "rose",
+    "confidence": "high"
+  },
+  "Kapiva Organic Gulkand - Pack of 2": {
+    "type": "other_spread",
+    "flavour": "rose",
+    "confidence": "high"
+  },
+  "Kissan Apricot & Peach Jam Spread": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "Kissan Blueberry & Mulberry Jam Spread": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "Kissan Mango Jam": {
+    "type": "jam",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Kissan Mixed Fruit Jam": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Kissan Mixed Fruit Jam (200 g)": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Kissan Orange Marmalade Jam": {
+    "type": "jam",
+    "flavour": "orange",
+    "confidence": "high"
+  },
+  "Kissan Pineapple Jam": {
+    "type": "jam",
+    "flavour": "pineapple",
+    "confidence": "high"
+  },
+  "Kissan Strawberry & Raspberry Jam Spread": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "La Casa Kunafa Pistachio Spread": {
+    "type": "other_spread",
+    "flavour": "pistachio",
+    "confidence": "high"
+  },
+  "Little Joys Chocolate Hazelnut Spread Mini": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Little Joys Chocolate Spread | Sweetened with Jaggery | Rich Hazelnut | Cocoa | Ragi | Bajra": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Little Joys Hazelnut Chocolate Spread": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Little Joys Hazelnut Chocolate Spread - Pack of 2": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Little Joys Strawberry Honey Jam": {
+    "type": "jam",
+    "flavour": "strawberry",
+    "confidence": "medium"
+  },
+  "Little Joys Strawberry Honey Jam - No Added Sugar, No Preservatives, No Artificial Flavors": {
+    "type": "jam",
+    "flavour": "strawberry",
+    "confidence": "medium"
+  },
+  "Little Joys Strawberry Honey Jam - Pack of 2": {
+    "type": "jam",
+    "flavour": "strawberry",
+    "confidence": "medium"
+  },
+  "Lotus Biscoff Smooth Spread": {
+    "type": "other_spread",
+    "flavour": "biscoff",
+    "confidence": "high"
+  },
+  "Mackays Blueberry Preserve": {
+    "type": "jam",
+    "flavour": "blueberry",
+    "confidence": "high"
+  },
+  "Mackays Scottish Raspberry Preserve": {
+    "type": "jam",
+    "flavour": "raspberry",
+    "confidence": "high"
+  },
+  "Mackays Scottish Strawberry Spread": {
+    "type": "fruit_spread",
+    "flavour": "strawberry",
+    "confidence": "medium"
+  },
+  "Mackays Seville Orange Marmalade": {
+    "type": "jam",
+    "flavour": "orange",
+    "confidence": "high"
+  },
+  "Mackays Seville Orange Marmalade - Pack of 2": {
+    "type": "jam",
+    "flavour": "orange",
+    "confidence": "high"
+  },
+  "MyFitness High Protein Chocolate Peanut Butter Smooth Spread (227 g)": {
+    "type": "peanut_butter",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "NOICE Apple Pineapple Jam (80% fruit & No Preservatives)": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "NOICE Chunky Strawberry Jam (80% fruit & No Preservatives)": {
+    "type": "jam",
+    "flavour": "strawberry",
+    "confidence": "high"
+  },
+  "Notta Sin Choco Hazelnut Spread": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Nutella & Go! Hazelnut Spread with Breadsticks": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Nutella Hazelnut Chocolate Spread with Cocoa": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Nutella Hazelnut Spread with Cocoa": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Pintola All Natural Almond Butter Crunchy": {
+    "type": "nut_spread",
+    "flavour": "almond",
+    "confidence": "high"
+  },
+  "Pintola Dark Chocolate Creamy Peanut Butter": {
+    "type": "peanut_butter",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Pintola Dark Chocolate Creamy Peanut Butter (High Protein)": {
+    "type": "peanut_butter",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Pintola Dark Chocolate Creamy Peanut Butter - Pack of 2": {
+    "type": "peanut_butter",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Pintola Dark Chocolate Crunchy Peanut Butter": {
+    "type": "peanut_butter",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Pintola High Protein Dark Chocolate Crunchy Peanut Butter": {
+    "type": "peanut_butter",
+    "flavour": "chocolate",
+    "confidence": "medium"
+  },
+  "Pro Nature Organic Honey": {
+    "type": "honey",
+    "flavour": "raw",
+    "confidence": "high"
+  },
+  "Pureheart Mixed Nut Chocolate Spread": {
+    "type": "chocolate_spread",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "Repeat Gud Tandoori Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "tandoori",
+    "confidence": "high"
+  },
+  "Repeat Gud Vegan Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Saffola Honey Active | Made with Sundarban Forest Honey | Totally Pure Honey": {
+    "type": "honey",
+    "flavour": "raw",
+    "confidence": "medium"
+  },
+  "St. Dalfour Blueberry Fruit Spread": {
+    "type": "fruit_spread",
+    "flavour": "blueberry",
+    "confidence": "medium"
+  },
+  "St. Dalfour Cranberry With Blueberry Spread": {
+    "type": "fruit_spread",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "St. Dalfour Fruit Spread Black Current": {
+    "type": "fruit_spread",
+    "flavour": "other",
+    "confidence": "medium"
+  },
+  "St. Dalfour Mix Fruit Spread": {
+    "type": "fruit_spread",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "St. Dalfour Orange Marmalade": {
+    "type": "jam",
+    "flavour": "orange",
+    "confidence": "high"
+  },
+  "St. Dalfour Strawberry Spread": {
+    "type": "fruit_spread",
+    "flavour": "strawberry",
+    "confidence": "medium"
+  },
+  "Sundrop Cocoa Nut Almond Chocolatey Spread": {
+    "type": "chocolate_spread",
+    "flavour": "almond",
+    "confidence": "high"
+  },
+  "Sundrop Cocoa Nut Hazelnut Chocolatey Spread": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Sundrop Peanut Butter with Grape Jelly": {
+    "type": "peanut_butter",
+    "flavour": "regular",
+    "confidence": "medium"
+  },
+  "Sundrop Peanut Butter with Red Grape Jelly | Creamy | With 13.4% Protein | 6.8% Dietary Fibre |Premium Roasted Peanuts | No Added Colours & Preservatives | Great Value Per Gram of Protein ": {
+    "type": "peanut_butter",
+    "flavour": "regular",
+    "confidence": "medium"
+  },
+  "Surabhi Mix Fruit Jam": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Sweetmate Hazelnut Chocolate Spread": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "Sweetmate Sugar Free Mix Berry Jam": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Sweetmate Sugar Free Mix Fruit Jam": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "The Butternut Co. Hazelnut Chocolate Spread Crunchy": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "The Butternut Co. Hazelnut Creamy Chocolate Spread": {
+    "type": "chocolate_spread",
+    "flavour": "hazelnut",
+    "confidence": "high"
+  },
+  "The Butternut Co. Unsweetened Almond Butter": {
+    "type": "nut_spread",
+    "flavour": "almond",
+    "confidence": "high"
+  },
+  "The Gourmet Jar Blueberry Fruit Spread": {
+    "type": "fruit_spread",
+    "flavour": "blueberry",
+    "confidence": "medium"
+  },
+  "The Gourmet Jar Orange Marmalade": {
+    "type": "jam",
+    "flavour": "orange",
+    "confidence": "high"
+  },
+  "The Gourmet Jar Raspberry Strawberry Preserve": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "medium"
+  },
+  "The Gourmet Jar Roasted Red Pepper Pesto Spread": {
+    "type": "other_spread",
+    "flavour": "pesto",
+    "confidence": "high"
+  },
+  "The Gourmet Jar Wholegrain Mustard Paste": {
+    "type": "other_spread",
+    "flavour": "mustard",
+    "confidence": "high"
+  },
+  "Urban Platter Gulkand": {
+    "type": "other_spread",
+    "flavour": "rose",
+    "confidence": "high"
+  },
+  "Urpbgift Smooth Chocolate Spread": {
+    "type": "chocolate_spread",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Veeba Chef's Choice Veg Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Veeba Mint Flavoured Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "mint",
+    "confidence": "high"
+  },
+  "Veeba Sandwich Spread Cheese & Chilli": {
+    "type": "sandwich_spread",
+    "flavour": "cheese_chilli",
+    "confidence": "high"
+  },
+  "Veeba Sandwich Spread Thousand Island": {
+    "type": "sandwich_spread",
+    "flavour": "thousand_island",
+    "confidence": "high"
+  },
+  "Veeba Southwest Chipotle Dressing": {
+    "type": "other_spread",
+    "flavour": "chipotle",
+    "confidence": "medium"
+  },
+  "Veeba Tandoori Mayonnaise | Veg": {
+    "type": "mayonnaise",
+    "flavour": "tandoori",
+    "confidence": "high"
+  },
+  "Veeba Veg Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Veeba Veg Mayonnaise Eggless": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Veeba Veg Mayonnaise Garlic": {
+    "type": "mayonnaise",
+    "flavour": "garlic",
+    "confidence": "high"
+  },
+  "Veeba Veg Tandoori Flavoured Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "tandoori",
+    "confidence": "high"
+  },
+  "Vistevia Diabetic Friendly Blueberry Jam": {
+    "type": "jam",
+    "flavour": "blueberry",
+    "confidence": "high"
+  },
+  "Vistevia Sugar Free Kala Jamun Jam": {
+    "type": "jam",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Vistevia Sugar Free Mango Jam": {
+    "type": "jam",
+    "flavour": "other",
+    "confidence": "high"
+  },
+  "Vistevia Sugar Free Mixed Berry Jam": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Vistevia Sugar Free Mixed Fruit Jam": {
+    "type": "jam",
+    "flavour": "mixed_fruit",
+    "confidence": "high"
+  },
+  "Vistevia Sugar Free Orange Jam": {
+    "type": "jam",
+    "flavour": "orange",
+    "confidence": "high"
+  },
+  "Vistevia Sugar Free Pineapple Jam": {
+    "type": "jam",
+    "flavour": "pineapple",
+    "confidence": "high"
+  },
+  "Vistevia Sugar Free Strawberry Jam": {
+    "type": "jam",
+    "flavour": "strawberry",
+    "confidence": "high"
+  },
+  "Wingreens Farms Burger Regular Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Wingreens Farms Chipotle Flavoured Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "chipotle",
+    "confidence": "high"
+  },
+  "Wingreens Farms Chipotle Flavoured Mayonnaise +  Thousand Island Salad Dressing Combo": {
+    "type": "mayonnaise",
+    "flavour": "chipotle",
+    "confidence": "low"
+  },
+  "Wingreens Farms Chipotle Flavoured Mayonnaise - Pack of 2": {
+    "type": "mayonnaise",
+    "flavour": "chipotle",
+    "confidence": "high"
+  },
+  "Wingreens Farms Chipotle Mayo Sauce And Spread": {
+    "type": "mayonnaise",
+    "flavour": "chipotle",
+    "confidence": "high"
+  },
+  "Wingreens Farms Chipotle Mayonnaise + Tandoori Mayonnaise Combo": {
+    "type": "mayonnaise",
+    "flavour": "other",
+    "confidence": "low"
+  },
+  "Wingreens Farms Honey Mustard Aioli Sandwich Spread +  Cheesy Jalapeno Sauce Combo": {
+    "type": "sandwich_spread",
+    "flavour": "honey_mustard",
+    "confidence": "low"
+  },
+  "Wingreens Farms Honey Mustard Aioli Sandwich Spread - Pack of 2": {
+    "type": "sandwich_spread",
+    "flavour": "honey_mustard",
+    "confidence": "high"
+  },
+  "Wingreens Farms Italian Herb Mayonnaise - Pack of 2": {
+    "type": "mayonnaise",
+    "flavour": "italian_herb",
+    "confidence": "high"
+  },
+  "Wingreens Farms Mint Flavoured Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "mint",
+    "confidence": "high"
+  },
+  "Wingreens Farms Mint Flavoured Mayonnaise +  Tandoori Sauce Combo": {
+    "type": "mayonnaise",
+    "flavour": "mint",
+    "confidence": "low"
+  },
+  "Wingreens Farms Mint Flavoured Mayonnaise - Pack of 2": {
+    "type": "mayonnaise",
+    "flavour": "mint",
+    "confidence": "high"
+  },
+  "Wingreens Farms Premium Veg Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Wingreens Farms Premium Veg Mayonnaise - Pack of 2": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  },
+  "Wingreens Farms Tandoori - Flavoured Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "tandoori",
+    "confidence": "high"
+  },
+  "Wingreens Farms Tandoori - Flavoured Mayonnaise - Pack of 2": {
+    "type": "mayonnaise",
+    "flavour": "tandoori",
+    "confidence": "high"
+  },
+  "Wingreens Farms Tandoori Flavoured Mayonnaise": {
+    "type": "mayonnaise",
+    "flavour": "tandoori",
+    "confidence": "high"
+  },
+  "Wingreens Farms Tandoori Flavoured Mayonnaise +  Thousand Island Salad Dressing Combo": {
+    "type": "mayonnaise",
+    "flavour": "tandoori",
+    "confidence": "low"
+  },
+  "Wingreens Farms Veg Mayo": {
+    "type": "mayonnaise",
+    "flavour": "regular",
+    "confidence": "high"
+  }
+}
