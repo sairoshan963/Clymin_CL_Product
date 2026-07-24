@@ -101,6 +101,15 @@ def _ze_if(n): return os.path.join(DATA_ROOT, "zepto_56001", "packaged-food", f"
 def _if(bl, ins, ze):
     return {"category": "instant-food", "blinkit_dir": _bl_if(bl), "instamart_dir": _in_if(ins), "zepto_file": _ze_if(ze)}
 
+# --- SAUCES & SPREADS (2026-07-24, FMCG batch rollout — SMALL batch) — Blinkit sauces-spreads/<f>,
+#     Instamart snacks-drinks/sauces-and-spreads/<f>, Zepto breakfast-sauces_<n>.html (Zepto lumps ketchup
+#     with other sauces → the type-labeller/rival gate separate them within the shelf). ---
+def _bl_ss(f): return os.path.join(DATA_ROOT, "Blinkit_raw_responses_560001", "raw_responsessssssss", "sauces-spreads", f) if f else None
+def _in_ss(f): return os.path.join(DATA_ROOT, "Instamart_raw_responses_560001", "raw_responses", "snacks-drinks", "sauces-and-spreads", f) if f else None
+def _ze_ss(n): return os.path.join(DATA_ROOT, "zepto_56001", "breakfast-sauces", f"breakfast-sauces_{n}.html") if n else None
+def _ss(bl, ins, ze):
+    return {"category": "sauces-spreads", "blinkit_dir": _bl_ss(bl), "instamart_dir": _in_ss(ins), "zepto_file": _ze_ss(ze)}
+
 # Subcategories of Cold Drinks & Juices (folder names aligned across platforms;
 # None = that platform doesn't have this subcategory → extractor yields empty, pipeline uses fewer platforms).
 # The 14 REAL product buckets. Merchandising/overlap shelves are deliberately EXCLUDED (they'd double-count
@@ -166,6 +175,8 @@ CONFIG = {
     "cheese-butter": _dy(["cheese-butter"], ["butter", "cheese"], ["butter", "cheese"]),
     # --- INSTANT-FOOD (new-category onboarding test, 2026-07-21) ---
     "noodles":       _if("noodles", "noodles-pasta-vermicelli", "noodles-vermicelli"),
+    # --- SAUCES & SPREADS (2026-07-24, FMCG batch rollout — SMALL batch pilot) ---
+    "tomato-ketchup": _ss("tomato-ketchup", "tomato-ketchup", "ketchup-sauces"),
 }
 
 def cfg():

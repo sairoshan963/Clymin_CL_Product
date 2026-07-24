@@ -87,3 +87,21 @@ surfaces itself. Next shelf's attribute = one config line, no code.
 **Sequencing (agreed 2026-07-24):** finish the rival phase (rival is the QA lens) → then ONE mapping-engine
 pass to resolve M1–M5 (+ hand Akash D1–D4, and Yash C1–C5), each gold-set-validated. Do NOT patch the
 mapping engine piecemeal now.
+
+---
+
+## Batch-rollout pilot findings (tomato-ketchup, 2026-07-24)
+- **P1 · Silent-empty trap CONFIRMED (process guard).** With `pack_units.json` missing, every product was
+  `_resolved=False` → bucket `missing-data` → **0 rivals, yet `stage5_gate` returned GREEN.** GREEN ≠ non-empty.
+  Guard now in the recipe: **verify `matched > 0`, never trust the gate alone.** (Matches NEW_CATEGORY_READINESS #1.)
+- **D5 · Platform taxonomy over-scope (SCRAPE/mapping).** The `tomato-ketchup` folder pulls **46 ketchup + 31
+  non-ketchup** (Zepto lumps all "ketchup-sauces"; Blinkit's folder carries chilli sauces). The rival type-gate
+  separates them, but the shelf isn't pure. Root: per-platform subcategory granularity differs (OBS-008). Options:
+  tighter subcat scoping at extract, or accept + rely on the type-gate.
+- **C6 · `form_matters` for sauces (DECISION).** Set `form_matters=false` for ketchup (PROVISIONAL) — pack shape
+  (bottle/pouch/squeeze) isn't a competitive tier like oil's pouch-vs-tin. Confirm with Yash. General rule to
+  settle: which shelves does form gate? (ice-cream tub/cone/stick = YES; sauces = probably no.)
+- **C7 · Price-tier width per shelf (DECISION).** Default 3.5× let Del Monte ₹239/1190g rival Kissan ₹116/1100g
+  (~2× price). Fine under 3.5×, but is premium-vs-mass ketchup a real rivalry? Tune tier per shelf (same as C3).
+- **Recipe cost note:** form-gating shelves need the HEAVY vision step (forms vocab + embeddings + CLIP + vision).
+  Non-form shelves (sauces, staples) skip it. Ice-cream (form = format) WILL need it.

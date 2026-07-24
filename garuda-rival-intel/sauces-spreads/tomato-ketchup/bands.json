@@ -1,0 +1,53 @@
+{
+ "subcategory": "tomato-ketchup",
+ "size_delta": 0.1649,
+ "price_ratio": 3.5,
+ "band_source": "formula",
+ "agent_reasoning": "",
+ "_derivation": {
+  "size_rungs": [
+   80,
+   90,
+   170,
+   190,
+   200,
+   210,
+   220,
+   300,
+   330,
+   415,
+   500,
+   550,
+   600,
+   850,
+   900,
+   1000,
+   1100
+  ],
+  "size_gaps_pct": [
+   5,
+   5,
+   5,
+   6,
+   9,
+   10,
+   10,
+   10,
+   11,
+   12,
+   12,
+   20,
+   26,
+   36,
+   42,
+   89
+  ],
+  "n_candidate_pairs": 79,
+  "price_ratio_p50": 1.636,
+  "price_ratio_p95": 4.188,
+  "price_ratio_p98": 4.397,
+  "price_ratio_max": 4.644,
+  "price_border_drops": 6
+ },
+ "_note": "DATA-DERIVED per shelf by stage3_5_bandsetter. size_delta = natural break in the size ladder; price_ratio = conservative TIER cutoff (rivals must have max/min price <= this, floored at 2x so moderate gaps stay). Deterministic \u2014 Yash sanity-checks these values."
+}

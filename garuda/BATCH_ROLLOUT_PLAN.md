@@ -19,16 +19,29 @@ The rival engine reads only the mapping engine's `normalized.json` (mapping **st
   hierarchy (company), config-driven FMCG quantity model + unknown-unit alarm, net_weight fallback. New subcats
   inherit ALL of it automatically.
 
-## The recipe (per subcat, ONE-BY-ONE)
-1. **SETUP** — add the subcat to `garuda/src/subcategories.py` CONFIG (raw dirs + output path + category).
-   REQUIRED, or the extractor yields **0 products silently** (see NEW_CATEGORY_READINESS #2).
-2. **MAP-1** — run `blinkit_/instamart_/zepto_extractor.py` → `*_clean.csv`. **VERIFY non-empty.**
-3. **MAP-2** — run `normalizer.py` → `normalized.json`. **VERIFY non-empty.**
-4. **RIVAL** — add a `rival_config.json` entry (defaults ok), run rival **stage 1–6**. **VERIFY gate GREEN + non-empty.**
-5. **▶ UPDATE IMMEDIATELY** — rebuild `INDEX.html` (`build_index.py`) + DASHBOARD. Each finished shelf goes **live
-   NOW** — no batching, no waiting for all 10.
-6. **AUTO-NOTE** — new edge cases / dials / blockers → `MAPPING_ENGINE_BACKLOG.md` (no asking).
-7. → next subcat.
+## The recipe (per subcat, ONE-BY-ONE) — CORRECTED from the ketchup pilot 2026-07-24
+Use `PY=$([ -x .venv/bin/python ] && echo .venv/bin/python || echo python3)`. All stages take `GARUDA_SUBCAT=<sub>`.
+1. **SETUP** — add the subcat to `garuda/src/subcategories.py` CONFIG (a category path-helper `_xx` + a CONFIG row
+   mapping the Blinkit dir / Instamart dir / Zepto file). REQUIRED, or the extractor yields **0 products silently**.
+2. **MAP-1** — `blinkit_extractor.py`, `instamart_extractor.py`, `zepto_extractor.py` → `*_clean.csv`. VERIFY non-empty.
+3. **MAP-2** — `normalizer.py` → `normalized.json`. VERIFY non-empty. (Stage 2 is updated — canonical/company/qty all apply.)
+4. **RIVAL** (exact sub-sequence):
+   a. `stage1_extract.py` → rival_clean.csv
+   b. `stage2_enrich.py` (pass 1) → writes UNLABELLED names to `_stage2_unlabelled.txt`
+   c. **AGENT labels** type+flavour → writes cache `garuda-rival-veda/product_types_<sub>.json`
+      ⚠️ **the filename STRIPS hyphens**: `tomato-ketchup` → `product_types_tomatoketchup.json` (else "0 from cache")
+   d. `stage2_enrich.py` (pass 2) → applies labels; must print "ready for Stage 3" (type ≥95%)
+   e. ⚠️ **`pack_resolver.py`** → `pack_units.json`  ← **EASY TO MISS.** Without it EVERY product is `_resolved=False`
+      → bucket=missing-data → **0 rivals, yet the gate is still GREEN** (the silent-empty trap!).
+   f. `stage3_group.py` → `stage3_5_bandsetter.py` → `stage4_map.py`
+   g. **FORM**: if form gates this shelf, resolve it FIRST — needs `forms_<sub>.json` vocab + embeddings + `rival_form.py`
+      (CLIP) + `form_brain.py` (vision). HEAVY. If form is not a competitive tier (e.g. sauces), set
+      `form_matters:false` in `rival_config.json` (provisional → confirm w/ Yash) and skip it.
+   h. `stage5_gate.py` → GREEN · `stage5_review.py` · `make_filter_page.py` → the two HTMLs
+5. **VERIFY — trust COUNTS, not GREEN**: require **`matched > 0`** (or a genuine reason for all-uncontested). An
+   all-`missing-data` shelf PASSES the gate but is EMPTY — this is the #1 guard the pilot proved necessary.
+6. **▶ PUBLISH IMMEDIATELY** — `build_index.py` (hub) + dashboard. Shelf live NOW, no batching.
+7. **AUTO-NOTE** edge cases/decisions → `MAPPING_ENGINE_BACKLOG.md` · update `BATCH_PROGRESS.md` · **commit** · → next subcat.
 
 ## Guard rails
 - **SILENT-EMPTY trap** (NEW_CATEGORY_READINESS #1): trust **COUNTS, not exit 0**. Every stage verified non-empty.
