@@ -24,6 +24,7 @@ Legend: **status** = `TRACKED` (not started) · `PART` (partial / rival-side don
 | M3 | **Type mislabels** | `Standardized` milk labelled `full_cream_milk`; wellness/ayurvedic teas mis-typed; `black_tea` too coarse (Darjeeling lumped with CTC/dust). | Type labeller granularity. | Tighten the type vocabulary + labeller per category. | **TRACKED** |
 | M4 | **`other` catch-all too broad** | kimchi cross-matched to tom-yum / mi-goreng / udon (noodles); chicken-vs-veg crisps; biscuit vs tapioca. | Products that don't fit a type fall into one `other` bucket and then "match". | Drop `type=other` from the rival pool OR give it finer types. | **TRACKED** |
 | M5 | **Blank form leaks into "only you"** | Amul Pure Ghee "(Tuppa)" published as uncontested (blank form isolated it). | A blank-form SKU should be HELD, not published as "only you". | Gate/normalizer: blank form ⇒ HELD, never a clean single. *(Rival gate G7 partly guards this — verify it fires.)* | **TRACKED** |
+| M6 | **Form detector substring-matches (no word boundary)** | Ice-cream TUBS tagged `form=can` — the detector matched "can" *inside* "Cotton **Can**dy", "Ameri**can** Nuts", "Pe**can**" (Roshan caught it in the filter dropdown 2026-07-24). Harmless while form is off, but pollutes the dropdown and would MIS-GATE if form were on. | The engine form detector matches the raw substring `can`, not `\bcan\b`. | Word-boundary match in the normalizer's form detector (`\b…\b`), + a controlled per-shelf form vocab. | **TRACKED** |
 
 ## B. SCRAPE / DATA — for Akash (raw capture)
 
@@ -98,9 +99,16 @@ mapping engine piecemeal now.
   non-ketchup** (Zepto lumps all "ketchup-sauces"; Blinkit's folder carries chilli sauces). The rival type-gate
   separates them, but the shelf isn't pure. Root: per-platform subcategory granularity differs (OBS-008). Options:
   tighter subcat scoping at extract, or accept + rely on the type-gate.
-- **C6 · `form_matters` for sauces (DECISION).** Set `form_matters=false` for ketchup (PROVISIONAL) — pack shape
-  (bottle/pouch/squeeze) isn't a competitive tier like oil's pouch-vs-tin. Confirm with Yash. General rule to
-  settle: which shelves does form gate? (ice-cream tub/cone/stick = YES; sauces = probably no.)
+- **C6 · `form_matters` per shelf — now AI+web CONFIRMED for the batch-10 (2026-07-24).** Built
+  `detect_form_relevance.py` (name-signal PROPOSER: format-word coverage/diversity, word-boundary + brand
+  stoplist) → an **AI+web agent CONFIRMED** `form_matters=false` on all 10 (high/very-high conf; ketchup
+  web-verified: the pouch is a labeled "Refill Pack" of the same formula → same product). Real distinctions
+  (PB powder, date powder) already carried by TYPE, so form is redundant. **Method to KEEP:** detector proposes →
+  AI+web confirms → Yash owns the final policy. (Phase-1 note: `noodles` cup-vs-packet and `chocolates` DO have
+  real form axes — detector under/over-reads them; the AI pass is the arbiter, not the name signal.)
+- **C8 · rice TYPE gate is the real guard (VERIFY).** On `rice`, raw vs boiled/parboiled vs steamed vs puffed
+  (murmura) vs idli-rava vs broken are different purchases sharing ONE pack form → form can't separate them; the
+  TYPE gate must. Verify the type labels/gate keep raw≠boiled≠puffed on that shelf (surfaced by the form audit).
 - **C7 · Price-tier width per shelf (DECISION).** Default 3.5× let Del Monte ₹239/1190g rival Kissan ₹116/1100g
   (~2× price). Fine under 3.5×, but is premium-vs-mass ketchup a real rivalry? Tune tier per shelf (same as C3).
 - **Recipe cost note:** form-gating shelves need the HEAVY vision step (forms vocab + embeddings + CLIP + vision).
