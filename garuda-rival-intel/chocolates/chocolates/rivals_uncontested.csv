@@ -2,6 +2,7 @@ cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,p
 CLY-RIV-002764,Amul Fruit & Nut Dark Chocolate Bar,amul,GCMMF,dark_chocolate,fruit_nut,bar,regular,150,1,blinkit,blinkit:180,560001,Bangalore,2026-06-29
 CLY-RIV-002857,Amul Tropical Orange Dark Chocolate Bar,amul,GCMMF,dark_chocolate,orange,bar,regular,150,1,blinkit,blinkit:180,560001,Bangalore,2026-06-29
 CLY-RIV-002858,Amul Tropical Orange Dark Chocolate Bar - Pack of 2,amul,GCMMF,dark_chocolate,orange,bar,regular,150,2,blinkit,blinkit:357,560001,Bangalore,2026-06-29
+CLY-RIV-002783,Amul 99% Cacao Dark Chocolate Bar,amul,GCMMF,dark_chocolate,plain,bar,regular,125,1,blinkit,blinkit:180,560001,Bangalore,2026-06-29
 CLY-RIV-002784,Amul 99% Cacao Dark Chocolate Bar - Pack of 2,amul,GCMMF,dark_chocolate,plain,bar,regular,125,2,blinkit,blinkit:357,560001,Bangalore,2026-06-29
 CLY-RIV-002640,Amul 55% Cocoa Dark Chocolate Bar,amul,GCMMF,dark_chocolate,plain,bar,regular,150,1,blinkit|zepto,blinkit:180|zepto:180,560001,Bangalore,2026-06-29
 CLY-RIV-002641,Amul 55% Cocoa Dark Chocolate Bar - Pack of 2,amul,GCMMF,dark_chocolate,plain,bar,regular,150,2,blinkit,blinkit:357,560001,Bangalore,2026-06-29
@@ -107,6 +108,7 @@ CLY-RIV-002822,Fabelle Intense 84% Dark Chocolate Centre Filled Bar,fabelle,ITC,
 CLY-RIV-002843,Fabelle Strawberry Cheesecake Handcrafted Centre Filled Milk Chocolate Bar,fabelle,ITC,filled_chocolate,strawberry,bar,regular,131,1,blinkit,blinkit:459,560001,Bangalore,2026-06-29
 CLY-RIV-002934,Farmley Choco Orange Chocolate Date Bites | No Added Sugar ,farmley,Farmley,other,orange,pouch,regular,20,1,zepto,zepto:34,560001,Bangalore,2026-06-29
 CLY-RIV-002935,Farmley Choco Orange Chocolate Date Bites | No Added Sugar  Combo,farmley,Farmley,other,orange,pouch,regular,20,4,zepto,zepto:128,560001,Bangalore,2026-06-29
+CLY-RIV-002801,Galaxy Fusions Dark Chocolate Bar with 70% Cocoa,galaxy,Mars,dark_chocolate,plain,bar,regular,110,1,blinkit,blinkit:229,560001,Bangalore,2026-06-29
 CLY-RIV-002838,Galaxy Fusions Dark Chocolate Bar with 70% Cocoa,galaxy,Mars,dark_chocolate,plain,bar,regular,28,1,blinkit,blinkit:80,560001,Bangalore,2026-06-29
 CLY-RIV-002709,Galaxy Cookie Crumble Milk Chocolate Bar With Cookie Pieces,galaxy,Mars,milk_chocolate,cookies_cream,bar,regular,50,1,blinkit,blinkit:85,560001,Bangalore,2026-06-29
 CLY-RIV-002844,Hershey's Dark 'N' Rich Coffee Dark Chocolate Bar,hershey's,The Hershey Company,dark_chocolate,coffee,bar,regular,90,1,blinkit,blinkit:135,560001,Bangalore,2026-06-29

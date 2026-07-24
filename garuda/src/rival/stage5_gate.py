@@ -40,6 +40,18 @@ PRICE_RATIO = RP.price_ratio(SUB)      # data-derived price tier cutoff (bands.j
 FORM_MATTERS = RP.form_matters(SUB)    # does form separate products on this shelf? (per-shelf toggle)
 
 
+_FACET_CFG = RP.name_facets(SUB)          # NAME-FACETS declared for this shelf (cocoa% etc.) — mirror stage4's gate
+def _facets_differ(a, b):
+    """True when a declared name-facet (cocoa%...) puts a and b in DIFFERENT bands, both stated. Keeps this
+    INDEPENDENT re-derivation consistent with stage4 (gate only when BOTH sides state the attribute)."""
+    for _f, _cfg in _FACET_CFG.items():
+        _ba = RP.facet_band(a["product_name"], _cfg)
+        _bb = RP.facet_band(b["product_name"], _cfg)
+        if _ba is not None and _bb is not None and _ba != _bb:
+            return True
+    return False
+
+
 def _price_tier_ok(a_price, b_price):
     try:
         pa, pb = float(a_price or 0), float(b_price or 0)
@@ -90,6 +102,7 @@ for p in rj["products"]:
         elif not p["type"] or p["type"] != o["type"]:                         why = "type"
         elif p["flavour"] != o["flavour"]:                                    why = "flavour"
         elif tier(p["sugar"]) != tier(o["sugar"]):                            why = "sugar tier"
+        elif _facets_differ(p, o):                                            why = "name-facet band (e.g. cocoa%)"
         elif bool(p.get("is_multi")) != bool(o.get("is_multi")):             why = "pack occasion (single vs multi)"
         else:
             a = float(p.get("unit_size") or 0); b = float(o.get("unit_size") or 0)   # PER-UNIT size
@@ -141,6 +154,7 @@ def _core(a, b):
     if not a["type"] or a["type"] != b["type"]: return False
     if a["flavour"] != b["flavour"]: return False
     if tier(a["sugar"]) != tier(b["sugar"]): return False
+    if _facets_differ(a, b): return False   # NAME-FACET band (cocoa% etc.) — mirror stage4
     if bool(a.get("is_multi")) != bool(b.get("is_multi")): return False   # single vs multi occasion
     x = float(a.get("unit_size") or 0); y = float(b.get("unit_size") or 0)   # PER-UNIT size
     if not (x and y and (max(x, y) / min(x, y) <= 1 + DELTA)): return False   # SYMMETRIC size band

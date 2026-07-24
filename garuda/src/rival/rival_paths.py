@@ -369,6 +369,44 @@ def form_matters(sub):
     return s.get("form_matters", d.get("form_matters", True))
 
 
+def name_facets(sub):
+    """Segment attributes parsed from the product NAME that gate rivals on this shelf — cocoa% (chocolate),
+    SPF (sunscreen), ABV (beer), fat% (dairy)... Config-declared per shelf as
+    {facet: {"from_name": <regex with one numeric group>, "bands": [cut, cut, ...]}}. A NEW such facet is a
+    CONFIG LINE, not engine code (Kind-3 facet, generalised). The gate fires ONLY when BOTH products carry
+    the attribute, so the unlabelled majority is never over-separated (blank beats wrong)."""
+    s, d = _cfg(sub)
+    return s.get("name_facets", d.get("name_facets", {})) or {}
+
+
+def facet_band(name, facet_cfg):
+    """Band index of one name-facet for a product: run its regex on the name, bucket the captured number by
+    the ascending `bands` cutoffs (e.g. bands [55,75,90] → <55=0, 55-75=1, 75-90=2, 90+=3). Returns None when
+    the attribute is ABSENT from the name → that facet then never gates this product (blank beats wrong)."""
+    pat = facet_cfg.get("from_name")
+    if not pat:
+        return None
+    m = re.search(pat, name or "", re.I)
+    if not m:
+        return None
+    try:
+        val = float(m.group(1))
+    except (TypeError, ValueError, IndexError):
+        return None
+    band = 0
+    for cut in facet_cfg.get("bands", []):
+        if val >= cut:
+            band += 1
+    return band
+
+
+def extract_facets(name, sub, facets=None):
+    """{facet_name: band_index or None} for every name-facet declared on this shelf. Precompute once per
+    product; the matcher compares these dicts and gates only where both sides are non-None."""
+    facets = name_facets(sub) if facets is None else facets
+    return {f: facet_band(name, cfg) for f, cfg in facets.items()}
+
+
 def forms(sub):
     """Which container forms exist on this shelf + the photo phrases that read them.
     Per-shelf because a bucket that does not exist cannot be wrongly assigned."""

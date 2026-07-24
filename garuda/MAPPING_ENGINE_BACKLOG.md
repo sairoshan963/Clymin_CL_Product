@@ -34,6 +34,21 @@ Legend: **status** = `TRACKED` (not started) · `PART` (partial / rival-side don
 | D3 | **Wrong `pack_count` scrape flags** | Single-unit hero shots tagged pack-of-2/3 (systematic on cooking-oil: all 28 were singles). Rival vision-pass corrects many, but it's a scrape defect. | Fix the pack_count extraction. | **TRACKED** |
 | D4 | **Scraper name aliases / typos** | Client-facing names carry Kannada aliases ("Hasuvina Tuppa", "Tuppa") + repeated tokens; brand typos ("Nestl munch"). | Clean display names; fix brand typos at extract. | **TRACKED** |
 
+**Evidence pinned (2026-07-24, from Kinder-Joy probe).** Across all 9 shelves only **10 products** land in
+missing-data. **Zero** are name-parse failures — the resolver already reads parenthetical counts
+(`name_count("…(Pack of 3)…")=3`) and vision resolves size (Kinder Joy Super Mario/Blue → 20g×3, published).
+The 10 held rows split as: **1** truly size-less (Kinder Joy Pink "(Pack of 3)" — count present, **no size in
+name/qty**, so per-unit is uninventable → correct hold); **9** noodles with a known TOTAL size but
+**`name_count=None` AND `pack_text=''`** (Maggi 560/840/900/600g, Ching's Hakka 560g, MTR Seviyan 850g,
+Nongshim 600g, Samyang 650g, Yu 600g). The count is absent from **every** source → `single_max=500` guard
+holds them. **This is D1 (empty pack structure), failing SAFE — not a parse bug.**
+
+- **Rival-side refinement (TRACKED, not urgent — held rows are safe, never shown wrong):** `single_max=500`
+  for noodles can't tell a *hidden multipack* (Maggi 840g = ~12×70g, correctly held) from a *genuine bulk
+  single* (MTR Seviyan Vermicelli 850g, Yu Whole Wheat 600g — likely real 1-unit bulk bags, over-held).
+  Root fix is D1 (capture pack_text → Maggi resolves to 12×70, vermicelli to 1×850). Interim option if it
+  ever matters: per-TYPE `single_max` (instant-noodle 500 · vermicelli/bulk-noodle ~1000) or a `bulk` form.
+
 ## C. DECISION — for Yash / Roshan (segmentation, not bugs)
 
 | # | Issue | Symptom | Decision needed | Status |
@@ -43,6 +58,23 @@ Legend: **status** = `TRACKED` (not started) · `PART` (partial / rival-side don
 | C3 | **`price_ratio` tiers per shelf** | Mass↔premium leak (Amul Cow ₹78 ↔ Akshayakalpa Organic ₹135; Red Label ↔ Twinings). | Tune the tier cutoff per shelf / add a premium-tier facet. | **DECISION** |
 | C4 | **Segment facets missing** | Zero-sugar prebiotic matched to full-sugar soda; olive grade (virgin vs pomace); cocoa % (70 vs 99). | Add functional/sugar/grade facets (IMP-4/5/6). | **DECISION** |
 | C5 | **Same-company portfolio pairs** | Tiger↔Good Day, 5 Star↔Fuse, ~18% of tea rivals are intra-portfolio. | Are portfolio-mates rivals? (engine already tags `same_company` → filterable). | **DECISION** |
+
+**C4 evidence pinned (2026-07-24, cocoa%).** Roshan/Yash caught **Amul 99% Cacao ⇄ Galaxy 70% Cocoa** as a
+wrong rival. Measured: cocoa% is **not a captured field** (only in the name; 9/333 chocolate products state it),
+and **3 matched pairs cross a big cocoa gap** — 99⇄70, 64⇄90, 70⇄90. Fix = a new **`cocoa_band` FACET** on the
+chocolate shelf (Kind-3, config-declared, no engine `if`): parse `N% cocoa/cacao` from the name → gate on band,
+**only when BOTH products state it** (blank never over-separates the 324 unlabelled → no new false only-you).
+Proposed bands (confirm with Yash): `<55 / 55–75 / 75–90 / 90+`. Batches with sugar-tier (drinks) + olive-grade
+(oil) as one facet-cutoff decision.
+
+**Status: WIRED 2026-07-24.** Built a general **name-facet framework** (config-declared, not a cocoa hack):
+`rival_paths.name_facets/facet_band/extract_facets` + a gate in `stage4_map._slot_size` + the mirror gate in
+`stage5_gate` (G2 & G7) so the independent re-derivation stays consistent. `cocoa_band` declared on chocolate in
+`rival_config.json`. Verified: 3 wrong pairs separated (99⇄70, 64⇄90, 70⇄90), **8 other shelves byte-identical**
+(rival-relationship hash unchanged), all 9 **GREEN**, regression `test_name_facets.py` added (8+1 pass). Blank-safe:
+fires only when BOTH state a % → the ~324 unlabelled bars untouched. **Bands remain PROVISIONAL — Yash confirms the
+cutoffs.** A **detector** (`detect_name_facets.py`) now auto-flags the next such attribute (SPF/ABV/fat%) so it
+surfaces itself. Next shelf's attribute = one config line, no code.
 
 ---
 

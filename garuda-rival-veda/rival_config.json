@@ -26,7 +26,14 @@
    "_note": "Phase-1 shelf (2026-07-23); defaults (form_matters=true, trust_clip_form=true) \u2014 forms visually distinct enough for CLIP"
   },
   "chocolates": {
-   "_note": "Phase-1 shelf (2026-07-23); defaults (form_matters=true, trust_clip_form=true) \u2014 forms visually distinct enough for CLIP"
+   "_note": "Phase-1 shelf (2026-07-23); defaults (form_matters=true, trust_clip_form=true) \u2014 forms visually distinct enough for CLIP",
+   "name_facets": {
+    "cocoa_band": {
+     "from_name": "(\\d{2,3})\\s*%\\s*(?:cocoa|cacao)",
+     "bands": [55, 75, 90],
+     "_note": "cocoa% segment (Roshan/Yash 2026-07-24): 99% cacao is NOT 70% cocoa. PROVISIONAL bands <55/55-75/75-90/90+ - confirm cutoffs with Yash. Gates ONLY when BOTH products state a %; the ~324 unlabelled bars are untouched (blank beats wrong)."
+    }
+   }
   },
   "milk": {
    "_note": "Phase-1 shelf (2026-07-23); defaults (form_matters=true, trust_clip_form=true) \u2014 forms visually distinct enough for CLIP"

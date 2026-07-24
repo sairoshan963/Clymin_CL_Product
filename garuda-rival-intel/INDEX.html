@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garuda · Rival Intelligence</title>
+<style>
+  :root {
+    --bg:#f6f7f9; --surface:#ffffff; --ink:#1a1c22; --ink2:#565b66; --muted:#8b909b;
+    --line:#e6e8ec; --accent:#4f46e5; --accent-soft:#eef0fe;
+    --green:#0f9d58; --green-soft:#e6f4ec; --amber:#b7791f; --amber-soft:#fbf3e3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#0f1115; --surface:#171a20; --ink:#e9ebf0; --ink2:#a6acb8; --muted:#6b7280;
+      --line:#262a33; --accent:#8b8bf5; --accent-soft:#1e2030;
+      --green:#3ecf8e; --green-soft:#132a20; --amber:#e0a341; --amber-soft:#2a2314;
+    }
+  }
+  :root[data-theme="light"] {
+    --bg:#f6f7f9; --surface:#ffffff; --ink:#1a1c22; --ink2:#565b66; --muted:#8b909b;
+    --line:#e6e8ec; --accent:#4f46e5; --accent-soft:#eef0fe;
+    --green:#0f9d58; --green-soft:#e6f4ec; --amber:#b7791f; --amber-soft:#fbf3e3;
+  }
+  :root[data-theme="dark"] {
+    --bg:#0f1115; --surface:#171a20; --ink:#e9ebf0; --ink2:#a6acb8; --muted:#6b7280;
+    --line:#262a33; --accent:#8b8bf5; --accent-soft:#1e2030;
+    --green:#3ecf8e; --green-soft:#132a20; --amber:#e0a341; --amber-soft:#2a2314;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; background:var(--bg); color:var(--ink);
+    font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap { max-width:960px; margin:0 auto; padding:40px 24px 72px; }
+  header .eyebrow { font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  header h1 { margin:.15em 0 .1em; font-size:30px; letter-spacing:-.02em; }
+  header .ctx { color:var(--ink2); font-size:13.5px; }
+  header .tag { color:var(--muted); font-size:14px; margin-top:.5em; max-width:60ch; }
+  section { margin-top:34px; }
+  h2 { font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:0 0 12px; font-weight:700; }
+  .legend { display:grid; gap:8px; }
+  .legend .li { display:grid; grid-template-columns:130px 1fr; gap:14px; align-items:baseline; padding:9px 14px; background:var(--surface); border:1px solid var(--line); border-radius:9px; }
+  .legend .k { font-weight:700; display:flex; align-items:center; gap:8px; }
+  .legend .v { color:var(--ink2); font-size:13.5px; }
+  .dot { width:9px; height:9px; border-radius:50%; flex:none; }
+  .dot.m { background:var(--accent); } .dot.x { background:#14b8a6; } .dot.o { background:var(--green); } .dot.h { background:var(--amber); }
+  .cover { display:grid; grid-template-columns:1fr; gap:10px; }
+  .cover .c { padding:13px 16px; border-radius:10px; border:1px solid var(--line); background:var(--surface); }
+  .cover .lbl { font-weight:700; font-size:12.5px; letter-spacing:.03em; text-transform:uppercase; }
+  .cover .c.solid .lbl { color:var(--green); } .cover .c.track .lbl { color:var(--amber); } .cover .c.review .lbl { color:var(--accent); }
+  .cover .txt { color:var(--ink2); font-size:13.5px; margin-top:3px; }
+  .tablewrap { overflow-x:auto; border:1px solid var(--line); border-radius:12px; background:var(--surface); }
+  table { border-collapse:collapse; width:100%; min-width:780px; }
+  thead th { font-size:11.5px; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); text-align:right; padding:12px 14px; border-bottom:1px solid var(--line); font-weight:700; }
+  thead th:first-child { text-align:left; }
+  tbody td { padding:11px 14px; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums; }
+  tbody tr:last-child td { border-bottom:none; }
+  td.shelf { font-weight:650; }
+  td.num { text-align:right; } td.num.strong { font-weight:750; color:var(--ink); }
+  td.num.muted { color:var(--muted); }
+  .gate { font-size:11px; font-weight:800; letter-spacing:.04em; padding:2px 8px; border-radius:20px; }
+  .gate.green { color:var(--green); background:var(--green-soft); }
+  .gate.other { color:var(--amber); background:var(--amber-soft); }
+  td.links { text-align:right; white-space:nowrap; }
+  td.links a { color:var(--accent); text-decoration:none; font-weight:650; font-size:13px; padding:4px 9px; border:1px solid var(--line); border-radius:7px; margin-left:6px; }
+  td.links a:hover { background:var(--accent-soft); border-color:var(--accent); }
+  .note { color:var(--muted); font-size:12.5px; margin-top:10px; }
+  .dec { display:grid; grid-template-columns:44px 1fr; gap:14px; padding:13px 16px; background:var(--surface); border:1px solid var(--line); border-radius:10px; margin-bottom:9px; }
+  .dec-id { font-weight:800; color:var(--accent); font-size:15px; }
+  .dec-t { font-weight:700; } .dec-d { color:var(--ink2); font-size:13.5px; margin-top:2px; }
+  footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:12.5px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Garuda</div>
+    <h1>Rival Intelligence</h1>
+    <div class="ctx">Bangalore 560001 · snapshot 2026-06-29 · Blinkit · Instamart · Zepto</div>
+    <div class="tag">For each product on a shelf — which <strong>other</strong> products genuinely compete with it.</div>
+  </header>
+
+  <section>
+    <h2>How to read it</h2>
+    <div class="legend">
+      <div class="li"><div class="k"><span class="dot m"></span>matched rivals</div><div class="v">a same-tier competitor found — different brand, same need · size-band · price-tier · form</div></div>
+      <div class="li"><div class="k"><span class="dot x"></span>cross-tier only</div><div class="v">no same-price rival, but cheaper / pricier alternatives exist in another tier</div></div>
+      <div class="li"><div class="k"><span class="dot o"></span>only you</div><div class="v">no rival at all (any tier) at that size / form — an earned claim, not a gap</div></div>
+      <div class="li"><div class="k"><span class="dot h"></span>held</div><div class="v">form unconfirmed, or pack/data unresolved — shown &amp; labelled, never faked (blank beats wrong)</div></div>
+    </div>
+    <div class="note">Products = matched + cross-tier + only-you + held (the buckets reconcile). Listings = raw platform SKUs — a product sold on 3 apps counts as 3 listings.</div>
+  </section>
+
+  <section>
+    <h2>Where it stands</h2>
+    <div class="cover">
+      <div class="c solid"><span class="lbl">✓ Solid</span><div class="txt">matched rivals · all shelves GREEN · self-rivals fixed · multipacks handled safe</div></div>
+      <div class="c track"><span class="lbl">◐ Tracked upstream</span><div class="txt">normalization · scrape · segmentation issues diagnosed &amp; scoped in the backlog — rigor, not gaps</div></div>
+      <div class="c review"><span class="lbl">? For review</span><div class="txt">5 decisions that need a business call — listed below</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Shelves</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th>Shelf</th><th>Gate</th><th>Listings</th><th>Products</th><th>Matched</th><th>Cross-tier</th><th>Only you</th><th>Held</th><th></th>
+        </tr></thead>
+        <tbody>
+      <tr>
+        <td class="shelf">cooking-oil</td>
+        <td><span class="gate green">GREEN</span></td>
+        <td class="num muted">482</td>
+        <td class="num strong">363</td>
+        <td class="num">297</td>
+        <td class="num">4</td>
+        <td class="num">51</td>
+        <td class="num muted">11</td>
+        <td class="links"><a href="oil-ghee/cooking-oil/FILTER_PAGE.html">Filter</a><a href="oil-ghee/cooking-oil/RIVAL_REVIEW.html">Review</a></td>
+      </tr>
+      <tr>
+        <td class="shelf">noodles</td>
+        <td><span class="gate green">GREEN</span></td>
+        <td class="num muted">404</td>
+        <td class="num strong">324</td>
+        <td class="num">218</td>
+        <td class="num">14</td>
+        <td class="num">83</td>
+        <td class="num muted">9</td>
+        <td class="links"><a href="instant-food/noodles/FILTER_PAGE.html">Filter</a><a href="instant-food/noodles/RIVAL_REVIEW.html">Review</a></td>
+      </tr>
+      <tr>
+        <td class="shelf">chips-wafers</td>
+        <td><span class="gate green">GREEN</span></td>
+        <td class="num muted">516</td>
+        <td class="num strong">458</td>
+        <td class="num">216</td>
+        <td class="num">17</td>
+        <td class="num">222</td>
+        <td class="num muted">3</td>
+        <td class="links"><a href="chips-namkeen/chips-wafers/FILTER_PAGE.html">Filter</a><a href="chips-namkeen/chips-wafers/RIVAL_REVIEW.html">Review</a></td>
+      </tr>
+      <tr>
+        <td class="shelf">ghee</td>
+        <td><span class="gate green">GREEN</span></td>
+        <td class="num muted">234</td>
+        <td class="num strong">185</td>
+        <td class="num">147</td>
+        <td class="num">0</td>
+        <td class="num">38</td>
+        <td class="num muted">0</td>
+        <td class="links"><a href="oil-ghee/ghee/FILTER_PAGE.html">Filter</a><a href="oil-ghee/ghee/RIVAL_REVIEW.html">Review</a></td>
+      </tr>
+      <tr>
+        <td class="shelf">chocolates</td>
+        <td><span class="gate green">GREEN</span></td>
+        <td class="num muted">375</td>
+        <td class="num strong">333</td>
+        <td class="num">134</td>
+        <td class="num">9</td>
+        <td class="num">183</td>
+        <td class="num muted">7</td>
+        <td class="links"><a href="chocolates/chocolates/FILTER_PAGE.html">Filter</a><a href="chocolates/chocolates/RIVAL_REVIEW.html">Review</a></td>
+      </tr>
+      <tr>
+        <td class="shelf">cookies</td>
+        <td><span class="gate green">GREEN</span></td>
+        <td class="num muted">337</td>
+        <td class="num strong">302</td>
+        <td class="num">116</td>
+        <td class="num">34</td>
+        <td class="num">130</td>
+        <td class="num muted">22</td>
+        <td class="links"><a href="biscuits/cookies/FILTER_PAGE.html">Filter</a><a href="biscuits/cookies/RIVAL_REVIEW.html">Review</a></td>
+      </tr>
+      <tr>
+        <td class="shelf">tea</td>
+        <td><span class="gate green">GREEN</span></td>
+        <td class="num muted">226</td>
+        <td class="num strong">174</td>
+        <td class="num">112</td>
+        <td class="num">7</td>
+        <td class="num">55</td>
+        <td class="num muted">0</td>
+        <td class="links"><a href="tea-coffee/tea/FILTER_PAGE.html">Filter</a><a href="tea-coffee/tea/RIVAL_REVIEW.html">Review</a></td>
+      </tr>
+      <tr>
+        <td class="shelf">soft-drinks</td>
+        <td><span class="gate green">GREEN</span></td>
+        <td class="num muted">397</td>
+        <td class="num strong">347</td>
+        <td class="num">105</td>
+        <td class="num">5</td>
+        <td class="num">237</td>
+        <td class="num muted">0</td>
+        <td class="links"><a href="cold-drinks-juices/soft-drinks/FILTER_PAGE.html">Filter</a><a href="cold-drinks-juices/soft-drinks/RIVAL_REVIEW.html">Review</a></td>
+      </tr>
+      <tr>
+        <td class="shelf">milk</td>
+        <td><span class="gate green">GREEN</span></td>
+        <td class="num muted">131</td>
+        <td class="num strong">88</td>
+        <td class="num">59</td>
+        <td class="num">1</td>
+        <td class="num">28</td>
+        <td class="num muted">0</td>
+        <td class="links"><a href="dairy/milk/FILTER_PAGE.html">Filter</a><a href="dairy/milk/RIVAL_REVIEW.html">Review</a></td>
+      </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">Per-shelf counts only — no summed total (the same product sits on 2+ shelves; summing double-counts). A de-duped total needs the global dedup source.</div>
+  </section>
+
+  <section>
+    <h2>Decisions for review</h2>
+      <div class="dec">
+        <div class="dec-id">C1</div>
+        <div><div class="dec-t">Form on commodities</div><div class="dec-d">Amul ghee/milk reads “only you” only because no rival shares that exact pack — keep form strict, or soften it to a facet for ghee/oil/milk?</div></div>
+      </div>
+      <div class="dec">
+        <div class="dec-id">C2</div>
+        <div><div class="dec-t">Tea format axis</div><div class="dec-d">“box / pouch / tin” gates packaging, not format — loose tea currently rivals tea-BAGS. Add a loose / bags / dust axis?</div></div>
+      </div>
+      <div class="dec">
+        <div class="dec-id">C3</div>
+        <div><div class="dec-t">Price tiers per shelf</div><div class="dec-d">mass↔premium leak (Amul ₹78 ↔ Akshayakalpa Organic ₹135; Red Label ↔ Twinings). Tune the tier cutoff per shelf?</div></div>
+      </div>
+      <div class="dec">
+        <div class="dec-id">C4</div>
+        <div><div class="dec-t">Segment facets</div><div class="dec-d">zero-sugar prebiotic matched full-sugar soda; olive grade (virgin vs pomace); cocoa % (70 vs 99). Add functional / sugar / grade facets?</div></div>
+      </div>
+      <div class="dec">
+        <div class="dec-id">C5</div>
+        <div><div class="dec-t">Portfolio-mate pairs</div><div class="dec-d">Tiger ↔ Good Day, 5 Star ↔ Fuse (same company). Are portfolio-mates genuine rivals, or filtered out?</div></div>
+      </div>
+  </section>
+
+  <footer>
+    POC scope · 9 shelves · one snapshot · one city. Strict rules, blank beats wrong — held rows are shown honestly, nothing is invented to fill a field.
+  </footer>
+</div>
+</body>
+</html>

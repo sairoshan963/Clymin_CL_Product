@@ -74,8 +74,10 @@ _pu = {}
 _pu_path = os.path.join(outdir, "pack_units.json")
 if os.path.exists(_pu_path):
     _pu = json.load(open(_pu_path))
+_facet_cfg = RP.name_facets(SUB)          # NAME-FACETS declared for this shelf (cocoa% for chocolate, SPF/ABV..., config-driven, no engine if)
 for p in prods:
     u = _pu.get(p["cly_riv_id"], {})
+    p["_facets"] = RP.extract_facets(p["product_name"], SUB, _facet_cfg)   # {facet: band or None}; None where the name doesn't state it
     p["_resolved"] = bool(u.get("resolved"))
     p["_ucount"] = int(u.get("unit_count") or 1)
     p["_ismulti"] = bool(u.get("is_multi"))
@@ -119,6 +121,10 @@ def _slot_size(me, o):
         return False                                             # FLAVOUR must match
     if me["_tier"] != o["_tier"]:
         return False                                             # SUGAR tier must match
+    for _f, _mb in me["_facets"].items():                        # NAME-FACET gate (config-declared per shelf): cocoa% 99 vs 70, SPF, ABV...
+        _ob = o["_facets"].get(_f)
+        if _mb is not None and _ob is not None and _mb != _ob:   # gate ONLY when BOTH state it → the unlabelled are never over-separated
+            return False
     if me["_ismulti"] != o["_ismulti"]:
         return False                                             # OCCASION: single-vs-single, multi-vs-multi (per-unit size handles the rest — Roshan 2026-07-23)
     if not me["_size"] or not o["_size"]:
