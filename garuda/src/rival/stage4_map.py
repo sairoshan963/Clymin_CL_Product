@@ -242,6 +242,27 @@ for me in prods:
         "n_cross_tier": len(ct), "cross_tier": ct,
     })
 
+# ---- R1 GUARD · "single must be earned": demote a FALSE 'only you' that is really an under-grouped DUPLICATE ----
+# is_rival is symmetric (verified: 0 asymmetric edges), so a false 'only you' is NOT a gate bug — it's a product
+# split into near-duplicates where one copy matched and the twin narrowly missed the same rivals. A product marked
+# 'uncontested' that has a near-DUP twin (same canonical_brand + type + flavour + ~same per-unit size) which is
+# CONTESTED (matched / cross-tier) has NOT earned the only-you claim → demote to 'duplicate' (held) so a false single
+# is never shown. ROOT is grouping/brand-norm (tracked upstream M1/M2); this is the honest client-facing guard. (2026-07-24)
+def _dupsig(r):
+    cb = (r.get("canonical_brand") or r.get("norm_brand") or "").strip().lower()
+    return (cb, r.get("type"), r.get("flavour"), round(float(r.get("unit_size") or 0) / 50))
+_bysig = collections.defaultdict(list)
+for r in results:
+    _bysig[_dupsig(r)].append(r)
+_dupd = 0
+for r in results:
+    if r["bucket"] != "uncontested":
+        continue
+    if any(q["cly_riv_id"] != r["cly_riv_id"] and q["bucket"] in ("matched", "cross-tier-only")
+           for q in _bysig[_dupsig(r)]):
+        r["bucket"] = "duplicate"
+        _dupd += 1
+
 # ---- rivals.json (nested: product -> its rival list) ----
 json.dump({"subcategory": SUB, "size_delta": DELTA, "n_products": len(results),
            "products": results}, open(os.path.join(outdir, "rivals.json"), "w"),
@@ -285,9 +306,10 @@ for r in results:
                               "flavour", "form", "sugar", "qty_ml_or_g", "pack_count",
                               "platforms", "price_by_app", "n_rivals")}
     base.update({"pincode": RP.PINCODE, "city": RP.CITY, "snapshot_date": RP.SNAPSHOT_DATE})
-    if r["bucket"] == "form-unconfirmed":
+    if r["bucket"] in ("form-unconfirmed", "duplicate"):
         hb = dict(base)
-        hb["held_reason"] = "own form blank" if not (r["form"] or "").strip() else "counterpart form unread"
+        hb["held_reason"] = ("duplicate of a contested twin (only-you not earned)" if r["bucket"] == "duplicate"
+                             else ("own form blank" if not (r["form"] or "").strip() else "counterpart form unread"))
         held_rows.append(hb)                                     # HELD file (shown separately)
     elif r["bucket"] == "uncontested":
         uncontested_rows.append(base)                            # true NO-RIVAL file
@@ -320,7 +342,7 @@ sib = sum(1 for r in results for v in r["rivals"] if v["same_company"])
 print(f"RIVAL STAGE 4 · MAP · {SUB}")
 print(f"  {len(results)} products · size band ±{int(DELTA*100)}% · price tier <= {PRICE_RATIO:.2f}x · form gate {'STRICT' if FORM_MATTERS else 'OFF (form-irrelevant shelf)'}")
 print(f"  rivals per product: min {nr[0]} · median {nr[len(nr)//2]} · max {nr[-1]}")
-print(f"  {pairs} rival pairs · {n_unc} truly uncontested · {n_held} HELD (form) · {sib} sibling")
+print(f"  {pairs} rival pairs · {n_unc} truly uncontested · {n_held} HELD (form) · {_dupd} DUP-held (R1: false only-you suppressed) · {sib} sibling")
 print(f"  {price_dropped} cross-tier pairs across {n_ct_prods} products (different price tier — kept VISIBLE)")
 print(f"  → rivals_matched.csv          ({len(matched_rows)} pair rows — CONFIRMED same-form rivals)")
 print(f"  → rivals_uncontested.csv      ({len(uncontested_rows)} rows — true 'only you')")

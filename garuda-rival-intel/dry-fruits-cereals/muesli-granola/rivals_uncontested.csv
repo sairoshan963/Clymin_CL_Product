@@ -1,6 +1,5 @@
 cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,pincode,city,snapshot_date
 CLY-RIV-003613,Kellogg's Crunchy Almond Berry Crumble Granola,kellogg's,,granola,fruit_nut,,regular,140,1,blinkit,blinkit:95,560001,Bangalore,2026-06-29
-CLY-RIV-003598,Kellogg's Crunchy Almond Berry Crumble Granola - Pack of 2,kellogg's,,granola,fruit_nut,,regular,450,2,blinkit,blinkit:700,560001,Bangalore,2026-06-29
 CLY-RIV-003587,Kellogg's Muesli Fruit Nut & Seeds|12 In 1 Power Breakfast | No Maida No Palm Oil,kellogg's,,muesli,fruit_nut,,regular,240,1,blinkit|instamart|zepto,blinkit:158|instamart:157|zepto:157,560001,Bangalore,2026-06-29
 CLY-RIV-003588,"Kellogg's Muesli Fruit, Nut & Seeds - Pack of 2",kellogg's,,muesli,fruit_nut,,regular,240,2,blinkit,blinkit:300,560001,Bangalore,2026-06-29
 CLY-RIV-003661,"Kellogg's Millet Muesli with 84% Fruit, Seed & Multigrain|Power Breakfast|No Palm Oil",kellogg's,,muesli,fruit_nut,,regular,500,1,blinkit|instamart|zepto,blinkit:344|instamart:187|zepto:187,560001,Bangalore,2026-06-29
@@ -29,14 +28,7 @@ CLY-RIV-003705,Unifit Oats | High Fiber and Protein | Healthy Breakfast Choice,u
 CLY-RIV-003623,Wild Date Hazelnut Choco Granola,wild date,,granola,chocolate,,regular,250,1,blinkit,blinkit:280,560001,Bangalore,2026-06-29
 CLY-RIV-003603,Yoga Bar Dark Chocolate + Cranberry & Fruit + Nuts & Seeds Muesli,yoga bar,Sprig Foods (Yoga Bar),muesli,chocolate,,regular,160,1,blinkit,blinkit:99,560001,Bangalore,2026-06-29
 CLY-RIV-003604,Yoga Bar Dark Chocolate + Cranberry & Fruit + Nuts & Seeds Muesli - Pack of 2,yoga bar,Sprig Foods (Yoga Bar),muesli,chocolate,,regular,160,2,blinkit,blinkit:189,560001,Bangalore,2026-06-29
-CLY-RIV-003664,Yoga Bar High Protein Muesli (Choco Almond & Cranberry) with Probiotics - Pack of 2,yoga bar,Sprig Foods (Yoga Bar),muesli,chocolate,,regular,350,2,blinkit,blinkit:441,560001,Bangalore,2026-06-29
-CLY-RIV-003625,Yoga Bar Chocolate & Cranberry Super Muesli - Pack of 2,yoga bar,Sprig Foods (Yoga Bar),muesli,chocolate,,regular,400,2,blinkit,blinkit:391,560001,Bangalore,2026-06-29
-CLY-RIV-003626,Yoga Bar Chocolate & Cranberry Super Muesli - Pack of 3,yoga bar,Sprig Foods (Yoga Bar),muesli,chocolate,,regular,400,3,blinkit,blinkit:586,560001,Bangalore,2026-06-29
-CLY-RIV-003601,Yoga Bar Dark Chocolate & Cranberry Muesli - Pack of 2,yoga bar,Sprig Foods (Yoga Bar),muesli,chocolate,,regular,700,2,blinkit,blinkit:629,560001,Bangalore,2026-06-29
-CLY-RIV-003602,Yoga Bar Dark Chocolate & Cranberry Muesli - Pack of 3,yoga bar,Sprig Foods (Yoga Bar),muesli,chocolate,,regular,700,3,blinkit,blinkit:898,560001,Bangalore,2026-06-29
-CLY-RIV-003606,Yoga Bar High Protein Muesli Choco Almond & Cranberry with Probiotics - Pack of 2,yoga bar,Sprig Foods (Yoga Bar),muesli,chocolate,,regular,850,2,blinkit,blinkit:804,560001,Bangalore,2026-06-29
 CLY-RIV-003631,Yoga Bar 0% Added Sugar Super Muesli (400 g),yoga bar,Sprig Foods (Yoga Bar),muesli,plain,,regular,400,1,blinkit,blinkit:204,560001,Bangalore,2026-06-29
 CLY-RIV-003632,Yoga Bar 0% Added Sugar Super Muesli (400 g) - Pack of 2,yoga bar,Sprig Foods (Yoga Bar),muesli,plain,,regular,400,2,blinkit,blinkit:401,560001,Bangalore,2026-06-29
-CLY-RIV-003628,Yoga Bar 0% Added Sugar Super Muesli (700 g) - Pack of 2,yoga bar,Sprig Foods (Yoga Bar),muesli,plain,,regular,700,2,blinkit,blinkit:668,560001,Bangalore,2026-06-29
 CLY-RIV-003680,"Yoga Bar Muesli Nuts and Seeds Crunch, Protein and Fibre Rich, Omega - 3, No Refined Sugar",yogabar,Sprig Foods (Yoga Bar),muesli,nutty,,regular,700,1,instamart,instamart:320,560001,Bangalore,2026-06-29
 CLY-RIV-003615,Yummy Valley Millet Muesli Almond Milk Delight Cereal,yummy valley,,muesli,nutty,,regular,230,1,blinkit,blinkit:139,560001,Bangalore,2026-06-29

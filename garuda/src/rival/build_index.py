@@ -59,7 +59,7 @@ def discover():
         csvp = os.path.join(d, "rival_products.csv")
         if os.path.exists(csvp):
             listings = sum(int(r.get("n_listings") or 0) for r in csv.DictReader(open(csvp)))
-        held = b.get("form-unconfirmed", 0) + b.get("missing-data", 0)
+        held = b.get("form-unconfirmed", 0) + b.get("missing-data", 0) + b.get("duplicate", 0)
         cat, sub = d.split(os.sep)[-2], d.split(os.sep)[-1]
         rows.append({
             "cat": cat, "sub": sub, "rel": f"{cat}/{sub}",

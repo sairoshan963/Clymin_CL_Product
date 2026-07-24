@@ -1,2 +1,6 @@
 cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,held_reason,pincode,city,snapshot_date
 CLY-RIV-003106,Dabur Hommade Tomato Puree,dabur hommade,Dabur India,tomato_puree,other,,regular,200,1,zepto,zepto:20,own form blank,560001,Bangalore,2026-06-29
+CLY-RIV-003098,Kissan Fresh Tomato Ketchup Pouch,kissan,,tomato_ketchup,regular,pouch,regular,1100,1,instamart,instamart:120,duplicate of a contested twin (only-you not earned),560001,Bangalore,2026-06-29
+CLY-RIV-004290,Little Joys Tomato Ketchup - Pack of 2,little joys,,tomato_ketchup,regular,squeeze_bottle,regular,600,2,blinkit,blinkit:949,duplicate of a contested twin (only-you not earned),560001,Bangalore,2026-06-29
+CLY-RIV-004273,Maggi Hot & Sweet Tomato Chilli Sauce,maggi,Nestle,chilli_sauce,sweet_spicy,squeeze_bottle,regular,200,1,blinkit|zepto,blinkit:80|zepto:69,duplicate of a contested twin (only-you not earned),560001,Bangalore,2026-06-29
+CLY-RIV-004277,MAGGI Rich Tomato Ketchup,maggi,Nestle,tomato_ketchup,regular,squeeze_bottle,regular,190,1,blinkit|zepto,blinkit:75|zepto:66,duplicate of a contested twin (only-you not earned),560001,Bangalore,2026-06-29

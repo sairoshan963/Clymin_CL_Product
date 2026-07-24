@@ -4888,7 +4888,7 @@
    "price_by_app": "blinkit:294",
    "min_price": "294.0",
    "n_rivals": 0,
-   "bucket": "uncontested",
+   "bucket": "duplicate",
    "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
@@ -13181,7 +13181,7 @@
    "price_by_app": "instamart:490",
    "min_price": "490.0",
    "n_rivals": 0,
-   "bucket": "uncontested",
+   "bucket": "duplicate",
    "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
@@ -14768,7 +14768,7 @@
    "price_by_app": "instamart:110",
    "min_price": "110.0",
    "n_rivals": 0,
-   "bucket": "uncontested",
+   "bucket": "duplicate",
    "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []

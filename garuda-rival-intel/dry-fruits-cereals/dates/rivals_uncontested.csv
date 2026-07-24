@@ -1,14 +1,6 @@
 cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,pincode,city,snapshot_date
-CLY-RIV-003466,Peanut Cranberry Protein Laddu by Eat Better Co,eat better co,Eat Better Ventures,date_snack,other,,regular,11,4,blinkit,blinkit:77,560001,Bangalore,2026-06-29
-CLY-RIV-003392,Coffee & Almond Sugar Free Laddu Eat Better Co,eat better co,Eat Better Ventures,date_snack,other,,zero,20,1,blinkit,blinkit:297,560001,Bangalore,2026-06-29
-CLY-RIV-003386,Coffee Almond Sugar-Free Laddu by Eat Better Co,eat better co,Eat Better Ventures,date_snack,other,,regular,4,1,blinkit,blinkit:58,560001,Bangalore,2026-06-29
-CLY-RIV-003497,Farmkin Ajwa Dates,farmkin,,dates,ajwa,,regular,200,2,instamart,instamart:638,560001,Bangalore,2026-06-29
 CLY-RIV-003443,Farmley Assorted Date Bites Gift Pack,farmley,Farmley,date_snack,other,,regular,60,1,blinkit|instamart,blinkit:99|instamart:93,560001,Bangalore,2026-06-29
 CLY-RIV-003434,Happilo Dry Fruit Sweets Bites,happilo,Happilo,date_snack,other,,regular,150,1,blinkit,blinkit:323,560001,Bangalore,2026-06-29
-CLY-RIV-003485,Happilo Premium Super Soft Kimia Dates  500g,happilo,Happilo,dates,kimia,,regular,400,2,instamart,instamart:728,560001,Bangalore,2026-06-29
-CLY-RIV-003493,"Happilo Omani Dates, Natural Premium Khajur",happilo,Happilo,dates,other,,regular,200,5,instamart,instamart:825,560001,Bangalore,2026-06-29
-CLY-RIV-003494,Happilo Premium International Omani Dates 250g,happilo,Happilo,dates,other,,regular,200,2,instamart,instamart:330,560001,Bangalore,2026-06-29
-CLY-RIV-003495,Happilo Premium International Omani Dates 250g,happilo,Happilo,dates,other,,regular,200,8,instamart,instamart:1320,560001,Bangalore,2026-06-29
 CLY-RIV-003438,Happilo Pista & Orange Fusion Stuffed Dates,happilo,Happilo,dates,stuffed,,regular,68,1,blinkit,blinkit:108,560001,Bangalore,2026-06-29
 CLY-RIV-003405,Original Kimia Dates By STC | Black Soft Wet Dates (Khajoorr) | Rich in Fibre | Perfect for Snacking,kimia dates,,dates,kimia,,regular,1000,1,blinkit|instamart,blinkit:644|instamart:515,560001,Bangalore,2026-06-29
 CLY-RIV-003380,Lion Qyno Seeded Dates - Buy 1 Get 1 Free (Kharjura),lion,Lion Dates Impex,dates,seeded,,regular,250,2,blinkit,blinkit:112,560001,Bangalore,2026-06-29
@@ -17,13 +9,5 @@ CLY-RIV-003401,Livyor Premium Saudi Ajwa Dates (Kharjura),livyor,,dates,ajwa,,re
 CLY-RIV-003491,"NOICE Medjool Dates (Extra Big, Extra Juicy Premium Dates)",noice,Noice Beverages Private Limited,dates,medjool,,regular,100,1,instamart,instamart:199,560001,Bangalore,2026-06-29
 CLY-RIV-003447,Nutraj Nutty Date Bites,nutraj,,date_snack,other,,regular,15,12,blinkit,blinkit:277,560001,Bangalore,2026-06-29
 CLY-RIV-003426,Nutty Gritties Kalmi Dates (Kharjura),nutty gritties,Nutty Gritties,dates,safawi,,regular,350,1,blinkit,blinkit:367,560001,Bangalore,2026-06-29
-CLY-RIV-003477,"Open Secret Unjunked Dates (Khajur) - High Protein, Healthy Snacks",open secret,Immaculate Bites,dates,other,,regular,400,2,instamart,instamart:216,560001,Bangalore,2026-06-29
-CLY-RIV-003463,Open Secret Arabian Ramzan Seeded Dates - Pack of 2 (Kharjura),open secret,Immaculate Bites,dates,seeded,,regular,400,2,blinkit,blinkit:321,560001,Bangalore,2026-06-29
-CLY-RIV-003464,Open Secret Arabian Ramzan Seeded Dates - Pack of 3 (Kharjura),open secret,Immaculate Bites,dates,seeded,,regular,400,3,blinkit,blinkit:482,560001,Bangalore,2026-06-29
-CLY-RIV-003450,Wonderland Foods Kimia Dates,wonderland foods,Wonderland Foods,dates,kimia,,regular,500,2,blinkit|instamart,blinkit:590|instamart:472,560001,Bangalore,2026-06-29
-CLY-RIV-003483,Wonderland Foods Kimia Dates,wonderland foods,Wonderland Foods,dates,kimia,,regular,500,8,instamart,instamart:1888,560001,Bangalore,2026-06-29
-CLY-RIV-003484,Wonderland Foods Kimia Dates,wonderland foods,Wonderland Foods,dates,kimia,,regular,500,5,instamart,instamart:1180,560001,Bangalore,2026-06-29
-CLY-RIV-003487,Wonderland Foods Medjool Dates Khajoor,wonderland foods,Wonderland Foods,dates,medjool,,regular,200,2,instamart,instamart:632,560001,Bangalore,2026-06-29
 CLY-RIV-003451,Wonderland Foods Premium Medjool Dates (Kharjura),wonderland foods,Wonderland Foods,dates,medjool,,regular,60,1,blinkit,blinkit:109,560001,Bangalore,2026-06-29
 CLY-RIV-003452,Wonderland Foods Premium Medjool Dates - Pack of 2 (Kharjura),wonderland foods,Wonderland Foods,dates,medjool,,regular,60,2,blinkit,blinkit:203,560001,Bangalore,2026-06-29
-CLY-RIV-003454,Wonderland Foods Dry Dates Chuara,wonderland foods,Wonderland Foods,dates,other,,regular,250,2,blinkit,blinkit:139,560001,Bangalore,2026-06-29

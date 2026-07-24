@@ -1,25 +1,18 @@
 cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,pincode,city,snapshot_date
 CLY-RIV-004144,Arun Vanilla Ice Cream Cone,arun,,ice_cream,vanilla,,regular,100,1,blinkit,blinkit:50,560001,Bangalore,2026-06-29
 CLY-RIV-004145,Arun Vanilla Ice Cream Cone - Pack of 2,arun,,ice_cream,vanilla,,regular,100,2,blinkit,blinkit:90,560001,Bangalore,2026-06-29
-CLY-RIV-004131,Dairy Day Blackcurrant Frozen Dessert Cone,dairy day,,frozen_dessert,other,,regular,120,1,blinkit,blinkit:40,560001,Bangalore,2026-06-29
 CLY-RIV-004246,Dairy Day Blackcurrant Frozen Dessert Cone,dairy day ice creams & frozen desserts,,frozen_dessert,other,,regular,120,1,instamart,instamart:37,560001,Bangalore,2026-06-29
 CLY-RIV-004160,Go Zero Butterscotch Caramel Guilt Free Ice Cream Cone,go zero,,ice_cream,butterscotch,,zero,120,1,blinkit|instamart|zepto,blinkit:69|instamart:76|zepto:69,560001,Bangalore,2026-06-29
 CLY-RIV-004161,Go Zero Butterscotch Caramel Guilt Free Ice Cream Cone - Pack of 2,go zero,,ice_cream,butterscotch,,zero,120,2,blinkit|instamart,blinkit:136|instamart:152,560001,Bangalore,2026-06-29
 CLY-RIV-004155,Go Zero Vanilla Choco Fudge Guilt Free Ice Cream Cone,go zero,,ice_cream,choco_vanilla,,zero,120,1,blinkit|instamart|zepto,blinkit:69|instamart:76|zepto:60,560001,Bangalore,2026-06-29
 CLY-RIV-004156,Go Zero Vanilla Choco Fudge Guilt Free Ice Cream Cone - Pack of 2,go zero,,ice_cream,choco_vanilla,,zero,120,2,blinkit|instamart,blinkit:136|instamart:152,560001,Bangalore,2026-06-29
-CLY-RIV-004138,Go Zero Death By Chocolate Guilt Free Ice Cream Cone - Pack of 2,go zero,,ice_cream,chocolate,,zero,120,2,blinkit|instamart,blinkit:136|instamart:152,560001,Bangalore,2026-06-29
 CLY-RIV-004157,Huber & Holly Belgian Chocolate Cone Multipack,huber & holly,,ice_cream,chocolate,,regular,40,5,blinkit|zepto,blinkit:149|zepto:142,560001,Bangalore,2026-06-29
 CLY-RIV-004162,Huber & Holly Hazelnut Mudslide Mini Ice Cream Cone,huber & holly,,ice_cream,nuts,,regular,40,5,blinkit,blinkit:149,560001,Bangalore,2026-06-29
-CLY-RIV-004218,Kwality Wall's Cornetto Butterscotch Frozen Dessert Cone,kwality wall's,,frozen_dessert,butterscotch,,regular,105,1,instamart,instamart:38,560001,Bangalore,2026-06-29
-CLY-RIV-004240,Kwality Wall's Cornetto Double Chocolate Frozen Dessert Cone,kwality wall's,,frozen_dessert,chocolate,,regular,105,1,instamart,instamart:33,560001,Bangalore,2026-06-29
 CLY-RIV-004222,Kwality Wall's Cornetto Oreo Frozen Dessert Cone,kwality wall's,,frozen_dessert,cookies_cream,,regular,110,6,instamart,instamart:384,560001,Bangalore,2026-06-29
 CLY-RIV-004223,Kwality Wall's Cornetto Oreo Frozen Dessert Cone,kwality wall's,,frozen_dessert,cookies_cream,,regular,110,3,instamart,instamart:192,560001,Bangalore,2026-06-29
 CLY-RIV-004224,Kwality Wall's Cornetto Oreo Frozen Dessert Cone,kwality wall's,,frozen_dessert,cookies_cream,,regular,110,2,instamart,instamart:128,560001,Bangalore,2026-06-29
 CLY-RIV-004225,Kwality Wall's Cornetto Oreo Frozen Dessert Cone,kwality wall's,,frozen_dessert,cookies_cream,,regular,110,1,instamart,instamart:64,560001,Bangalore,2026-06-29
 CLY-RIV-004163,Kwality Wall's Cornetto Almond Crunch Frozen Dessert Cone,kwality wall's,,frozen_dessert,nuts,,regular,105,1,blinkit,blinkit:45,560001,Bangalore,2026-06-29
-CLY-RIV-004112,Kwality Wall's Cornetto Butterscotch Frozen Dessert Cone,kwality wall's cornetto,,frozen_dessert,butterscotch,,regular,105,1,blinkit,blinkit:40,560001,Bangalore,2026-06-29
-CLY-RIV-004105,Kwality Wall's Cornetto Double Chocolate Frozen Dessert Cone,kwality wall's cornetto,,frozen_dessert,chocolate,,regular,105,1,blinkit,blinkit:40,560001,Bangalore,2026-06-29
-CLY-RIV-004125,Kwality Wall's Cornetto Choco Brownie Frozen Dessert Cone,kwality wall's cornetto,,frozen_dessert,chocolate,,regular,110,1,blinkit,blinkit:60,560001,Bangalore,2026-06-29
 CLY-RIV-004115,Kwality Wall's Cornetto Oreo Frozen Dessert Cone,kwality wall's cornetto,,frozen_dessert,cookies_cream,,regular,110,1,blinkit,blinkit:70,560001,Bangalore,2026-06-29
 CLY-RIV-004116,Kwality Wall's Cornetto Oreo Frozen Dessert Cone - Pack of 3,kwality wall's cornetto,,frozen_dessert,cookies_cream,,regular,110,3,blinkit,blinkit:208,560001,Bangalore,2026-06-29
 CLY-RIV-004117,Kwality Wall's Cornetto Oreo Frozen Dessert Cone - Pack of 5,kwality wall's cornetto,,frozen_dessert,cookies_cream,,regular,110,5,blinkit,blinkit:343,560001,Bangalore,2026-06-29

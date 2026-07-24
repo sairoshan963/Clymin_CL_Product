@@ -124,13 +124,16 @@ mapping engine piecemeal now.
 
 ## Stage-6 AI audit findings — batch-10 (2026-07-24). 20 HIGH · 29 MED · 16 LOW. Triaged:
 **REAL rival-engine bugs (verify → fix in rival):**
-- **R1 · Asymmetric "only you" (HIGH, recurring: ketchup, dates, muesli, corn-flakes).** A product is marked
-  `uncontested` yet appears as ANOTHER product's rival (Wonderland Kimia dates uncontested but rival of 3 Kimia;
-  Del Monte ketchup uncontested but Kissan's rival). Matching edge isn't symmetric → false "only you" (a CLAIM
-  the client sees). Fix: enforce symmetric rival edges before assigning uncontested.
-- **R2 · Multipack per-unit price not normalized (HIGH: muesli, ice-cream, corn-flakes).** Pack total ₹ used
-  instead of per-unit → impossible cross-tier ratios (8.99×/10×) that wrongly HOLD OUT genuine rivals (Kellogg's
-  ↔ Yoga Bar Pack-of-2), and a 5-pack shown as a "100g single" (Arun). Pack-resolver per-unit not applied on these.
+- **R1 · False "only you" from under-grouped DUPLICATES — FIXED 2026-07-24.** The AI called it "asymmetric",
+  but VERIFY showed is_rival is **symmetric (0 asymmetric edges across 4288)** — so it's NOT a gate bug. Root: a
+  product split into near-duplicates (same canonical_brand+type+flavour+~size) where one copy matched and the twin
+  narrowly missed → the twin falsely claims "only you". **Measured 60 across the batch-10.** Fix: stage-4 R1 guard
+  demotes such a product to a `duplicate` held bucket ("single must be earned") → **60→0, all GREEN**, regression
+  `test_no_false_only_you.py`. The deeper dedup (merge the twins) stays upstream (M1 brand-norm / M2 grouping).
+- **R2 · Multipack per-unit price — FALSE ALARM (verified, no fix).** The AI's "8–10× inflated ratio, multipack
+  total not per-unit normalized" did NOT hold up: all "Pack of 2/3" products ARE correctly resolved (`unit_count=2/3`,
+  `unit_price=total÷count`); the 13 flagged were COMBOS (ketchup+samosa, cereal+chips — `unit_count=1` is correct)
+  and cross-tier-by-design pairs. Zero true multipacks missed. (Verify-before-fix earned its keep.)
 **FACET gaps (DECISION → Yash, use the name-facet framework):**
 - **C9 · sugar/diet facet (ice-cream, +).** "No added sugar / Dietz / Go-Zero / low-cal" matched to full-sugar.
 - **C10 · functional tier (muesli high-protein; atta Khapli/ancient-grain vs plain chakki).** Premium/functional

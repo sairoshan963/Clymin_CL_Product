@@ -1796,7 +1796,7 @@
    "price_by_app": "blinkit:189",
    "min_price": "189.0",
    "n_rivals": 0,
-   "bucket": "uncontested",
+   "bucket": "duplicate",
    "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
@@ -2670,7 +2670,7 @@
    "price_by_app": "blinkit:549",
    "min_price": "549.0",
    "n_rivals": 0,
-   "bucket": "uncontested",
+   "bucket": "duplicate",
    "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
@@ -3851,7 +3851,7 @@
    "price_by_app": "blinkit:845",
    "min_price": "845.0",
    "n_rivals": 0,
-   "bucket": "uncontested",
+   "bucket": "duplicate",
    "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
@@ -3932,7 +3932,7 @@
    "price_by_app": "instamart:156",
    "min_price": "156.0",
    "n_rivals": 0,
-   "bucket": "uncontested",
+   "bucket": "duplicate",
    "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
@@ -4497,7 +4497,7 @@
    "price_by_app": "blinkit:949",
    "min_price": "949.0",
    "n_rivals": 0,
-   "bucket": "uncontested",
+   "bucket": "duplicate",
    "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
@@ -4620,7 +4620,7 @@
    "price_by_app": "blinkit:664",
    "min_price": "664.0",
    "n_rivals": 0,
-   "bucket": "uncontested",
+   "bucket": "duplicate",
    "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
@@ -8216,7 +8216,7 @@
    "price_by_app": "blinkit:91",
    "min_price": "91.0",
    "n_rivals": 0,
-   "bucket": "uncontested",
+   "bucket": "duplicate",
    "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
@@ -8486,7 +8486,7 @@
    "price_by_app": "blinkit:129",
    "min_price": "129.0",
    "n_rivals": 0,
-   "bucket": "uncontested",
+   "bucket": "duplicate",
    "rivals": [],
    "n_cross_tier": 0,
    "cross_tier": []
