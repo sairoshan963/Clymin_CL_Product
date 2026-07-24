@@ -58,6 +58,17 @@
    "flavour": "plain"
   },
   {
+   "product": "Tata Tea Gold Care Rich In Taste Goodness Of Elaichi Ginger Tulsi Brahmi & Mulethi",
+   "p_form": "box",
+   "p_size": "250",
+   "p_price": "152.0",
+   "rival": "Tata Tea Chakra Gold Elaichi Dust Tea",
+   "r_form": "box",
+   "r_price": "245.0",
+   "type": "black_tea",
+   "flavour": "cardamom"
+  },
+  {
    "product": "Society Tea Masala Tea",
    "p_form": "pouch",
    "p_size": "250",
@@ -133,28 +144,17 @@
    "r_price": "1030.0",
    "type": "black_tea",
    "flavour": "plain"
-  },
-  {
-   "product": "Wagh Bakri Premium Leaf Tea",
-   "p_form": "box",
-   "p_size": "250",
-   "p_price": "160.0",
-   "rival": "Brooke Bond Red Label Tea",
-   "r_form": "box",
-   "r_price": "131.0",
-   "type": "black_tea",
-   "flavour": "plain"
   }
  ],
  "sample_uncontested": [
   "Reactive Organics 20 in 1 Assam Masala Chai",
   "Wagh Bakri Sipz Instant Tea Premix Elaichi + Ginger + Masala - Pack of 2",
-  "Tata Tea Gold Care Rich In Taste Goodness Of Elaichi Ginger Tulsi Brahmi & Mulethi",
   "Sleepy Owl Classic Matcha Premix",
   "Heapwell Superfoods Japanese Matcha",
   "Brooke Bond 3 Roses Tea - Pack of 2",
   "Taj Mahal Tea | Rich and Flavourful Chai",
-  "Wagh Bakri Spiced Tea - Pack of 2"
+  "Wagh Bakri Spiced Tea - Pack of 2",
+  "Tata Tea Agni Elaichi Tea - Pack of 2"
  ],
  "sample_cross_tier": [
   {

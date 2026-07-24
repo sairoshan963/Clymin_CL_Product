@@ -48,6 +48,17 @@
    "flavour": "plain"
   },
   {
+   "product": "Cadbury Gems Surprise Chocolates Ball",
+   "p_form": "pouch",
+   "p_size": "15",
+   "p_price": "42.0",
+   "rival": "Cadbury Shots Chocolate",
+   "r_form": "pouch",
+   "r_price": "20.0",
+   "type": "gems_buttons",
+   "flavour": "plain"
+  },
+  {
    "product": "Nestle MUNCH MAX Choco Coated Crunchy Wafer Bar",
    "p_form": "bar",
    "p_size": "42",
@@ -134,28 +145,17 @@
    "r_price": "150.0",
    "type": "milk_chocolate",
    "flavour": "plain"
-  },
-  {
-   "product": "Nestle Munch Max Choco Coated Crunchy Wafer Bar",
-   "p_form": "bar",
-   "p_size": "38",
-   "p_price": "20.0",
-   "rival": "Cadbury Perk Plus Coated Wafer Chocolate Bar",
-   "r_form": "bar",
-   "r_price": "20.0",
-   "type": "wafer_chocolate",
-   "flavour": "plain"
   }
  ],
  "sample_uncontested": [
   "Galaxy Fusions Dark Chocolate Bar with 70% Cocoa",
   "Cadbury Dairy Milk Silk Hazelnut Milk Chocolate Bar",
   "Cadbury Dairy Milk Silk Oreo Milk Chocolate Bar - Pack of 2",
-  "Cadbury Shots Chocolate",
   "Nestle Milkybar Creamy Milky Treat",
   "Cadbury 5 Star Chocolate Filled Bar - Pack of 2",
   "Hershey's Cookies N Creme Chocolate",
-  "Cadbury Dairy Milk Roast Almond Milk Chocolate Bar - Pack of 3"
+  "Cadbury Dairy Milk Roast Almond Milk Chocolate Bar - Pack of 3",
+  "Tiffany Crunch N Cream Wafer Bar (Orange)"
  ],
  "sample_cross_tier": [
   {
@@ -174,6 +174,12 @@
    "product": "Cadbury Bournville Rich Cocoa 70% Dark Chocolate Bar",
    "rival": "Manam Chocolate Origin Tablet No. 5 Dark Chocolate Bar",
    "ratio": 3.77,
+   "tier": "pricier"
+  },
+  {
+   "product": "Cadbury Shots Chocolate",
+   "rival": "Cadbury Gems Surprise Chocolates Ball",
+   "ratio": 4.2,
    "tier": "pricier"
   },
   {
@@ -198,12 +204,6 @@
    "product": "Cadbury Bournville Rich Cocoa 50% Dark Chocolate Bar",
    "rival": "Manam Chocolate Origin Tablet No. 5 Dark Chocolate Bar",
    "ratio": 4.2,
-   "tier": "pricier"
-  },
-  {
-   "product": "Cadbury Dairy Milk Chocolate Bar Cricket Pack Family Pack",
-   "rival": "Fabelle Open Secret Milk Chocolate Bar",
-   "ratio": 4.42,
    "tier": "pricier"
   }
  ]

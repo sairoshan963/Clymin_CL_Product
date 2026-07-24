@@ -1,32 +1,38 @@
 [
   {
-    "severity": "MEDIUM",
-    "issue": "Two buffalo ghees BOTH marked 'only you' (uncontested)",
-    "detail": "GRB Buffalo Ghee (Tuppa) and Sids Farm Buffalo Ghee (Tuppa) both sit in sample_uncontested. They are the SAME type-slot (buffalo ghee) in the same dataset, yet each is told it has no competitor. Buffalo-vs-buffalo is exactly a peer relationship, so prima facie these two should map to each other. Either one genuinely differs on size/form/price band (legitimate), or both 'only you' labels are wrong. A wrong 'only you' is a high-cost claim to a client (we tell a brand nobody competes with them).",
-    "recommendation": "Verify GRB vs Sids Farm on size (±13% band), form and price ratio (<2.5). If they land in the same size/form/tier they MUST be mapped as rivals of each other and both 'only you' labels removed -- treat as HIGH if confirmed comparable. If forms are blank, they should be HELD, not published as uncontested."
+    "severity": "HIGH",
+    "issue": "Market leader Amul published as 'only you' (false single)",
+    "detail": "'Amul Pure Ghee (Tuppa)' sits in sample_uncontested, i.e. we are telling a client Amul ghee has NO competitor. Amul is India's #1 ghee brand, and its own sibling 'Amul Pure Ghee Pouch' (plain_ghee, 500, Rs306) is matched to a Nandini rival in this SAME packet. '(Tuppa)' is a Kannada scraper alias for 'ghee' and encodes no form, so under form_matters=true + trust_clip_form=false this SKU's blank/mismatched form likely isolated it. A blank-form SKU should be routed to HELD, not PUBLISHED as uncontested. Published as 'only you' for the category leader is client-embarrassing and will make them distrust the whole sheet.",
+    "recommendation": "Never publish 'only you' on a blank-form top-brand SKU -- route blank form to HELD. Confirm the two Amul Pure Ghee rows are distinct SKUs; if same SKU it is a direct contradiction. Trace the root (form gate below) so this SKU joins the plain-ghee cluster (Nandini/Gowardhan/Heritage) it clearly belongs to."
   },
   {
     "severity": "MEDIUM",
-    "issue": "'Amul Pure Ghee' appears as BOTH contested and 'only you'",
-    "detail": "Amul Pure Ghee Pouch is given a rival (Nandini Pure Ghee | Pouch) in rival_pairs, while Amul Pure Ghee (Tuppa) is listed as uncontested. '(Tuppa)' is a Kannada scraper alias for 'ghee' and does NOT encode a form, so this SKU's form is likely blank -- under form_matters=true + trust_clip_form=false a blank/mismatched form isolates it. That is a defensible reason to HOLD, but it has instead been PUBLISHED as 'only you', which reads to a client as 'Amul Pure Ghee has no competitor' -- for the #1 ghee brand that is embarrassing and will make them distrust the sheet.",
-    "recommendation": "Confirm the two Amul Pure Ghee rows are distinct SKUs. If same SKU -> direct contradiction, escalate to HIGH. If form is merely blank, route to HELD (never publish 'only you' on a blank-form top-brand SKU). If genuinely a different form (tin/jar), surface the form label on the row so it does not read as 'Amul is uncontested'."
+    "issue": "form_matters=true is likely too strict for ghee",
+    "detail": "For ghee the product inside a pouch, jar, tin or carton is identical -- pack format is a packaging/price choice, not a different product. A hard form gate means an SKU with a blank or minority form (e.g. tin) shows 'only you' if rivals sell that size in jars/pouches. This is the most probable root cause of the Amul false-single above. The strict-form gate is right where form changes the product; ghee is not such a category.",
+    "recommendation": "For ghee, demote form from a hard gate to a secondary/soft facet: match on need+type+size+tier first, then note pack difference. Re-run with form soft and confirm single-form leaders (Amul, etc.) pick up their obvious rivals."
   },
   {
     "severity": "MEDIUM",
-    "issue": "A2 cow ghee marked 'only you' while the shelf is full of A2 cow ghees",
-    "detail": "Barosi Desi Cow A2 Ghee is in sample_uncontested, but rival_pairs shows four A2 cow ghees actively competing (Haribol Gir A2, Garh Ganga A2, Hichkie A2, Praakritik A2 Gir). An A2 cow ghee being 'only you' on a crowded A2 shelf is suspicious. It may be genuinely isolated by size band, blank form, or a >2.5x price gap to every A2 (all correct-by-design), or an A2 peer (e.g. Praakritik / Hichkie) was missed.",
-    "recommendation": "Check Barosi's size/form/per-unit price against the A2 set. If isolation (size band / blank form / cross-tier) is real, keep uncontested. If a comparable A2 exists within band and same form, map it and drop the 'only you'."
+    "issue": "A2 cow ghee marked 'only you' while the A2 shelf is crowded",
+    "detail": "'Barosi Desi Cow A2 Ghee' is in sample_uncontested, yet rival_pairs shows an active A2 segment: Haribol Gir A2 (Rs1628) matched to Garh Ganga A2 (Rs1150), and Hichkie A2 (Rs699) matched to Praakritik A2 Gir (Rs1127). A premium A2 ghee being 'only you' on a busy A2 shelf is suspicious -- likely a size-band, blank-form, or >2.5x price isolation (all correct-by-design), OR a missed A2 peer. Same doubt applies to the premium D2C cow ghees also uncontested (Sid's Farm Cow Ghee, Country Delight Desi Danedar).",
+    "recommendation": "Check Barosi's per-unit price/size/form against the A2 set (Haribol, Garh Ganga, Hichkie, Praakritik). If a comparable A2 exists within band and same form, map it and drop 'only you'. Run the same check for Sid's Farm and Country Delight against Akshayakalpa/each other."
+  },
+  {
+    "severity": "MEDIUM",
+    "issue": "Super-premium 'Himalayan Badri' ghee bleeding into the mid-premium tier",
+    "detail": "'Curio Lifestyle Cow Ghee (Himalayan Badri)' at Rs1800/500g (~Rs3600/L) is a luxury single-origin ghee. It is correctly cross-tier-HELD against Amul/Aashirvaad (ratios 4.5-5.0), but in rival_pairs it is asserted as a same-tier RIVAL to 'Organic Tattva Organic Cow Ghee' (Rs821) at ratio 2.19 -- just under the 2.5 band. A brand manager of an Rs800 organic ghee would not call an Rs1800 luxury Badri ghee a genuine competitor; different budget shopper. The 2.5 band is applied consistently elsewhere; this one pair rides the edge.",
+    "recommendation": "Treat luxury Badri/Himalayan single-origin ghee as its own price tier so it stops anchoring as a peer to mid-premium (Rs700-900) products, or tighten the price_ratio band at the premium end."
   },
   {
     "severity": "LOW",
     "issue": "Vanaspati crowned 'only you' on the ghee shelf",
-    "detail": "Dalda Vanaspati appears in sample_uncontested (and twice in the 8-item sample). Vanaspati is hydrogenated vegetable oil -- a ghee SUBSTITUTE, not ghee. Presenting it as a proud uncontested GHEE is misleading to a client filtering the ghee shelf. (The double appearance is likely two location rows, not necessarily a dedup bug, so verify before treating as duplication.)",
-    "recommendation": "Decide whether vanaspati belongs on the ghee competitive shelf at all; if kept, label it as a substitute category rather than an uncontested ghee. Confirm the double listing is multi-location and not un-deduped SKUs."
+    "detail": "'Dalda Vanaspati' appears in sample_uncontested (and twice in the 8-item sample). Vanaspati is hydrogenated vegetable oil -- a ghee SUBSTITUTE, not ghee. Presenting it as a proud uncontested GHEE misleads a client filtering the ghee shelf. The double appearance may be two location rows rather than a dedup bug, so verify before treating as duplication.",
+    "recommendation": "Decide whether vanaspati belongs on the ghee competitive shelf; if kept, label it a substitute category, not an uncontested ghee. Confirm the double listing is multi-location and not un-deduped SKUs."
   },
   {
     "severity": "LOW",
-    "issue": "Client-facing display names carry regional scraper aliases and repeated tokens",
-    "detail": "Several shown names include Kannada scraper artifacts: '(Hasuvina Tuppa)' (= cow ghee) on Gowardhan Premium, Nandini Pure Cow Ghee, Aashirvaad Svasti, Amul High Aroma, Pride of Cows; and '(Tuppa)' (= ghee) on GRB Buffalo Ghee and Amul Pure Ghee. 'Suruchi Ghee Brown Ghee' also repeats 'Ghee'. These are cosmetic to matching but read as unprofessional to a brand-manager audience and dent trust in data hygiene.",
-    "recommendation": "Strip regional aliases and de-duplicate repeated tokens in the DISPLAY name only (retain aliases as hidden metadata used for matching). Cosmetic, but material to client-facing polish."
+    "issue": "Client-facing names carry regional scraper aliases and repeated tokens",
+    "detail": "Several shown names include Kannada scraper artifacts: '(Hasuvina Tuppa)' (= cow ghee) on Gowardhan Premium, Nandini Pure Cow Ghee, Aashirvaad Svasti, Amul High Aroma, Pride of Cows; and '(Tuppa)' (= ghee) on GRB Buffalo Ghee and Amul Pure Ghee. 'Suruchi Ghee Brown Ghee' repeats 'Ghee'. Harmless to matching but reads as unprofessional to a brand-manager audience and dents trust in data hygiene.",
+    "recommendation": "Strip regional aliases and de-duplicate repeated tokens in the DISPLAY name only, retaining aliases as hidden metadata for matching. Cosmetic, but material to client-facing polish."
   }
 ]

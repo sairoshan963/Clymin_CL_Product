@@ -1,26 +1,32 @@
 [
   {
     "severity": "HIGH",
-    "issue": "Same-company own-portfolio pair shown as a rival",
-    "detail": "sample_rival_pairs #12 lists 'Britannia Tiger Krunch Choco chips Cookies' (pouch, 400g, Rs.67) as a rival of 'Britannia Good Day Choco chip Cookies' (pouch, Rs.102). Both product names literally begin with 'Britannia' - Tiger (Tiger Krunch) and Good Day are two Britannia sub-brands, i.e. the same company. The rival rule requires a DIFFERENT brand; a shopper 'switching' Britannia-to-Britannia is not competition. This is the classic brand-slot / self-rival bug: the sub-brand is being treated as the brand instead of the parent 'Britannia'. A Britannia client would instantly distrust the shelf. It is the only same-company pair in the 12 sampled - the other 11 are all cross-company and genuine.",
-    "recommendation": "Add a parent-COMPANY guard (resolve Tiger/Tiger Krunch/Good Day/Pure Magic/NutriChoice -> Britannia) so two SKUs sharing a parent can never be paired - HOLD them instead. Fix at the engine brand-hierarchy root, re-run, and add a regression test asserting this exact pair is held. Re-audit the full rival set for other portfolio leaks (ITC/Sunfeast, Parle families)."
+    "issue": "Flagship choco-filled cookie shown as 'only you' while its own sibling is matched in this same packet",
+    "detail": "sample_uncontested lists 'Sunfeast Dark Fantasy Choco Fill Cookies' as uncontested. But in this same packet (pairs 1 and 6) the near-identical sibling 'Sunfeast Dark Fantasy Choco Fills Chocolate Biscuit Pack' (box, typed cream_biscuit) IS paired with 'Britannia Pure Magic Chocolush Choco Filled Cookies' - the textbook competitor of Dark Fantasy in the choco-filled segment (Cadbury Chocobakes is another). Dark Fantasy Choco Fill is one of India's most mainstream cookies, so an 'only you' claim here is client-embarrassing and, per 'single must be earned', must be HELD, not asserted, while a plausible counterpart is unresolved. The name split ('Choco Fill Cookies' vs 'Choco Fills ... Biscuit Pack') points to a type/form bucket split (cookie vs cream_biscuit, and possibly pouch vs box) stranding this variant away from Pure Magic.",
+    "recommendation": "Do NOT publish this 'only you' - hold and verify the SKU's type/form/size. If the two Dark Fantasy variants are one product family split across cookie/cream_biscuit (or box/pouch), fix the type-labeller at the ROOT so both reconcile against Pure Magic Chocolush, re-run, and add a regression test. Only if it is a genuine size/pack outlier with no in-band rival should it stay uncontested - and then confirm explicitly."
   },
   {
     "severity": "MEDIUM",
-    "issue": "Flagship choco-filled cookie marked 'only you' while its own sibling is matched in the same packet",
-    "detail": "sample_uncontested lists 'Sunfeast Dark Fantasy Choco Fill Cookies' as uncontested. But in this same packet (pairs 1 and 6) the near-identical sibling 'Sunfeast Dark Fantasy Choco Fills Chocolate Biscuit Pack' (box, typed cream_biscuit) IS matched to 'Britannia Pure Magic Chocolush Choco Filled Cookies' - the textbook competitor of Dark Fantasy in the choco-filled segment (Cadbury Chocobakes is another). Dark Fantasy Choco Fill is one of India's most mainstream cookies, so an 'only you' claim is a false-positive risk. The name difference ('Choco Fill Cookies' vs 'Choco Fills ... Biscuit Pack') points to a type/form label split (cookie vs cream_biscuit, pouch vs box) stranding this variant in a different bucket. It is possible this is a genuinely different single-serve SKU with no size-matched rival, so verify before asserting.",
-    "recommendation": "Do NOT publish this 'only you' until verified. Check the SKU's type/form/size: if the two Dark Fantasy variants are the same product family split across cookie/cream_biscuit or box/pouch, fix the type-labeller at the root so both reconcile against Pure Magic Chocolush. If it is a real size/pack outlier, keep uncontested but confirm explicitly."
-  },
-  {
-    "severity": "MEDIUM",
-    "issue": "form_matters gates on packaging (box/pouch/tin), which may fragment the same cookie across pack formats",
-    "detail": "forms_present is box / pouch / tin - packaging formats, not a hard product difference the way can-vs-bottle is for a drink. A shopper cross-shops the same choco-fill/cashew cookie whether it is pouched or boxed, so a strict box-vs-pouch gate can create false 'only you' claims (the plausible root cause of the Dark Fantasy split above). Note: gating a TIN (gift/festive Danish-style) apart from an everyday pouch is defensible - that is a genuine occasion/tier difference - so this is not a blanket 'turn it off', only a concern about box-vs-pouch of the same product.",
-    "recommendation": "This is a per-shelf judgment - confirm with Roshan/Yash. Consider merging box+pouch for cookies (keeping tin separate), then measure how many false 'only you' claims collapse. Decide with data, not by assertion."
+    "issue": "Same cross-tier pair carries two conflicting price ratios (2.25 and 4.5)",
+    "detail": "sample_cross_tier lists 'Britannia Good Day Cashew Cookies' vs 'Sunfeast Mom's Magic Cashew Almond, Ghee Roasted Nuts' twice - once at ratio 2.25 and once at 4.5 (both tier=cheaper). Two ratios for the same named pair, almost exactly 2x apart, suggests the price comparison runs on PACK price rather than per-unit / per-gram (a small Good Day SKU and a large one both compared to the same rival). The visible outcome here is 'held', which is safe, but if tiers are set on un-normalized pack price then the reverse error is live: a genuinely same-tier rival can be wrongly held as cross-tier - a hidden recall miss, which is the dangerous direction.",
+    "recommendation": "Confirm the price ratio is computed per-unit / per-gram before tier assignment. If it is pack-price, normalize and re-run tiering, then verify this pair collapses to a single ratio."
   },
   {
     "severity": "LOW",
-    "issue": "'digestive' type label applied to a jaggery whole-wheat bakery biscuit",
-    "detail": "sample_rival_pairs #9 pairs 'Karachi Bakery Gur Atta Biscuit' (box, Rs.285) with 'Tiffany Digestive Wheat Biscuit' (box, Rs.196), both typed 'digestive'. Gur Atta is a jaggery whole-wheat artisanal bakery biscuit, not a classic bran/wheat digestive. Both are premium whole-wheat 'healthier' biscuits at comparable price (ratio 1.45) so the pairing is reasonable and not absurd, but the 'digestive' label on the Karachi item is a stretch a picky client could notice.",
-    "recommendation": "Verify the 'digestive' type label for Gur Atta; if it is really an artisanal-atta type, keep it distinct from true digestives. Low priority - the match itself stands."
+    "issue": "Same-company different-brand pair (portfolio judgment, not a bug)",
+    "detail": "sample_rival_pairs #12 pairs 'Britannia Tiger Krunch Choco chips Cookies' (value/mass line, 400g at Rs.67 = ~Rs.0.17/g) with 'Britannia Good Day Choco chip Cookies' (premium, Rs.102). Both are Britannia sub-brands, so this is a portfolio / cannibalization view rather than external competition. Per the rival-review rule this is a portfolio judgment, not a self-rival bug - noted LOW only. (Also worth noting Tiger is a deliberate value tier vs Good Day premium; the ratio band still treats them as same tier.)",
+    "recommendation": "Acceptable. Optionally label intra-company pairs distinctly so the client reads them as cannibalization signal, not cross-company rivalry. No engine change required for the POC."
+  },
+  {
+    "severity": "LOW",
+    "issue": "'digestive' used as a type/flavour for a jaggery whole-wheat bakery biscuit",
+    "detail": "sample_rival_pairs #9 pairs 'Karachi Bakery Gur Atta Biscuit' (box, Rs.285) with 'Tiffany Digestive Wheat Biscuit' (box, Rs.196), both typed 'digestive' with flavour 'digestive'. Gur Atta is a jaggery whole-wheat artisanal biscuit, not a classic bran/wheat digestive, and 'digestive' is a type facet rather than a flavour. Both are premium whole-wheat 'healthier' biscuits at comparable price (ratio 1.45), so the pairing itself is reasonable and not absurd - only the label is a stretch.",
+    "recommendation": "Tidy the labelling so digestive is a type facet and flavour carries the real note (jaggery/atta); keep the match. Low priority."
+  },
+  {
+    "severity": "LOW",
+    "issue": "Premium multipack matched to a 'Combo' with a possible size-parse anomaly",
+    "detail": "sample_rival_pairs #3 pairs 'The Baker's Dozen Chocolate Chip Cookies - Pack of 2' (pouch, 60g, Rs.119) with 'UNIBIC Choco Chip Flavoured Biscuits | Trans Fat-Free Combo' (Rs.90). 60g for a premium Pack-of-2 looks like a size-parse anomaly (~30g/unit), and a 'Combo' can bundle mixed items, which would make a per-unit flavour comparison unsafe. Flavour tags agree (choco_chip) so it is not absurd, just worth a spot-check.",
+    "recommendation": "Verify the 60g size parse for The Baker's Dozen and confirm the UNIBIC 'Combo' is single-flavour choco chip before treating this as a clean per-unit rival."
   }
 ]

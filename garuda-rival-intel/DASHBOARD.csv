@@ -1,11 +1,11 @@
 category,subcategory,total_listings,blinkit,instamart,zepto,products,collapsed,rival_pairs,uncontested,held,cross_tier,M1·normalize,M2·embed,R1·extract,R2·enrich,R3·group,R3.5·bands,R4·map,R5·gate,R5·review_page,R6·review_agent,filter_page,review_HIGH,review_MED
-biscuits,cookies,337,270,33,34,302,35,238,130,22,98,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,6
-chips-namkeen,chips-wafers,516,415,62,39,458,58,724,222,3,122,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,6
-chocolates,chocolates,375,266,71,38,333,42,394,185,6,40,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,7
+biscuits,cookies,337,270,33,34,302,35,246,128,20,98,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,7
+chips-namkeen,chips-wafers,516,415,62,39,458,58,726,222,3,122,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,6
+chocolates,chocolates,375,266,71,38,333,42,398,181,6,44,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,8
 cold-drinks-juices,soft-drinks,397,336,29,32,347,50,242,237,0,30,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,3
 dairy,milk,131,51,50,30,88,43,200,28,0,6,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,6
-instant-food,noodles,404,317,55,32,324,80,758,90,0,110,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,3,7
-oil-ghee,cooking-oil,482,223,199,60,363,119,2790,52,11,394,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,6
-oil-ghee,ghee,234,162,40,32,185,49,1902,34,0,102,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,0,7
-tea-coffee,tea,226,155,38,33,174,52,1058,51,0,72,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,4,6
-TOTAL,(9 subcats),3102,2195,577,330,2574,528,8306,1029,42,974,,,,,,,,,,,,,
+instant-food,noodles,404,317,55,32,324,80,782,83,0,110,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,6
+oil-ghee,cooking-oil,482,223,199,60,363,119,2800,51,11,396,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,6
+oil-ghee,ghee,234,162,40,32,185,49,1898,38,0,100,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,7
+tea-coffee,tea,226,155,38,33,174,52,1052,50,0,74,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,5,4
+TOTAL,(9 subcats),3102,2195,577,330,2574,528,8344,1018,40,980,,,,,,,,,,,,,
