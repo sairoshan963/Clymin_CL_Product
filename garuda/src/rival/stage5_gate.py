@@ -85,8 +85,8 @@ for p in rj["products"]:
             broken.append(f"{p['cly_riv_id']} -> {v['rival_id']} (rival not a known product)"); continue
         why = None
         if not p.get("resolved") or not o.get("resolved"):                    why = "missing-data (per-unit not resolved — should not pair)"
-        elif RP.same_family(p["product_name"], p["norm_brand"], p.get("company"),
-                            o["product_name"], o["norm_brand"], o.get("company")): why = "same brand/family"
+        elif RP.same_family(p["product_name"], p.get("canonical_brand") or p["norm_brand"], p.get("company"),
+                            o["product_name"], o.get("canonical_brand") or o["norm_brand"], o.get("company")): why = "same brand/family"
         elif not p["type"] or p["type"] != o["type"]:                         why = "type"
         elif p["flavour"] != o["flavour"]:                                    why = "flavour"
         elif tier(p["sugar"]) != tier(o["sugar"]):                            why = "sugar tier"
@@ -105,8 +105,8 @@ check("G2. rules hold (re-derived independently)", not broken,
 # ---- G3 NO SELF / SAME-BRAND ----
 selfs = sum(1 for p in rj["products"] for v in p["rivals"] if v["rival_id"] == p["cly_riv_id"])
 sameb = sum(1 for p in rj["products"] for v in p["rivals"]
-            if RP.same_family(p["product_name"], p["norm_brand"], p.get("company"),
-                              v["rival_name"], v["rival_brand"], v.get("rival_company")))
+            if RP.same_family(p["product_name"], p.get("canonical_brand") or p["norm_brand"], p.get("company"),
+                              v["rival_name"], v.get("rival_canonical_brand") or v["rival_brand"], v.get("rival_company")))
 check("G3. no self / same-brand rival", selfs == 0 and sameb == 0,
       f"{selfs} self, {sameb} same-brand rival pairs")
 
@@ -136,8 +136,8 @@ plist = list(rj["products"])
 def _core(a, b):
     if a is b: return False
     if not a.get("resolved") or not b.get("resolved"): return False   # missing-data never a rival
-    if RP.same_family(a["product_name"], a["norm_brand"], a.get("company"),
-                      b["product_name"], b["norm_brand"], b.get("company")): return False
+    if RP.same_family(a["product_name"], a.get("canonical_brand") or a["norm_brand"], a.get("company"),
+                      b["product_name"], b.get("canonical_brand") or b["norm_brand"], b.get("company")): return False
     if not a["type"] or a["type"] != b["type"]: return False
     if a["flavour"] != b["flavour"]: return False
     if tier(a["sugar"]) != tier(b["sugar"]): return False

@@ -39,7 +39,8 @@ _NXM = re.compile(r"(\d+)\s*[xX*]\s*(\d+\.?\d*)\s*(kg|g|gm|gram|grams|ml|l|ltr|l
 _SINGLE = re.compile(r"^\s*(\d+\.?\d*)\s*(kg|g|gm|gram|grams|ml|l|ltr|litre|liter)\s*$", re.I)
 _NAMECOUNT = [re.compile(r"pack\s*of\s*(\d+)", re.I), re.compile(r"(\d+)\s*in\s*1", re.I),
               re.compile(r"(\d+)\s*-\s*pack", re.I), re.compile(r"combo\s*of\s*(\d+)", re.I),
-              re.compile(r"(\d+)\s*[xX]\s*\d", re.I)]
+              re.compile(r"(\d+)\s*[xX]\s*\d", re.I), re.compile(r"\*\s*(\d+)\b", re.I),      # "Pet*8"
+              re.compile(r"\bset\s*of\s*(\d+)", re.I)]
 
 
 def to_base(val, unit):
@@ -75,7 +76,20 @@ def _packtexts(rec, pt_by_id):
     return [pt_by_id.get(i, "") for i in re.findall(r"[a-z0-9]+\|\d+", rec.get("listing_ids") or "")]
 
 
-def resolve(rec, pt_by_id, lo, hi, vis=None):
+def _guard_single(size, count, source, smax):
+    """HIDDEN-multipack guard (C-hidden). On a UNIT-based shelf (config single_max_ml_g set), a product
+    resolved as a SINGLE whose size EXCEEDS the biggest a real single reaches is a pack HIDING in the size
+    — Maggi 840g with pack_count=1 and no 'Pack of N' is really a 12-pack, and was falsely scored as an
+    840g single → false 'only you' on the market leader. We don't fake a count; we quarantine it to
+    missing-data (blank beats wrong). Fires ONLY where the shelf declares single_max, so genuine large
+    singles (a 5L oil bottle) are never touched — the size/price envelope can't tell these apart on its
+    own (it's polluted by the very packs we're catching), so this is a per-shelf CATEGORY parameter."""
+    if count == 1 and smax and size and size > smax:
+        return None, 1, "unresolved-oversize", False
+    return size, count, source, True
+
+
+def resolve(rec, pt_by_id, lo, hi, vis=None, smax=0):
     """Consolidated per-unit resolution — every signal, in priority order. Returns (unit_size base g/ml,
     unit_count, source, resolved). vis = {'count', 'unit_size', 'unit'} from the pack-vision pass, or None.
       COUNT     : pack_text 'N x M' > name 'Pack of N' > AI image (catches wrong scrape flags) > pack_count
@@ -116,13 +130,13 @@ def resolve(rec, pt_by_id, lo, hi, vis=None):
     if vis and vis.get("unit_size"):
         u = to_base(vis.get("unit_size"), vis.get("unit"))
         if u and u > 0:
-            return u, count, "vision-size", True
+            return _guard_single(u, count, "vision-size", smax)
     sizes = [to_base(mm.group(1), mm.group(2)) for t in texts for mm in [_SINGLE.match(t.strip())] if mm]
     sizes = [s for s in sizes if s and s > 0]
     if sizes:
-        return sizes[0], count, "packtext-single", True
-    if count == 1:                                        # genuine single (or a corrected false-multipack) → qty is the size
-        return qty, 1, "single", True
+        return _guard_single(sizes[0], count, "packtext-single", smax)
+    if count == 1:                                        # a would-be single
+        return _guard_single(qty, 1, "single", smax)
     for u in (qty, qty / count):                          # reconcile: qty per-unit or pack-total
         if lo * 0.6 <= u <= hi * 1.6:
             return u, count, "reconcile", True
@@ -131,18 +145,31 @@ def resolve(rec, pt_by_id, lo, hi, vis=None):
     return None, count, "unresolved", False
 
 
+def _band(vals):
+    vals = [v for v in vals if v and v > 0]
+    if len(vals) > 8:
+        q = statistics.quantiles(vals, n=20)
+        return q[0], q[-1], statistics.median(vals)          # 5th pct, 95th pct, median
+    return (min(vals) if vals else 0), (max(vals) if vals else 1), (statistics.median(vals) if vals else 1)
+
+
 def _single_envelope(rows):
-    singles = []
+    """The shelf's genuine-SINGLE size + price bands (from clean singles) — used to catch HIDDEN
+    multipacks: a 'single' far larger or pricier than any real single is a pack in disguise."""
+    sizes, prices = [], []
     for r in rows:
         if RP.data_reliable(r):
             try:
-                singles.append(float(r["qty_ml_or_g"]))
+                sizes.append(float(r["qty_ml_or_g"]))
             except (TypeError, ValueError, KeyError):
                 pass
-    if len(singles) > 8:
-        q = statistics.quantiles(singles, n=20)
-        return q[0], q[-1]
-    return (min(singles) if singles else 0), (max(singles) if singles else 1)
+            try:
+                prices.append(float(r.get("min_price") or 0))
+            except (TypeError, ValueError):
+                pass
+    slo, shi, smed = _band(sizes)
+    _, phi, _ = _band(prices)
+    return slo, shi, smed, phi
 
 
 def _load_vision():
@@ -165,12 +192,13 @@ def _load_vision():
 def build():
     rows = list(csv.DictReader(open(os.path.join(outdir, "rival_products.csv"))))
     pt_by_id = {f"{r['platform']}|{r['source_id']}": (r.get("pack_text") or "") for r in json.load(open(RP.normalized(SUB)))}
-    lo, hi = _single_envelope(rows)
+    lo, hi, med, phi = _single_envelope(rows)
+    smax = RP.single_max(SUB)                 # shelf's max genuine-single size (0 = off); above it a "single" is a hidden pack
     vision = _load_vision()
     units, residual, src = {}, [], {}
     for r in rows:
         rid = r["cly_riv_id"]
-        usize, cnt, source, ok = resolve(r, pt_by_id, lo, hi, vis=vision.get(rid))
+        usize, cnt, source, ok = resolve(r, pt_by_id, lo, hi, vis=vision.get(rid), smax=smax)
         src[source] = src.get(source, 0) + 1
         try:
             price = float(r.get("min_price") or 0)

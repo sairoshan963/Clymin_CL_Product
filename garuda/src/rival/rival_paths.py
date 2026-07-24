@@ -19,7 +19,7 @@ since after this file rival crosses the line only via DATA, never via code.
 # on 2026-07-21 — resync if the original changes. stage5_gate fails if these paths stop
 # resolving, so drift turns the gate RED instead of failing silently.
 """
-import json, os, re
+import json, os, re, collections
 
 
 def same_brand(a, b):
@@ -34,6 +34,56 @@ def same_brand(a, b):
         return (a or "").strip().lower() == (b or "").strip().lower()
     n = min(len(ta), len(tb))
     return ta[:n] == tb[:n]
+
+
+def build_brand_umbrella(norm_brands_by_company):
+    """Detect UMBRELLA prefixes per company, data-driven (works on any FMCG shelf). The engine's
+    norm_brand is inconsistent — the SAME brand shows up with and without a company/umbrella prefix
+    ('kitkat' vs 'nestle kitkat', 'red label' vs 'brooke bond red label'). A leading token is the
+    UMBRELLA (not the brand) when, within one company, >=2 DISTINCT brands share it and DIFFER at the
+    next token ('brooke bond' → 3 roses / red label / taj mahal). Returns {company: {(depth, token)}}.
+    Stripping these collapses one brand to one canonical value WITHOUT merging genuinely different brands
+    (measured: 3 Roses vs Red Label stay distinct, 0 over-block)."""
+    umb = {}
+    for co, brands in norm_brands_by_company.items():
+        if not co:
+            continue
+        distinct = {b for b in brands if b}
+        pref = set()
+        for depth in range(3):
+            # group DISTINCT brands by their leading prefix[0:depth+1]; a prefix shared by >=2 distinct
+            # brands means the token at `depth` is part of the company/umbrella, not the brand itself
+            # ('brooke bond' → 3 roses / red label / taj mahal). Multi-token umbrellas handled (unlike v1).
+            grp = collections.defaultdict(set)
+            for b in distinct:
+                t = b.split()
+                if len(t) > depth:
+                    grp[tuple(t[:depth + 1])].add(b)
+            for prefix_tuple, brs in grp.items():
+                if len(brs) >= 2:
+                    pref.add((depth, prefix_tuple[-1]))
+        umb[co] = pref
+    return umb
+
+
+def _canon_tokens(nb):
+    # drop punctuation WITHOUT inserting a space (kit-kat -> kitkat, sid's -> sids); split only on spaces
+    return re.sub(r"[^a-z0-9 ]", "", (nb or "").lower()).split()
+
+
+def canonical_brand(norm_brand, company, umbrella):
+    """The distinctive brand = norm_brand with its company/umbrella prefix stripped + punctuation
+    normalized ('nestle kitkat' -> 'kitkat', 'brooke bond red label' -> 'red label', 'kit-kat' ->
+    'kitkat'). Collapses the engine's inconsistent norm_brand to ONE canonical brand so 'KitKat vs
+    KitKat' self-rivals are caught, while 3 Roses vs Red Label (different distinctive word) stay
+    separate. If stripping empties it (a degenerate company-only norm_brand like 'nestle'), fall back
+    to the un-stripped tokens rather than match everything."""
+    t = _canon_tokens(norm_brand)
+    pref = umbrella.get((company or "").strip().lower(), set())
+    i = 0
+    while i < len(t) and (i, t[i]) in pref:
+        i += 1
+    return " ".join(t[i:]) or " ".join(t)
 
 
 def _name_tokens(s):
@@ -243,6 +293,18 @@ def price_ratio(sub):
         return b["price_ratio"]
     s, d = _cfg(sub)
     return s.get("price_ratio", d.get("price_ratio", 999.0))
+
+
+def single_max(sub):
+    """Max size (base g/ml) a GENUINE single reaches on this shelf. Above it, a product resolved as a
+    'single' is really a HIDDEN multipack (units baked into the size, e.g. Maggi 840g with pack_count=1)
+    → the pack resolver quarantines it to missing-data instead of scoring a false 840g single. Per-shelf
+    CATEGORY parameter: set it ONLY for UNIT-based shelves (noodles/chips ~120-150 g) where a large size
+    cannot be a real single; leave 0 (off) for shelves with genuine large containers (oil 5 L, ghee 1 kg)
+    so they are never touched. The size envelope can't derive this itself — it's polluted by the very
+    hidden packs — so it is an explicit shelf parameter (like form_matters), NOT a per-product hardcode."""
+    s, d = _cfg(sub)
+    return s.get("single_max_ml_g", d.get("single_max_ml_g", 0))
 
 
 def trust_clip_form(sub):

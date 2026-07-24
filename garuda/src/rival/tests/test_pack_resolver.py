@@ -69,6 +69,15 @@ check("vision count=1 corrects a false-multipack scrape flag -> single", ok and 
 u, c, s, ok = PR.resolve(rec(name="Snacks - Pack of 3", qty="60", pack="2"), {}, LO, HI, vis={"count": 6, "unit_size": None})
 check("name 'Pack of 3' beats vision count 6", ok and c == 3)
 
+# C-HIDDEN size-guard: on a unit-based shelf (smax set), a "single" bigger than any real single is a
+# hidden multipack → quarantined to missing-data (not scored as an 840g single → no false "only you").
+u, c, s, ok = PR.resolve(rec(name="Maggi 2-Minute Masala Noodles", qty="840", pack="1"), {}, LO, HI, smax=500)
+check("oversized 'single' (840g > smax 500) → missing-data", (not ok) and s == "unresolved-oversize")
+u, c, s, ok = PR.resolve(rec(name="Maggi 2-Minute Masala Noodles", qty="70", pack="1"), {}, LO, HI, smax=500)
+check("normal single (70g < smax 500) → scored", ok and c == 1 and u == 70)
+u, c, s, ok = PR.resolve(rec(name="Anveshan Ghee", qty="5000", pack="1"), {}, LO, HI, smax=0)
+check("smax OFF (0) → a real 5L single is NEVER touched", ok and c == 1 and u == 5000)
+
 print("=" * 56)
 if fails:
     print(f"❌ {len(fails)} FAILED: " + ", ".join(fails)); raise SystemExit(1)

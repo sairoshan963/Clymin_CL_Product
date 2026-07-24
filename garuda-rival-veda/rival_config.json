@@ -34,7 +34,8 @@
   "noodles": {
    "_note": "Phase-1 shelf (2026-07-23); defaults (form_matters=true, trust_clip_form=true) \u2014 forms visually distinct enough for CLIP",
    "trust_clip_form": false,
-   "_clip_note": "2026-07-23: trust_clip_form=false \u2014 MEASURED CLIP 56% photo-vs-text agreement on noodles (below 90% bar) -> resolve form via Claude vision, ghee/cookies playbook."
+   "_clip_note": "2026-07-23: trust_clip_form=false \u2014 MEASURED CLIP 56% photo-vs-text agreement on noodles (below 90% bar) -> resolve form via Claude vision, ghee/cookies playbook.",
+   "single_max_ml_g": 500
   },
   "tea": {
    "_note": "Phase-1 shelf (2026-07-23); defaults (form_matters=true, trust_clip_form=true) \u2014 forms visually distinct enough for CLIP"

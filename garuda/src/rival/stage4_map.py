@@ -41,7 +41,7 @@ THE LOCKED RULES (decided with Roshan one at a time):
 
 Run: GARUDA_SUBCAT=soft-drinks python3 garuda/src/rival/stage4_map.py
 """
-import json, os, sys, csv
+import json, os, sys, csv, collections
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import rival_paths as RP
@@ -86,6 +86,17 @@ for p in prods:
     except (TypeError, ValueError):
         p["_price"] = 0.0
 
+# BRAND CANONICALIZER (IMP-8c): the engine's norm_brand splits one brand into umbrella variants
+# ('kitkat'/'nestle kitkat', 'red label'/'brooke bond red label') → a product rivalled ITSELF. Strip the
+# data-detected umbrella prefix so same-brand collapses to one canonical value, WITHOUT merging different
+# brands (3 Roses ≠ Red Label — measured 0 over-block). Data-driven → generalises to any FMCG shelf.
+_nb_by_co = collections.defaultdict(set)
+for p in prods:
+    _nb_by_co[(p.get("company") or "").strip().lower()].add(" ".join(RP._canon_tokens(p["norm_brand"])))
+_umbrella = RP.build_brand_umbrella(_nb_by_co)
+for p in prods:
+    p["_canon"] = RP.canonical_brand(p["norm_brand"], p.get("company"), _umbrella)
+
 
 def _slot_size(me, o):
     """Same competitive SLOT — every rule EXCEPT form and price: different brand, same type/flavour/
@@ -94,9 +105,9 @@ def _slot_size(me, o):
         return False
     if not me["_resolved"] or not o["_resolved"]:
         return False                                             # per-unit size/price not resolved → missing-data, never a rival
-    if RP.same_family(me["product_name"], me["norm_brand"], me.get("company"),
-                      o["product_name"], o["norm_brand"], o.get("company")):
-        return False                                             # DIFFERENT brand (family+name+company — IMP-8b)
+    if RP.same_family(me["product_name"], me["_canon"], me.get("company"),
+                      o["product_name"], o["_canon"], o.get("company")):
+        return False                                             # DIFFERENT brand (canonical+family+name — IMP-8b/8c)
     if not me["type"] or me["type"] != o["type"]:
         return False                                             # TYPE must match
     if me["flavour"] != o["flavour"]:
@@ -164,7 +175,7 @@ def is_cross_tier(me, o):
 def rival_view(me, o):
     return {
         "rival_id": o["cly_riv_id"], "rival_name": o["product_name"],
-        "rival_brand": o["norm_brand"], "rival_company": o["company"],
+        "rival_brand": o["norm_brand"], "rival_company": o["company"], "rival_canonical_brand": o["_canon"],
         "same_company": bool(o["company"]) and o["company"].strip().lower() == (me["company"] or "#").strip().lower(),
         "rival_type": o["type"], "rival_flavour": o["flavour"], "rival_sugar": o["sugar"],
         "rival_form": o["form"], "rival_size_ml_g": o["qty_ml_or_g"], "rival_qty_unit": o.get("qty_unit", ""), "rival_pack_count": o["pack_count"],
@@ -209,7 +220,7 @@ for me in prods:
         bucket = "uncontested"
     results.append({
         "cly_riv_id": me["cly_riv_id"], "product_name": me["product_name"],
-        "norm_brand": me["norm_brand"], "company": me["company"],
+        "norm_brand": me["norm_brand"], "company": me["company"], "canonical_brand": me["_canon"],
         "type": me["type"], "flavour": me["flavour"], "form": me["form"], "sugar": me["sugar"],
         "qty_ml_or_g": me["qty_ml_or_g"], "qty_unit": me.get("qty_unit", ""), "pack_count": me["pack_count"],
         "is_multipack": me.get("is_multipack", ""),
