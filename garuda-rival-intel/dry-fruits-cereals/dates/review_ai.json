@@ -1,0 +1,44 @@
+[
+  {
+    "severity": "high",
+    "issue": "Wrong 'only you' — product is both uncontested AND a named rival (asymmetry bug)",
+    "detail": "'Wonderland Foods Kimia Dates' is listed in sample_uncontested (treated as 'only you'), yet it is the rival named against three separate products: 'Nutraj Kimia Dates (Kharjura)' (pair 1), 'Popular Fit Eats Kimia Dates (Kharjura)' (pair 9), and 'Aladdin Dates Premium Black Kimia Dates' (pair 12). A product that substitutes for three others cannot truthfully claim 'only you'. Substitutability is symmetric — this is a directional/asymmetric rival bug that produces a FALSE client-facing 'only you'.",
+    "recommendation": "Treat rival edges as symmetric before deriving 'only you'. Any product that appears in ANY other product's rival list must be excluded from uncontested. Add a guard/regression test: no name in sample_uncontested may appear as a rival anywhere in the pair set."
+  },
+  {
+    "severity": "high",
+    "issue": "Recall miss inflates 'only you' — same variety split between matched and uncontested",
+    "detail": "Same-variety dates are being called 'only you' while identical-variety peers are matched to each other. Medjool: BOTH 'Wonderland Foods Medjool Dates Khajoor' and 'NOICE Medjool Dates (Extra Big, Extra Juicy Premium Dates)' are uncontested — two Medjool products, neither rivaling the other. Ajwa: 'Farmkin Ajwa Dates' is uncontested even though 'Happilo Ajwa Dates' and \"Nature's Choice Premium Quality Royal Ajwa Dates\" are matched (pair 3). Kalmi: 'Nutty Gritties Kalmi Dates (Kharjura)' is uncontested even though 'Wonderland Foods Kalmi Dates' and 'Tata Sampann Premium Kalmi Dates' are matched (pair 10). These are recall misses that manufacture false 'only you' claims.",
+    "recommendation": "Before assigning 'only you', re-check for same-variety peers on the shelf (medjool/ajwa/kalmi) within the size/price band; if any exist the product must be HELD or matched, not uncontested. 'single must be earned' — a variety with 2+ SKUs on the shelf should almost never yield an uncontested member."
+  },
+  {
+    "severity": "medium",
+    "issue": "Laddu matched to date-bites across an 8-11x price gap — not real substitutes",
+    "detail": "Eat Better Co laddus are matched to pressed date-bites at extreme cross-tier ratios: 'Vanilla & Chocolate Laddu by Eat Better Co' <-> 'Happilo Premium Date Bites' (ratio 11.13), <-> 'Farmley Classic Delight Dates Bites' (ratio 10.15), <-> 'Wonderland Foods Dates & Dry Fruits Bites' (ratio 8.85). A laddu is a formed dessert/mithai occasion; a ~Rs.31 single-serve date-bite pack and a ~Rs.345 laddu box are not substitutes. All far exceed the engine's own cross_tier threshold (price_ratio 3.247). The type-gate lumps laddu, bites, and bars all into 'date_snack'.",
+    "recommendation": "Split 'date_snack' into finer segments (bites/bars vs laddu/dessert) OR cap the price-ratio hard so >~3.25x pairs are dropped, not just tagged. Confirm with Yash whether date-laddu is even in scope for the dates shelf."
+  },
+  {
+    "severity": "medium",
+    "issue": "Cross-tier oddity surfaced as a normal rival (premium vs budget BOGO), ratio > threshold",
+    "detail": "'Nutraj Premium Arabian Dates' (500g, Rs.1112) is matched to 'Lion Qyno Dates - Buy 1 Get 1 Free (Kharjura)' (Rs.224) in the main rival pairs (pair 6). Price ratio = 4.96, which exceeds the engine's cross_tier threshold of 3.247, yet it is presented as a straight rival rather than flagged cross-tier. The BOGO offer makes the effective gap even wider. A premium-Arabian buyer would not switch to a budget BOGO SKU. Separately, even an already-flagged cross_tier pair crosses varieties: 'Date Crown Fard Dates' <-> 'Tauffa Premium Zahidi Dates' (ratio 3.25, Fard vs Zahidi).",
+    "recommendation": "Route any pair above the price_ratio threshold through the cross_tier lane consistently (the Nutraj/Lion pair should not sit in plain rival pairs). Consider variety-awareness so Fard is not offered as a Zahidi substitute at 3x price."
+  },
+  {
+    "severity": "medium",
+    "issue": "Config risk: form_matters=false while date powder is present (powder could match whole/snack dates)",
+    "detail": "decisions.form_matters is false and forms_present includes 'powder'. Date powder is an ingredient/sweetener, not a substitute for whole eating dates or date bites. With form disabled and trust_clip_form=true, a powder SKU can be paired with whole dates if it carries type 'dates'. No powder pair is visible in this sample, so I am flagging the CONFIGURATION risk rather than a confirmed bad pair — do not treat as a proven error.",
+    "recommendation": "Verify no powder SKU is matched to whole dates or bites in the full output (grep the pairs for 'powder'). For dates, form should gate powder vs whole vs snack even though form_matters is off elsewhere; recommend form-gating powder specifically."
+  },
+  {
+    "severity": "low",
+    "issue": "Gifting-occasion (gift box) mixed with regular snack; likely size mislabel",
+    "detail": "'Khari Foods Dates & Nuts Dry Fruit Snack Bar' (20g, Rs.175) is matched to 'Happilo Assorted Date Bites Gift Pack' (Rs.109) (pair 4). The rival is a Gift Pack — a gifting occasion, not everyday snacking — mixed with a regular snack bar. Also Rs.175 for 20g (~Rs.8.75/g) is implausible for a snack bar and suggests the pack/size was not captured (likely a multipack), which would also distort the price band.",
+    "recommendation": "Tag gifting/gift-pack SKUs as a separate occasion segment so they do not surface as substitutes for everyday packs. Flag the 20g/Rs.175 row for a size/pack recheck (blank beats wrong)."
+  },
+  {
+    "severity": "low",
+    "issue": "Flavour/variety labels — verify normalization, don't over-trust the tag",
+    "detail": "'Wonderland Foods Kalmi Dates' is tagged flavour 'safawi' (pair 10). Kalmi is commonly the Indian trade name for the Safawi variety, so this may be correct normalization rather than a mislabel — worth confirming, not assuming. Zahidi SKUs ('Tauffa Premium Zahidi', 'Happilo Golden Royal Zahidi') carry flavour 'other' rather than a zahidi tag, so variety-level matching leans on the name string. 'Apis Classic Dates' (generic, flavour 'other') is matched to 'Happilo Golden Royal Zahidi Dates' — a generic-to-specific variety assumption that should be treated as HELD unless the variety is known.",
+    "recommendation": "Confirm the kalmi->safawi mapping is intentional and add zahidi/kalmi/fard to the variety vocabulary so 'other' is not a catch-all. Do not match a generic 'Classic Dates' to a specific variety on assumption."
+  }
+]

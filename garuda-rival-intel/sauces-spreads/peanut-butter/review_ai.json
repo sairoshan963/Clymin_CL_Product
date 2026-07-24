@@ -1,0 +1,44 @@
+[
+  {
+    "severity": "high",
+    "issue": "form_matters=false with PB powder present — nothing separates powder from spread",
+    "detail": "decisions.form_matters is false while forms_present=['powder']. PB powder (defatted, reconstituted with water) is a different product from a jarred spread — different use, serving cost, and shopper. In THIS sample the powders 'MYPB Chocolate Peanut Butter Powder' and 'MYPB Original Peanut Butter Powder' happened to land uncontested, but that is luck, not a guard: with form_matters=false and trust_clip_form=true, any powder can be matched to a spread as the catalog grows. This contradicts the locked 'form STRICT gate' rule.",
+    "recommendation": "Set form_matters=true (STRICT) for peanut-butter so powder and spread never rival each other. Verify across the FULL rival output (not just this sample) that no MYPB/*Powder product is matched to a spread, and vice versa."
+  },
+  {
+    "severity": "high",
+    "issue": "Creamy matched to crunchy inside the chocolate branch (texture crossed)",
+    "detail": "Pair: 'Disano Chocolate Peanut Butter Crunchy' <> 'Pintola Dark Chocolate Peanut Butter Creamy' — crunchy matched to creamy. The engine correctly keeps texture apart for plain PB ('Pintola Classic Creamy'<>'Sundrop Creamy'; 'Pintola Classic Crunchy'<>'Sundrop Crunchy'), so crossing creamy/crunchy only inside the chocolate branch is inconsistent. Texture is a genuine purchase driver; a crunchy buyer often will not switch to smooth.",
+    "recommendation": "Apply the same creamy/crunchy separation within the chocolate flavour as is already applied to plain PB. Re-run and confirm no creamy<>crunchy pair remains within any flavour."
+  },
+  {
+    "severity": "medium",
+    "issue": "Pack-of-2 compared against a single jar — per-unit price is distorted",
+    "detail": "'Pintola Dark Chocolate Creamy Peanut Butter - Pack of 2' carries p_size=350 (a pack of 2 should total ~700g), so its per-gram price is understated by ~2x, and it is matched against single jars. Compounding this, 'The Whole Truth Creamy Dark Chocolate Peanut Spread' appears at Rs.838 in one pair and Rs.578 in another — the same product name carrying two prices signals a size/variant mixup feeding the price comparison.",
+    "recommendation": "Normalize multipacks to per-unit size and price before rivalling (known pack over-claim, IMP-1). Investigate why 'The Whole Truth Creamy Dark Chocolate Peanut Spread' has two prices (likely two sizes collapsed to one name) upstream."
+  },
+  {
+    "severity": "medium",
+    "issue": "Cross-tier pair at 3.53x exceeds the configured price band (3.47)",
+    "detail": "'Disano Peanut Butter - Crunchy, 26% Protein' <> 'Doctor's Choice High Protein Crunchy Peanut Butter' at ratio 3.53, above the stated price_ratio cap of 3.47. Both are crunchy high-protein so the NEED matches, but a 3.5x price gap is a different-budget shopper, and the pair is above the engine's own ceiling — it should not have passed.",
+    "recommendation": "Confirm how a 3.53 ratio cleared a 3.47 cap (rounding/off-by-one in the band check). Separately, review whether a 3.47x band is too wide for 'same-budget substitute' on this shelf — verify with per-unit (not pack) prices."
+  },
+  {
+    "severity": "medium",
+    "issue": "Possible wrong 'only you' — MyFitness All Natural Crunchy listed uncontested despite clear peers",
+    "detail": "'MyFitness All Natural Peanut Butter Crunchy Spread | No Sugar, High Protein' sits in sample_uncontested, yet obvious all-natural/unsweetened crunchy substitutes exist on the same shelf: 'Pintola All Natural Peanut Butter - Crunchy' and 'The Whole Truth Crunchy Peanut Butter (Unsweetened)'. If it truly has no rival, an 'only you' claim here would be a recall miss shown to the client.",
+    "recommendation": "Verify whether MyFitness All Natural Crunchy should rival Pintola All Natural Crunchy / The Whole Truth Crunchy Unsweetened. If a protein/no-sugar facet is intentionally isolating it, confirm that facet is applied consistently rather than leaving it falsely 'single'."
+  },
+  {
+    "severity": "medium",
+    "issue": "Hazelnut-choco matched to plain chocolate",
+    "detail": "'Kissan Hazelnut Choco Peanut Butter' <> 'Disano Chocolate Crunchy Peanut Butter', tagged flavour=chocolate. Hazelnut is a distinct added flavour (Nutella-style), not the same as plain chocolate PB; texture also differs (Kissan unspecified vs Disano crunchy). A hazelnut-choco buyer is not clearly cross-shopping a plain chocolate crunchy.",
+    "recommendation": "Treat hazelnut-choco as its own flavour sub-facet, separate from plain chocolate, unless there are enough hazelnut-choco SKUs to form their own rival set."
+  },
+  {
+    "severity": "low",
+    "issue": "Inconsistent handling of sweetener variants (jaggery / honey / date)",
+    "detail": "'Saffola Peanut Butter with Jaggery, Crunchy' is matched to plain (sugar-sweetened) 'Dr. Oetker FunFoods Crunchy Peanut Butter', while sweetener-variant products 'NOICE Crunchy Peanut Butter (Jaggery Sweetened)' and 'Sundrop Peanut Butter with Honey | Crunchy' sit uncontested. Either sweetener is a separating facet (then Saffola-jaggery should not match plain Dr. Oetker) or it is not (then NOICE-jaggery/Sundrop-honey should not be uncontested) — the current output does both.",
+    "recommendation": "Decide whether sweetener type (jaggery/honey/date vs sugar) is a rival-separating facet and apply it uniformly across the shelf; surface the segmentation choice to Yash rather than deciding silently."
+  }
+]

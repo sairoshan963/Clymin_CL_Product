@@ -117,9 +117,32 @@ mapping engine piecemeal now.
 - **M7 · form vocab missing `jar` + `carton/tetra` (rival-veda + engine).** The ketchup form-vision agents flagged
   wide-mouth glass JARS (chilli-oil, pasta sauce) and a TETRA carton (Dabur puree) with no matching form → mapped to
   glass_bottle / left unsure. Only affects the non-ketchup TYPES that over-scoped in; add `jar` + `carton` forms.
-- **C8 · rice TYPE gate is the real guard (VERIFY).** On `rice`, raw vs boiled/parboiled vs steamed vs puffed
-  (murmura) vs idli-rava vs broken are different purchases sharing ONE pack form → form can't separate them; the
-  TYPE gate must. Verify the type labels/gate keep raw≠boiled≠puffed on that shelf (surfaced by the form audit).
+- **C8 · rice TYPE gate is the real guard (VERIFY → now CONFIRMED LIVE).** On `rice`, raw vs boiled/parboiled vs
+  steamed vs puffed (murmura) vs idli-rava vs broken are different purchases sharing ONE pack form → form can't
+  separate them; the TYPE gate must. **Stage-6 confirmed it's LEAKING**: raw↔steam (24 Mantra raw ↔ Whole Farm
+  Steam), broken-basmati (Mogra) ↔ whole basmati. Type/processing labels need raw≠boiled≠steamed≠broken.
+
+## Stage-6 AI audit findings — batch-10 (2026-07-24). 20 HIGH · 29 MED · 16 LOW. Triaged:
+**REAL rival-engine bugs (verify → fix in rival):**
+- **R1 · Asymmetric "only you" (HIGH, recurring: ketchup, dates, muesli, corn-flakes).** A product is marked
+  `uncontested` yet appears as ANOTHER product's rival (Wonderland Kimia dates uncontested but rival of 3 Kimia;
+  Del Monte ketchup uncontested but Kissan's rival). Matching edge isn't symmetric → false "only you" (a CLAIM
+  the client sees). Fix: enforce symmetric rival edges before assigning uncontested.
+- **R2 · Multipack per-unit price not normalized (HIGH: muesli, ice-cream, corn-flakes).** Pack total ₹ used
+  instead of per-unit → impossible cross-tier ratios (8.99×/10×) that wrongly HOLD OUT genuine rivals (Kellogg's
+  ↔ Yoga Bar Pack-of-2), and a 5-pack shown as a "100g single" (Arun). Pack-resolver per-unit not applied on these.
+**FACET gaps (DECISION → Yash, use the name-facet framework):**
+- **C9 · sugar/diet facet (ice-cream, +).** "No added sugar / Dietz / Go-Zero / low-cal" matched to full-sugar.
+- **C10 · functional tier (muesli high-protein; atta Khapli/ancient-grain vs plain chakki).** Premium/functional
+  collapsed into the base type. Same shape as cocoa% — add name-facets / finer type.
+**UPSTREAM mapping (backlog):**
+- **M8 · type mislabel from name (ice-cream cones).** "Frozen Dessert" dropped from a scraped name → relabeled
+  `ice_cream` → matched to dairy (different segment). Root: type inferred from name; needs a brand×line registry.
+- (M1 recurs: `amul`/`amul gold` brand-norm split → duplicate/self-rival on ice-cream.)
+**LIKELY FALSE ALARM (verify, don't fix blindly — "AI can false-alarm"):**
+- Generic "cross-tier ratio exceeds the price cap" — cross-tier is BY DEFINITION beyond the cap (that's why it's
+  cross-tier, not matched). Mostly expected; the exception is where the ratio is inflated by R2 (multipack per-unit).
+- (D5 over-scope leaks recur: ketchup vinegar/pizza-sauce, corn-flakes biscuit+combos, dates laddu — type-gate mostly holds.)
 - **C7 · Price-tier width per shelf (DECISION).** Default 3.5× let Del Monte ₹239/1190g rival Kissan ₹116/1100g
   (~2× price). Fine under 3.5×, but is premium-vs-mass ketchup a real rivalry? Tune tier per shelf (same as C3).
 - **Recipe cost note:** form-gating shelves need the HEAVY vision step (forms vocab + embeddings + CLIP + vision).

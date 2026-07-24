@@ -1,190 +1,169 @@
 {
  "subcategory": "tomato-ketchup",
- "n_products": 77,
+ "n_products": 83,
  "decisions": {
-  "form_matters": false,
-  "trust_clip_form": true,
+  "form_matters": true,
+  "trust_clip_form": false,
   "size_band": 0.1649,
   "price_ratio": 3.5
  },
  "forms_present": [
   "glass",
-  "pouch"
+  "glass_bottle",
+  "pouch",
+  "spout_pouch",
+  "squeeze_bottle"
  ],
  "sample_rival_pairs": [
   {
-   "product": "Repeat Gud Healthy Tomato Ketchup",
-   "p_form": "",
-   "p_size": "220",
-   "p_price": "185.0",
-   "rival": "Devavo Gud Tomato Ketchup with Jaggery",
-   "r_form": "",
-   "r_price": "149.0",
-   "type": "tomato_ketchup",
-   "flavour": "jaggery"
-  },
-  {
    "product": "Heinz Tomato Ketchup",
-   "p_form": "",
-   "p_size": "900",
-   "p_price": "257.0",
+   "p_form": "glass_bottle",
+   "p_size": "880",
+   "p_price": "271.0",
    "rival": "Veeba Tomato Ketchup (No Added Preservatives)",
-   "r_form": "",
+   "r_form": "glass_bottle",
    "r_price": "132.0",
    "type": "tomato_ketchup",
    "flavour": "regular"
   },
   {
-   "product": "Maggi Hot & Sweet Chilli Tomato Sauce",
-   "p_form": "",
-   "p_size": "200",
-   "p_price": "69.0",
-   "rival": "The True Tomato Ketchup (Bell Pepper Chilli Flavor)",
-   "r_form": "",
+   "product": "Veeba Tomato Ketchup (No Added Preservatives)",
+   "p_form": "glass_bottle",
+   "p_size": "1000",
+   "p_price": "132.0",
+   "rival": "Maggi Rich Tomato Ketchup",
+   "r_form": "glass_bottle",
+   "r_price": "145.0",
+   "type": "tomato_ketchup",
+   "flavour": "regular"
+  },
+  {
+   "product": "Maggi Rich Tomato Ketchup 960 g",
+   "p_form": "squeeze_bottle",
+   "p_size": "960",
+   "p_price": "144.0",
+   "rival": "Heinz Tomato Ketchup",
+   "r_form": "squeeze_bottle",
+   "r_price": "257.0",
+   "type": "tomato_ketchup",
+   "flavour": "regular"
+  },
+  {
+   "product": "Kissan Sweet & Spicy Chilli Ketchup",
+   "p_form": "spout_pouch",
+   "p_size": "850",
+   "p_price": "119.0",
+   "rival": "DEL MONTE TOMATO KETCHUP SWEET AND SPICY",
+   "r_form": "spout_pouch",
+   "r_price": "94.0",
+   "type": "chilli_sauce",
+   "flavour": "sweet_spicy"
+  },
+  {
+   "product": "MasterChow White Vinegar",
+   "p_form": "glass_bottle",
+   "p_size": "170",
+   "p_price": "46.0",
+   "rival": "Ching's Secret White Chilli Vinegar, With Green Jwala Chilli, Bold and Intense Flavour",
+   "r_form": "glass_bottle",
+   "r_price": "47.0",
+   "type": "vinegar",
+   "flavour": "other"
+  },
+  {
+   "product": "Kissan Fresh Tomato Ketchup",
+   "p_form": "spout_pouch",
+   "p_size": "1100",
+   "p_price": "116.0",
+   "rival": "Del Monte Tomato Ketchup Spout Pack & McCain Mini Samosa Cheese Corn Combo",
+   "r_form": "spout_pouch",
    "r_price": "239.0",
-   "type": "chilli_sauce",
-   "flavour": "sweet_spicy"
-  },
-  {
-   "product": "Kissan Chilli Tomato Sauce",
-   "p_form": "",
-   "p_size": "500",
-   "p_price": "112.0",
-   "rival": "Maggi Hot & Sweet Tomato Chilli Sauce",
-   "r_form": "",
-   "r_price": "112.0",
-   "type": "chilli_sauce",
-   "flavour": "sweet_spicy"
-  },
-  {
-   "product": "Maggi Hot & Sweet Tomato Chilli Sauce",
-   "p_form": "",
-   "p_size": "500",
-   "p_price": "112.0",
-   "rival": "Kissan Chilli Tomato Sauce",
-   "r_form": "",
-   "r_price": "112.0",
-   "type": "chilli_sauce",
-   "flavour": "sweet_spicy"
-  },
-  {
-   "product": "MAGGI Rich Tomato Ketchup",
-   "p_form": "",
-   "p_size": "190",
-   "p_price": "66.0",
-   "rival": "Kissan Fresh Tomato Ketchup Glass Bottle",
-   "r_form": "glass",
-   "r_price": "65.0",
-   "type": "tomato_ketchup",
-   "flavour": "regular"
-  },
-  {
-   "product": "Two Brothers Truemato Ketchup, 75% Tomatoes",
-   "p_form": "",
-   "p_size": "300",
-   "p_price": "265.0",
-   "rival": "Heinz Classic Tomato Ketchup",
-   "r_form": "",
-   "r_price": "162.0",
-   "type": "tomato_ketchup",
-   "flavour": "regular"
-  },
-  {
-   "product": "Surabhi Classic Tomato Ketchup Pouch | More Tomatoes | No Artificial Colours & Flavours",
-   "p_form": "pouch",
-   "p_size": "900",
-   "p_price": "69.0",
-   "rival": "Veeba Tomato Ketchup (No Added Preservatives)",
-   "r_form": "",
-   "r_price": "132.0",
    "type": "tomato_ketchup",
    "flavour": "regular"
   },
   {
    "product": "Kissan Fresh Tomato Ketchup Doy",
-   "p_form": "",
+   "p_form": "spout_pouch",
    "p_size": "825",
    "p_price": "93.0",
-   "rival": "Maggi Rich Tomato Ketchup 960 g",
-   "r_form": "",
-   "r_price": "144.0",
+   "rival": "Del Monte Tomato ketchup | Sauce and Spread | Tomato Sauce",
+   "r_form": "spout_pouch",
+   "r_price": "66.0",
    "type": "tomato_ketchup",
    "flavour": "regular"
   },
   {
-   "product": "The True Tomato Ketchup (Bell Pepper Chilli Flavor)",
-   "p_form": "",
-   "p_size": "220",
-   "p_price": "239.0",
-   "rival": "Maggi Hot & Sweet Chilli Tomato Sauce",
-   "r_form": "",
-   "r_price": "69.0",
+   "product": "Kissan Chilli Tomato Sauce",
+   "p_form": "glass_bottle",
+   "p_size": "500",
+   "p_price": "112.0",
+   "rival": "Maggi Hot & Sweet Tomato Chilli Sauce",
+   "r_form": "glass_bottle",
+   "r_price": "112.0",
    "type": "chilli_sauce",
    "flavour": "sweet_spicy"
   },
   {
-   "product": "Little Joys Tomato Sauce Squeeze",
-   "p_form": "",
-   "p_size": "320",
-   "p_price": "299.0",
-   "rival": "Heinz Classic Tomato Ketchup",
-   "r_form": "",
-   "r_price": "162.0",
+   "product": "Wingreens Farms Pizza & Pasta Sauce",
+   "p_form": "spout_pouch",
+   "p_size": "180",
+   "p_price": "56.0",
+   "rival": "Knorr Sauce Pizza and Pasta",
+   "r_form": "spout_pouch",
+   "r_price": "58.0",
+   "type": "pasta_pizza_sauce",
+   "flavour": "other"
+  },
+  {
+   "product": "Kissan Fresh Tomato Ketchup",
+   "p_form": "glass_bottle",
+   "p_size": "1000",
+   "p_price": "149.0",
+   "rival": "Veeba Tomato Ketchup (No Added Preservatives)",
+   "r_form": "glass_bottle",
+   "r_price": "132.0",
    "type": "tomato_ketchup",
    "flavour": "regular"
   },
   {
-   "product": "MasterChow White Vinegar",
-   "p_form": "",
-   "p_size": "170",
-   "p_price": "46.0",
-   "rival": "Ching's Secret White Chilli Vinegar, With Green Jwala Chilli, Bold and Intense Flavour",
-   "r_form": "",
-   "r_price": "47.0",
-   "type": "vinegar",
+   "product": "Ching's Secret Red Chilli Sauce | Bold | Fiery And Aromatic",
+   "p_form": "glass_bottle",
+   "p_size": "200",
+   "p_price": "55.0",
+   "rival": "MasterChow Red Chilli Sauce",
+   "r_form": "glass_bottle",
+   "r_price": "46.0",
+   "type": "chilli_sauce",
    "flavour": "other"
+  },
+  {
+   "product": "Del Monte Tomato Ketchup Spout Pack & McCain Mini Samosa Cheese Corn Combo",
+   "p_form": "spout_pouch",
+   "p_size": "1190",
+   "p_price": "239.0",
+   "rival": "Kissan Fresh Tomato Ketchup",
+   "r_form": "spout_pouch",
+   "r_price": "116.0",
+   "type": "tomato_ketchup",
+   "flavour": "regular"
   }
  ],
  "sample_uncontested": [
-  "The True Tomato Ketchup (No Added Sugar)",
-  "Kissan No-Onion No-Garlic Tomato Sauce",
-  "Dabur Hommade Tomato Puree",
   "The True Tomato Ketchup (No Chilli Kids Ketchup)",
-  "9am Vinegar | Ideal for Noodles, Manchurian & Chinese Dishes",
-  "MasterChow Chilli Oil",
+  "Del Monte Tomato ketchup | Sauce and Spread | Tomato Sauce",
   "Ching's Secret Schezwan & Tomato Sauce Ketchup",
-  "Knorr Schezwan Sauce"
+  "The True Tomato Ketchup (No Added Sugar)",
+  "Surabhi Classic Tomato Ketchup Pouch | More Tomatoes | No Artificial Colours & Flavours",
+  "NOICE Homestyle Tomato Jaggery Ketchup (No Preservatives)",
+  "MAGGI Rich Tomato Ketchup",
+  "Vistevia Sugar Free Tomato Ketchup"
  ],
  "sample_cross_tier": [
   {
    "product": "Del Monte Tomato Ketchup",
-   "rival": "Two Brothers Truemato Ketchup, 75% Tomatoes",
-   "ratio": 3.9,
+   "rival": "Little Joys Tomato Sauce Squeeze",
+   "ratio": 4.4,
    "tier": "pricier"
-  },
-  {
-   "product": "Del Monte Tomato ketchup | Sauce and Spread | Tomato Sauce",
-   "rival": "Heinz Tomato Ketchup",
-   "ratio": 3.89,
-   "tier": "pricier"
-  },
-  {
-   "product": "Heinz Tomato Ketchup",
-   "rival": "Surabhi Classic Tomato Ketchu Pouch | More Tomatoes | No Artificial Colours & Flavours",
-   "ratio": 4.08,
-   "tier": "cheaper"
-  },
-  {
-   "product": "Heinz Tomato Ketchup",
-   "rival": "Del Monte Tomato ketchup | Sauce and Spread | Tomato Sauce",
-   "ratio": 3.89,
-   "tier": "cheaper"
-  },
-  {
-   "product": "Heinz Tomato Ketchup",
-   "rival": "Del Monte Tomato ketchup | Sauce and Spread | Tomato Sauce",
-   "ratio": 3.89,
-   "tier": "cheaper"
   },
   {
    "product": "Kissan Chilli Tomato Sauce",
@@ -193,16 +172,34 @@
    "tier": "pricier"
   },
   {
-   "product": "Kissan Fresh Tomato Ketchup Glass Bottle",
-   "rival": "The True Tomato Ketchup (Classic)",
-   "ratio": 3.68,
+   "product": "Little Joys Tomato Sauce Squeeze",
+   "rival": "Del Monte Tomato Ketchup",
+   "ratio": 4.4,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Maggi Hot & Sweet Tomato Chilli Sauce",
+   "rival": "The True Tomato Ketchup (Bell Pepper Chilli Flavor)",
+   "ratio": 4.19,
    "tier": "pricier"
   },
   {
-   "product": "Kissan Fresh Tomato Ketchup Glass Bottle",
+   "product": "MAGGI Rich Tomato Ketchup",
    "rival": "The True Tomato Ketchup (Classic)",
-   "ratio": 4.19,
+   "ratio": 4.64,
    "tier": "pricier"
+  },
+  {
+   "product": "The True Tomato Ketchup (Bell Pepper Chilli Flavor)",
+   "rival": "Kissan Chilli Tomato Sauce",
+   "ratio": 4.19,
+   "tier": "cheaper"
+  },
+  {
+   "product": "The True Tomato Ketchup (Classic)",
+   "rival": "MAGGI Rich Tomato Ketchup",
+   "ratio": 4.64,
+   "tier": "cheaper"
   }
  ]
 }

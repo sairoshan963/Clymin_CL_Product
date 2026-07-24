@@ -1,0 +1,50 @@
+[
+  {
+    "severity": "HIGH",
+    "issue": "Non-ketchup products contaminate the tomato-ketchup shelf (vinegar)",
+    "detail": "Pair 5 matches 'MasterChow White Vinegar' <-> 'Ching's Secret White Chilli Vinegar' with type=vinegar. Vinegar is not tomato ketchup and has no place in a tomato-ketchup competitive set. Even though vinegar-vs-vinegar is internally consistent, these SKUs were mis-classified into the tomato-ketchup subcategory upstream, so they pollute every ketchup CI output. A client viewing 'ketchup rivals' should never see vinegar.",
+    "recommendation": "Root-cause upstream: these are extract/classify leaks into subcategory=tomato-ketchup. Drop vinegar SKUs (MasterChow White Vinegar, Ching's Secret White Chilli Vinegar) from this subcategory rather than filtering in the rival stage; add a type-guard so type in {vinegar} cannot enter a ketchup shelf."
+  },
+  {
+    "severity": "HIGH",
+    "issue": "'Only you' / uncontested claims that are provably or obviously wrong",
+    "detail": "Two mass-market SKUs are labelled uncontested while the same data shows them contested. (a) 'Del Monte Tomato ketchup | Sauce and Spread | Tomato Sauce' is in sample_uncontested, yet the identical string is the matched RIVAL of 'Kissan Fresh Tomato Ketchup Doy' in pair 7 (both spout_pouch, same tier) - a direct contradiction. (b) 'MAGGI Rich Tomato Ketchup' is in sample_uncontested, yet the identical string appears in sample_cross_tier matched to 'The True Tomato Ketchup (Classic)' (ratio 4.64), and Maggi Rich also appears as a same-tier rival in pair 2. Telling a household-name ketchup brand 'you have no competitor' is exactly the kind of absurd claim a client will reject.",
+    "recommendation": "Reconcile the uncontested list against the pair/cross-tier maps before publish - any SKU that appears as a rival or cross-tier match must be removed from uncontested. If 'uncontested' currently means 'no SAME-tier rival', rename it, because Maggi Rich has a cross-tier rival and 'only you' overstates. Verify the SKU-string join (case/size-suffix) is exact so these are not treated as different products."
+  },
+  {
+    "severity": "MED",
+    "issue": "Pizza/pasta cooking sauce mixed into the ketchup shelf",
+    "detail": "Pair 9 matches 'Wingreens Farms Pizza & Pasta Sauce' <-> 'Knorr Sauce Pizza and Pasta' with type=pasta_pizza_sauce. Pizza/pasta sauce is a cooking base, not a table ketchup; the two are not substitutes for a ketchup shopper. The pair is internally coherent (pizza-vs-pizza) but out of scope for tomato-ketchup.",
+    "recommendation": "Move pasta_pizza_sauce SKUs to their own subcategory upstream; add a type-guard excluding type in {pasta_pizza_sauce} from the tomato-ketchup shelf."
+  },
+  {
+    "severity": "MED",
+    "issue": "Pure (non-tomato) red chilli sauce mixed into the ketchup shelf",
+    "detail": "Pair 11 matches 'Ching's Secret Red Chilli Sauce | Bold | Fiery And Aromatic' <-> 'MasterChow Red Chilli Sauce' (type=chilli_sauce, flavour=other). These are fiery Chinese-style red chilli sauces, not tomato-based. Note: tomato-chilli sauces like 'Maggi Hot & Sweet Tomato Chilli Sauce' and 'Kissan Chilli Tomato Sauce' (pair 8) are arguably in-scope adjacents; pure red chilli sauce is not.",
+    "recommendation": "Distinguish tomato-chilli (in-scope adjacent) from pure red/green chilli sauce (out-of-scope) at classify time. Exclude pure chilli sauces from the tomato-ketchup shelf; keep tomato-chilli sweet&spicy variants."
+  },
+  {
+    "severity": "MED",
+    "issue": "A multi-item combo bundle is treated as a straight ketchup rival with an inflated price",
+    "detail": "Pair 6 matches 'Kissan Fresh Tomato Ketchup' (116) <-> 'Del Monte Tomato Ketchup Spout Pack & McCain Mini Samosa Cheese Corn Combo' (239). The 239 price bundles a McCain samosa product, so the ketchup price comparison (116 vs 239, ratio 2.06) is distorted - the client would read Del Monte as ~2x Kissan when the delta is the bundled samosa. The same combo also appears as its own product row in pair 12.",
+    "recommendation": "Detect combo/bundle SKUs (names containing '&', 'Combo', 'Pack &') and either exclude them from price-delta rivalry or normalize to the ketchup component only. Bundles should not set price tiers for single-SKU ketchups."
+  },
+  {
+    "severity": "MED",
+    "issue": "Two no-sugar ketchups both claimed uncontested (obvious rival missed)",
+    "detail": "sample_uncontested contains BOTH 'The True Tomato Ketchup (No Added Sugar)' and 'Vistevia Sugar Free Tomato Ketchup'. A health-conscious no-sugar ketchup shopper cross-shops exactly these two, so they are strong mutual rivals, yet both are labelled 'only you'. (Form/size not shown, so they could be legitimately gated apart, but the pattern is a red flag.)",
+    "recommendation": "Verify why the no-sugar niche split into two singletons - check whether a form (pouch vs bottle) or size-band gate separated them. If they share form and fall in band, they should be a rival pair. Surface the no-sugar / sugar-free flavour-facet to Roshan/Yash as a genuine substitutable segment."
+  },
+  {
+    "severity": "MED",
+    "issue": "Type mislabel: a sweet&spicy tomato ketchup classified as chilli_sauce",
+    "detail": "Pair 4 product 'Kissan Sweet & Spicy Chilli Ketchup' carries type=chilli_sauce, but it is a tomato KETCHUP (sweet&spicy variant) - its own matched rival 'DEL MONTE TOMATO KETCHUP SWEET AND SPICY' is correctly typed tomato_ketchup and the substitution is real-world correct. The match is fine; the type label is wrong. At scale a chilli_sauce type on a ketchup can pull it away from ketchup rivals or into pure-chilli-sauce sets.",
+    "recommendation": "Fix the type classifier so 'Ketchup' in the name overrides a 'Chilli' token -> type=tomato_ketchup with flavour=sweet_spicy. Add a regression check: any SKU whose name ends in 'Ketchup' must not be typed chilli_sauce."
+  },
+  {
+    "severity": "LOW",
+    "issue": "Over-granular form taxonomy risks false 'uncontested' under the new hard form gate",
+    "detail": "forms_present lists 'glass' AND 'glass_bottle' as separate forms, and 'pouch' AND 'spout_pouch' as separate forms. With form_matters=true (hard gate), a 'glass' ketchup cannot match a 'glass_bottle' ketchup and a 'pouch' ketchup cannot match a 'spout_pouch' ketchup even when physically equivalent. This is the likely cause of 'Surabhi Classic Tomato Ketchup Pouch' (a plain regular tomato ketchup) appearing in sample_uncontested while the mass-market Kissan/Del Monte spout_pouch ketchups exist. No glass<->glass_bottle or pouch<->spout_pouch mismatch appears in the sampled pairs, so the gate is behaving; the risk is over-splitting, not wrong matches.",
+    "recommendation": "Normalize the form vocabulary: collapse glass -> glass_bottle, and decide whether pouch and spout_pouch are the same shelf form (they usually are for ketchup). Re-run and confirm Surabhi Classic and similar plain ketchups gain rivals. Keep the vision-based form gate, just unify synonyms before gating."
+  }
+]
