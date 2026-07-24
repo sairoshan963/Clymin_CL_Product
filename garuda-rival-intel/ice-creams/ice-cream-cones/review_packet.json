@@ -1,0 +1,207 @@
+{
+ "subcategory": "ice-cream-cones",
+ "n_products": 166,
+ "decisions": {
+  "form_matters": false,
+  "trust_clip_form": true,
+  "size_band": 0.1705,
+  "price_ratio": 2.565
+ },
+ "forms_present": [
+  "can"
+ ],
+ "sample_rival_pairs": [
+  {
+   "product": "Mimo Rich Chocochips Ice Cream Cone - Pack of 2",
+   "p_form": "",
+   "p_size": "120",
+   "p_price": "96.0",
+   "rival": "Kwality Wall's Cornetto Choco Brownie",
+   "r_form": "",
+   "r_price": "106.0",
+   "type": "ice_cream",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Kwality Wall's Cornetto Almond Crunch Ice Cream Cone",
+   "p_form": "",
+   "p_size": "105",
+   "p_price": "45.0",
+   "rival": "Baskin Robbins Hazelnut Ice Cream Cone",
+   "r_form": "",
+   "r_price": "90.0",
+   "type": "ice_cream",
+   "flavour": "nuts"
+  },
+  {
+   "product": "Arun Icecream Double Chocolate Icone",
+   "p_form": "",
+   "p_size": "100",
+   "p_price": "260.0",
+   "rival": "Kwality Wall's Cornetto Choco Brownie",
+   "r_form": "",
+   "r_price": "106.0",
+   "type": "ice_cream",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Kwality Wall's Magnum Almond Ice Cream Cone",
+   "p_form": "",
+   "p_size": "110",
+   "p_price": "90.0",
+   "rival": "Kwality Wall's Cornetto Almond Crunch Ice Cream Cone",
+   "r_form": "",
+   "r_price": "45.0",
+   "type": "ice_cream",
+   "flavour": "nuts"
+  },
+  {
+   "product": "Baskin Robbins Hazelnut Ice Cream Cone - Pack of 3",
+   "p_form": "",
+   "p_size": "110",
+   "p_price": "260.0",
+   "rival": "Kwality Wall's Cornetto Almond Crunch Ice Cream Cone - Pack of 3",
+   "r_form": "",
+   "r_price": "134.0",
+   "type": "ice_cream",
+   "flavour": "nuts"
+  },
+  {
+   "product": "Arun Butterscotch Ice Cream Cone",
+   "p_form": "",
+   "p_size": "100",
+   "p_price": "52.0",
+   "rival": "Kwality Wall's Cornetto Butterscotch Cone",
+   "r_form": "",
+   "r_price": "40.0",
+   "type": "ice_cream",
+   "flavour": "butterscotch"
+  },
+  {
+   "product": "Hangyo Belgian Chocolate Ice Cream Cone - Pack of 3",
+   "p_form": "",
+   "p_size": "110",
+   "p_price": "148.0",
+   "rival": "Kwality Wall's Cornetto Choco Brownie",
+   "r_form": "",
+   "r_price": "106.0",
+   "type": "ice_cream",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Baskin Robbins Butterscotch Ice Cream Cone - Pack of 2",
+   "p_form": "",
+   "p_size": "110",
+   "p_price": "167.0",
+   "rival": "Arun Butterscotch Ice Cream Cone - Pack of 2",
+   "r_form": "",
+   "r_price": "111.0",
+   "type": "ice_cream",
+   "flavour": "butterscotch"
+  },
+  {
+   "product": "Arun Double Chocolate Ice Cream Cone",
+   "p_form": "",
+   "p_size": "100",
+   "p_price": "156.0",
+   "rival": "Kwality Wall's Cornetto Choco Brownie",
+   "r_form": "",
+   "r_price": "106.0",
+   "type": "ice_cream",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Mimo Black Currant Ice Cream Cone",
+   "p_form": "",
+   "p_size": "120",
+   "p_price": "60.0",
+   "rival": "Amul Tricone Black Currant Ice Cream Cone",
+   "r_form": "",
+   "r_price": "30.0",
+   "type": "ice_cream",
+   "flavour": "other"
+  },
+  {
+   "product": "Amul IC Tricone Dark Chocolate",
+   "p_form": "",
+   "p_size": "120",
+   "p_price": "258.0",
+   "rival": "Kwality Wall's Cornetto Choco Brownie",
+   "r_form": "",
+   "r_price": "106.0",
+   "type": "ice_cream",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Havmor Dark Chocolate Ice Cream Cone",
+   "p_form": "",
+   "p_size": "110",
+   "p_price": "50.0",
+   "rival": "Kwality Wall's Cornetto Double Chocolate Cone",
+   "r_form": "",
+   "r_price": "40.0",
+   "type": "ice_cream",
+   "flavour": "chocolate"
+  }
+ ],
+ "sample_uncontested": [
+  "Go Zero Vanilla Choco Fudge Guilt Free Ice Cream Cone",
+  "Kwality Wall's Cornetto Oreo Frozen Dessert Cone",
+  "Kwality Wall's Cornetto Butterscotch Frozen Dessert Cone",
+  "Go Zero Death By Chocolate Guilt Free Ice Cream Cone - Pack of 2",
+  "Mercelys Ice Cream Merrycone Chocolate",
+  "Kwality Wall's Cornetto Strawberry Vanilla Cone",
+  "Kwality Wall's Cornetto Choco Brownie Frozen Dessert Cone",
+  "Minus Thirty Chocolate Hazelnut Mini Ice Cream Cone - Pack of 2"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "Amul Tricone Cookie Crunch Delight Ice Cream Cone - Pack of 2",
+   "rival": "Baskin Robbins Cookies n Cream Ice Cream Cone - Pack of 2",
+   "ratio": 2.57,
+   "tier": "pricier"
+  },
+  {
+   "product": "Amul Tricone Cookie Crunch Delight Ice Cream Cone",
+   "rival": "Hocco Cookies and Cream Ice Cream Cone",
+   "ratio": 2.87,
+   "tier": "pricier"
+  },
+  {
+   "product": "Amul Tricone Cookie Crunch Delight Ice Cream Cone",
+   "rival": "Hocco Cookies and Cream Ice Cream Cone",
+   "ratio": 2.87,
+   "tier": "pricier"
+  },
+  {
+   "product": "Amul Tricone Cookie Crunch Delight Ice Cream Cone",
+   "rival": "Hocco Cookies & Cream Ice Cream Cone",
+   "ratio": 2.87,
+   "tier": "pricier"
+  },
+  {
+   "product": "Amul Cookie Crunch Delight Ice Cream Cone Combo",
+   "rival": "Baskin Robbins Cookies n Cream Ice Cream Cone - Pack of 2",
+   "ratio": 2.6,
+   "tier": "pricier"
+  },
+  {
+   "product": "Amul Tricone Black Currant Ice Cream Cone",
+   "rival": "Baskin Robbins Cotton Candy Ice Cream Cone",
+   "ratio": 2.83,
+   "tier": "pricier"
+  },
+  {
+   "product": "Baskin Robbins Cookies n Cream Ice Cream Cone - Pack of 2",
+   "rival": "Amul Cookie Crunch Delight Ice Cream Cone Combo",
+   "ratio": 2.6,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Baskin Robbins Cookies n Cream Ice Cream Cone - Pack of 3",
+   "rival": "Amul Tricone Cookie Crunch Delight Ice Cream Cone",
+   "ratio": 2.89,
+   "tier": "cheaper"
+  }
+ ]
+}

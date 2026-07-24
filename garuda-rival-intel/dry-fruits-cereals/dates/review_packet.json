@@ -1,0 +1,195 @@
+{
+ "subcategory": "dates",
+ "n_products": 123,
+ "decisions": {
+  "form_matters": false,
+  "trust_clip_form": true,
+  "size_band": 0.1964,
+  "price_ratio": 3.247
+ },
+ "forms_present": [
+  "powder"
+ ],
+ "sample_rival_pairs": [
+  {
+   "product": "Nutraj Kimia Dates (Kharjura)",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "296.0",
+   "rival": "Wonderland Foods Kimia Dates",
+   "r_form": "",
+   "r_price": "236.0",
+   "type": "dates",
+   "flavour": "kimia"
+  },
+  {
+   "product": "Wonderland Foods Date and Dry Fruits Bites Delight",
+   "p_form": "",
+   "p_size": "200",
+   "p_price": "369.0",
+   "rival": "Happilo Premium Original Date Bites",
+   "r_form": "",
+   "r_price": "275.0",
+   "type": "date_snack",
+   "flavour": "other"
+  },
+  {
+   "product": "Happilo Ajwa Dates",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "751.0",
+   "rival": "Nature's Choice Premium Quality Royal Ajwa Dates",
+   "r_form": "",
+   "r_price": "699.0",
+   "type": "dates",
+   "flavour": "ajwa"
+  },
+  {
+   "product": "Khari Foods Dates & Nuts Dry Fruit Snack Bar",
+   "p_form": "",
+   "p_size": "20",
+   "p_price": "175.0",
+   "rival": "Happilo Assorted Date Bites Gift Pack",
+   "r_form": "",
+   "r_price": "109.0",
+   "type": "date_snack",
+   "flavour": "other"
+  },
+  {
+   "product": "Tauffa Premium Zahidi Dates (Khajur)",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "97.0",
+   "rival": "Happilo Golden Royal Zahidi Dates",
+   "r_form": "",
+   "r_price": "120.0",
+   "type": "dates",
+   "flavour": "other"
+  },
+  {
+   "product": "Nutraj Premium Arabian Dates",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "1112.0",
+   "rival": "Lion Qyno Dates - Buy 1 Get 1 Free (Kharjura)",
+   "r_form": "",
+   "r_price": "224.0",
+   "type": "dates",
+   "flavour": "other"
+  },
+  {
+   "product": "Khari Foods Kimia Gold Dates / Khajoor, High Fibre Dry Fruit",
+   "p_form": "",
+   "p_size": "400",
+   "p_price": "195.0",
+   "rival": "Original Kimia Dates By STC | Black Soft Wet Dates (Khajur) | Rich in Fibre | Perfect for Snacking",
+   "r_form": "",
+   "r_price": "258.0",
+   "type": "dates",
+   "flavour": "kimia"
+  },
+  {
+   "product": "Happilo Premium Date Bites",
+   "p_form": "",
+   "p_size": "20",
+   "p_price": "31.0",
+   "rival": "Farmley Classic Delight Dates Bites - No Added Sugar",
+   "r_form": "",
+   "r_price": "34.0",
+   "type": "date_snack",
+   "flavour": "other"
+  },
+  {
+   "product": "Popular Fit Eats Kimia Dates (Kharjura)",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "405.0",
+   "rival": "Wonderland Foods Kimia Dates",
+   "r_form": "",
+   "r_price": "236.0",
+   "type": "dates",
+   "flavour": "kimia"
+  },
+  {
+   "product": "Wonderland Foods Kalmi Dates (Kharjura)",
+   "p_form": "",
+   "p_size": "200",
+   "p_price": "209.0",
+   "rival": "Tata Sampann Premium Kalmi Dates (Kharjura)",
+   "r_form": "",
+   "r_price": "213.0",
+   "type": "dates",
+   "flavour": "safawi"
+  },
+  {
+   "product": "Apis Classic Dates",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "190.0",
+   "rival": "Happilo Golden Royal Zahidi Dates",
+   "r_form": "",
+   "r_price": "120.0",
+   "type": "dates",
+   "flavour": "other"
+  },
+  {
+   "product": "Aladdin Dates Premium Black Kimia Dates",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "295.0",
+   "rival": "Wonderland Foods Kimia Dates",
+   "r_form": "",
+   "r_price": "236.0",
+   "type": "dates",
+   "flavour": "kimia"
+  }
+ ],
+ "sample_uncontested": [
+  "Open Secret Arabian Ramzan Seeded Dates - Pack of 2 (Kharjura)",
+  "Wonderland Foods Dry Dates Chuara",
+  "Farmkin Ajwa Dates",
+  "Wonderland Foods Medjool Dates Khajoor",
+  "Coffee Almond Sugar-Free Laddu by Eat Better Co",
+  "Wonderland Foods Kimia Dates",
+  "Nutty Gritties Kalmi Dates (Kharjura)",
+  "NOICE Medjool Dates (Extra Big, Extra Juicy Premium Dates)"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "Date Crown Fard Dates (Kharjura)",
+   "rival": "Tauffa Premium Zahidi Dates (Khajur)",
+   "ratio": 3.25,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Vanilla & Chocolate Laddu by Eat Better Co (No Added Sugar)",
+   "rival": "Happilo Premium Date Bites",
+   "ratio": 11.13,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Farmley Classic Delight Dates Bites - No Added Sugar",
+   "rival": "Vanilla & Chocolate Laddu by Eat Better Co (No Added Sugar)",
+   "ratio": 10.15,
+   "tier": "pricier"
+  },
+  {
+   "product": "Happilo Premium Date Bites",
+   "rival": "Vanilla & Chocolate Laddu by Eat Better Co (No Added Sugar)",
+   "ratio": 11.13,
+   "tier": "pricier"
+  },
+  {
+   "product": "Tauffa Premium Zahidi Dates (Khajur)",
+   "rival": "Date Crown Fard Dates (Kharjura)",
+   "ratio": 3.25,
+   "tier": "pricier"
+  },
+  {
+   "product": "Wonderland Foods Dates & Dry Fruits Bites",
+   "rival": "Vanilla & Chocolate Laddu by Eat Better Co (No Added Sugar)",
+   "ratio": 8.85,
+   "tier": "pricier"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "subcategory": "muesli-granola",
+ "forms": {
+  "carton_box": [
+   "a photo of a cardboard box of muesli or granola",
+   "a rigid carton of breakfast cereal"
+  ],
+  "pouch": [
+   "a photo of muesli in a flexible stand-up pouch",
+   "a laminated refill pouch of granola"
+  ],
+  "jar": [
+   "a photo of granola in a clear jar or tub"
+  ],
+  "tin": [
+   "a photo of muesli in a metal tin"
+  ]
+ }
+}

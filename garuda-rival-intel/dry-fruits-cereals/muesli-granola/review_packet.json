@@ -1,0 +1,189 @@
+{
+ "subcategory": "muesli-granola",
+ "n_products": 125,
+ "decisions": {
+  "form_matters": false,
+  "trust_clip_form": true,
+  "size_band": 0.1714,
+  "price_ratio": 2.5
+ },
+ "forms_present": [
+  "pouch"
+ ],
+ "sample_rival_pairs": [
+  {
+   "product": "Yoga Bar High Protein Muesli Choco Almond & Cranberry with Probiotics",
+   "p_form": "",
+   "p_size": "850",
+   "p_price": "407.0",
+   "rival": "Bagrry's Chocolate Whey Protein With Almond Muesli",
+   "r_form": "",
+   "r_price": "385.0",
+   "type": "muesli",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "MuscleBlaze Fit High Protein Oats (Dark Chocolate, 1kg) | 22g Protein",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "549.0",
+   "rival": "Yoga Bar 26% High Protein Oats, Dark Chocolate, No Added Sugar, High Fibre, Added Probiotics",
+   "r_form": "",
+   "r_price": "328.0",
+   "type": "oats",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Bagrry's Chocolate Whey Protein With Almond Muesli",
+   "p_form": "",
+   "p_size": "750",
+   "p_price": "385.0",
+   "rival": "Yoga Bar Muesli Dark Chocolate + Cranberry,  Omega - 3, Nuts & Seeds, Fibre Rich",
+   "r_form": "",
+   "r_price": "347.0",
+   "type": "muesli",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Kwality 25g High Protein Muesli",
+   "p_form": "",
+   "p_size": "400",
+   "p_price": "270.0",
+   "rival": "Tata Soulfull Hi-Protein Millet Muesli",
+   "r_form": "",
+   "r_price": "262.0",
+   "type": "muesli",
+   "flavour": "other"
+  },
+  {
+   "product": "Bagrry's No Added Sugar Muesli Fruits, Nuts and Seeds | Whole Grain Breakfast Cereal",
+   "p_form": "",
+   "p_size": "700",
+   "p_price": "299.0",
+   "rival": "Kwality Muesli with Fruit, Nut & Seeds",
+   "r_form": "",
+   "r_price": "245.0",
+   "type": "muesli",
+   "flavour": "fruit_nut"
+  },
+  {
+   "product": "Kellogg's Chocolate Muesli",
+   "p_form": "",
+   "p_size": "450",
+   "p_price": "317.0",
+   "rival": "Yoga Bar Muesli Dark Chocolate + Cranberry, Omega - 3, Nuts & Seeds, Fibre Rich",
+   "r_form": "",
+   "r_price": "197.0",
+   "type": "muesli",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Yoga Bar 26% High Protein Oats, Dark Chocolate, No Added Sugar, High Fibre, Added Probiotics",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "328.0",
+   "rival": "Alpino 25g High Protein Super Oats Chocolate with Almonds & Raisins | No Added Sugar & Salt",
+   "r_form": "",
+   "r_price": "441.0",
+   "type": "oats",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Yoga Bar 0% Added Sugar Super Muesli (700 g)",
+   "p_form": "",
+   "p_size": "700",
+   "p_price": "348.0",
+   "rival": "Tata Soulfull Millet Muesli With 0% Added Sugar, 97% Wholegrains Cereal",
+   "r_form": "",
+   "r_price": "341.0",
+   "type": "muesli",
+   "flavour": "plain"
+  },
+  {
+   "product": "Pintola High Protein Muesli With Dark Chocolate & Cranberry 24g Protein, No Refined Sugar",
+   "p_form": "",
+   "p_size": "400",
+   "p_price": "299.0",
+   "rival": "Kellogg's Choco Millet Muesli",
+   "r_form": "",
+   "r_price": "185.0",
+   "type": "muesli",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "True Elements Fruit & Nut Crunch Muesli",
+   "p_form": "",
+   "p_size": "700",
+   "p_price": "266.0",
+   "rival": "Kwality Muesli with Fruit, Nut & Seeds",
+   "r_form": "",
+   "r_price": "245.0",
+   "type": "muesli",
+   "flavour": "fruit_nut"
+  },
+  {
+   "product": "Yoga Bar Dark Chocolate & Cranberry Muesli",
+   "p_form": "",
+   "p_size": "700",
+   "p_price": "348.0",
+   "rival": "Saffola Muesli Choco Crunch with Flavour Pops",
+   "r_form": "",
+   "r_price": "356.0",
+   "type": "muesli",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Kwality Muesli with Fruit, Nut & Seeds",
+   "p_form": "",
+   "p_size": "750",
+   "p_price": "245.0",
+   "rival": "True Elements Fruit & Nut Crunch Muesli",
+   "r_form": "",
+   "r_price": "266.0",
+   "type": "muesli",
+   "flavour": "fruit_nut"
+  }
+ ],
+ "sample_uncontested": [
+  "Wild Date Hazelnut Choco Granola",
+  "Kellogg's Millet Breakfast Cereal Muesli",
+  "True Elements Wholegrain Premium Quinoa",
+  "Kellogg's 0% Added Sugar Muesli",
+  "Yoga Bar Chocolate & Cranberry Super Muesli - Pack of 3",
+  "Kellogg's Muesli Nuts and Seeds Crunch | 12-in-1 Power Breakfast",
+  "True Elements Wholegrain Premium Quinoa",
+  "Yoga Bar Dark Chocolate + Cranberry & Fruit + Nuts & Seeds Muesli"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "Kellogg's Muesli Fruit Nut and Seeds | 12 In 1 Power Breakfast | No Maida No Palm Oil",
+   "rival": "True Elements Fruit & Nut Crunch Muesli - Pack of 2",
+   "ratio": 8.99,
+   "tier": "pricier"
+  },
+  {
+   "product": "Kilobeaters Clusters Berry Muesli",
+   "rival": "Saffola Muesli Berry Crunch",
+   "ratio": 3.11,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Saffola Muesli Berry Crunch",
+   "rival": "Kilobeaters Clusters Berry Muesli",
+   "ratio": 3.11,
+   "tier": "pricier"
+  },
+  {
+   "product": "True Elements Fruit & Nut Crunch Muesli - Pack of 2",
+   "rival": "Kellogg's Muesli Fruit Nut and Seeds | 12 In 1 Power Breakfast | No Maida No Palm Oil",
+   "ratio": 8.99,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Yoga Bar Fruits + Nuts & Seeds Muesli - Pack of 2",
+   "rival": "Kellogg's Muesli Fruit Nut and Seeds | 12 In 1 Power Breakfast | No Maida No Palm Oil",
+   "ratio": 10.02,
+   "tier": "cheaper"
+  }
+ ]
+}

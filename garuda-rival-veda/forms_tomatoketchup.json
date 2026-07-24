@@ -1,0 +1,32 @@
+{
+ "_what": "Pack forms on the TOMATO-KETCHUP shelf + photo phrases to read them with CLIP/vision.",
+ "_why": "Verifying (not assuming) whether FORM is a competitive segment for ketchup: glass bottle (table/premium) vs plastic squeeze bottle vs stand-up pouch (refill/value) vs sachet (single-serve/QSR) may be different occasions at different price-per-gram. Names state form only ~9% of the time, so resolve it from the photo, then test form vs price/occasion. (Roshan 2026-07-24, trust-first form audit.)",
+ "_rule": "List ONLY forms a shopper actually buys ketchup in.",
+ "subcategory": "tomato-ketchup",
+ "forms": {
+  "glass_bottle": [
+   "a photo of tomato ketchup in a clear rigid glass bottle",
+   "a glass ketchup bottle with a narrow neck",
+   "ketchup in a transparent glass jar bottle"
+  ],
+  "squeeze_bottle": [
+   "a photo of tomato ketchup in a plastic squeeze bottle",
+   "a soft PET squeezable ketchup bottle",
+   "an inverted plastic ketchup squeeze bottle"
+  ],
+  "pouch": [
+   "a photo of tomato ketchup in a flexible stand-up pouch",
+   "a laminated doypack refill pouch of ketchup",
+   "a soft sealed pouch of tomato ketchup"
+  ],
+  "sachet": [
+   "a photo of a small single-serve tomato ketchup sachet",
+   "a tiny ketchup sachet packet",
+   "a strip of small ketchup sachets"
+  ],
+  "spout_pouch": [
+   "a photo of a ketchup pouch with a screw spout cap",
+   "a spouted stand-up refill pouch of ketchup"
+  ]
+ }
+}

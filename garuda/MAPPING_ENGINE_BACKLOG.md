@@ -106,6 +106,17 @@ mapping engine piecemeal now.
   (PB powder, date powder) already carried by TYPE, so form is redundant. **Method to KEEP:** detector proposes →
   AI+web confirms → Yash owns the final policy. (Phase-1 note: `noodles` cup-vs-packet and `chocolates` DO have
   real form axes — detector under/over-reads them; the AI pass is the arbiter, not the name signal.)
+- **C6-RESULT · form audit COMPLETE (2026-07-24, evidence-backed).** Ran form-vision (CLIP + Claude-vision) +
+  a within-size ₹/100g test on the debatable shelves. **KETCHUP: form MATTERS** (same size → 3-7× price across
+  pouch/glass/squeeze; the 3.5× tier can't catch glass-vs-pouch) → `form_matters=true`, 98 forms vision-resolved,
+  0 cross-form rivals, products 77→83 (form split wrongly-merged Heinz/Maggi glass-vs-squeeze). **jam / corn-flakes /
+  dates / muesli: form does NOT matter** (within-size ≤1.4× or single-form) → `form_matters=false`, now EVIDENCE-backed
+  not a guess. **atta/rice/peanut-butter: one form; ice-cream: split-isolated → false.** Net: of the batch-10, only
+  ketchup needed form. Lesson: don't blanket-skip form — test within-size price spread per shelf (the `detect_form_relevance`
+  proposer under-reads it; the price test + vision is the arbiter).
+- **M7 · form vocab missing `jar` + `carton/tetra` (rival-veda + engine).** The ketchup form-vision agents flagged
+  wide-mouth glass JARS (chilli-oil, pasta sauce) and a TETRA carton (Dabur puree) with no matching form → mapped to
+  glass_bottle / left unsure. Only affects the non-ketchup TYPES that over-scoped in; add `jar` + `carton` forms.
 - **C8 · rice TYPE gate is the real guard (VERIFY).** On `rice`, raw vs boiled/parboiled vs steamed vs puffed
   (murmura) vs idli-rava vs broken are different purchases sharing ONE pack form → form can't separate them; the
   TYPE gate must. Verify the type labels/gate keep raw≠boiled≠puffed on that shelf (surfaced by the form audit).

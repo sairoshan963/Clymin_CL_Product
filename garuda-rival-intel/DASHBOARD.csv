@@ -1,11 +1,21 @@
 category,subcategory,total_listings,blinkit,instamart,zepto,products,collapsed,rival_pairs,uncontested,held,cross_tier,M1·normalize,M2·embed,R1·extract,R2·enrich,R3·group,R3.5·bands,R4·map,R5·gate,R5·review_page,R6·review_agent,filter_page,review_HIGH,review_MED
+atta-rice-dal,atta,152,82,37,33,97,55,656,12,0,66,✅,,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,0,3
+atta-rice-dal,rice,312,238,38,36,198,114,1026,31,0,20,✅,,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,0,3
 biscuits,cookies,337,270,33,34,302,35,242,130,22,98,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,7
 chips-namkeen,chips-wafers,516,415,62,39,458,58,720,222,3,122,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,6
 chocolates,chocolates,375,266,71,38,333,42,382,183,6,44,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,0,4
 cold-drinks-juices,soft-drinks,397,336,29,32,347,50,242,237,0,30,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,3
 dairy,milk,131,51,50,30,88,43,198,28,0,6,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,6
+dry-fruits-cereals,corn-flakes,123,67,21,35,87,36,146,34,0,4,✅,,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,0,3
+dry-fruits-cereals,dates,172,130,42,0,123,49,378,28,0,8,✅,,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,0,2
+dry-fruits-cereals,muesli-granola,156,95,28,33,125,31,344,41,0,6,✅,,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,0,3
+ice-creams,ice-cream-cones,218,110,74,34,166,52,1136,29,0,38,✅,,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,4
+ice-creams,ice-cream-tubs,136,105,0,31,102,34,214,30,0,6,✅,,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,0,4
 instant-food,noodles,404,317,55,32,324,80,754,83,0,110,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,2,6
 oil-ghee,cooking-oil,482,223,199,60,363,119,2784,51,11,394,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,6
 oil-ghee,ghee,234,162,40,32,185,49,1898,38,0,100,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,7
+sauces-spreads,jam-spreads,212,147,31,34,169,43,160,92,0,10,✅,,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,0,3
+sauces-spreads,peanut-butter,141,73,36,32,86,55,154,24,0,2,✅,,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,0,3
+sauces-spreads,tomato-ketchup,106,41,30,35,77,29,156,21,0,28,✅,,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,1,2
 tea-coffee,tea,226,155,38,33,174,52,1000,55,0,72,✅,✅,✅,✅,✅,✅,✅,✅ GREEN,✅,✅,✅,5,4
-TOTAL,(9 subcats),3102,2195,577,330,2574,528,8220,1027,42,976,,,,,,,,,,,,,
+TOTAL,(19 subcats),4830,3283,914,633,3804,1026,12590,1369,42,1164,,,,,,,,,,,,,

@@ -1,0 +1,207 @@
+{
+ "subcategory": "atta",
+ "n_products": 97,
+ "decisions": {
+  "form_matters": false,
+  "trust_clip_form": true,
+  "size_band": 0.15,
+  "price_ratio": 3.5
+ },
+ "forms_present": [
+  "powder"
+ ],
+ "sample_rival_pairs": [
+  {
+   "product": "Aashirvaad Atta High Protein",
+   "p_form": "",
+   "p_size": "5000",
+   "p_price": "306.0",
+   "rival": "ITC Right Shift Multigrain+ Atta, 5Kg | 0% Maida| High Protein Flour | High Fibre Atta | Low GI Atta | 30% More Protein | Multigrain Atta | Oats Atta | Chana Atta",
+   "r_form": "",
+   "r_price": "272.0",
+   "type": "atta",
+   "flavour": "high_protein"
+  },
+  {
+   "product": "Praakritik Natural Organic Khapli Wheat Atta - 1 Kg",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "171.0",
+   "rival": "Native Again Heritage Khapli Wheat Atta",
+   "r_form": "",
+   "r_price": "214.0",
+   "type": "atta",
+   "flavour": "whole_wheat"
+  },
+  {
+   "product": "Protein Chef Sharbati Atta (50% More-Protein, No Maida MP Grain)",
+   "p_form": "",
+   "p_size": "5000",
+   "p_price": "502.0",
+   "rival": "ITC Right Shift Multigrain+ Atta, 5Kg | 0% Maida| High Protein Flour | High Fibre Atta | Low GI Atta | 30% More Protein | Multigrain Atta | Oats Atta | Chana Atta",
+   "r_form": "",
+   "r_price": "272.0",
+   "type": "atta",
+   "flavour": "high_protein"
+  },
+  {
+   "product": "Aashirvaad Superior MP Atta",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "128.0",
+   "rival": "Fortune Chakki Fresh Atta",
+   "r_form": "",
+   "r_price": "110.0",
+   "type": "atta",
+   "flavour": "whole_wheat"
+  },
+  {
+   "product": "Two Brothers Khapli Wheat Atta, Stoneground",
+   "p_form": "",
+   "p_size": "2000",
+   "p_price": "403.0",
+   "rival": "Better Nutrition Wheat Chakki Atta – 2X Nutrition (Godihittu)",
+   "r_form": "",
+   "r_price": "149.0",
+   "type": "atta",
+   "flavour": "whole_wheat"
+  },
+  {
+   "product": "Aashirvaad Atta High Protein",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "55.0",
+   "rival": "ITC Right Shift Multigrain+ Atta 1kg | 30% MORE Protein | High Fibre | Soft Rotis",
+   "r_form": "",
+   "r_price": "55.0",
+   "type": "atta",
+   "flavour": "high_protein"
+  },
+  {
+   "product": "NOICE Freshly Ground Sharbati Atta (Whole Wheat Flour)",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "65.0",
+   "rival": "Praakritik Natural Organic Khapli Wheat Atta - 1 Kg",
+   "r_form": "",
+   "r_price": "171.0",
+   "type": "atta",
+   "flavour": "whole_wheat"
+  },
+  {
+   "product": "Superior MP Wheat Atta, 0% Maida | Aashirvaad",
+   "p_form": "",
+   "p_size": "10000",
+   "p_price": "526.0",
+   "rival": "Whole Farm Chakki Atta (100% Atta, 0% Maida) (Godihittu)",
+   "r_form": "",
+   "r_price": "382.0",
+   "type": "atta",
+   "flavour": "whole_wheat"
+  },
+  {
+   "product": "Maagaani Khapli Multi Millet Multigrain Atta",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "199.0",
+   "rival": "Organic Tattva Multigrain Organic Atta",
+   "r_form": "",
+   "r_price": "100.0",
+   "type": "atta",
+   "flavour": "multigrain"
+  },
+  {
+   "product": "ITC Right Shift Multigrain+ Atta, 5Kg | 0% Maida| High Protein Flour | High Fibre Atta | Low GI Atta | 30% More Protein | Multigrain Atta | Oats Atta | Chana Atta",
+   "p_form": "",
+   "p_size": "5000",
+   "p_price": "272.0",
+   "rival": "Aashirvaad Atta High Protein",
+   "r_form": "",
+   "r_price": "306.0",
+   "type": "atta",
+   "flavour": "high_protein"
+  },
+  {
+   "product": "Aashirvaad Chakki Khapli Wheat Atta",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "64.0",
+   "rival": "Praakritik Natural Organic Khapli Wheat Atta - 1 Kg",
+   "r_form": "",
+   "r_price": "171.0",
+   "type": "atta",
+   "flavour": "whole_wheat"
+  },
+  {
+   "product": "Pillsbury Fresh Chakki Atta (100% atta, 0% Maida) (Godihittu)",
+   "p_form": "",
+   "p_size": "10000",
+   "p_price": "471.0",
+   "rival": "Whole Farm Chakki Atta (100% Atta, 0% Maida) (Godihittu)",
+   "r_form": "",
+   "r_price": "382.0",
+   "type": "atta",
+   "flavour": "whole_wheat"
+  }
+ ],
+ "sample_uncontested": [
+  "Swabhoj 7 Grain Multigrain Atta Stone-Ground & High Fibre",
+  "Better Nutrition Wheat Chakki Atta – 2X Nutrition - Pack of 2 (Godihittu)",
+  "Two Brothers Jaggery Powder Sugarcane Crushed Granular (Bella Pudi)",
+  "Two Brothers High Protein Khapli Wheat Atta",
+  "NOICE Freshly Ground Sharbati Atta (Whole Wheat Flour)",
+  "Aashirvaad High Fibre Atta with Multigrains - 10 kg (Siri Daanya Hittu)",
+  "Manna Multi Millet Atta (Godhi Hittu)",
+  "The Very Grain Sugar Control Multigrain Atta"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "Aashirvaad Atta High Protein",
+   "rival": "Mill'D High Protein Atta",
+   "ratio": 4.53,
+   "tier": "pricier"
+  },
+  {
+   "product": "Aashirvaad Superior MP Atta, 100 % Whole Wheat Flour, 0% Maida",
+   "rival": "Two Brothers Khapli Wheat Atta, Stoneground",
+   "ratio": 3.73,
+   "tier": "pricier"
+  },
+  {
+   "product": "Annapurna Chakki Whole Wheat Atta/ Pure Whole Wheat, No Maida",
+   "rival": "Two Brothers Khapli Wheat Atta, Stoneground",
+   "ratio": 3.65,
+   "tier": "pricier"
+  },
+  {
+   "product": "BestValue Wheat Atta",
+   "rival": "Praakritik Organic Khapli Wheat Atta",
+   "ratio": 4.51,
+   "tier": "pricier"
+  },
+  {
+   "product": "Whole Wheat Chakki Atta",
+   "rival": "Praakritik Organic Khapli Wheat Atta",
+   "ratio": 3.9,
+   "tier": "pricier"
+  },
+  {
+   "product": "Diabexy Low GI Atta Sugar Control for Diabetes",
+   "rival": "Manna Low GI Atta",
+   "ratio": 4.7,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Fortune Chakki Fresh Atta",
+   "rival": "Native Again Heritage Khapli Wheat Atta",
+   "ratio": 3.89,
+   "tier": "pricier"
+  },
+  {
+   "product": "Fortune Fresh (100% Atta, 0% Maida) Chakki Atta (Godihittu)",
+   "rival": "Two Brothers Khapli Wheat Atta, Stoneground",
+   "ratio": 3.6,
+   "tier": "pricier"
+  }
+ ]
+}

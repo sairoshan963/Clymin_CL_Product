@@ -20,20 +20,24 @@
    550,
    600,
    850,
+   880,
    900,
+   960,
    1000,
    1100
   ],
   "size_gaps_pct": [
+   2,
+   4,
+   4,
    5,
    5,
    5,
-   6,
+   7,
    9,
    10,
    10,
    10,
-   11,
    12,
    12,
    20,
@@ -42,12 +46,12 @@
    42,
    89
   ],
-  "n_candidate_pairs": 79,
-  "price_ratio_p50": 1.636,
+  "n_candidate_pairs": 44,
+  "price_ratio_p50": 1.266,
   "price_ratio_p95": 4.188,
-  "price_ratio_p98": 4.397,
+  "price_ratio_p98": 4.644,
   "price_ratio_max": 4.644,
-  "price_border_drops": 6
+  "price_border_drops": 2
  },
  "_note": "DATA-DERIVED per shelf by stage3_5_bandsetter. size_delta = natural break in the size ladder; price_ratio = conservative TIER cutoff (rivals must have max/min price <= this, floored at 2x so moderate gaps stay). Deterministic \u2014 Yash sanity-checks these values."
 }

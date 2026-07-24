@@ -1,0 +1,189 @@
+{
+ "subcategory": "ice-cream-tubs",
+ "n_products": 102,
+ "decisions": {
+  "form_matters": false,
+  "trust_clip_form": true,
+  "size_band": 0.1,
+  "price_ratio": 3.5
+ },
+ "forms_present": [
+  "can"
+ ],
+ "sample_rival_pairs": [
+  {
+   "product": "Arun Tender Coconut Ice Cream Tub",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "200.0",
+   "rival": "Dairy Day Double Sundae Vanilla & Strawberry Ice Cream Tub",
+   "r_form": "",
+   "r_price": "187.0",
+   "type": "ice_cream",
+   "flavour": "other"
+  },
+  {
+   "product": "Mother Dairy Go-Low Shahi Meva Ice Cream Tub",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "170.0",
+   "rival": "NIC Roasted Almond Ice Cream Tub",
+   "r_form": "",
+   "r_price": "333.0",
+   "type": "ice_cream",
+   "flavour": "nuts"
+  },
+  {
+   "product": "Hocco Choco Brownie Ice Cream Tub",
+   "p_form": "",
+   "p_size": "750",
+   "p_price": "225.0",
+   "rival": "Kwality Wall's Chocochip Ice Cream Tub",
+   "r_form": "",
+   "r_price": "160.0",
+   "type": "ice_cream",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Mother Dairy Badam Pista Kaju Ice Cream Tub",
+   "p_form": "",
+   "p_size": "750",
+   "p_price": "196.0",
+   "rival": "Kwality Wall's Hawaiian Nuts Sundae Ice Cream Tub",
+   "r_form": "",
+   "r_price": "193.0",
+   "type": "ice_cream",
+   "flavour": "nuts"
+  },
+  {
+   "product": "Amul Gold Butterscotch Ice Cream Tub",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "260.0",
+   "rival": "Cream Pot Butterscotch Ice Cream Tub",
+   "r_form": "",
+   "r_price": "172.0",
+   "type": "ice_cream",
+   "flavour": "butterscotch"
+  },
+  {
+   "product": "Mother Dairy Kesar Pista Ice Cream Tub",
+   "p_form": "",
+   "p_size": "750",
+   "p_price": "196.0",
+   "rival": "Havmor Rajwadi Kulfi Falooda Ice Cream Tub",
+   "r_form": "",
+   "r_price": "270.0",
+   "type": "ice_cream",
+   "flavour": "kesar_pista"
+  },
+  {
+   "product": "Cream Pot Butterscotch Ice Cream Tub",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "172.0",
+   "rival": "Amul Butterscotch Bliss Ice Cream Tub",
+   "r_form": "",
+   "r_price": "215.0",
+   "type": "ice_cream",
+   "flavour": "butterscotch"
+  },
+  {
+   "product": "Dairy Day Black Currant Ice Cream Tub | Fruity & Creamy",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "153.0",
+   "rival": "Havmor Sitafal Ice Cream Tub",
+   "r_form": "",
+   "r_price": "217.0",
+   "type": "ice_cream",
+   "flavour": "fruit"
+  },
+  {
+   "product": "Havmor Rajwadi Kulfi Falooda Ice Cream Tub",
+   "p_form": "",
+   "p_size": "750",
+   "p_price": "270.0",
+   "rival": "Mother Dairy Kesar Pista Ice Cream Tub",
+   "r_form": "",
+   "r_price": "196.0",
+   "type": "ice_cream",
+   "flavour": "kesar_pista"
+  },
+  {
+   "product": "Mother Dairy Creamy Crunchy Butterscotch Ice Cream Tub",
+   "p_form": "",
+   "p_size": "750",
+   "p_price": "170.0",
+   "rival": "Kwality Wall's Butterscotch Ice Cream Tub",
+   "r_form": "",
+   "r_price": "160.0",
+   "type": "ice_cream",
+   "flavour": "butterscotch"
+  },
+  {
+   "product": "Cream Bell Choco Brownie Fudge Ice Cream Tub",
+   "p_form": "",
+   "p_size": "750",
+   "p_price": "260.0",
+   "rival": "Kwality Wall's Chocochip Ice Cream Tub",
+   "r_form": "",
+   "r_price": "160.0",
+   "type": "ice_cream",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Hocco Healthies Creamy Vanilla Ice Cream Tub",
+   "p_form": "",
+   "p_size": "750",
+   "p_price": "188.0",
+   "rival": "Kwality Wall's Vanilla Ice Cream Tub",
+   "r_form": "",
+   "r_price": "109.0",
+   "type": "ice_cream",
+   "flavour": "vanilla"
+  }
+ ],
+ "sample_uncontested": [
+  "Cream Pot Mango Bliss Frozen Dessert Tub",
+  "Amul Gold Cookies n Cream Ice Cream Tub",
+  "Amul Tru Strawberry Crush Ice Cream Tub",
+  "Go Zero French Vanilla Guilt Free Ice Cream Tub",
+  "Mother Dairy Coffee Walnut Ice Cream Tub",
+  "Amul Strawberry Magic Sundae Ice Cream Tub",
+  "Amul Tru Lovely Litchi Ice Cream Tub",
+  "Amul Gold Cookies & Cream Ice Cream Tub | Smooth & Indulgent"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "Hangyo Chocolate Treat Ice cream Tub",
+   "rival": "London Dairy Double Chocolate Ice Cream Tub",
+   "ratio": 4.13,
+   "tier": "pricier"
+  },
+  {
+   "product": "Hangyo Mango Ice Cream Tub | Fruity Creamy Dessert",
+   "rival": "Naturals Mango Ice Cream Tub",
+   "ratio": 5.59,
+   "tier": "pricier"
+  },
+  {
+   "product": "London Dairy Double Chocolate Ice Cream Tub",
+   "rival": "Hangyo Chocolate Treat Ice cream Tub",
+   "ratio": 4.13,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Naturals Mango Ice Cream Tub",
+   "rival": "Hangyo Mango Ice Cream Tub | Fruity Creamy Dessert",
+   "ratio": 5.59,
+   "tier": "cheaper"
+  },
+  {
+   "product": "NOTO Dark Chocolate Low Calorie Ice Cream Tub",
+   "rival": "Hangyo Chocolate Treat Ice cream Tub",
+   "ratio": 4.32,
+   "tier": "cheaper"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "subcategory": "corn-flakes",
+ "n_products": 87,
+ "decisions": {
+  "form_matters": false,
+  "trust_clip_form": true,
+  "size_band": 0.2,
+  "price_ratio": 3.02
+ },
+ "forms_present": [],
+ "sample_rival_pairs": [
+  {
+   "product": "Kwality Corn Flakes Original",
+   "p_form": "",
+   "p_size": "1200",
+   "p_price": "228.0",
+   "rival": "Kellogg's Corn Flakes & Nandini Milk Combo",
+   "r_form": "",
+   "r_price": "185.0",
+   "type": "corn_flakes",
+   "flavour": "plain"
+  },
+  {
+   "product": "Kwality Corn Flakes",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "240.0",
+   "rival": "Tata Soulfull Corn Flakes+, Original, Crunchy Corn & Millets, Baked Not Fried, High Fiber",
+   "r_form": "",
+   "r_price": "117.0",
+   "type": "corn_flakes",
+   "flavour": "plain"
+  },
+  {
+   "product": "Kellogg's Multigrain Chocos | More Chocolatey | No-Maida",
+   "p_form": "",
+   "p_size": "250",
+   "p_price": "126.0",
+   "rival": "Kwality Choco Fills Cereal",
+   "r_form": "",
+   "r_price": "132.0",
+   "type": "flakes_other",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Nestle Gold Crunchy Corn & Oat Flakes",
+   "p_form": "",
+   "p_size": "850",
+   "p_price": "266.0",
+   "rival": "Bagrry's Corn Flakes Plus Original & Healthier (with Fibre Power)",
+   "r_form": "",
+   "r_price": "186.0",
+   "type": "corn_flakes",
+   "flavour": "plain"
+  },
+  {
+   "product": "Kellogg's Corn Flakes Real Almonds & Honey 168g | Power Breakfast | 7 Vitamins & Protein",
+   "p_form": "",
+   "p_size": "168",
+   "p_price": "90.0",
+   "rival": "Kellogg's Almonds & Honey Corn Flakes + Pringles Scorchin’ Red Hot Chilli Potato Chips Combo",
+   "r_form": "",
+   "r_price": "135.0",
+   "type": "corn_flakes",
+   "flavour": "honey"
+  },
+  {
+   "product": "Little Joys Millet Chocos Crunch | No Maida",
+   "p_form": "",
+   "p_size": "250",
+   "p_price": "299.0",
+   "rival": "Kellogg's Multigrain Chocos | More Chocolatey | No-Maida",
+   "r_form": "",
+   "r_price": "126.0",
+   "type": "flakes_other",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Nestle Munch Choco Fills Cereal",
+   "p_form": "",
+   "p_size": "100",
+   "p_price": "60.0",
+   "rival": "Kwality Multigrain Chocos & Cereal Combo Pack",
+   "r_form": "",
+   "r_price": "48.0",
+   "type": "flakes_other",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Nestle Munch Choco Fills Breakfast Cereal",
+   "p_form": "",
+   "p_size": "250",
+   "p_price": "144.0",
+   "rival": "Kellogg's Multigrain Chocos | More Chocolatey | No-Maida",
+   "r_form": "",
+   "r_price": "126.0",
+   "type": "flakes_other",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Kellogg's Multigrain Chocos Moons & Stars",
+   "p_form": "",
+   "p_size": "168",
+   "p_price": "97.0",
+   "rival": "Parle Hide & Seek Fills",
+   "r_form": "",
+   "r_price": "121.0",
+   "type": "flakes_other",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Kellogg's Multigrain Chocos | More Chocolatey | No-Maida",
+   "p_form": "",
+   "p_size": "385",
+   "p_price": "197.0",
+   "rival": "Kwality Multigrain Choco Flakes",
+   "r_form": "",
+   "r_price": "125.0",
+   "type": "flakes_other",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Kellogg's Original Corn Flakes",
+   "p_form": "",
+   "p_size": "475",
+   "p_price": "175.0",
+   "rival": "Tata Soulfull Corn Flakes+, Original, Crunchy Corn & Millets, Baked Not Fried, High Fiber",
+   "r_form": "",
+   "r_price": "117.0",
+   "type": "corn_flakes",
+   "flavour": "plain"
+  },
+  {
+   "product": "Tata Soulfull Corn Flakes+, Original, Crunchy Corn & Millets, Baked Not Fried, High Fiber",
+   "p_form": "",
+   "p_size": "475",
+   "p_price": "117.0",
+   "rival": "Kellogg's Original Corn Flakes",
+   "r_form": "",
+   "r_price": "175.0",
+   "type": "corn_flakes",
+   "flavour": "plain"
+  }
+ ],
+ "sample_uncontested": [
+  "Kellogg's Multigrain Plus Corn Flakes",
+  "Kellogg's Corn Flakes Almonds & Honey | Power Breakfast",
+  "Kellogg's Special K Original Cereal with Whole Wheat",
+  "Kellogg's Choco Fills Kids Cereal (Caramel Flavour) - Pack of 2",
+  "Kellogg's Multigrain Chocos Multigrain Energy | More Chocolatey | Power Of 5 Nutrients Protein",
+  "Kellogg's All Bran Wheat Flakes",
+  "Kellogg's All Bran Wheat Flakes - Pack of 2",
+  "Kwality Choco Flakes - Made With Whole Wheat Zero% Maida"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "Little Joys Millet Chocos Crunch | No Maida",
+   "rival": "Sundrop Choco Fills Multigrain Kids Cereal",
+   "ratio": 3.02,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Slurrp Farm Choco Crunch Breakfast Cereal for Kids",
+   "rival": "Sundrop Choco Fills Multigrain Kids Cereal",
+   "ratio": 3.02,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Sundrop Choco Fills Multigrain Kids Cereal",
+   "rival": "Little Joys Millet Chocos Crunch | No Maida",
+   "ratio": 3.02,
+   "tier": "pricier"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "subcategory": "corn-flakes",
+ "forms": {
+  "carton_box": [
+   "a photo of a cardboard cereal box",
+   "a rigid carton box of corn flakes"
+  ],
+  "pouch": [
+   "a photo of a cereal refill in a flexible pouch",
+   "a laminated stand-up pouch of cereal"
+  ],
+  "pack": [
+   "a photo of a printed plastic pack of cereal"
+  ]
+ }
+}

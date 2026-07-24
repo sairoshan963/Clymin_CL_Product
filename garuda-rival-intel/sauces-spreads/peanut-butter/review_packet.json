@@ -1,0 +1,171 @@
+{
+ "subcategory": "peanut-butter",
+ "n_products": 86,
+ "decisions": {
+  "form_matters": false,
+  "trust_clip_form": true,
+  "size_band": 0.111,
+  "price_ratio": 3.47
+ },
+ "forms_present": [
+  "powder"
+ ],
+ "sample_rival_pairs": [
+  {
+   "product": "Pintola Classic Creamy Peanut Butter",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "200.0",
+   "rival": "Sundrop Creamy Peanut Butter",
+   "r_form": "",
+   "r_price": "135.0",
+   "type": "peanut_butter",
+   "flavour": "creamy"
+  },
+  {
+   "product": "The Whole Truth Crunchy Peanut Butter (Unsweetened)",
+   "p_form": "",
+   "p_size": "325",
+   "p_price": "197.0",
+   "rival": "Pintola All Natural Peanut Butter - Crunchy",
+   "r_form": "",
+   "r_price": "153.0",
+   "type": "peanut_butter",
+   "flavour": "unsweetened"
+  },
+  {
+   "product": "The Whole Truth Creamy Dark Chocolate Peanut Spread",
+   "p_form": "",
+   "p_size": "325",
+   "p_price": "838.0",
+   "rival": "Pintola Dark Chocolate Creamy Peanut Butter - Pack of 2",
+   "r_form": "",
+   "r_price": "322.0",
+   "type": "peanut_butter",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Disano Chocolate Peanut Butter Crunchy",
+   "p_form": "",
+   "p_size": "924",
+   "p_price": "275.0",
+   "rival": "Pintola Dark Chocolate Peanut Butter Creamy",
+   "r_form": "",
+   "r_price": "417.0",
+   "type": "peanut_butter",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "MyFitness Chocolate Crunchy Peanut Butter",
+   "p_form": "",
+   "p_size": "900",
+   "p_price": "425.0",
+   "rival": "Disano Chocolate Peanut Butter Crunchy",
+   "r_form": "",
+   "r_price": "275.0",
+   "type": "peanut_butter",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Pintola Classic Crunchy Peanut Butter",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "200.0",
+   "rival": "Sundrop Crunchy Peanut Butter",
+   "r_form": "",
+   "r_price": "115.0",
+   "type": "peanut_butter",
+   "flavour": "crunchy"
+  },
+  {
+   "product": "Kissan Hazelnut Choco Peanut Butter",
+   "p_form": "",
+   "p_size": "350",
+   "p_price": "215.0",
+   "rival": "Disano Chocolate Crunchy Peanut Butter ",
+   "r_form": "",
+   "r_price": "125.0",
+   "type": "peanut_butter",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "Alpino Crunchy Peanut Butter",
+   "p_form": "",
+   "p_size": "400",
+   "p_price": "174.0",
+   "rival": "Dr. Oetker FunFoods Crunchy Peanut Butter",
+   "r_form": "",
+   "r_price": "139.0",
+   "type": "peanut_butter",
+   "flavour": "crunchy"
+  },
+  {
+   "product": "BeastLife Nuttin Crunchy Peanut Butter",
+   "p_form": "",
+   "p_size": "800",
+   "p_price": "398.0",
+   "rival": "Dr. Oetker FunFoods Crunchy Peanut Butter",
+   "r_form": "",
+   "r_price": "177.0",
+   "type": "peanut_butter",
+   "flavour": "crunchy"
+  },
+  {
+   "product": "Saffola Peanut Butter with Jaggery, Crunchy",
+   "p_form": "",
+   "p_size": "350",
+   "p_price": "119.0",
+   "rival": "Dr. Oetker FunFoods Crunchy Peanut Butter",
+   "r_form": "",
+   "r_price": "139.0",
+   "type": "peanut_butter",
+   "flavour": "crunchy"
+  },
+  {
+   "product": "Pintola Dark Chocolate Creamy Peanut Butter - Pack of 2",
+   "p_form": "",
+   "p_size": "350",
+   "p_price": "322.0",
+   "rival": "The Whole Truth Creamy Dark Chocolate Peanut Spread",
+   "r_form": "",
+   "r_price": "578.0",
+   "type": "peanut_butter",
+   "flavour": "chocolate"
+  },
+  {
+   "product": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives)",
+   "p_form": "",
+   "p_size": "250",
+   "p_price": "149.0",
+   "rival": "MyFitness Chocolate Peanut Butter Crunchy Spread (High Protein)",
+   "r_form": "",
+   "r_price": "130.0",
+   "type": "peanut_butter",
+   "flavour": "chocolate"
+  }
+ ],
+ "sample_uncontested": [
+  "MYPB Chocolate Peanut Butter Powder",
+  "BeastLife Nuttin' Chocolate Crunchy Peanut Butter",
+  "MyFitness All Natural Peanut Butter Crunchy Spread | No Sugar, High Protein",
+  "The Whole Truth Crunchy Peanut Spread (Date Sweetened)",
+  "MYPB Original Peanut Butter Powder",
+  "NOICE Creamy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)",
+  "Sundrop Peanut Butter with Honey | Crunchy | 23% Protein |Premium Roasted Peanuts|No Preservatives",
+  "NOICE Crunchy Peanut Butter | 25% Protein (Jaggery Sweetened & No Preservatives)"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "Disano Peanut Butter - Crunchy, 26% Protein, No Trans Fat & Preservatives",
+   "rival": "Doctor's Choice High Protein Crunchy Peanut Butter",
+   "ratio": 3.53,
+   "tier": "pricier"
+  },
+  {
+   "product": "Doctor's Choice High Protein Crunchy Peanut Butter",
+   "rival": "Disano Peanut Butter - Crunchy, 26% Protein, No Trans Fat & Preservatives",
+   "ratio": 3.53,
+   "tier": "cheaper"
+  }
+ ]
+}

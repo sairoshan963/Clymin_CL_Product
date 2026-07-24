@@ -1,0 +1,28 @@
+{
+ "subcategory": "dates",
+ "forms": {
+  "pouch": [
+   "a photo of dates in a flexible plastic pouch",
+   "a laminated pouch of dates"
+  ],
+  "box": [
+   "a photo of dates in a printed cardboard box",
+   "a rigid retail box of dates"
+  ],
+  "gift_box": [
+   "a photo of a premium gift box of dates and dry fruits",
+   "an ornate festive gift pack of dates"
+  ],
+  "container": [
+   "a photo of dates in a clear plastic container tub",
+   "a transparent tub of dates"
+  ],
+  "tin": [
+   "a photo of dates in a metal tin",
+   "a tin container of dates"
+  ],
+  "tray": [
+   "a photo of dates on a sealed plastic tray"
+  ]
+ }
+}

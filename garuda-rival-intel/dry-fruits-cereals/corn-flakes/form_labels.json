@@ -1,0 +1,507 @@
+{
+ "blinkit_299078": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0006
+ },
+ "blinkit_507527": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0209
+ },
+ "blinkit_499225": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0248
+ },
+ "blinkit_373664": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0253
+ },
+ "blinkit_488711": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.026
+ },
+ "blinkit_499228": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0205
+ },
+ "blinkit_525217": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0012
+ },
+ "blinkit_476529": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0118
+ },
+ "blinkit_19397": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0307
+ },
+ "blinkit_129": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0394
+ },
+ "blinkit_488342": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0242
+ },
+ "blinkit_761726": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0195
+ },
+ "blinkit_128": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0322
+ },
+ "blinkit_499227": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0337
+ },
+ "blinkit_534432": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0179
+ },
+ "blinkit_466203": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0127
+ },
+ "blinkit_488712": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0149
+ },
+ "blinkit_488345": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0275
+ },
+ "blinkit_726804": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0255
+ },
+ "blinkit_769829": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.02
+ },
+ "blinkit_735471": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0476
+ },
+ "blinkit_32807": {
+  "form": "pack",
+  "source": "vision",
+  "margin": 0.0108
+ },
+ "blinkit_755554": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0189
+ },
+ "blinkit_135": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.022
+ },
+ "blinkit_19820": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0271
+ },
+ "blinkit_565952": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0454
+ },
+ "blinkit_744207": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0207
+ },
+ "blinkit_479088": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0421
+ },
+ "blinkit_496163": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0119
+ },
+ "blinkit_726204": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0126
+ },
+ "blinkit_279102": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0161
+ },
+ "blinkit_625108": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.035
+ },
+ "blinkit_138": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0167
+ },
+ "blinkit_488714": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0175
+ },
+ "blinkit_364783": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0113
+ },
+ "blinkit_608469": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0103
+ },
+ "blinkit_612119": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0203
+ },
+ "blinkit_496442": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0303
+ },
+ "blinkit_792466": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0129
+ },
+ "blinkit_437236": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0105
+ },
+ "blinkit_565972": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.016
+ },
+ "blinkit_406721": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0293
+ },
+ "blinkit_279951": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0244
+ },
+ "blinkit_525216": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0225
+ },
+ "blinkit_480924": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0106
+ },
+ "blinkit_657563": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0358
+ },
+ "blinkit_457542": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0116
+ },
+ "blinkit_247493": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0109
+ },
+ "blinkit_734857": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.03
+ },
+ "blinkit_368777": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0672
+ },
+ "blinkit_115808": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0297
+ },
+ "blinkit_642646": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0277
+ },
+ "blinkit_682346": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0326
+ },
+ "instamart_RHXB16SUM5": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.037
+ },
+ "instamart_4LLI5HZTYY": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0572
+ },
+ "instamart_S8MBOC03Y8": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0228
+ },
+ "instamart_W8264IWVX1": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0273
+ },
+ "instamart_JD2CUOXTB6": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0303
+ },
+ "instamart_YOOTM1DV4I": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0575
+ },
+ "instamart_2GWJ1C498H": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0468
+ },
+ "instamart_LYVQASZ8DB": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0468
+ },
+ "instamart_MM6F9N0F44": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0474
+ },
+ "instamart_LI813PMPQZ": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0429
+ },
+ "instamart_BZKL47C9NG": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0214
+ },
+ "instamart_B4GYF2UOYW": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0491
+ },
+ "instamart_9Z6MMAV8U2": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0116
+ },
+ "instamart_L9Z3Z2HV8P": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0181
+ },
+ "zepto_8d13f2f4-bb87-52a5-95b9-e042c1a83953": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0136
+ },
+ "zepto_e36c2228-238a-592e-8f30-326cbc01f55c": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0225
+ },
+ "zepto_42a148a8-4e48-5fc7-be8d-1b4a74acd5eb": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0332
+ },
+ "zepto_333d87a9-ddf8-5abb-b5ce-8f6f315a4af1": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0056
+ },
+ "zepto_13956878-3d5a-5dae-a7b9-881e6363e991": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0011
+ },
+ "zepto_58413f7a-d02f-5aca-ac18-4abe294da1d1": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.022
+ },
+ "zepto_811e3538-c9b5-5ae1-9022-725a791f1cf5": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.026
+ },
+ "zepto_2fbcf44c-b67f-5126-ac4d-47c00951071c": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0108
+ },
+ "zepto_6dc2f127-ff60-5e1d-8f85-82fcc5979927": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0152
+ },
+ "zepto_cf9c0629-f842-5d74-9b84-0b56a78fa0e5": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0
+ },
+ "zepto_d8191676-9c18-5e10-807f-0c2891b97646": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0151
+ },
+ "zepto_b0bbd33d-463f-549f-a561-b776a71cc15e": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0327
+ },
+ "zepto_2e990bc9-e8f3-577b-8826-5f028e7a7487": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0322
+ },
+ "zepto_29e0174d-046e-5301-a8ed-39d1568e5ca0": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0029
+ },
+ "zepto_42788f7b-f5ff-5a39-aba5-d3501c5bdf88": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0123
+ },
+ "zepto_80025afa-8ba5-5ba0-9a61-4187a0f2c85e": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0046
+ },
+ "zepto_3da71928-969d-55a3-b360-9c950e436191": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0382
+ },
+ "zepto_53e56327-5064-5c21-9e40-b814d6343832": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0099
+ },
+ "zepto_7df96d23-18d7-52f8-a4da-d365165f0c02": {
+  "form": "carton_box",
+  "source": "vision",
+  "margin": 0.0626
+ },
+ "zepto_0812c391-eecd-5ac5-b357-ca0bb387467a": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0181
+ },
+ "zepto_c4a41a11-c0ad-5a36-8876-11dec06af79c": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.043
+ },
+ "zepto_26071cbc-6937-592d-8b6c-50f2e7b81b23": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0762
+ },
+ "zepto_344c9d98-a43f-5019-a5bb-8d2cf7ffcb60": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0258
+ },
+ "zepto_031a3f22-0f85-5d12-a4df-532891288886": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0157
+ },
+ "zepto_f47d5211-92f1-554b-9a60-92265afb49d8": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.014
+ },
+ "zepto_2a84074b-7dae-5dd5-b2c4-12925186c4b8": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0036
+ },
+ "zepto_88052390-57be-59f6-96ee-09554cf6c79f": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0082
+ },
+ "zepto_b97ec761-e5a9-575d-9b2a-25132c950a65": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0298
+ },
+ "zepto_b8cb87f2-283e-5cc0-bd64-81c7422d0bc1": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0025
+ },
+ "zepto_9e4df013-e50b-519a-9c6e-9a7529e9e273": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0304
+ },
+ "zepto_32991b06-faa6-5ec1-884d-a0574a5a0440": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0233
+ },
+ "zepto_f266048f-b2d0-54b8-93ab-39f1d7eb46d4": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0327
+ },
+ "zepto_1ff11441-65aa-5846-afbf-8df017e0d2b9": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0076
+ },
+ "zepto_75c0462e-1422-5808-b732-4baeac09fb6f": {
+  "form": "pack",
+  "source": "text",
+  "margin": 0.0228
+ }
+}

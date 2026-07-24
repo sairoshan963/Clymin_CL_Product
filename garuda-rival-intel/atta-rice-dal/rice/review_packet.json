@@ -1,0 +1,205 @@
+{
+ "subcategory": "rice",
+ "n_products": 198,
+ "decisions": {
+  "form_matters": false,
+  "trust_clip_form": true,
+  "size_band": 0.2,
+  "price_ratio": 2.633
+ },
+ "forms_present": [],
+ "sample_rival_pairs": [
+  {
+   "product": "Whole Farm Premium Idli Rice (Idli Akki)",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "59.0",
+   "rival": "Bhagyalakshmi Idli Rice (Idli Akki)",
+   "r_form": "",
+   "r_price": "67.0",
+   "type": "non_basmati_rice",
+   "flavour": "idli"
+  },
+  {
+   "product": "24 Mantra Organic White Sonamasuri Rice",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "116.0",
+   "rival": "Whole Farm Premium Steam Sonamasuri Rice (12-15 Months) (Medium Grain) (Sonamasuri Akki)",
+   "r_form": "",
+   "r_price": "71.0",
+   "type": "non_basmati_rice",
+   "flavour": "sona_masoori"
+  },
+  {
+   "product": "BestValue Sona Masoori Raw Rice",
+   "p_form": "",
+   "p_size": "5000",
+   "p_price": "259.0",
+   "rival": "Shree Akshara Premium Sona Masoori Rice | Steam",
+   "r_form": "",
+   "r_price": "272.0",
+   "type": "non_basmati_rice",
+   "flavour": "sona_masoori"
+  },
+  {
+   "product": "Whole Farm Premium Steam Sonamasuri Rice (12-15 Months Old) (Medium Grain) (Sonamasuri Akki)",
+   "p_form": "",
+   "p_size": "5000",
+   "p_price": "325.0",
+   "rival": "BestValue Sona Masoori Raw Rice",
+   "r_form": "",
+   "r_price": "259.0",
+   "type": "non_basmati_rice",
+   "flavour": "sona_masoori"
+  },
+  {
+   "product": "Daawat Jeerajashala / Kaima Jeerakasala Rice",
+   "p_form": "",
+   "p_size": "5000",
+   "p_price": "1029.0",
+   "rival": "Popular Essentials Premium Jeera Rice",
+   "r_form": "",
+   "r_price": "1152.0",
+   "type": "non_basmati_rice",
+   "flavour": "jeera"
+  },
+  {
+   "product": "Kohinoor Brown Basmati Rice (Long Grain)",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "156.0",
+   "rival": "Daawat Brown Basmati Rice (Long Grain) (Kempu Basmati Akki)",
+   "r_form": "",
+   "r_price": "190.0",
+   "type": "basmati_rice",
+   "flavour": "brown"
+  },
+  {
+   "product": "Amul Organic Basmati Rice",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "172.0",
+   "rival": "Devaaya Biryani Rice (Long Grain)",
+   "r_form": "",
+   "r_price": "119.0",
+   "type": "basmati_rice",
+   "flavour": "regular"
+  },
+  {
+   "product": "Daawat Biryani Rice (Extra Long Grain) (Basmati Akki)",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "87.0",
+   "rival": "India Gate Classic Gold Standard Basmati Rice (Extra Long Grain) (Basmati Akki)",
+   "r_form": "",
+   "r_price": "123.0",
+   "type": "basmati_rice",
+   "flavour": "regular"
+  },
+  {
+   "product": "Fortune Rozana Super Basmati Rice (Medium Grain) (Basmati Akki)",
+   "p_form": "",
+   "p_size": "5000",
+   "p_price": "344.0",
+   "rival": "Kohinoor Mini Mogra Rice (Short Grain) (Mogra Akki)",
+   "r_form": "",
+   "r_price": "316.0",
+   "type": "basmati_rice",
+   "flavour": "regular"
+  },
+  {
+   "product": "Keshar Kali Wada Kolam Rice (Short Grain) (Kolam Akki)",
+   "p_form": "",
+   "p_size": "10000",
+   "p_price": "969.0",
+   "rival": "Whole Farm Grocery Raw HMT Kolam Rice (Short Grain) (Kolam Akki)",
+   "r_form": "",
+   "r_price": "717.0",
+   "type": "non_basmati_rice",
+   "flavour": "kolam"
+  },
+  {
+   "product": "Daawat Rozana-Super Basmati Rice (Medium Grain) - Pack of 2 (Basmati Akki)",
+   "p_form": "",
+   "p_size": "1000",
+   "p_price": "170.0",
+   "rival": "India Gate Basmati Rice Feast Rozzana",
+   "r_form": "",
+   "r_price": "222.0",
+   "type": "basmati_rice",
+   "flavour": "regular"
+  },
+  {
+   "product": "Matta Naad Vadi Matta Rice (Long Grain)",
+   "p_form": "",
+   "p_size": "5000",
+   "p_price": "399.0",
+   "rival": "Whole Farm Premium Red Matta Rice",
+   "r_form": "",
+   "r_price": "319.0",
+   "type": "non_basmati_rice",
+   "flavour": "matta"
+  }
+ ],
+ "sample_uncontested": [
+  "Double Horse Broken Matta Rice (Matta Akki)",
+  "Supreme Harvest Ponni Boiled Rice",
+  "Whole Farm Premium Red Matta Rice (Matta Akki)",
+  "India Gate Uplife Weight Watchers Brown Rice - Pack of 2 (Kempu Akki)",
+  "Daawat Green Thai Kit",
+  "DAAWAT Super Long Grain Basmati Rice",
+  "Daawat Thai Green Curry Rice Kit",
+  "India Gate Uplife Lite Everyday Rice"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "921 Rozana Broken Basmati Rice",
+   "rival": "Organic Tattva Organic Biryani Basmati Rice (Long Grain)",
+   "ratio": 2.98,
+   "tier": "pricier"
+  },
+  {
+   "product": "Anand Boiled Rice",
+   "rival": "Sugar Watchers Low GI Rice (Low Gi Akki)",
+   "ratio": 2.64,
+   "tier": "pricier"
+  },
+  {
+   "product": "Cookd Ambur Biryani Kit (Short Grain)",
+   "rival": "Whole Farm Grocery Khichdi Mix",
+   "ratio": 2.83,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Daawat Biryani Rice (Extra Long Grain) (Basmati Akki)",
+   "rival": "Kumaun Hills Basmati Rice (Extra Long Grain)",
+   "ratio": 2.63,
+   "tier": "pricier"
+  },
+  {
+   "product": "Devaaya Everyday Basmati Rice (Medium Grain) (Basmati Akki)",
+   "rival": "Kumaun Hills Basmati Rice (Extra Long Grain)",
+   "ratio": 2.65,
+   "tier": "pricier"
+  },
+  {
+   "product": "Kohinoor Mini Mogra Rice (Short Grain) (Mogra Akki)",
+   "rival": "Kumaun Hills Basmati Rice (Extra Long Grain)",
+   "ratio": 2.66,
+   "tier": "pricier"
+  },
+  {
+   "product": "Kumaun Hills Basmati Rice (Extra Long Grain)",
+   "rival": "Kohinoor Mini Mogra Rice (Short Grain) (Mogra Akki)",
+   "ratio": 2.66,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Native Again Heritage Brown Rice",
+   "rival": "Whole Farm Premium Brown Rice (Kempu Akki)",
+   "ratio": 2.65,
+   "tier": "cheaper"
+  }
+ ]
+}

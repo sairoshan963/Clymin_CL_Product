@@ -45,8 +45,9 @@
    "single_max_ml_g": 500
   },
   "tomato-ketchup": {
-   "form_matters": false,
-   "_note": "PROVISIONAL (2026-07-24 batch pilot): form OFF for sauces - ketchup competes on brand/type/size/price; pack shape (bottle/pouch/squeeze) is not a competitive tier (unlike oil pouch-vs-tin). CONFIRM with Yash. If form SHOULD gate, run the form-vision step (forms_<sub>.json vocab + embeddings + CLIP + Claude-vision)."
+   "form_matters": true,
+   "trust_clip_form": false,
+   "_note": "EVIDENCE-BACKED TRUE (2026-07-24): within the SAME size, form segments price 3-7x (pouch ~Rs11/100g vs glass ~Rs36 vs squeeze ~Rs83) - the 3.5x price-tier is too loose to catch glass-vs-pouch, so form IS the separator (like ghee jar/tin/pouch). Form resolved by Claude-vision (form_brain, 98 products). trust_clip_form=false: CLIP only 42% here, vision is the reader."
   },
   "jam-spreads": {
    "form_matters": false,

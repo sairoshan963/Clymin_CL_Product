@@ -1,0 +1,24 @@
+{
+ "subcategory": "jam-spreads",
+ "forms": {
+  "glass_jar": [
+   "a photo of jam in a clear glass jar",
+   "a glass jar of fruit jam or honey"
+  ],
+  "plastic_jar": [
+   "a photo of a spread in a plastic tub jar",
+   "a wide plastic jar of peanut/chocolate spread"
+  ],
+  "squeeze_bottle": [
+   "a photo of a squeezable plastic bottle of honey or sauce",
+   "an inverted squeeze bottle"
+  ],
+  "pouch": [
+   "a photo of a spread in a flexible stand-up pouch",
+   "a laminated refill pouch"
+  ],
+  "sachet": [
+   "a photo of a small single-serve sachet"
+  ]
+ }
+}

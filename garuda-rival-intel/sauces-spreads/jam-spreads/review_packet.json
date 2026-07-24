@@ -1,0 +1,205 @@
+{
+ "subcategory": "jam-spreads",
+ "n_products": 169,
+ "decisions": {
+  "form_matters": false,
+  "trust_clip_form": true,
+  "size_band": 0.168,
+  "price_ratio": 3.5
+ },
+ "forms_present": [],
+ "sample_rival_pairs": [
+  {
+   "product": "Urban Platter Gulkand",
+   "p_form": "",
+   "p_size": "300",
+   "p_price": "237.0",
+   "rival": "Kapiva Organic Gulkand",
+   "r_form": "",
+   "r_price": "439.0",
+   "type": "other_spread",
+   "flavour": "rose"
+  },
+  {
+   "product": "Surabhi Mix Fruit Jam",
+   "p_form": "",
+   "p_size": "500",
+   "p_price": "119.0",
+   "rival": "Kissan Mixed Fruit Jam",
+   "r_form": "",
+   "r_price": "199.0",
+   "type": "jam",
+   "flavour": "mixed_fruit"
+  },
+  {
+   "product": "Sundrop Cocoa Nut Almond Chocolatey Spread",
+   "p_form": "",
+   "p_size": "350",
+   "p_price": "239.0",
+   "rival": "Hershey's Cocoa with Almond Chocolate Spread",
+   "r_form": "",
+   "r_price": "260.0",
+   "type": "chocolate_spread",
+   "flavour": "almond"
+  },
+  {
+   "product": "Dr. Oetker FunFoods Egg Mayonnaise Classic",
+   "p_form": "",
+   "p_size": "245",
+   "p_price": "95.0",
+   "rival": "Veeba Veg Mayonnaise Eggless",
+   "r_form": "",
+   "r_price": "78.0",
+   "type": "mayonnaise",
+   "flavour": "regular"
+  },
+  {
+   "product": "Dr. Oetker FunFoods Tandoori Mayonnaise",
+   "p_form": "",
+   "p_size": "250",
+   "p_price": "95.0",
+   "rival": "Veeba Tandoori Mayonnaise | Veg",
+   "r_form": "",
+   "r_price": "86.0",
+   "type": "mayonnaise",
+   "flavour": "tandoori"
+  },
+  {
+   "product": "Jus'Amazin Creamy Unsweetened Almond Butter",
+   "p_form": "",
+   "p_size": "200",
+   "p_price": "399.0",
+   "rival": "Pintola All Natural Almond Butter Crunchy",
+   "r_form": "",
+   "r_price": "376.0",
+   "type": "nut_spread",
+   "flavour": "almond"
+  },
+  {
+   "product": "Hellmann's Veg Mayonnaise",
+   "p_form": "",
+   "p_size": "800",
+   "p_price": "170.0",
+   "rival": "Wingreens Farms Premium Veg Mayonnaise",
+   "r_form": "",
+   "r_price": "118.0",
+   "type": "mayonnaise",
+   "flavour": "regular"
+  },
+  {
+   "product": "Dr. Oetker FunFoods Veg Mayonnaise Original",
+   "p_form": "",
+   "p_size": "250",
+   "p_price": "95.0",
+   "rival": "Veeba Veg Mayonnaise Eggless",
+   "r_form": "",
+   "r_price": "78.0",
+   "type": "mayonnaise",
+   "flavour": "regular"
+  },
+  {
+   "product": "Little Joys Strawberry Honey Jam",
+   "p_form": "",
+   "p_size": "250",
+   "p_price": "349.0",
+   "rival": "Chabaa Strawberry Fruit Jam",
+   "r_form": "",
+   "r_price": "210.0",
+   "type": "jam",
+   "flavour": "strawberry"
+  },
+  {
+   "product": "Darbo Forest Berries Fruit Jam",
+   "p_form": "",
+   "p_size": "450",
+   "p_price": "556.0",
+   "rival": "Kissan Mixed Fruit Jam",
+   "r_form": "",
+   "r_price": "199.0",
+   "type": "jam",
+   "flavour": "mixed_fruit"
+  },
+  {
+   "product": "Beanly Choco Hazelnut Spread with Pretzel Sticks",
+   "p_form": "",
+   "p_size": "52",
+   "p_price": "99.0",
+   "rival": "Nutella & Go! Hazelnut Spread with Breadsticks",
+   "r_form": "",
+   "r_price": "306.0",
+   "type": "chocolate_spread",
+   "flavour": "hazelnut"
+  },
+  {
+   "product": "Veeba Sandwich Spread Cheese & Chilli",
+   "p_form": "",
+   "p_size": "250",
+   "p_price": "94.0",
+   "rival": "Dr. Oetker FunFoods Veg Cheese & Chilli Sandwich Spread",
+   "r_form": "",
+   "r_price": "85.0",
+   "type": "sandwich_spread",
+   "flavour": "cheese_chilli"
+  }
+ ],
+ "sample_uncontested": [
+  "Wingreens Farms Tandoori - Flavoured Mayonnaise - Pack of 2",
+  "St. Dalfour Blueberry Fruit Spread",
+  "Wingreens Farms Chipotle Flavoured Mayonnaise - Pack of 2",
+  "Earthen Story Organic Gulkand",
+  "Eatopia Mixedberry & Strawberry Honey Jam",
+  "Mackays Seville Orange Marmalade - Pack of 2",
+  "Mackays Seville Orange Marmalade",
+  "Nutella Hazelnut Chocolate Spread with Cocoa"
+ ],
+ "sample_cross_tier": [
+  {
+   "product": "Darbo Forest Berries Fruit Jam",
+   "rival": "Surabhi Mix Fruit Jam",
+   "ratio": 4.67,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Kissan Mixed Fruit Jam",
+   "rival": "The Gourmet Jar Raspberry Strawberry Preserve",
+   "ratio": 4.47,
+   "tier": "pricier"
+  },
+  {
+   "product": "Repeat Gud Vegan Mayonnaise",
+   "rival": "Wingreens Farms Veg Mayo",
+   "ratio": 5.11,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Repeat Gud Tandoori Mayonnaise",
+   "rival": "Wingreens Farms Tandoori Flavoured Mayonnaise +  Thousand Island Salad Dressing Combo",
+   "ratio": 3.81,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Surabhi Mix Fruit Jam",
+   "rival": "Darbo Forest Berries Fruit Jam",
+   "ratio": 4.67,
+   "tier": "pricier"
+  },
+  {
+   "product": "The Gourmet Jar Raspberry Strawberry Preserve",
+   "rival": "Kissan Mixed Fruit Jam",
+   "ratio": 4.47,
+   "tier": "cheaper"
+  },
+  {
+   "product": "Wingreens Farms Veg Mayo",
+   "rival": "Repeat Gud Vegan Mayonnaise",
+   "ratio": 5.11,
+   "tier": "pricier"
+  },
+  {
+   "product": "Wingreens Farms Premium Veg Mayonnaise",
+   "rival": "Repeat Gud Vegan Mayonnaise",
+   "ratio": 5.11,
+   "tier": "pricier"
+  }
+ ]
+}

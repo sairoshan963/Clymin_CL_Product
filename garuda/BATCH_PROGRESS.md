@@ -14,7 +14,7 @@ Remaining decisions for Yash: form_matters on these shelves (C6), price-tier wid
 
 | # | subcat | raw category | status | shelf | notes |
 |---|--------|--------------|--------|-------|-------|
-| 1 | tomato-ketchup | sauces-spreads | ✅ done | sauces-spreads/tomato-ketchup | 77 prod · 53 matched · 21 only-you · GREEN. Found 2 recipe gaps (below). form_matters=false (provisional). Zepto/Blinkit over-scope → 46 ketchup + 31 other sauces (type-gate separates). |
+| 1 | tomato-ketchup | sauces-spreads | ✅ done | sauces-spreads/tomato-ketchup | 83 prod · 46 matched · 34 only-you · GREEN. **form_matters=TRUE (evidence-backed via form-vision)** — within-size 3-7x ₹/100g across glass/pouch/squeeze → form IS a tier; Claude-vision resolved 98 forms; 0 cross-form rivals. Found 2 recipe gaps (below). Over-scope → type-gate separates. |
 | 2 | jam-spreads | sauces-spreads | ✅ done | sauces-spreads/jam-spreads | 169 prod · 71 matched · 92 only-you · GREEN. HEAVY over-scope (only 52/171 jam; 45 mayo, +choc/nut/PB/honey) — type-gate separates. form_matters=false. Hit the pack_resolver ORDER bug (fixed). |
 | 3 | dates | dry-fruits-cereals | ✅ done | dry-fruits-cereals/dates | 123 prod · 94 matched · GREEN. Zepto lumps dates+seeds → 48 date_snack, type-gate separates. |
 | 4 | atta | atta-rice-dal | ✅ done | atta-rice-dal/atta | 97 prod · 83 matched · GREEN. whole-wheat/multigrain/high-protein/low-gi flavours. |

@@ -1,22 +1,35 @@
 cly_riv_id,product_name,norm_brand,company,type,flavour,form,sugar,qty_ml_or_g,pack_count,platforms,price_by_app,pincode,city,snapshot_date
-CLY-RIV-003111,"9am Vinegar | Ideal for Noodles, Manchurian & Chinese Dishes",9am,,vinegar,other,,regular,200,1,zepto,zepto:40,560001,Bangalore,2026-06-29
-CLY-RIV-003073,Ching's Secret Schezwan & Tomato Sauce Ketchup,ching's secret,Capital Foods (Tata Consumer Products),chilli_sauce,other,,regular,485,1,blinkit,blinkit:95,560001,Bangalore,2026-06-29
-CLY-RIV-003106,Dabur Hommade Tomato Puree,dabur hommade,Dabur India,tomato_puree,other,,regular,200,1,zepto,zepto:20,560001,Bangalore,2026-06-29
-CLY-RIV-003088,Kaidoo Tomato Ketchup for Kids,kaidoo,,tomato_ketchup,kids,,regular,330,1,blinkit,blinkit:159,560001,Bangalore,2026-06-29
-CLY-RIV-003064,Kissan No-Onion No-Garlic Tomato Sauce,kissan,,tomato_ketchup,no_onion_garlic,,regular,850,1,blinkit|instamart|zepto,blinkit:120|instamart:119|zepto:109,560001,Bangalore,2026-06-29
+CLY-RIV-004331,"9am Vinegar | Ideal for Noodles, Manchurian & Chinese Dishes",9am,,vinegar,other,glass_bottle,regular,200,1,zepto,zepto:40,560001,Bangalore,2026-06-29
+CLY-RIV-004296,Ching's Secret Schezwan & Tomato Sauce Ketchup,ching's secret,Capital Foods (Tata Consumer Products),chilli_sauce,other,glass_bottle,regular,485,1,blinkit,blinkit:95,560001,Bangalore,2026-06-29
+CLY-RIV-004316,Del Monte Tomato ketchup | Sauce and Spread | Tomato Sauce,del monte,Del Monte Foods / FieldFresh Foods,tomato_ketchup,regular,spout_pouch,regular,415,1,instamart|zepto,instamart:57|zepto:52,560001,Bangalore,2026-06-29
+CLY-RIV-004274,Heinz Tomato Ketchup,heinz,,tomato_ketchup,regular,squeeze_bottle,regular,435,1,blinkit|instamart|zepto,blinkit:152|instamart:147|zepto:152,560001,Bangalore,2026-06-29
+CLY-RIV-004311,Kaidoo Tomato Ketchup for Kids,kaidoo,,tomato_ketchup,kids,squeeze_bottle,regular,330,1,blinkit,blinkit:159,560001,Bangalore,2026-06-29
+CLY-RIV-004287,Kissan No-Onion No-Garlic Tomato Sauce,kissan,,tomato_ketchup,no_onion_garlic,spout_pouch,regular,850,1,blinkit|instamart|zepto,blinkit:120|instamart:119|zepto:109,560001,Bangalore,2026-06-29
+CLY-RIV-003098,Kissan Fresh Tomato Ketchup Pouch,kissan,,tomato_ketchup,regular,pouch,regular,1100,1,instamart,instamart:120,560001,Bangalore,2026-06-29
 CLY-RIV-003092,Kissan Fresh Tomato Ketchup Glass Bottle,kissan,,tomato_ketchup,regular,glass,regular,200,2,instamart,instamart:130,560001,Bangalore,2026-06-29
-CLY-RIV-003114,Knorr Schezwan Sauce,knorr,Unilever,schezwan_sauce,other,,regular,200,1,zepto,zepto:63,560001,Bangalore,2026-06-29
-CLY-RIV-003067,Little Joys Tomato Ketchup - Pack of 2,little joys,,tomato_ketchup,regular,,regular,600,2,blinkit,blinkit:949,560001,Bangalore,2026-06-29
-CLY-RIV-003096,MAGGI Rich Tomato Ketchup,maggi,Nestle,tomato_ketchup,regular,,regular,80,1,instamart|zepto,instamart:15|zepto:14,560001,Bangalore,2026-06-29
-CLY-RIV-003118,MasterChow Chilli Oil,masterchow,MasterChow,chilli_oil,other,,regular,90,1,zepto,zepto:108,560001,Bangalore,2026-06-29
-CLY-RIV-003090,NOICE Homestyle Tomato Jaggery Ketchup (No Preservatives),noice,Noice Beverages Private Limited,tomato_ketchup,jaggery,,regular,330,2,instamart,instamart:198,560001,Bangalore,2026-06-29
-CLY-RIV-003091,NOICE Homestyle Tomato Jaggery Ketchup (No Preservatives),noice,Noice Beverages Private Limited,tomato_ketchup,jaggery,,regular,330,1,instamart,instamart:99,560001,Bangalore,2026-06-29
-CLY-RIV-003052,Tabasco Red Pepper Chilli Sauce,tabasco,,chilli_sauce,other,,regular,60,1,blinkit,blinkit:220,560001,Bangalore,2026-06-29
-CLY-RIV-003072,The True Tomato Ketchup (No Chilli Kids Ketchup),the true tomato,,tomato_ketchup,kids,,regular,550,1,blinkit,blinkit:469,560001,Bangalore,2026-06-29
-CLY-RIV-003061,The True Tomato Ketchup (No Added Sugar),the true tomato,,tomato_ketchup,no_added_sugar,,regular,220,1,blinkit,blinkit:255,560001,Bangalore,2026-06-29
-CLY-RIV-003060,The True Tomato Ketchup (No Added Sugar),the true tomato,,tomato_ketchup,no_added_sugar,,regular,550,1,blinkit,blinkit:479,560001,Bangalore,2026-06-29
+CLY-RIV-003093,Kissan Fresh Tomato Ketchup Glass Bottle,kissan,,tomato_ketchup,regular,glass,regular,200,1,instamart,instamart:65,560001,Bangalore,2026-06-29
+CLY-RIV-003104,Kissan Fresh Tomato Ketchup Glass Bottle,kissan,,tomato_ketchup,regular,glass,regular,500,1,instamart,instamart:112,560001,Bangalore,2026-06-29
+CLY-RIV-004334,Knorr Schezwan Sauce,knorr,Unilever,schezwan_sauce,other,spout_pouch,regular,200,1,zepto,zepto:63,560001,Bangalore,2026-06-29
+CLY-RIV-004290,Little Joys Tomato Ketchup - Pack of 2,little joys,,tomato_ketchup,regular,squeeze_bottle,regular,600,2,blinkit,blinkit:949,560001,Bangalore,2026-06-29
+CLY-RIV-004276,Maggi Hot & Sweet Tomato Chilli Sauce 1 kg,maggi,Nestle,chilli_sauce,sweet_spicy,squeeze_bottle,regular,1000,1,blinkit,blinkit:175,560001,Bangalore,2026-06-29
+CLY-RIV-004317,Maggi Hot & Sweet Tomato Chilli Sauce,maggi,Nestle,chilli_sauce,sweet_spicy,glass_bottle,regular,1000,1,instamart|zepto,instamart:166|zepto:145,560001,Bangalore,2026-06-29
+CLY-RIV-004273,Maggi Hot & Sweet Tomato Chilli Sauce,maggi,Nestle,chilli_sauce,sweet_spicy,squeeze_bottle,regular,200,1,blinkit|zepto,blinkit:80|zepto:69,560001,Bangalore,2026-06-29
+CLY-RIV-004277,MAGGI Rich Tomato Ketchup,maggi,Nestle,tomato_ketchup,regular,squeeze_bottle,regular,190,1,blinkit|zepto,blinkit:75|zepto:66,560001,Bangalore,2026-06-29
+CLY-RIV-004314,Maggi Pichkoo Tomato Ketchup,maggi,Nestle,tomato_ketchup,regular,pouch,regular,80,2,instamart,instamart:30,560001,Bangalore,2026-06-29
+CLY-RIV-004315,Maggi Pichkoo Tomato Ketchup,maggi,Nestle,tomato_ketchup,regular,pouch,regular,80,1,instamart,instamart:15,560001,Bangalore,2026-06-29
+CLY-RIV-004343,MAGGI Rich Tomato Ketchup,maggi,Nestle,tomato_ketchup,regular,spout_pouch,regular,80,1,zepto,zepto:14,560001,Bangalore,2026-06-29
+CLY-RIV-004338,MasterChow Chilli Oil,masterchow,MasterChow,chilli_oil,other,glass_bottle,regular,90,1,zepto,zepto:108,560001,Bangalore,2026-06-29
+CLY-RIV-004312,NOICE Homestyle Tomato Jaggery Ketchup (No Preservatives),noice,Noice Beverages Private Limited,tomato_ketchup,jaggery,squeeze_bottle,regular,330,2,instamart,instamart:198,560001,Bangalore,2026-06-29
+CLY-RIV-004313,NOICE Homestyle Tomato Jaggery Ketchup (No Preservatives),noice,Noice Beverages Private Limited,tomato_ketchup,jaggery,squeeze_bottle,regular,330,1,instamart,instamart:99,560001,Bangalore,2026-06-29
+CLY-RIV-003094,Surabhi Classic Tomato Ketchu Pouch | More Tomatoes | No Artificial Colours & Flavours,surabhi,,tomato_ketchup,regular,pouch,regular,400,1,instamart,instamart:36,560001,Bangalore,2026-06-29
+CLY-RIV-003089,Surabhi Classic Tomato Ketchup Pouch | More Tomatoes | No Artificial Colours & Flavours,surabhi,,tomato_ketchup,regular,pouch,regular,900,1,instamart,instamart:69,560001,Bangalore,2026-06-29
+CLY-RIV-004275,Tabasco Red Pepper Chilli Sauce,tabasco,,chilli_sauce,other,glass_bottle,regular,60,1,blinkit,blinkit:220,560001,Bangalore,2026-06-29
+CLY-RIV-004295,The True Tomato Ketchup (No Chilli Kids Ketchup),the true tomato,,tomato_ketchup,kids,glass_bottle,regular,550,1,blinkit,blinkit:469,560001,Bangalore,2026-06-29
+CLY-RIV-004284,The True Tomato Ketchup (No Added Sugar),the true tomato,,tomato_ketchup,no_added_sugar,glass_bottle,regular,220,1,blinkit,blinkit:255,560001,Bangalore,2026-06-29
+CLY-RIV-004283,The True Tomato Ketchup (No Added Sugar),the true tomato,,tomato_ketchup,no_added_sugar,glass_bottle,regular,550,1,blinkit,blinkit:479,560001,Bangalore,2026-06-29
+CLY-RIV-004291,"Two Brothers Truemato Ketchup, 75% Tomatoes",two brothers,Two Brothers Organic Farms,tomato_ketchup,regular,glass_bottle,regular,300,1,blinkit,blinkit:265,560001,Bangalore,2026-06-29
 CLY-RIV-003109,Wok Tok By Veeba Green Chilli Sauce + Red Chilli Sauce + Soya Sauce Pouch Combo,veeba,,chilli_sauce,other,pouch,regular,90,3,zepto,zepto:60,560001,Bangalore,2026-06-29
-CLY-RIV-003117,Veeba Pasta & Pizza Sauce Herby Tomato I Red Pasta Sauce,veeba,,pasta_pizza_sauce,other,,regular,280,1,zepto,zepto:86,560001,Bangalore,2026-06-29
-CLY-RIV-003082,Veeba Tomato Ketchup No Added Sugar,veeba,,tomato_ketchup,no_added_sugar,,regular,460,1,blinkit|instamart|zepto,blinkit:176|instamart:187|zepto:167,560001,Bangalore,2026-06-29
-CLY-RIV-003086,Vistevia Sugar Free Tomato Sauce,vistevia,Vistevia Agro Private Limited,tomato_ketchup,no_added_sugar,,zero,250,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
-CLY-RIV-003077,Vistevia Sugar Free Tomato Ketchup,vistevia,Vistevia Agro Private Limited,tomato_ketchup,no_added_sugar,,zero,540,1,blinkit,blinkit:345,560001,Bangalore,2026-06-29
+CLY-RIV-004337,Veeba Pasta & Pizza Sauce Herby Tomato I Red Pasta Sauce,veeba,,pasta_pizza_sauce,other,glass_bottle,regular,280,1,zepto,zepto:86,560001,Bangalore,2026-06-29
+CLY-RIV-004305,Veeba Tomato Ketchup No Added Sugar,veeba,,tomato_ketchup,no_added_sugar,glass_bottle,regular,460,1,blinkit|instamart|zepto,blinkit:176|instamart:187|zepto:167,560001,Bangalore,2026-06-29
+CLY-RIV-004309,Vistevia Sugar Free Tomato Sauce,vistevia,Vistevia Agro Private Limited,tomato_ketchup,no_added_sugar,squeeze_bottle,zero,250,1,blinkit,blinkit:199,560001,Bangalore,2026-06-29
+CLY-RIV-004300,Vistevia Sugar Free Tomato Ketchup,vistevia,Vistevia Agro Private Limited,tomato_ketchup,no_added_sugar,squeeze_bottle,zero,540,1,blinkit,blinkit:345,560001,Bangalore,2026-06-29

@@ -1,0 +1,662 @@
+{
+ "blinkit_11527": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0334
+ },
+ "blinkit_127062": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0346
+ },
+ "blinkit_633226": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0163
+ },
+ "blinkit_695395": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0175
+ },
+ "blinkit_120182": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0303
+ },
+ "blinkit_507408": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.05
+ },
+ "blinkit_430513": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0102
+ },
+ "blinkit_458210": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0346
+ },
+ "blinkit_613578": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0194
+ },
+ "blinkit_500288": {
+  "form": "sachet",
+  "source": "vision",
+  "margin": 0.0163
+ },
+ "blinkit_563820": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0124
+ },
+ "blinkit_633528": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0298
+ },
+ "blinkit_444833": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0164
+ },
+ "blinkit_552498": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0858
+ },
+ "blinkit_633536": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0398
+ },
+ "blinkit_26380": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0168
+ },
+ "blinkit_650022": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0322
+ },
+ "blinkit_100173": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0171
+ },
+ "blinkit_479190": {
+  "form": "sachet",
+  "source": "vision",
+  "margin": 0.022
+ },
+ "blinkit_21874": {
+  "form": "sachet",
+  "source": "vision",
+  "margin": 0.0139
+ },
+ "blinkit_483655": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0196
+ },
+ "blinkit_217": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.033
+ },
+ "blinkit_639167": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0132
+ },
+ "blinkit_41349": {
+  "form": "squeeze_bottle",
+  "source": "vision",
+  "margin": 0.0296
+ },
+ "blinkit_633200": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0106
+ },
+ "blinkit_480015": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0712
+ },
+ "blinkit_520514": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0185
+ },
+ "blinkit_567968": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0497
+ },
+ "blinkit_769880": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0508
+ },
+ "blinkit_570308": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0509
+ },
+ "blinkit_602088": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0223
+ },
+ "blinkit_449052": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0419
+ },
+ "blinkit_328886": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.066
+ },
+ "blinkit_561537": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0358
+ },
+ "blinkit_729872": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0299
+ },
+ "blinkit_482708": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.048
+ },
+ "blinkit_731627": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0147
+ },
+ "blinkit_639158": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0122
+ },
+ "blinkit_650467": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.028
+ },
+ "blinkit_608188": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0176
+ },
+ "blinkit_480663": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0176
+ },
+ "blinkit_440223": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0491
+ },
+ "blinkit_488293": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0127
+ },
+ "blinkit_696500": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0358
+ },
+ "blinkit_769825": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0392
+ },
+ "blinkit_520997": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0236
+ },
+ "blinkit_520998": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0123
+ },
+ "blinkit_546993": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0147
+ },
+ "blinkit_507409": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0353
+ },
+ "blinkit_639175": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0162
+ },
+ "blinkit_633538": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0456
+ },
+ "blinkit_650483": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0213
+ },
+ "blinkit_480665": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0138
+ },
+ "blinkit_487763": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0238
+ },
+ "blinkit_740498": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0223
+ },
+ "blinkit_611397": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0334
+ },
+ "blinkit_561913": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0143
+ },
+ "blinkit_555538": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.014
+ },
+ "blinkit_480667": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.041
+ },
+ "blinkit_748865": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0108
+ },
+ "blinkit_588309": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0279
+ },
+ "blinkit_27937": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0204
+ },
+ "blinkit_618393": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0401
+ },
+ "blinkit_755748": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.024
+ },
+ "blinkit_639000": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0255
+ },
+ "blinkit_449051": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0632
+ },
+ "blinkit_328860": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0599
+ },
+ "blinkit_498013": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0266
+ },
+ "blinkit_671732": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0769
+ },
+ "blinkit_444832": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0101
+ },
+ "blinkit_474463": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0268
+ },
+ "blinkit_653671": {
+  "form": "sachet",
+  "source": "vision",
+  "margin": 0.0143
+ },
+ "blinkit_15340": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0114
+ },
+ "blinkit_498024": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.01
+ },
+ "blinkit_562029": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0267
+ },
+ "blinkit_614167": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0229
+ },
+ "blinkit_490659": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0259
+ },
+ "blinkit_612767": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0113
+ },
+ "blinkit_658656": {
+  "form": "sachet",
+  "source": "vision",
+  "margin": 0.014
+ },
+ "blinkit_634089": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0124
+ },
+ "blinkit_480662": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.033
+ },
+ "blinkit_555539": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0221
+ },
+ "blinkit_755373": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0337
+ },
+ "blinkit_479191": {
+  "form": "sachet",
+  "source": "vision",
+  "margin": 0.0168
+ },
+ "blinkit_789086": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0425
+ },
+ "blinkit_497914": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.029
+ },
+ "blinkit_504877": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0539
+ },
+ "blinkit_608207": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0302
+ },
+ "blinkit_547013": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0214
+ },
+ "blinkit_547001": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0181
+ },
+ "blinkit_638995": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0162
+ },
+ "blinkit_689405": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0156
+ },
+ "blinkit_716107": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0138
+ },
+ "blinkit_26416": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.026
+ },
+ "blinkit_547000": {
+  "form": "pouch",
+  "source": "vision",
+  "margin": 0.0198
+ },
+ "blinkit_471832": {
+  "form": "sachet",
+  "source": "vision",
+  "margin": 0.0125
+ },
+ "instamart_LHTD49Q1F8": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0499
+ },
+ "instamart_RMV9LKP1GH": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0115
+ },
+ "instamart_D1KV0YJXZB": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0115
+ },
+ "instamart_W3IYBIIZ6I": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0184
+ },
+ "instamart_0UU23SJMR7": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0421
+ },
+ "instamart_COD82GSOWR": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0233
+ },
+ "instamart_4ANS936461": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0538
+ },
+ "instamart_KAT2L7FMC7": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0294
+ },
+ "instamart_Q100HQJGF8": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0527
+ },
+ "instamart_A9UU6P47Q0": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0122
+ },
+ "instamart_RPQJL6TN8C": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0234
+ },
+ "instamart_QNBHCAXSPO": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0396
+ },
+ "instamart_RPVM3BN99Z": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0244
+ },
+ "instamart_GGV80AAM0W": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0146
+ },
+ "instamart_12ANFF6DUR": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0316
+ },
+ "instamart_AAVGK5MVDS": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0169
+ },
+ "instamart_KR5KG2TK7S": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0141
+ },
+ "instamart_W489N984ZK": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0499
+ },
+ "zepto_6098bb8d-bddc-54f8-bf68-4f020a856b09": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0432
+ },
+ "zepto_096b0516-30a3-52f8-ae18-93b0db3e0b64": {
+  "form": "squeeze_bottle",
+  "source": "vision",
+  "margin": 0.0517
+ },
+ "zepto_00be48c4-0f7a-59c9-bbde-201324ea0085": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0472
+ },
+ "zepto_aa90b26c-d26a-59db-bb2f-2e205d24eb0e": {
+  "form": "squeeze_bottle",
+  "source": "vision",
+  "margin": 0.0145
+ },
+ "zepto_bafd8812-440c-5632-8426-5709cf404f25": {
+  "form": "squeeze_bottle",
+  "source": "vision",
+  "margin": 0.0175
+ },
+ "zepto_9d99d254-2c0a-5067-b0a8-629bb89d1d39": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0299
+ },
+ "zepto_1edd2db0-83e2-55a7-9962-067c00c14d96": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0811
+ },
+ "zepto_b241cdeb-ed4a-56d9-856a-a11c14bb478e": {
+  "form": "squeeze_bottle",
+  "source": "vision",
+  "margin": 0.0638
+ },
+ "zepto_c23a17f2-cee8-5d05-980d-b6fa43cd5a40": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0541
+ },
+ "zepto_8d8adec0-fa83-5f2a-8410-34485b16c23d": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.017
+ },
+ "zepto_2feacf7e-03f2-55f0-a799-1701c0bc761c": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0183
+ },
+ "zepto_b427757d-d1bc-5a50-9fbd-672e6cb0e9c5": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.039
+ },
+ "zepto_9949cffd-a568-5c26-a8bc-c919b8e66e2d": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0134
+ },
+ "zepto_d3393455-1f77-54b1-8832-9dddcef7294b": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0416
+ },
+ "zepto_a0ea1e27-132f-513b-87d3-85ce8c47e74e": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0742
+ },
+ "zepto_3ea4aea8-9cc4-5874-bde8-89ebf6e5b820": {
+  "form": "glass_jar",
+  "source": "vision",
+  "margin": 0.0526
+ },
+ "zepto_70161fea-a3f3-5a3f-b7bd-ea3a326e9318": {
+  "form": "sachet",
+  "source": "vision",
+  "margin": 0.015
+ },
+ "zepto_ba622108-ede7-5b86-bcd3-2f8b4081aea1": {
+  "form": "plastic_jar",
+  "source": "vision",
+  "margin": 0.0195
+ }
+}
