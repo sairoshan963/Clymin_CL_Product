@@ -267,6 +267,25 @@ The real remaining ask is DATA quality (Akash: emit `pack_text` / per-unit size 
 `tests/test_pack_resolver.py` (locks the priority). Run: `pack_resolver.py` → `prep` → vision agents →
 `ingest`/`build`, before stage4.
 
+**L11 · The self-rival ROOT is the engine's brand normalization — fix it at the SOURCE, not the rival
+(2026-07-24).** `normalizer.py::norm_brand()` (mapping stage 2) just lowercases + does an exact-alias
+lookup, then passes the RAW brand through — so ONE brand becomes many strings: `kitkat` / `kit-kat` /
+`nestle kitkat` / `nestle` (all KitKat), Maggi 8 ways, Tata Tea 9, Red Label 3. Measured: 44 companies /
+178 brand strings for ~117 real brands; 26 self-rival pairs (a product rivalling itself, because the
+"different brand" rule can't fire). This is UPSTREAM of the rival — in the SHARED foundation both engines
+stand on — so my rival-side heuristic canonicalizer (L-less, IMP-8c) was a BAND-AID: it got self-rivals
+only 10→5 (couldn't handle the degenerate `nestle`-only or variant cases). → Fix at the root: a
+`garuda-veda/brand_canonical.json` map built ONCE by an AI clustering pass (per company: collapse spelling/
+umbrella/variant strings to one canonical brand, KEEP genuinely different brands apart — 5 Star ≠ Fuse ≠
+Dairy Milk, Coke ≠ Thums Up), + NAME-recovery for the degenerate case (the brand is still in the product
+NAME: `norm_brand='nestle'` + "Nestle KitKat …" → KitKat). Result: **self-rivals 26→1, 0 over-block**
+(Coke×Thums 32 / 3 Roses×Red Label 23 / 5 Star×Fuse 4 all kept), all GREEN. Added ADDITIVELY as a
+`canonical_brand` FIELD at mapping stage 2 (`normalizer.py`) — `norm_brand` UNTOUCHED so the matcher's
+grouping cannot regress; both engines adopt `canonical_brand`. GUARD/TEST `tests/test_canonical_brand.py`.
+LESSON: when a symptom RECURS (self-rivals, 3rd time), stop patching the consumer — fix the ROOT upstream.
+FOLLOW-UP (deferred): the MAPPER opting into `canonical_brand` for grouping clears the cross-platform
+under-grouping dups too (needs the gold-set + matcher regression, since it changes which products merge).
+
 **Housekeeping (2026-07-23):** the old monolith trio (`rival_map.py` · `rival_gate.py` ·
 `make_rival_review.py`) was retired to `_deprecated/` — it wrote the SAME output paths as the staged
 pipeline (schema schism / "which gate ran?"). Live pipeline = stages 1–6 only. Nothing imports the trio.

@@ -90,12 +90,17 @@ for p in prods:
 # ('kitkat'/'nestle kitkat', 'red label'/'brooke bond red label') → a product rivalled ITSELF. Strip the
 # data-detected umbrella prefix so same-brand collapses to one canonical value, WITHOUT merging different
 # brands (3 Roses ≠ Red Label — measured 0 over-block). Data-driven → generalises to any FMCG shelf.
-_nb_by_co = collections.defaultdict(set)
+_cmap = RP.load_canonical_map()          # AI-clustered canonical brands (garuda-veda/brand_canonical.json)
+_nb_by_co = collections.defaultdict(set)  # heuristic fallback for brands the AI map doesn't cover
 for p in prods:
     _nb_by_co[(p.get("company") or "").strip().lower()].add(" ".join(RP._canon_tokens(p["norm_brand"])))
 _umbrella = RP.build_brand_umbrella(_nb_by_co)
 for p in prods:
-    p["_canon"] = RP.canonical_brand(p["norm_brand"], p.get("company"), _umbrella)
+    _co = (p.get("company") or "").strip().lower()
+    _c = RP.map_canonical(p["norm_brand"], _co, _cmap)
+    if not _c or _c == _co:                                       # unmapped, or degenerate (brand == company) → recover from NAME
+        _c = RP.recover_brand_from_name(p["product_name"], _co, _cmap) or _c
+    p["_canon"] = _c or RP.canonical_brand(p["norm_brand"], _co, _umbrella)
 
 
 def _slot_size(me, o):

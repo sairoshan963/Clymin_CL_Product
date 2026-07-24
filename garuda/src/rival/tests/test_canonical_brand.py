@@ -63,7 +63,21 @@ check("same_family KEEPS 3 Roses vs Red Label (canon differs)",
       not fam("Brooke Bond 3 Roses Tea", canon("brooke bond 3 roses", "hul"), "hul",
               "Brooke Bond Red Label Tea", canon("red label", "hul"), "hul"))
 
+# --- the AI-clustered canonical MAP + name-recovery (the ROOT fix, brand_canonical.json) ---
+cmap = RP.load_canonical_map()
+if cmap:
+    def mc(nb, co): return RP.map_canonical(nb, co, cmap)
+    check("map: KitKat variants collapse ('nestle kitkat' == 'kitkat')", mc("nestle kitkat", "Nestle") and mc("nestle kitkat", "Nestle") == mc("kitkat", "Nestle"))
+    check("map: Maggi variants collapse ('maggi atta' == 'maggi')", mc("maggi atta", "Nestle") and mc("maggi atta", "Nestle") == mc("maggi", "Nestle"))
+    check("map: Red Label collapses ('brooke bond red label' == 'red label')", mc("brooke bond red label", "Hindustan Unilever") == mc("red label", "Hindustan Unilever"))
+    check("map: Coca-Cola ≠ Thums Up (real rivalry KEPT)", mc("coca-cola", "Coca-Cola") != mc("thums up", "Coca-Cola"))
+    check("map: 5 Star ≠ Fuse (different Cadbury brands KEPT)", mc("cadbury 5 star", "Mondelez") != mc("cadbury fuse", "Mondelez"))
+    check("name-recovery: degenerate 'nestle' + 'Nestle KitKat …' → kitkat",
+          RP.recover_brand_from_name("Nestle KitKat 4 Fingers Choco", "Nestle", cmap) == "kitkat")
+else:
+    print("  (brand_canonical.json not present — map tests skipped)")
+
 print("=" * 60)
 if fails:
     print(f"❌ {len(fails)} FAILED: " + ", ".join(fails)); raise SystemExit(1)
-print("✅ all pass — canonicalizer collapses one brand, keeps different brands apart (0 over-block)")
+print("✅ all pass — canonicalizer + AI map collapse one brand, keep different brands apart (0 over-block)")

@@ -214,11 +214,31 @@ for r in out:
 # Additive metadata only — must never change matching.
 _REG_PATH = os.path.join(ROOT, "garuda-veda", "brand_registry.json")
 _REG = json.load(open(_REG_PATH)) if os.path.exists(_REG_PATH) else {}
+# CANONICAL BRAND (additive, 2026-07-24): the engine's norm_brand splits ONE brand into inconsistent
+# strings ('nestle kitkat'/'kitkat'/'kit-kat' → all KitKat; degenerate 'nestle' loses the brand). The
+# AI-clustered map collapses them to one canonical brand WITHOUT merging different brands (5 Star ≠ Fuse),
+# so nothing downstream sees a product rival itself. norm_brand is LEFT UNTOUCHED, so the matcher's
+# existing grouping cannot regress; canonical_brand is a NEW field both engines can adopt.
+_CANON_PATH = os.path.join(ROOT, "garuda-veda", "brand_canonical.json")
+_CANON = (json.load(open(_CANON_PATH)).get("map", {})) if os.path.exists(_CANON_PATH) else {}
+def _canonical_brand(nb, company, name):
+    co = (company or "").strip().lower()
+    v = _CANON.get(f"{co}||{(nb or '').strip().lower()}")
+    if v and v.strip().lower() != co:
+        return v                                              # a real brand from the map
+    if co:                                                    # degenerate/unmapped → recover the brand from the NAME
+        n = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", (name or "").lower())) + " "
+        nj = n.replace(" ", "")
+        for bs, canon in sorted(((k.split("||", 1)[1], val) for k, val in _CANON.items() if k.startswith(co + "||")), key=lambda x: -len(x[0])):
+            if canon.strip().lower() != co and ((" " + bs + " ") in n or bs.replace(" ", "") in nj):
+                return canon
+    return v or (nb or None)
 _n_co = _n_sb = 0
 for r in out:
     b = (r.get("norm_brand") or "").strip().lower()
     ent = _REG.get(b) or {}
     r["company"] = ent.get("company", "") or ""
+    r["canonical_brand"] = _canonical_brand(b, r["company"], r.get("name"))
     if r["company"]:
         _n_co += 1
     sb = ""
@@ -244,7 +264,7 @@ json.dump(out, open(json_path, "w"), indent=2, ensure_ascii=False)
 
 csv_path = os.path.join(OUT_DIR, "normalized.csv")
 cols = ["platform","source_id","name","norm_name","brand","norm_brand",
-        "company","sub_brand",                                   # ← brand hierarchy (from veda registry)
+        "company","sub_brand","canonical_brand",                 # ← brand hierarchy (from veda registry) + canonical brand
         "qty_ml_or_g","qty_unit","pack_count","is_multipack",
         "flavour","add_in","sugar","form",                       # ← the full ID card
         "card_confidence","card_flags","single_product_brand",   # ← #2/#3 confidence

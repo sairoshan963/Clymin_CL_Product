@@ -36,6 +36,50 @@ def same_brand(a, b):
     return ta[:n] == tb[:n]
 
 
+_CANON_MAP = None
+def load_canonical_map():
+    """The AI-clustered canonical-brand map (garuda-veda/brand_canonical.json) — SHARED veda DATA, read
+    the same way by the mapping engine's normalizer. Collapses the engine's inconsistent norm_brand
+    ('nestle kitkat'/'kitkat'/'kit-kat' -> 'KitKat') so a product never rivals itself, while keeping
+    genuinely different brands (5 Star vs Fuse) apart. Rival reads veda DATA, never engine code."""
+    global _CANON_MAP
+    if _CANON_MAP is None:
+        p = os.path.join(VEDA, "brand_canonical.json")
+        _CANON_MAP = (json.load(open(p)).get("map", {})) if os.path.exists(p) else {}
+    return _CANON_MAP
+
+
+def map_canonical(norm_brand, company, cmap=None):
+    """Canonical brand from the AI map, or None if this brand isn't mapped (caller falls back to the
+    data-driven umbrella heuristic). Lowercased so canonical values compare cleanly."""
+    if cmap is None:
+        cmap = load_canonical_map()
+    v = cmap.get(f"{(company or '').strip().lower()}||{(norm_brand or '').strip().lower()}")
+    return v.strip().lower() if v else None
+
+
+def recover_brand_from_name(name, company, cmap=None):
+    """Last-resort brand recovery for the DEGENERATE case: the engine stored norm_brand as just the
+    company ('nestle') and threw the brand away — but the product NAME still carries it ('Nestle KitKat
+    4 Fingers'). Scan the name for a known brand string of THIS company (from the canonical map) and
+    return its canonical. Fires ONLY when the brand field is degenerate/unmapped, so it can only improve
+    — and only matches this company's own brands, so no cross-brand over-block."""
+    if cmap is None:
+        cmap = load_canonical_map()
+    co = (company or "").strip().lower()
+    if not co:
+        return None
+    n = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", (name or "").lower())) + " "
+    nj = n.replace(" ", "")
+    cands = [(k.split("||", 1)[1], v.strip().lower()) for k, v in cmap.items() if k.startswith(co + "||")]
+    for bs, canon in sorted(cands, key=lambda x: -len(x[0])):     # longest brand string first
+        if canon == co:                                           # skip the degenerate→company entries
+            continue
+        if (" " + bs + " ") in n or bs.replace(" ", "") in nj:
+            return canon
+    return None
+
+
 def build_brand_umbrella(norm_brands_by_company):
     """Detect UMBRELLA prefixes per company, data-driven (works on any FMCG shelf). The engine's
     norm_brand is inconsistent — the SAME brand shows up with and without a company/umbrella prefix
