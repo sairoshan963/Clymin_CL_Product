@@ -380,9 +380,20 @@ def name_facets(sub):
 
 
 def facet_band(name, facet_cfg):
-    """Band index of one name-facet for a product: run its regex on the name, bucket the captured number by
-    the ascending `bands` cutoffs (e.g. bands [55,75,90] → <55=0, 55-75=1, 75-90=2, 90+=3). Returns None when
-    the attribute is ABSENT from the name → that facet then never gates this product (blank beats wrong)."""
+    """Value of one name-facet for a product. Two kinds:
+      NUMERIC — {"from_name": regex, "bands": [cuts]} → band index by the captured number (e.g. bands [55,75,90]
+        → <55=0, 55-75=1, 75-90=2, 90+=3), or None when the number is ABSENT (that facet then never gates it).
+      CATEGORICAL — {"classes": {label: [keywords]}, "default": label} → the label whose keyword appears in the
+        name, else `default`. Categorical facets classify EVERY product (default is non-None), so they always
+        gate — e.g. a 'diet' ice-cream never rivals a 'regular' full-sugar one. Use for diet/sugar, functional
+        (high-protein), grain (khapli/ancient) — segments defined by a name CLAIM, not a number."""
+    classes = facet_cfg.get("classes")
+    if classes:
+        blob = (name or "").lower()
+        for label, kws in classes.items():
+            if any(re.search(r"\b" + re.escape(k.lower()) + r"\b", blob) for k in kws):
+                return label
+        return facet_cfg.get("default")
     pat = facet_cfg.get("from_name")
     if not pat:
         return None

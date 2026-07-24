@@ -134,10 +134,13 @@ mapping engine piecemeal now.
   total not per-unit normalized" did NOT hold up: all "Pack of 2/3" products ARE correctly resolved (`unit_count=2/3`,
   `unit_price=total÷count`); the 13 flagged were COMBOS (ketchup+samosa, cereal+chips — `unit_count=1` is correct)
   and cross-tier-by-design pairs. Zero true multipacks missed. (Verify-before-fix earned its keep.)
-**FACET gaps (DECISION → Yash, use the name-facet framework):**
-- **C9 · sugar/diet facet (ice-cream, +).** "No added sugar / Dietz / Go-Zero / low-cal" matched to full-sugar.
-- **C10 · functional tier (muesli high-protein; atta Khapli/ancient-grain vs plain chakki).** Premium/functional
-  collapsed into the base type. Same shape as cocoa% — add name-facets / finer type.
+**FACET gaps — BUILT PROVISIONAL 2026-07-24 (name-facet framework extended to CATEGORICAL keyword→class):**
+- **C9 · sugar/diet (ice-cream) — BUILT.** `sugar_class` facet {diet: no-added-sugar/sugar-free/keto/go-zero/dietz/
+  low-cal...} → diet (7 tubs, 6 cones) no longer rivals full-sugar; 0 cross-segment matches, GREEN. **Keyword list +
+  "is diet a separate segment?" → CONFIRM with Yash.**
+- **C10 · functional tier — BUILT.** `protein_class` on muesli (high_protein 30 vs regular 95; matched 79→66) and
+  `grain_class` on atta (ancient/khapli 12 vs regular 85). 0 cross-segment matches, GREEN. **CONFIRM cutoffs/keywords
+  with Yash.** Framework now does categorical facets (not just numeric cocoa%-style) — reusable for any claim-segment.
 **UPSTREAM mapping (backlog):**
 - **M8 · type mislabel from name (ice-cream cones).** "Frozen Dessert" dropped from a scraped name → relabeled
   `ice_cream` → matched to dairy (different segment). Root: type inferred from name; needs a brand×line registry.

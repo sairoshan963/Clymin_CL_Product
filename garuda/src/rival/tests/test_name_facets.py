@@ -61,6 +61,18 @@ spf = {"from_name": r"SPF\s*(\d+)", "bands": [30, 50]}
 check("generic: SPF 30 → band 1, SPF 50 → band 2 (config-only, no code)",
       RP.facet_band("Sunscreen SPF 30", spf) == 1 and RP.facet_band("Sunscreen SPF 50", spf) == 2)
 
+# --- CATEGORICAL name-facets (keyword→class, e.g. diet/high-protein/khapli) — always-gate ---
+sugar = {"classes": {"diet": ["no added sugar", "sugar free", "keto", "go zero"]}, "default": "regular"}
+def sc(n): return RP.facet_band(n, sugar)
+check("categorical: 'No Added Sugar' → diet", sc("Amul No Added Sugar Vanilla Tub") == "diet")
+check("categorical: 'Go Zero' → diet", sc("Go Zero Belgian Dark Chocolate") == "diet")
+check("categorical: plain → default 'regular'", sc("Amul Vanilla Ice Cream Tub") == "regular")
+check("categorical: diet ≠ regular → BLOCK (both non-None, differ)", sc("NOTO No Added Sugar Choc") != sc("Vadilal Chocolate"))
+check("categorical: regular = regular → ALLOW", sc("Amul Chocolate") == sc("Vadilal Chocolate"))
+grain = {"classes": {"ancient": ["khapli", "emmer", "ancient grain"]}, "default": "regular"}
+check("categorical: 'Khapli' atta → ancient, plain chakki → regular (KEPT apart)",
+      RP.facet_band("Two Brothers Khapli Atta", grain) != RP.facet_band("Aashirvaad Whole Wheat Atta", grain))
+
 print("=" * 60)
 if fails:
     print(f"❌ {len(fails)} FAILED: " + ", ".join(fails)); raise SystemExit(1)

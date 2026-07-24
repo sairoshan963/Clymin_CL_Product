@@ -56,11 +56,18 @@
   "peanut-butter":   {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (jar/pouch not a competitive tier)."},
   "dates":           {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (pack not a tier)."},
   "corn-flakes":     {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (box/pouch not a tier)."},
-  "muesli-granola":  {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (pack not a tier)."},
-  "atta":            {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (bag/pouch not a tier)."},
+  "muesli-granola":  {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (pack not a tier).",
+   "name_facets": {"protein_class": {"classes": {"high_protein": ["high protein", "high-protein", "hi protein", "hi-protein", "protein muesli", "protein granola"]}, "default": "regular",
+     "_note": "PROVISIONAL C10 (stage-6): high-protein muesli is a functional segment vs regular sugary muesli. CONFIRM with Yash."}}},
+  "atta":            {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (bag/pouch not a tier).",
+   "name_facets": {"grain_class": {"classes": {"ancient": ["khapli", "emmer", "einkorn", "ancient grain", "heritage grain", "khapli wheat"]}, "default": "regular",
+     "_note": "PROVISIONAL C10 (stage-6): khapli/ancient-grain atta is a premium segment vs plain chakki. CONFIRM with Yash."}}},
   "rice":            {"form_matters": false, "_note": "batch 2026-07-24 PROVISIONAL: form OFF (bag not a tier)."},
-  "ice-cream-tubs":  {"form_matters": false, "_note": "batch 2026-07-24: subcat IS the format (tubs) -> form pre-isolated by the split, no form-gate needed."},
-  "ice-cream-cones": {"form_matters": false, "_note": "batch 2026-07-24: subcat IS the format (cones) -> form pre-isolated by the split."},
+  "ice-cream-tubs":  {"form_matters": false, "_note": "batch 2026-07-24: subcat IS the format (tubs) -> form pre-isolated by the split, no form-gate needed.",
+   "name_facets": {"sugar_class": {"classes": {"diet": ["no added sugar", "sugar free", "sugarfree", "no sugar", "zero sugar", "diet", "low calorie", "low cal", "guilt free", "keto", "diabetic", "go zero", "dietz", "no-sugar"]}, "default": "regular",
+     "_note": "PROVISIONAL C9 (stage-6): diet/no-sugar ice-cream is a distinct segment (a diet-conscious shopper won't cross-buy full-sugar). CONFIRM with Yash."}}},
+  "ice-cream-cones": {"form_matters": false, "_note": "batch 2026-07-24: subcat IS the format (cones) -> form pre-isolated by the split.",
+   "name_facets": {"sugar_class": {"classes": {"diet": ["no added sugar", "sugar free", "sugarfree", "no sugar", "zero sugar", "diet", "low calorie", "low cal", "guilt free", "keto", "diabetic", "go zero", "dietz", "no-sugar"]}, "default": "regular", "_note": "PROVISIONAL C9 (stage-6). CONFIRM with Yash."}}},
   "tea": {
    "_note": "Phase-1 shelf (2026-07-23); defaults (form_matters=true, trust_clip_form=true) \u2014 forms visually distinct enough for CLIP"
   }

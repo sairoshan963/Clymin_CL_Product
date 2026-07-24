@@ -1,7 +1,5 @@
 cly_riv_id,product_name,norm_brand,form,qty_ml_or_g,pack_count,price_by_app,rival_id,rival_name,rival_brand,rival_form,rival_size_ml_g,rival_pack_count,rival_price_by_app,price_ratio,tier,pincode,city,snapshot_date
 CLY-RIV-004090,Hangyo Chocolate Treat Ice cream Tub,hangyo,,500,1,zepto:109,CLY-RIV-004104,London Dairy Double Chocolate Ice Cream Tub,london dairy,,500,1,zepto:450,4.13,pricier,560001,Bangalore,2026-06-29
-CLY-RIV-004090,Hangyo Chocolate Treat Ice cream Tub,hangyo,,500,1,zepto:109,CLY-RIV-004101,NOTO Dark Chocolate Low Calorie Ice Cream Tub,noto,,500,1,zepto:471,4.32,pricier,560001,Bangalore,2026-06-29
 CLY-RIV-004093,Hangyo Mango Ice Cream Tub | Fruity Creamy Dessert,hangyo,,500,1,zepto:88,CLY-RIV-004058,Naturals Mango Ice Cream Tub,naturals,,500,1,blinkit:492,5.59,pricier,560001,Bangalore,2026-06-29
 CLY-RIV-004104,London Dairy Double Chocolate Ice Cream Tub,london dairy,,500,1,zepto:450,CLY-RIV-004090,Hangyo Chocolate Treat Ice cream Tub,hangyo,,500,1,zepto:109,4.13,cheaper,560001,Bangalore,2026-06-29
 CLY-RIV-004058,Naturals Mango Ice Cream Tub,naturals,,500,1,blinkit:492,CLY-RIV-004093,Hangyo Mango Ice Cream Tub | Fruity Creamy Dessert,hangyo,,500,1,zepto:88,5.59,cheaper,560001,Bangalore,2026-06-29
-CLY-RIV-004101,NOTO Dark Chocolate Low Calorie Ice Cream Tub,noto,,500,1,zepto:471,CLY-RIV-004090,Hangyo Chocolate Treat Ice cream Tub,hangyo,,500,1,zepto:109,4.32,cheaper,560001,Bangalore,2026-06-29
