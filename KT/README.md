@@ -165,8 +165,19 @@ These are load-bearing — they explain most design decisions. Full detail with 
 
 ## 8. How to navigate this KT
 
+**New to the project? Read in this order:**
+```
+   1. GLOSSARY.md  (skim — so no term trips you up)
+   2. README.md    (this — the idea + the two-engine mental model)
+   3. LEARNINGS.md (the WHY — read before the how; it explains every design choice)
+   4. MAPPING_ENGINE.md  →  5. RIVAL_ENGINE.md   (the two engines, in depth)
+   6. DATA_PIPELINE.md   (where the data comes from + what it is / isn't)
+   7. CURRENT_STATE_AND_ROADMAP.md   (where it stands + what's next)
+```
+
 | Doc | What it covers |
 | --- | --- |
+| `GLOSSARY.md` | plain-language definitions of every domain term — **read first if anything is unfamiliar** |
 | `README.md` (this) | the idea, the two-engine model, data flow, current state, principles |
 | `MAPPING_ENGINE.md` | identity engine — every stage, the algorithms, the veda layer, the gate |
 | `RIVAL_ENGINE.md` | competition engine — every stage, the rival rules, the config model, the QA audit |
